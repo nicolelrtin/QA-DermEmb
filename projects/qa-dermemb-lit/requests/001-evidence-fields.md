@@ -6,7 +6,7 @@ sent: 2026-11-26 (delivered to Claude Science inside HANDOFF_v3.md)
 
 # 001: evidence fields for grading and subtypes
 
-Full text: HANDOFF_v3.md, section "Request 001". In short:
+Full text: `handoffs/HANDOFF_v3.md`, section "Request 001". In short:
 1. `diagnosis_as_reported` on every feature_frequencies and text_links row.
 2. `unit_id` on feature_frequencies rows that come from a group unit.
 3. `cited_claim` boolean on both tables.
