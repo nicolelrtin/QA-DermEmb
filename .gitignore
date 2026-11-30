@@ -12,3 +12,5 @@ analysis/question_embeddings/2026-10-15_outputs/
 .agents/
 .claude/
 inputs/handoff/
+# Literature sub-project: its own private git repo (qa-dermemb-lit, with qa-dermemb-lit-exchange inside), not tracked here
+projects/qa-dermemb-lit/

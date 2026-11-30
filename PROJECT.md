@@ -26,6 +26,8 @@ Narrative of the paper, as planned on 2026-11-12 after the PI and post-doc meeti
 - This file holds the current state: decisions, pipeline status, plan, open questions.
 - [FINDINGS.md](FINDINGS.md) is the running list of results that changed what we do, in the order we found them.
 - [reports/](reports/README.md) has one folder per batch of experiments with the full numbers, figures and the runs they cover. [reports/experiments_log.md](reports/experiments_log.md) lists every individual run.
+- [projects/qa-dermemb-lit/](projects/qa-dermemb-lit/CLAUDE.md) is the literature sub-project (since 2026-11-26). Since 2026-11-30 it is its own private git repo (`qa-dermemb-lit`), which this repo ignores; Claude Science's releases and our requests travel through a second private repo (`qa-dermemb-lit-exchange`) cloned inside it at `exchange/`. It builds explained and observed literature vectors and per-class feature lists from Claude Science's releases. Its rules, terms (GLOSSARY.md), open work (TODO.md) and decisions are kept there, and it has its own agent (`qa-dermemb-lit`).
+  It follows this file and FINDINGS.md, and its results enter them like any other batch.
 
 ### Keeping them up to date
 
