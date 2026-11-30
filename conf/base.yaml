@@ -93,9 +93,22 @@ claude:                          # used when answerer.backend = anthropic
     output_tokens_per_question: 30   # for the projection before a submission; replaced by the ledger's own mean once known
     output_tokens_per_prompt: 60
   prices:                        # USD per million tokens, list price (checked 2026-11-11); batches cost batch_factor of this
-    claude-sonnet-5-5: {input: 2.0, output: 10.0, cache_read: 0.10, cache_write: 2.50}
-    claude-opus-5-5: {input: 4.0, output: 20.0, cache_read: 0.20, cache_write: 5.00}
-    batch_factor: 0.5
+    # cache_write is the 5-minute write (1.25x input), cache_write_1h the 1-hour write (2x input); checked 2026-11-20
+    claude-sonnet-5-5: {input: 2.0, output: 10.0, cache_read: 0.10, cache_write: 2.50, cache_write_1h: 4.00}
+    claude-opus-5-5: {input: 4.0, output: 20.0, cache_read: 0.20, cache_write: 5.00, cache_write_1h: 8.00}
+    batch_factor: 0.5             # stacks with the cache prices
+  # Answer format for the topic and all modes (added 2026-11-20). verbose: {"answers": [{"id", "p_yes", "confidence"}]},
+  # 25 output tokens per question, as in the 1,000-image beta run. compact: {"a": [[p_yes, confidence], ...]} in whole
+  # percentages, in question order (Sonnet's stated values are on the 0.01 grid in 99.98% of the beta answers).
+  # compact uses answer.prompts.claude_batched_whole_compact and enters the stage key; verbose keeps earlier hashes.
+  answer_format: verbose
+  cache:                         # prompt caching of the image (added 2026-11-20; PROJECT.md, Later). Transport only: not in the stage key
+    image: true                  # cache_control on the image block, so the other prompts of the same image read it (0.05x input)
+    ttl: 1h                      # 1h for batches (1-hour write = 2x input); 5m for direct calls (1.25x)
+    warmup: true                 # one prompt per image first, the rest once those have returned (hits inside one batch, or among concurrent calls, are best effort)
+    chunk_units: 400             # batches: images per warm-up + rest round, so the rest is sent well within the TTL
+    chunk_units_direct: 8        # direct calls: images per warm-up + rest round
+    assumed_hit_rate: 0.0        # for the cost projection only (0 = every non-warm-up prompt pays a cache write); set from a measured run
 
 claude_cli:                      # used when answerer.backend = claude_cli (claude -p on the Claude subscription)
   binary: claude
@@ -119,6 +132,8 @@ answer:
     batched_patch: batched_patch_v1
     claude_whole: claude_stateless_whole_v1
     claude_batched_whole: claude_batched_whole_v1
+    claude_batched_whole_compact: claude_batched_whole_compact_v1   # claude.answer_format = compact
+    claude_system: null          # optional system prompt for the Claude answerer (e.g. claude_system_independent_v1); enters the key when set
 
 feat:
   source: adj                    # adj (Net_P = P(yes|original) - P(yes|complement)) | w (P_w) | dir (Directional_Score) | coh (Coherence_Score) | orig | neg
@@ -158,7 +173,9 @@ classify:                        # S6: cross-validated classifiers on the whole-
   # s1_2c: benign vs malignant (indeterminate scored, not fitted); s1_3c: + indeterminate; flat_10c: all subtypes in one
   # model; s2_<group>: subtypes within one stage-1 class, true routing; the cascade (s1_3c -> s2_*) is computed from these
   tasks: [s1_2c, s1_3c, flat_10c, s2_benign, s2_malignant, s2_indeterminate]
-  outer_folds: 5                 # stratified on label_10c, grouped by split.group_column
+  outer_folds: 5                 # stratified on label_10c, grouped as set by group_by
+  group_by: patient              # patient (ISIC patient_id where recorded, else lesion; near-duplicate pictures merged), as S10 | lesion (S6 and S8 before 2026-11-20)
+  dup_hamming: 12                # near-duplicate pictures (difference hash, of 256 bits) are put in one group
   outer_repeats: 5
   inner_folds: 3                 # hyperparameters chosen by log loss inside each outer training set
   shap_repeats: 1                # SHAP on the outer test folds of the first N repeats (each image explained once per repeat)
@@ -197,7 +214,10 @@ explore:                         # S9: unsupervised structure of the answers + i
 
 qclusters:                       # S15: questions answered alike at r >= r_main, and the checks on why (qaemb/stages/s15_qclusters.py)
   main_component: judgement      # judgement = P(yes) (Spearman, so any monotone transform is the same); directional = Directional Score; confidence = stated confidence
-  r_main: 0.6                    # complete linkage cut at 1 - r_main: every pair in a cluster has r >= r_main
+  r_main: 0.6                    # complete linkage cut at 1 - r_main: every pair in a cluster has |r| >= r_main
+  absolute: true                 # cluster on 1 - |r|, so questions that move in opposite directions share a cluster (signs kept)
+  tier_yes: {high: 20, low: 10}  # cluster tiers by how often its questions are answered yes (P(yes) >= 0.5): 1 = every question on >= high
+                                 # images, 3 = every question on < low images (agreement only in how firm the 'no' is), 2 = the rest
   r_thresholds: [0.5, 0.6, 0.7]  # also summarised, as a sensitivity check
   reword_top_share: 0.005        # near-identical wordings: the most similar 0.5% of question pairs
   n_boot: 200                    # bootstrap resamples of the images (stratified on subtype) for cluster stability
@@ -283,3 +303,9 @@ bench:                           # S13: ridge on the questions against SkinGPT-R
   embeddings: [img_L28, img_L21, img_L14, img_L0, last_L28]
   log10_C: [-7, 0]               # lambda = 1/C from 1 to 10^7 (wider than S10: thousands of correlated columns)
   n_jobs: -1
+
+litprofiles:                     # S16: literature-derived features per subtype, short list for dermatologist review (qaemb/stages/s16_litprofiles.py)
+  csv: inputs/cases/canonical_profiles.csv   # from the literature agent (Plan item F, Phase 5)
+  min_papers: 2                  # keep features reported in at least this many papers (the agent's reported_2plus_papers)
+  short_min_supporting: 4        # short list: at least this many supporting papers ...
+  short_min_strong: 2            # ... and at least this many with a strong (strength-1) link to the subtype

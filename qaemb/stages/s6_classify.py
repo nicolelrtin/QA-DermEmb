@@ -1,6 +1,7 @@
 """S6 Classify: nested cross-validation of six model families on the whole-image answers, for every task at once.
 
-Tasks (labels from the source manifest CSV; folds stratified on label_10c and grouped by lesion):
+Tasks (labels from the source manifest CSV; folds stratified on label_10c and grouped by patient, as in S10
+(classify.group_by; qaemb/models/groups.py); before 2026-11-20 by lesion, which grouped nothing (FINDINGS 22)):
   s1_2c            benign vs malignant. Indeterminate images are never fitted; each fold's model scores them.
   s1_3c            benign / indeterminate / malignant.
   flat_10c         all ten subtypes in one model (the baseline for the two-stage design).
@@ -27,13 +28,14 @@ import pandas as pd
 
 from ..config import ROOT, file_hash
 from ..models import plots
+from ..models.groups import fold_groups
 from ..models.cv import outer_splits, run_all
 from ..models.metrics import task_metrics
 from ..questions import question_table
 from .s5_model import feature_mask
 
 UPSTREAM = ["manifest", "embed"]
-VERSION = 3
+VERSION = 4  # 4: folds grouped by patient (classify.group_by), groups.csv written
 
 SHORT = {
     "BENIGN MELANOCYTIC PROLIFERATIONS": "benign melanocytic",
@@ -138,7 +140,9 @@ def run(cfg, out, inputs, ctx) -> dict:
     qids = list(qk.question_id)
     sources, planted = load_sources(cfg, ctx, inputs, man, lab, qt)
     tasks = define_tasks(lab, list(cc.tasks))
-    groups = lab.lesion.values
+    groups, gtab = fold_groups(cfg, man, cc.group_by, cc.dup_hamming)
+    if gtab is not None:
+        gtab.to_csv(out / "groups.csv", index=False)
     spec, sens = cfg.model.sens_at_spec, cc.sens_target
     (out / "figures").mkdir(exist_ok=True)
 

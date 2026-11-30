@@ -13,8 +13,13 @@ Answer components:
 Correlation: Spearman's rho across images (Pearson r of ranks). Most questions are answered "no" on nearly every image;
 Pearson r between two such questions is decided by whether their rare "yes" images coincide, and reached 0.70 between
 shuffled answers on logit P(yes) (first run of this stage, 2026-11-17), while rho stays below 0.3. Below, r means rho.
-Clustering: complete linkage on the distance 1 - r, cut at 1 - r_min, so that every pair of
-questions in a cluster correlates at r >= r_min. Leaves in optimal order for the heatmap. All 500 questions as written
+Clustering: complete linkage on the distance 1 - |r|, cut at 1 - r_min, so that every pair of
+questions in a cluster correlates at |r| >= r_min. Questions that move in opposite directions (hazy against sharply
+demarcated border) share a cluster; each member's direction relative to the cluster's central question is kept, and
+every statistic of a cluster is computed with opposite members reversed (s_i s_j r_ij).
+Tiers: a cluster is tier 1 if every question in it is answered "yes" (P(yes) >= 0.5) on at least tier_yes.high
+images, tier 3 if every question is answered "yes" on fewer than tier_yes.low images (its agreement can only lie in
+how firm the "no" is), tier 2 otherwise. Leaves in optimal order for the heatmap. All 500 questions as written
 (clinical and artefact); the control question is never included.
 
 Checks, per component unless stated:
@@ -49,6 +54,10 @@ well as the confidence's; (4) the graded-"no" and image-impression checks above 
 that hold under every check is given over a grid of criteria, not at one setting; (6) the question-level network
 (one tangle of 378 questions) is replaced by the cluster map.
 
+Revision 4 (2026-11-19): (1) clustering on |r| instead of r, so that inverse relationships are kept (absolute=true);
+statistics inside a cluster reverse its opposite members; (2) cluster tiers by how often the questions are answered
+"yes", and the count of tiers at every r_min and under every robustness criterion.
+
 Outputs: pairs_summary.csv, wording_matched.csv, rewordings.csv, confidence_by_prompt.csv, clusters_<component>.csv,
 cluster_members_<component>.csv, thresholds.csv, stability.csv, payload.json (for S9), summary.md.
 """
@@ -64,7 +73,7 @@ from ..models import qclusters as qc
 from .s6_classify import GROUPS, load_labels
 
 UPSTREAM = ["manifest", "embed"]
-VERSION = 3                                       # 3: after independent review (2026-11-17): see the docstring's last paragraph
+VERSION = 4                                       # 4: |r| clustering and tiers (2026-11-19); 3: after independent review (2026-11-17)
 COMPONENTS = ["judgement", "directional", "confidence"]
 
 
@@ -141,7 +150,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
             for t in c.r_thresholds:
                 hit = r >= t
                 rows.append({"component": m, "control": ctl, "r_min": t, "mean_r_same_prompt": r[same].mean(), "mean_r_separate_prompts": r[~same].mean(),
-                             "pairs_at_or_above": int(hit.sum()), "same_prompt_share_of_those": float(same[hit].mean()) if hit.any() else np.nan,
+                             "pairs_at_or_above": int(hit.sum()), "pairs_at_or_below_minus": int((r <= -t).sum()), "same_prompt_share_of_those": float(same[hit].mean()) if hit.any() else np.nan,
                              "pairs_separate_prompts_at_or_above": int((hit & ~same).sum()), "same_prompt_base_rate": float(same.mean())})
     pairs = pd.DataFrame(rows)
     pairs.to_csv(out / "pairs_summary.csv", index=False)
@@ -191,11 +200,14 @@ def _run(cfg, out, inputs, ctx) -> dict:
     Rbin = qc.corr((Pj >= 0.5).astype(float))
     nyes = (Pj >= 0.5).sum(0)
     both = (nyes[iu[0]] >= c.min_yes) & (nyes[iu[1]] >= c.min_yes)
-    hiJ = (R["judgement"][iu] >= float(c.r_main)) & ~same
-    graded = {"cross_pairs_at_r_min": int(hiJ.sum()), "kept_with_graded_no_only": float((Rcap[iu][hiJ] >= c.r_main).mean()),
-              "kept_with_yes_no_only": float((Rbin[iu][hiJ] >= c.r_main).mean()), "graded_cap": float(c.graded_cap),
-              "pairs_both_min_yes": int((hiJ & both).sum()), "median_phi_those": float(np.median(Rbin[iu][hiJ & both])) if (hiJ & both).any() else None,
-              "median_rho_those": float(np.median(R["judgement"][iu][hiJ & both])) if (hiJ & both).any() else None,
+    rj = R["judgement"][iu]
+    sj = np.sign(rj)
+    hiJ = (np.abs(rj) >= float(c.r_main)) & ~same                          # strong pairs either way; sign-adjusted below
+    graded = {"cross_pairs_at_r_min": int(hiJ.sum()), "cross_pairs_negative": int((hiJ & (rj < 0)).sum()),
+              "kept_with_graded_no_only": float((sj * Rcap[iu] >= c.r_main)[hiJ].mean()),
+              "kept_with_yes_no_only": float((sj * Rbin[iu] >= c.r_main)[hiJ].mean()), "graded_cap": float(c.graded_cap),
+              "pairs_both_min_yes": int((hiJ & both).sum()), "median_phi_those": float(np.median((sj * Rbin[iu])[hiJ & both])) if (hiJ & both).any() else None,
+              "median_rho_those": float(np.median(np.abs(rj)[hiJ & both])) if (hiJ & both).any() else None,
               "min_yes": int(c.min_yes), "never_yes": int((nyes == 0).sum()), "share_answers_below_half": float((Pj < 0.5).mean())}
 
     # chance
@@ -203,7 +215,9 @@ def _run(cfg, out, inputs, ctx) -> dict:
 
     # ---------------- clustering
     r0 = float(c.r_main)
-    trees = {m: qc.complete_tree(R[m]) for m in COMPONENTS}
+    absolute = bool(c.absolute)
+    hi_yes, lo_yes = int(c.tier_yes.high), int(c.tier_yes.low)
+    trees = {m: qc.complete_tree(R[m], absolute) for m in COMPONENTS}
     thr_rows = []
     for m in COMPONENTS:
         for t in c.r_thresholds:
@@ -211,12 +225,15 @@ def _run(cfg, out, inputs, ctx) -> dict:
             vc = pd.Series(labs).value_counts()
             multi = vc[vc >= 2]
             ntop = [len(set(topics[labs == k])) for k in multi.index]
+            tiers = [qc.tier(nyes[labs == k], hi_yes, lo_yes) for k in multi.index]
             thr_rows.append({"component": m, "r_min": t, "clusters_2plus": int(len(multi)), "questions_in_them": int(multi.sum()),
+                             **{f"tier{i}": int(sum(x == i for x in tiers)) for i in (1, 2, 3)},
                              "clusters_3plus": int((vc >= 3).sum()), "largest": int(vc.max()),
                              "clusters_spanning_prompts": int(sum(n > 1 for n in ntop))})
     pd.DataFrame(thr_rows).to_csv(out / "thresholds.csv", index=False)
 
     payload = {"meta": {"r_min": r0, "r_thresholds": list(c.r_thresholds), "components": COMPONENTS, "main": c.main_component,
+                        "absolute": absolute, "tier_yes": {"high": hi_yes, "low": lo_yes},
                         "n_images": N, "n_questions": Q, "qids": qids, "dropped": dropped, "text_model": tname,
                         "n_boot": int(c.n_boot), "n_split": int(c.n_split), "reword_cos_min": float(rw.cos_min.iloc[0])},
                "pairs": pairs.round(4).to_dict("records"), "wording": wm.round(4).to_dict("records"),
@@ -230,8 +247,8 @@ def _run(cfg, out, inputs, ctx) -> dict:
         labs = qc.cut(trees[m], r0)
         order = [int(i) for i in leaves_list(trees[m])]
         print(f"  {m}: bootstrap and split halves", flush=True)
-        Cc = qc.coclustering(F[m], r0, rng, c.n_boot, sub)
-        sh = qc.split_half(F[m], r0, rng, c.n_split, sub)
+        Cc = qc.coclustering(F[m], r0, rng, c.n_boot, sub, absolute)
+        sh = qc.split_half(F[m], r0, rng, c.n_split, sub, absolute)
         stab_rows.append({"component": m, "split_half_ari_mean": float(np.mean(sh)), "split_half_ari_min": float(np.min(sh)),
                           "split_half_ari_max": float(np.max(sh))})
         Zm = qc.zscore(F[m])
@@ -243,37 +260,41 @@ def _run(cfg, out, inputs, ctx) -> dict:
             mem = np.array([i for i in order if labs[i] == k])          # leaf order
             tp = topics[mem][:, None] != topics[mem][None, :]
             cross = float(tp[np.triu_indices(len(mem), 1)].mean())
-            score = Zm[:, mem].mean(1)
+            sg, central = qc.signs(R[m], mem)                              # +1 with the central question, -1 against it
+            score = (Zm[:, mem] * sg).mean(1)
             tc = pd.Series(topics[mem]).value_counts()
-            Rm = R[m][np.ix_(mem, mem)]
-            central = int(mem[np.argmax(Rm.sum(1))])
             pi, pj = np.triu_indices(len(mem), 1)
             xp = topics[mem][pi] != topics[mem][pj]
             rew = T[mem[pi], mem[pj]] >= float(rw.cos_min.iloc[0])
             # image-wide impression (upper bound): remove the leading components of the other topics' answers
             others = np.where(~np.isin(topics, topics[mem]))[0]
             U = np.linalg.svd(Fr[m][:, others] - Fr[m][:, others].mean(0), full_matrices=False)[0][:, :c.n_pcs_impression]
-            r_imp = qc.pair_mean(qc.corr(qc.residualise(Fr[m][:, mem], [U])), np.arange(len(mem)))
+            r_imp = qc.pair_mean(qc.corr(qc.residualise(Fr[m][:, mem], [U])), np.arange(len(mem)), sg)
             elig = (nyes[mem[pi]] >= c.min_yes) & (nyes[mem[pj]] >= c.min_yes)
+            ny = nyes[mem]
             d = {"k": int(k), "n": int(len(mem)), "n_pairs": int(len(pi)), "cross_pairs": int(xp.sum()),
+                 "tier": qc.tier(ny, hi_yes, lo_yes), "yes_min": int(ny.min()), "yes_median": float(np.median(ny)), "yes_max": int(ny.max()),
+                 "signs": [int(v) for v in sg], "n_reversed": int((sg < 0).sum()),
+                 "sign_conflicts": int((qc.pair_values(R[m], mem, sg) < 0).sum()),
                  "mean_r_impression_removed": round(r_imp, 3),
-                 "mean_r_graded_no_only": round(qc.pair_mean(Rcap, mem), 3) if m == "judgement" else None,
-                 "yes_pairs": int(elig.sum()), "mean_phi_yes_pairs": round(float(Rbin[mem[pi], mem[pj]][elig].mean()), 3) if elig.any() else None,
+                 "mean_r_graded_no_only": round(qc.pair_mean(Rcap, mem, sg), 3) if m == "judgement" else None,
+                 "yes_pairs": int(elig.sum()), "mean_phi_yes_pairs": round(float((Rbin[mem[pi], mem[pj]] * sg[pi] * sg[pj])[elig].mean()), 3) if elig.any() else None,
                  "cross_pairs_distinct": int((xp & ~rew).sum()), "reworded_pairs": int(rew.sum()), "members": [int(i) for i in mem], "central": central,
                  "topics": [[t, int(v)] for t, v in tc.items()], "n_topics": int(len(tc)), "cross_prompt_share": round(cross, 3),
-                 "min_r": round(qc.pair_min(R[m], mem), 3), "mean_r": round(qc.pair_mean(R[m], mem), 3),
-                 "mean_r_within_subtype": round(qc.pair_mean(Rsub[m], mem), 3), "mean_r_strict": round(qc.pair_mean(Rctrl[m], mem), 3),
-                 "min_r_strict": round(qc.pair_min(Rctrl[m], mem), 3),
-                 "mean_r_other": {o: round(qc.pair_mean(R[o], mem), 3) for o in COMPONENTS if o != m},
+                 "min_r": round(qc.pair_min(R[m], mem, sg), 3), "mean_r": round(qc.pair_mean(R[m], mem, sg), 3),
+                 "mean_r_within_subtype": round(qc.pair_mean(Rsub[m], mem, sg), 3), "mean_r_strict": round(qc.pair_mean(Rctrl[m], mem, sg), 3),
+                 "min_r_strict": round(qc.pair_min(Rctrl[m], mem, sg), 3),
+                 "mean_r_other": {o: round(qc.pair_mean(R[o], mem, sg), 3) for o in COMPONENTS if o != m},
                  "mean_cos": round(qc.pair_mean(T, mem), 3), "cos_pct": round(pct(qc.pair_mean(T, mem)), 3),
                  "shared_source_share": round(qc.pair_mean(shared_src.astype(float), mem), 3),
                  "stability": round(qc.pair_mean(Cc, mem), 3), "auroc": round(float(ex.auroc(y2, score)), 3),
                  "artefact_share": round(float((qt.kind.values[mem] == "artefact").mean()), 3),
                  "prof": [round(float(score[sub == s].mean() / (score.std() or 1)), 3) for s in sub_order]}
             cls.append(d)
-            cl_rows.append({kk: (json.dumps(v) if isinstance(v, (list, dict)) else v) for kk, v in d.items() if kk not in ("members", "prof")}
+            cl_rows.append({kk: (json.dumps(v) if isinstance(v, (list, dict)) else v) for kk, v in d.items() if kk not in ("members", "prof", "signs")}
                            | {"central_question": qt.question.values[central], "top_topics": "; ".join(f"{t} ({v})" for t, v in tc.head(3).items())})
-            mem_rows += [{"cluster": int(k), "question_id": qids[i], "question": qt.question.values[i], "topic": topics[i]} for i in mem]
+            mem_rows += [{"cluster": int(k), "tier": d["tier"], "question_id": qids[i], "question": qt.question.values[i], "topic": topics[i],
+                          "direction": int(v), "n_yes": int(nyes[i])} for i, v in zip(mem, sg)]
         pd.DataFrame(cl_rows).to_csv(out / f"clusters_{m}.csv", index=False)
         pd.DataFrame(mem_rows).to_csv(out / f"cluster_members_{m}.csv", index=False)
         # map of the clusters: mean rho between clusters, metric MDS on 1 - that, links to the closest clusters
@@ -284,7 +305,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
         for a_ in range(K):
             for b_ in range(a_ + 1, K):
                 A_, B_ = cls[a_]["members"], cls[b_]["members"]
-                Mb[a_, b_] = Mb[b_, a_] = R[m][np.ix_(A_, B_)].mean()
+                Mb[a_, b_] = Mb[b_, a_] = (R[m][np.ix_(A_, B_)] * np.outer(cls[a_]["signs"], cls[b_]["signs"])).mean()
                 Sb[a_, b_] = Sb[b_, a_] = (topics[A_][:, None] != topics[B_][None, :]).mean()
         xy = MDS(n_components=2, dissimilarity="precomputed", random_state=cfg.seed, n_init=4, normalized_stress="auto").fit_transform(np.clip(1 - Mb, 0, 2))
         xy = (xy - xy.min(0)) / np.where(np.ptp(xy, 0) > 0, np.ptp(xy, 0), 1)
@@ -304,13 +325,14 @@ def _run(cfg, out, inputs, ctx) -> dict:
             for rs in c.robust_grid.strict:
                 ok = [d_ for d_ in cls if d_["n_topics"] > 1 and d_["stability"] >= st and d_["mean_r_strict"] >= rs]
                 grid.append({"stability_min": st, "strict_min": rs, "n": len(ok), "n_clinical": sum(d_["artefact_share"] == 0 for d_ in ok),
+                             **{f"n_tier{i}": sum(d_["tier"] == i for d_ in ok) for i in (1, 2, 3)},
                              "n_3plus": sum(d_["n"] >= 3 for d_ in ok)})
         payload["comp"][m]["robust_grid"] = grid
     pd.DataFrame(stab_rows).to_csv(out / "stability.csv", index=False)
     payload["stability"] = stab_rows
     payload["questions"] = {"text": qt.question.tolist(), "topic": list(topics), "kind": qt.kind.tolist(),
                             "auroc": [None if np.isnan(v) else round(float(v), 3) for v in [ex.auroc(y2, F["judgement"][:, j]) for j in range(Q)]],
-                            "id": qids}
+                            "id": qids, "n_yes": [int(v) for v in nyes]}
     payload["subtypes"] = sub_order
     (out / "payload.json").write_text(json.dumps(_clean(payload), ensure_ascii=False, separators=(",", ":")))
     write_summary(out, payload, pairs, wm, rw, vp, thr_rows, stab_rows, null_r, vj, graded)
@@ -343,9 +365,13 @@ def _clean(o):
 def write_summary(out, payload, pairs, wm, rw, vp, thr_rows, stab_rows, null_r, vj, graded):
     m0, r0 = payload["meta"]["main"], payload["meta"]["r_min"]
     f = lambda v, d=2: "n/a" if v is None or (isinstance(v, float) and not np.isfinite(v)) else f"{v:.{d}f}"
-    L = [f"# S15 Qclusters: questions answered alike at r >= {r0}, and why", "",
-         f"{payload['meta']['n_questions']} questions (clinical and artefact) on {payload['meta']['n_images']} images. Complete linkage on 1 - r, "
-         f"cut at r = {r0}: every pair inside a cluster correlates at r >= {r0}.", "",
+    ty = payload["meta"]["tier_yes"]
+    L = [f"# S15 Qclusters: questions answered alike (or opposite) at |r| >= {r0}, and why", "",
+         f"{payload['meta']['n_questions']} questions (clinical and artefact) on {payload['meta']['n_images']} images. Complete linkage on 1 - |r|, "
+         f"cut at |r| = {r0}: every pair inside a cluster correlates at |r| >= {r0}; questions that move against the cluster's central question "
+         f"are reversed before any statistic of the cluster is computed.", "",
+         f"Tiers: 1 = every question in the cluster is answered yes (P(yes) >= 0.5) on at least {ty['high']} images; 3 = every question on fewer "
+         f"than {ty['low']} images, so the agreement can only lie in how firm the 'no' is; 2 = the rest.", "",
          "## Same prompt or separate prompts", "",
          "Questions of one topic are asked in one prompt; different topics are separate requests, so a correlation between "
          "questions of different topics cannot come from a shared prompt.", "",
@@ -357,7 +383,8 @@ def write_summary(out, payload, pairs, wm, rw, vp, thr_rows, stab_rows, null_r, 
           f"explains {f(100 * vp['prompt_share_of_residual'], 0)}% of the remaining variance, against {f(100 * vp['null_mean'], 0)}% "
           f"(95th percentile {f(100 * vp['null_95'], 0)}%) with topics reassigned at random. The same for the judgement (ranks of "
           f"P(yes)): {f(100 * vj['prompt_share_of_residual'], 0)}%, against {f(100 * vj['null_mean'], 0)}%.", "",
-          f"Graded 'no' or yes/no: of the {graded['cross_pairs_at_r_min']} pairs from separate prompts at rho >= {r0} (judgement), "
+          f"Graded 'no' or yes/no: of the {graded['cross_pairs_at_r_min']} pairs from separate prompts at |rho| >= {r0} (judgement; "
+          f"{graded['cross_pairs_negative']} of them negative, compared with their sign reversed), "
           f"{f(100 * graded['kept_with_graded_no_only'], 0)}% stay at that level when only the gradation among 'no' answers is kept "
           f"(P(yes) capped at {graded['graded_cap']}) and {f(100 * graded['kept_with_yes_no_only'], 0)}% when only the yes/no split is kept. "
           f"For the {graded['pairs_both_min_yes']} of them in which both questions have >= {graded['min_yes']} 'yes' images, median phi "
@@ -368,21 +395,34 @@ def write_summary(out, payload, pairs, wm, rw, vp, thr_rows, stab_rows, null_r, 
     for r in rw.itertuples():
         L.append(f"| {r.component} | {r.asked} | {r.n_pairs} | {f(r.median_abs_r)} [{f(r.q25_abs)}, {f(r.q75_abs)}] | {r.n_negative} | {f(r.median_r_positive_only)} |")
     L += ["", "Largest |r| after shuffling each question across images: " + ", ".join(f"{m} {max(v):.2f}" for m, v in null_r.items()) + ".", "",
-          "## Clusters", "", "| component | r_min | clusters (2+) | questions in them | 3+ | spanning prompts | largest |", "|---|---|---|---|---|---|---|"]
+          "## Clusters", "", "| component | r_min | clusters (2+) | questions in them | 3+ | spanning prompts | largest | tier 1 | tier 2 | tier 3 |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for t in thr_rows:
-        L.append(f"| {t['component']} | {t['r_min']} | {t['clusters_2plus']} | {t['questions_in_them']} | {t['clusters_3plus']} | {t['clusters_spanning_prompts']} | {t['largest']} |")
+        L.append(f"| {t['component']} | {t['r_min']} | {t['clusters_2plus']} | {t['questions_in_them']} | {t['clusters_3plus']} | {t['clusters_spanning_prompts']} | "
+                 f"{t['largest']} | {t['tier1']} | {t['tier2']} | {t['tier3']} |")
+    cm = payload["comp"][m0]["clusters"]
+    L += ["", f"Main component ({m0}) at |r| >= {r0}, by tier:", "", "| tier | clusters | questions | spanning prompts | with reversed members | median AUROC, malignant vs benign |",
+          "|---|---|---|---|---|---|"]
+    for i in (1, 2, 3):
+        ct = [d for d in cm if d["tier"] == i]
+        au = sorted(max(d["auroc"], 1 - d["auroc"]) for d in ct if d["auroc"] is not None)
+        L.append(f"| {i} | {len(ct)} | {sum(d['n'] for d in ct)} | {sum(d['n_topics'] > 1 for d in ct)} | {sum(d['n_reversed'] > 0 for d in ct)} | "
+                 f"{f(au[len(au) // 2]) if au else 'n/a'} |")
+    L += ["", f"Pairs inside clusters whose sign disagrees with the cluster's direction: {sum(d['sign_conflicts'] for d in cm)}."]
     g = payload["comp"][m0]["robust_grid"]
     L += ["", f"Clusters spanning prompts that hold under every check ({m0}), over the grid of criteria: {min(x['n'] for x in g)} to {max(x['n'] for x in g)} "
           f"({min(x['n_clinical'] for x in g)} to {max(x['n_clinical'] for x in g)} of clinical questions only). Pairs of clusters that mirror each other "
-          f"(mean rho <= -0.5): {payload['comp'][m0]['map']['mirror_pairs']}."]
+          f"(mean rho <= -0.5, after reversing opposite members): {payload['comp'][m0]['map']['mirror_pairs']}. "
+          f"By tier, over the same grid: tier 1 {min(x['n_tier1'] for x in g)} to {max(x['n_tier1'] for x in g)}, "
+          f"tier 2 {min(x['n_tier2'] for x in g)} to {max(x['n_tier2'] for x in g)}, tier 3 {min(x['n_tier3'] for x in g)} to {max(x['n_tier3'] for x in g)}."]
     L += ["", "Split-half agreement (adjusted Rand index, disjoint halves of the images): " +
           "; ".join(f"{s['component']} {s['split_half_ari_mean']:.2f} ({s['split_half_ari_min']:.2f} to {s['split_half_ari_max']:.2f})" for s in stab_rows) + ".", "",
-          f"## Largest clusters spanning prompts ({m0})", ""]
+          f"## Largest clusters spanning prompts, tiers 1 and 2 ({m0})", ""]
     qtext, topics = payload["questions"]["text"], payload["questions"]["topic"]
-    cl = sorted([d for d in payload["comp"][m0]["clusters"] if d["n_topics"] > 1], key=lambda d: -d["n"])[:15]
+    cl = sorted([d for d in payload["comp"][m0]["clusters"] if d["n_topics"] > 1 and d["tier"] < 3], key=lambda d: (d["tier"], -d["n"]))[:15]
     for d in cl:
-        L.append(f"- **{d['n']} questions, {d['n_topics']} topics** (min r {d['min_r']}, within subtype {d['mean_r_within_subtype']}, "
+        L.append(f"- **Tier {d['tier']}, {d['n']} questions, {d['n_topics']} topics, {d['n_reversed']} reversed, yes on {d['yes_min']} to {d['yes_max']} images** (min |r| {d['min_r']}, within subtype {d['mean_r_within_subtype']}, "
                  f"graded no only {d['mean_r_graded_no_only']}, impression removed {d['mean_r_impression_removed']}, "
                  f"strict {d['mean_r_strict']}, stability {d['stability']}, wording cosine {d['mean_cos']}, "
-                 f"{d['cross_pairs_distinct']} of {d['n_pairs']} pairs from separate prompts and not rewordings): " + "; ".join(qtext[i] for i in d["members"][:6]) + ("; ..." if d["n"] > 6 else ""))
+                 f"{d['cross_pairs_distinct']} of {d['n_pairs']} pairs from separate prompts and not rewordings): " + "; ".join(("(reversed) " if sg < 0 else "") + qtext[i] for i, sg in zip(d["members"][:6], d["signs"][:6])) + ("; ..." if d["n"] > 6 else ""))
     (out / "summary.md").write_text("\n".join(L) + "\n", encoding="utf-8")

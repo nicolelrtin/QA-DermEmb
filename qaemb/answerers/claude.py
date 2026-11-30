@@ -4,6 +4,11 @@ The Messages API returns no token probabilities, so P(yes) here is the model's s
 logit readout as for Qwen. Every prompt is an independent request (stateless by construction). Images are
 uploaded once with the Files API and referenced by file_id. With claude.use_batch, all prompts of a stage
 run go into one Message Batch whose id is saved, so a restart polls the same batch instead of resubmitting.
+With claude.cache.image the image block carries cache_control, so the other prompts of the same image read it from the
+cache (0.05x input on Sonnet 5.5) instead of paying for it in full each time. Cache hits inside one batch are best
+effort, so with claude.cache.warmup each chunk of claude.cache.chunk_units images is sent as two batches: one prompt
+per image (which writes the cache), then the rest once that batch has ended. claude.answer_format = compact asks for
+[P(yes), confidence] pairs in whole percentages, about a quarter of the verbose format's output tokens.
 A request that does not return a complete, numeric answer for every question is resent (claude.max_attempts);
 if any is still incomplete the stage stops, so missing answers never reach the embedding.
 Results are written in the same shard format as the Qwen path (one shard per unit).
@@ -32,6 +37,9 @@ SCHEMA_MANY = {"type": "object", "properties": {"answers": {"type": "array", "it
     "type": "object", "properties": {"id": {"type": "integer"}, "p_yes": NUM, "confidence": NUM},
     "required": ["id", "p_yes", "confidence"], "additionalProperties": False}}},
     "required": ["answers"], "additionalProperties": False}
+# compact: one [p_yes, confidence] pair per question, whole percentages, in question order
+SCHEMA_COMPACT = {"type": "object", "properties": {"a": {"type": "array", "items": {
+    "type": "array", "items": {"type": "integer"}}}}, "required": ["a"], "additionalProperties": False}
 
 
 def upload_images(client, units: pd.DataFrame, prepare_dir: Path, cache: Path) -> dict[str, str]:
@@ -43,24 +51,49 @@ def upload_images(client, units: pd.DataFrame, prepare_dir: Path, cache: Path) -
     return ids
 
 
-def build_params(cfg, file_id: str, text: str) -> dict:
+def schema(cfg) -> dict:
+    if cfg.answer.mode == "stateless":
+        return SCHEMA_ONE
+    return SCHEMA_COMPACT if cfg.claude.get("answer_format", "verbose") == "compact" else SCHEMA_MANY
+
+
+def system_text(cfg) -> str | None:
+    name = cfg.answer.prompts.get("claude_system")
+    return (ROOT / "inputs" / "prompts" / f"{name}.txt").read_text() if name else None
+
+
+def build_params(cfg, file_id: str, text: str, system: str | None = None) -> dict:
+    """One request. Everything before the text block (system prompt, output schema, image) is the same for every
+    prompt of an image, so with claude.cache.image the cache breakpoint on the image covers all of it."""
     mode = cfg.answer.mode
-    return {
+    image = {"type": "image", "source": {"type": "file", "file_id": file_id}}
+    cc = cfg.claude.get("cache")
+    if cc and cc.image:
+        image["cache_control"] = {"type": "ephemeral", "ttl": str(cc.ttl)}
+    p = {
         "model": cfg.claude.model,
         "max_tokens": int(cfg.claude.max_tokens[mode]),
-        "output_config": {"effort": cfg.claude.effort,
-                          "format": {"type": "json_schema", "schema": SCHEMA_ONE if mode == "stateless" else SCHEMA_MANY}},
-        "messages": [{"role": "user", "content": [
-            {"type": "image", "source": {"type": "file", "file_id": file_id}},
-            {"type": "text", "text": text}]}],
+        "output_config": {"effort": cfg.claude.effort, "format": {"type": "json_schema", "schema": schema(cfg)}},
+        "messages": [{"role": "user", "content": [image, {"type": "text", "text": text}]}],
     }
+    if system:
+        p["system"] = system
+    return p
+
+
+def _num(v) -> float:
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return float("nan")
 
 
 def _clip(v):
     try:
-        return min(1.0, max(0.0, float(v)))
+        f = float(v)
     except (TypeError, ValueError):
         return float("nan")
+    return f if f != f else min(1.0, max(0.0, f))   # NaN stays NaN (max(0.0, nan) would return 0.0)
 
 
 def parse(msg, n_items: int) -> tuple[list[tuple[float, float]], str]:
@@ -78,7 +111,15 @@ def parse(msg, n_items: int) -> tuple[list[tuple[float, float]], str]:
 
 def parse_data(data: dict, n_items: int) -> tuple[list[tuple[float, float]], str]:
     nan = [(float("nan"), float("nan"))] * n_items
-    if "answers" not in data:
+    if "a" in data:                                       # compact: [[p_yes, confidence], ...] in whole percentages
+        pairs = data["a"]
+        if not isinstance(pairs, list) or len(pairs) != n_items:
+            n = len(pairs) if isinstance(pairs, list) else 0
+            return nan, (f"missing_{n_items - n}" if n < n_items else f"extra_{n - n_items}")
+        if any(not isinstance(pr, list) or len(pr) != 2 for pr in pairs):
+            return nan, "bad_pair"
+        out = [(_clip(_num(pr[0]) / 100), _clip(_num(pr[1]) / 100)) for pr in pairs]
+    elif "answers" not in data:
         out = [(_clip(data.get("p_yes")), _clip(data.get("confidence")))]
     else:
         by_id = {a.get("id"): a for a in data["answers"]}
@@ -106,6 +147,8 @@ class Budget:
 
     def __init__(self, cfg, run_id: str):
         self.b, self.prices, self.run_id, self.model = cfg.claude.budget, cfg.claude.prices, run_id, cfg.claude.model
+        cc = cfg.claude.get("cache")
+        self.cache = cc if (cc and cc.image) else None
         self.path = ROOT / self.b.ledger
         self.df = pd.read_csv(self.path) if self.path.exists() else pd.DataFrame(columns=self.COLS)
         self.seen = set(self.df.message_id)
@@ -116,9 +159,11 @@ class Budget:
             raise SystemExit(f"No price for {model} in claude.prices; add it before running")
         return self.prices[model], (float(self.prices.batch_factor) if batch else 1.0)
 
-    def usd(self, model: str, batch: bool, inp: float, out: float, cr: float = 0, cw: float = 0) -> float:
+    def usd(self, model: str, batch: bool, inp: float, out: float, cr: float = 0, cw: float = 0, cw1h: float = 0) -> float:
+        """cw: 5-minute cache writes; cw1h: 1-hour cache writes (priced at cache_write_1h)."""
         p, f = self._rate(model, batch)
-        return f * (inp * p.input + cr * p.cache_read + cw * p.cache_write + out * p.output) / 1e6
+        return f * (inp * p.input + cr * p.cache_read + cw * p.cache_write + cw1h * p.get("cache_write_1h", 2 * p.input)
+                    + out * p.output) / 1e6
 
     @property
     def spent(self) -> float:
@@ -129,10 +174,11 @@ class Budget:
             return
         u = msg.usage
         cr, cw = getattr(u, "cache_read_input_tokens", 0) or 0, getattr(u, "cache_creation_input_tokens", 0) or 0
+        cw1h = getattr(getattr(u, "cache_creation", None), "ephemeral_1h_input_tokens", 0) or 0
         row = {"time": datetime.now().strftime("%Y-%m-%d-%H:%M:%S"), "run_id": self.run_id, "message_id": msg.id,
                "model": self.model, "batch": batch, "n_questions": n_questions, "input_tokens": u.input_tokens,
                "cache_read_tokens": cr, "cache_write_tokens": cw, "output_tokens": u.output_tokens,
-               "usd": self.usd(self.model, batch, u.input_tokens, u.output_tokens, cr, cw)}
+               "usd": self.usd(self.model, batch, u.input_tokens, u.output_tokens, cr, cw - cw1h, cw1h)}
         with self.lock:
             self.seen.add(msg.id)
             self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -142,10 +188,12 @@ class Budget:
     def ceiling(self) -> float:
         return min(float(self.b.limit_usd), max(float(self.b.checkpoint_usd), float(self.b.approved_usd)))
 
-    def estimate(self, client, model: str, reqs: list, batch: bool) -> tuple[float, float, float]:
+    def estimate(self, client, model: str, reqs: list, batch: bool, warmed: bool = False) -> tuple[float, float, float]:
         """(usd, input tokens, output tokens) for reqs. Input: count_tokens (free) on a random sample of up to 40
         requests, scaled to all. Output: a + b per question from the config, rescaled by what this model actually
-        produced so far in the ledger."""
+        produced so far in the ledger. With claude.cache.image, the image of the first request of each unit in reqs is
+        priced as a cache write (unless warmed: a warm-up batch has already written it), and the others as a read with
+        probability cache.assumed_hit_rate, else as a write."""
         # count_tokens takes no Files API images, so the text is counted there and the image estimated from its
         # pixels (about pixels / 750, at most ~4,784; measured with count_tokens on 2026-11-11).
         sample = random.Random(len(reqs)).sample(reqs, min(40, len(reqs)))
@@ -155,18 +203,30 @@ class Budget:
             body["messages"] = [{**m, "content": [b for b in m["content"] if b.get("type") != "image"]}
                                 for m in body["messages"]]
             text.append(client.messages.count_tokens(**body).input_tokens)
-        image = sum(min(r[1].width * r[1].height / 750, 4784) for r in reqs)
-        inp = sum(text) / len(text) * len(reqs) + image
+        img = [min(r[1].width * r[1].height / 750, 4784) for r in reqs]
+        text_tok = sum(text) / len(text) * len(reqs)
+        inp = text_tok + sum(img)
         a, b = float(self.b.output_tokens_per_prompt), float(self.b.output_tokens_per_question)
         prior = self.df[self.df.model == model] if len(self.df) else self.df
         scale = 1.0
         if len(prior) >= 20:
             scale = prior.output_tokens.sum() / (a * len(prior) + b * prior.n_questions.sum())
         out = scale * sum(a + b * len(r[3]) for r in reqs)
-        return self.usd(model, batch, inp, out), inp, out
+        if not self.cache:
+            return self.usd(model, batch, inp, out), inp, out
+        p = self.prices[model]
+        h = float(self.cache.assumed_hit_rate)
+        write = p.get("cache_write_1h", 2 * p.input) if str(self.cache.ttl) == "1h" else p.cache_write
+        seen, img_usd = set(), 0.0
+        for r, t in zip(reqs, img):
+            first = not warmed and r[1].unit_id not in seen
+            seen.add(r[1].unit_id)
+            img_usd += t * (write if first else h * p.cache_read + (1 - h) * write)
+        f = float(self.prices.batch_factor) if batch else 1.0
+        return self.usd(model, batch, text_tok, out) + f * img_usd / 1e6, inp, out
 
-    def check(self, client, model: str, reqs: list, batch: bool, label: str) -> None:
-        est, inp, out = self.estimate(client, model, reqs, batch)
+    def check(self, client, model: str, reqs: list, batch: bool, label: str, warmed: bool = False) -> None:
+        est, inp, out = self.estimate(client, model, reqs, batch, warmed)
         est *= 1.1  # margin for the sampling error of the input count and resends
         total = self.spent + est
         msg = (f"Claude API spend so far ${self.spent:.2f}; {label} ({len(reqs)} requests, ~{inp / 1e6:.2f} M input and "
@@ -180,13 +240,13 @@ class Budget:
                              f"rerun with claude.budget.approved_usd={math.ceil(total)} (at most {self.b.limit_usd}).")
 
 
-def _submit(client, c, reqs, run_dir: Path, attempt: int, budget: "Budget") -> dict[str, tuple]:
+def _submit(client, c, reqs, run_dir: Path, attempt: int, budget: "Budget", tag: str = "") -> dict[str, tuple]:
     """One round of requests. Returns custom_id -> (message or None, error, wall_ms)."""
     import anthropic
 
     out = {}
     if c.use_batch:
-        id_file = run_dir / f"batch_id_{attempt}.txt"  # saved so a restart polls the same batch
+        id_file = run_dir / f"batch_id_{tag}{attempt}.txt"  # saved so a restart polls the same batch
         if not id_file.exists():
             batch = client.messages.batches.create(requests=[{"custom_id": r[0], "params": r[4]} for r in reqs])
             id_file.write_text(batch.id)
@@ -196,7 +256,16 @@ def _submit(client, c, reqs, run_dir: Path, attempt: int, budget: "Budget") -> d
             print(f"  batch {batch_id}: {b.processing_status}, processing {rc.processing}, succeeded {rc.succeeded}, errored {rc.errored}")
             time.sleep(c.poll_seconds)
         nq = {r[0]: len(r[3]) for r in reqs}
-        for r in client.messages.batches.results(batch_id):
+        for tries in range(5):  # the results download can drop mid-stream (2026-11-23, chunk 9); the batch stays readable
+            try:
+                rows = list(client.messages.batches.results(batch_id))
+                break
+            except Exception as e:  # the SDK does not wrap httpx's RemoteProtocolError
+                if tries == 4:
+                    raise
+                print(f"  batch {batch_id}: results download failed ({type(e).__name__}); retrying in 30 s", flush=True)
+                time.sleep(30)
+        for r in rows:
             if r.result.type == "succeeded":
                 budget.record(r.result.message, True, nq.get(r.custom_id, 0))
                 out[r.custom_id] = (r.result.message, None, float("nan"))
@@ -221,7 +290,7 @@ def _submit(client, c, reqs, run_dir: Path, attempt: int, budget: "Budget") -> d
     return out
 
 
-def run_with_retries(client, c, reqs, run_dir: Path, budget: "Budget") -> dict[str, tuple]:
+def run_with_retries(client, c, reqs, run_dir: Path, budget: "Budget", tag: str = "", warmed: bool = False) -> dict[str, tuple]:
     """Resend every request that did not return a complete answer (API error, refusal, truncated or unparseable
     JSON, missing questions) up to claude.max_attempts times. Raises if any request is still incomplete, so the
     stage never completes with missing answers. Tokens of failed attempts are added to the request's total.
@@ -229,9 +298,10 @@ def run_with_retries(client, c, reqs, run_dir: Path, budget: "Budget") -> dict[s
     done, spent, failures = {}, {}, {}
     todo = list(reqs)
     for attempt in range(1, int(c.max_attempts) + 1):
-        if not (c.use_batch and (run_dir / f"batch_id_{attempt}.txt").exists()):  # an already submitted batch is paid for
-            budget.check(client, c.model, todo, bool(c.use_batch), "this submission" if attempt == 1 else f"resend round {attempt}")
-        res = _submit(client, c, todo, run_dir, attempt, budget)
+        if not (c.use_batch and (run_dir / f"batch_id_{tag}{attempt}.txt").exists()):  # an already submitted batch is paid for
+            budget.check(client, c.model, todo, bool(c.use_batch),
+                         f"{tag or 'this '}submission" if attempt == 1 else f"{tag}resend round {attempt}", warmed)
+        res = _submit(client, c, todo, run_dir, attempt, budget, tag)
         failures = {}
         for r in todo:
             cid, n = r[0], len(r[3])
@@ -264,12 +334,48 @@ def answer_units(cfg, ctx, inputs, units, qs, plan_unit, template: str, shard_di
         return
     client = anthropic.Anthropic(max_retries=8)  # SDK backs off on 429/5xx
     files = upload_images(client, todo, inputs["prepare"], shard_dir.parent / "files.json")
-    reqs = [(f"u{n}_b{b_id}", u, b_id, items, build_params(cfg, files[u.unit_id], text))
-            for n, (u, b_id, items, text) in enumerate(build_requests(cfg, todo, qs, plan_unit, template))]
-    print(f"  {len(reqs)} Claude requests ({c.model}, effort {c.effort}, {'batch' if c.use_batch else 'direct'})")
-
-    results = run_with_retries(client, c, reqs, shard_dir.parent, Budget(cfg, ctx.run_id))
-    write_shards(cfg, ctx, qs, [(u, b_id, items, results[cid][1:]) for cid, u, b_id, items, _ in reqs], shard_dir)
+    system = system_text(cfg)
+    # custom_id from the unit's position among all units (not among those still to do), so a restart that polls a
+    # saved batch finds the same ids
+    pos = {uid: i for i, uid in enumerate(units.unit_id)}
+    # stateless prompts all have batch_id -1, so their id carries the question's index in the question table instead
+    # (2026-11-22: ids were u{pos}_b-1 for every question of an image, which a batch rejects as duplicates and which
+    # direct calls would have overwritten in the results dict); topic and all keep their earlier ids
+    qidx = {item: i for i, item in enumerate(qs.item_id)}
+    reqs = [(f"u{pos[u.unit_id]}_" + (f"b{b_id}" if b_id >= 0 else f"q{qidx[items[0]]}"), u, b_id, items,
+             build_params(cfg, files[u.unit_id], text, system))
+            for u, b_id, items, text in build_requests(cfg, todo, qs, plan_unit, template)]
+    if len({r[0] for r in reqs}) != len(reqs):
+        raise SystemExit("Duplicate custom_ids among the Claude requests; nothing was submitted")
+    cc = c.get("cache")
+    caching = bool(cc and cc.image)
+    print(f"  {len(reqs)} Claude requests ({c.model}, effort {c.effort}, {'batch' if c.use_batch else 'direct'}, "
+          f"answer format {c.get('answer_format', 'verbose')}, image cache {'on, ttl ' + str(cc.ttl) if caching else 'off'})")
+    budget = Budget(cfg, ctx.run_id)
+    if not (caching and cc.warmup):
+        results = run_with_retries(client, c, reqs, shard_dir.parent, budget)
+        write_shards(cfg, ctx, qs, [(u, b_id, items, results[cid][1:]) for cid, u, b_id, items, _ in reqs], shard_dir)
+        return
+    # warm-up: per chunk of images, first one prompt per image (writes the cache), then the rest. Chunks are fixed by
+    # unit position, so a restart recomputes the same chunks and batch ids. Direct calls use small chunks, since their
+    # rest must start within the TTL and runs only claude.concurrency requests at a time.
+    size = int(cc.chunk_units) if c.use_batch else int(cc.chunk_units_direct)
+    chunks: dict[int, list] = {}
+    for r in reqs:
+        chunks.setdefault(pos[r[1].unit_id] // size, []).append(r)
+    for k in sorted(chunks):
+        part = chunks[k]
+        first, rest, seen = [], [], set()
+        for r in sorted(part, key=lambda r: r[2]):
+            (rest if r[1].unit_id in seen else first).append(r)
+            seen.add(r[1].unit_id)
+        print(f"  chunk {k}: {len(seen)} images, warm-up {len(first)} requests, then {len(rest)}", flush=True)
+        results = run_with_retries(client, c, first, shard_dir.parent, budget, tag=f"c{k}_warm_")
+        if rest:
+            results |= run_with_retries(client, c, rest, shard_dir.parent, budget, tag=f"c{k}_rest_", warmed=True)
+        write_shards(cfg, ctx, qs, [(u, b_id, items, results[cid][1:]) for cid, u, b_id, items, _ in part], shard_dir)
+        hit = sum(results[r[0]][4]["n_cache_read_tokens"] > 0 for r in rest)
+        print(f"  chunk {k}: {hit} of {len(rest)} non-warm-up requests read the image from the cache", flush=True)
 
 
 def build_requests(cfg, units, qs, plan_unit, template: str) -> list[tuple]:

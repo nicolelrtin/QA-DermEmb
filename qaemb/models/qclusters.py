@@ -40,11 +40,12 @@ def corr(M: np.ndarray) -> np.ndarray:
     return np.clip(R, -1, 1)
 
 
-def complete_tree(R: np.ndarray):
-    """Complete-linkage agglomerative clustering on the distance 1 - r. Two clusters merge at the largest distance
-    between their members, so cutting the tree at 1 - r_min leaves clusters in which every pair of questions
-    correlates at r >= r_min."""
-    D = np.clip(1 - R, 0, 2)
+def complete_tree(R: np.ndarray, absolute: bool = True):
+    """Complete-linkage agglomerative clustering on the distance 1 - |r| (or 1 - r with absolute=False). Two clusters
+    merge at the largest distance between their members, so cutting the tree at 1 - r_min leaves clusters in which
+    every pair of questions correlates at |r| >= r_min. On |r|, questions that move in opposite directions (hazy and
+    sharply demarcated border) join one cluster; their signs are kept by `signs`."""
+    D = np.clip(1 - (np.abs(R) if absolute else R), 0, 2)
     np.fill_diagonal(D, 0)
     return linkage(squareform(D, checks=False), "complete", optimal_ordering=True)
 
@@ -60,23 +61,46 @@ def cut(L, r_min: float) -> np.ndarray:
     return np.array([remap[c] for c in lab])
 
 
-def pair_mean(M: np.ndarray, idx) -> float:
+def signs(R: np.ndarray, idx) -> tuple[np.ndarray, int]:
+    """Direction of each member of a cluster relative to its central question (the member with the largest summed
+    |r| to the others): +1 moves with it, -1 against it. Returns the signs and the central question's index."""
     idx = np.asarray(idx)
-    if len(idx) < 2:
-        return np.nan
-    S = M[np.ix_(idx, idx)]
-    return float(S[np.triu_indices(len(idx), 1)].mean())
+    A = np.abs(R[np.ix_(idx, idx)])
+    c = int(np.argmax(A.sum(1)))
+    s = np.sign(R[idx[c], idx])
+    s[s == 0] = 1
+    s[c] = 1
+    return s.astype(float), int(idx[c])
 
 
-def pair_min(M: np.ndarray, idx) -> float:
+def pair_values(M: np.ndarray, idx, s=None) -> np.ndarray:
+    """The pairs (upper triangle) of M among a cluster's members, with opposite members reversed (s_i s_j M_ij)."""
     idx = np.asarray(idx)
-    if len(idx) < 2:
-        return np.nan
-    S = M[np.ix_(idx, idx)]
-    return float(S[np.triu_indices(len(idx), 1)].min())
+    B = M[np.ix_(idx, idx)]
+    if s is not None:
+        B = B * np.outer(s, s)
+    return B[np.triu_indices(len(idx), 1)]
 
 
-def coclustering(F: np.ndarray, r_min: float, rng, n_boot: int, strata) -> np.ndarray:
+def tier(n_yes: np.ndarray, high: int, low: int) -> int:
+    """1: every member answered "yes" on at least `high` images; 3: every member on fewer than `low`; 2: the rest."""
+    if n_yes.min() >= high:
+        return 1
+    if n_yes.max() < low:
+        return 3
+    return 2
+
+
+def pair_mean(M: np.ndarray, idx, s=None) -> float:
+    """Mean over the pairs of a cluster's members; with signs s, opposite members are reversed first."""
+    return float(pair_values(M, idx, s).mean()) if len(idx) >= 2 else np.nan
+
+
+def pair_min(M: np.ndarray, idx, s=None) -> float:
+    return float(pair_values(M, idx, s).min()) if len(idx) >= 2 else np.nan
+
+
+def coclustering(F: np.ndarray, r_min: float, rng, n_boot: int, strata, absolute: bool = True) -> np.ndarray:
     """Share of bootstrap resamples of the images (stratified on subtype) in which each pair of questions falls in
     the same cluster. F: images x questions (raw values; ranked inside each resample)."""
     n, Q = F.shape
@@ -84,12 +108,12 @@ def coclustering(F: np.ndarray, r_min: float, rng, n_boot: int, strata) -> np.nd
     groups = [np.where(strata == s)[0] for s in np.unique(strata)]
     for _ in range(n_boot):
         idx = np.concatenate([rng.choice(g, len(g), replace=True) for g in groups])
-        lab = cut(complete_tree(corr(ranks(F[idx]))), r_min)
+        lab = cut(complete_tree(corr(ranks(F[idx])), absolute), r_min)
         C += lab[:, None] == lab[None, :]
     return C / n_boot
 
 
-def split_half(F: np.ndarray, r_min: float, rng, n_split: int, strata) -> list[float]:
+def split_half(F: np.ndarray, r_min: float, rng, n_split: int, strata, absolute: bool = True) -> list[float]:
     """Adjusted Rand index between the clusterings of two disjoint halves of the images (stratified on subtype)."""
     out = []
     groups = [np.where(strata == s)[0] for s in np.unique(strata)]
@@ -98,8 +122,8 @@ def split_half(F: np.ndarray, r_min: float, rng, n_split: int, strata) -> list[f
         for g in groups:
             p = rng.permutation(g)
             a.append(p[: len(p) // 2]); b.append(p[len(p) // 2:])
-        la = cut(complete_tree(corr(ranks(F[np.concatenate(a)]))), r_min)
-        lb = cut(complete_tree(corr(ranks(F[np.concatenate(b)]))), r_min)
+        la = cut(complete_tree(corr(ranks(F[np.concatenate(a)])), absolute), r_min)
+        lb = cut(complete_tree(corr(ranks(F[np.concatenate(b)])), absolute), r_min)
         out.append(adjusted_rand_score(la, lb))
     return out
 

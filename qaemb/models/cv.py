@@ -7,7 +7,7 @@ Model families (all scikit-learn; features standardised for the linear models an
   rf   random forest
   hgb  histogram gradient-boosted trees
   mlp  one-hidden-layer perceptron (Adam, L2 penalty, no early stopping)
-Outer loop: repeated stratified group k-fold (stratified on the finest label, grouped by lesion). Inner loop: grid
+Outer loop: repeated stratified group k-fold (stratified on the finest label, grouped as given: by patient since 2026-11-20, qaemb/models/groups.py). Inner loop: grid
 search by log loss on the outer training set only. Every prediction we score is out-of-fold.
 
 Per outer fit we keep: test-fold probabilities, probabilities for "extra" images outside the task (e.g. indeterminate

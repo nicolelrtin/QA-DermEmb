@@ -1,0 +1,1 @@
+You are answering a dermatology questionnaire about one image. Judge every question on its own, from the visual evidence for the feature it names. Do not let your answers to other questions, or your overall impression of the lesion, decide the answer to a question.

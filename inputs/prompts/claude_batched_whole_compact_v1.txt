@@ -1,0 +1,4 @@
+This is an image of skin.
+For each numbered question, give the probability that the answer is yes and how confident you are in your answer, both as whole percentages from 0 to 100.
+Answer with one [probability, confidence] pair per question, in the order of the questions.
+{questions}

@@ -40,6 +40,7 @@ import pandas as pd
 from ..config import ROOT, file_hash
 from ..models import plots
 from ..models.cv import outer_splits
+from ..models.groups import build_groups
 from ..models.metrics import task_metrics
 from ..models.selectors import ClusterReps, Columns, LassoK, TopK
 from .s5_model import feature_mask
@@ -66,41 +67,7 @@ def grid_values(lo, hi):
     return sorted(set(np.round(g, 12)))
 
 
-# ------------------------------------------------------------------ groups
-def dhash(path, size=16):
-    from PIL import Image
-
-    im = Image.open(path)
-    im.draft("L", (64, 64))
-    a = np.asarray(im.convert("L").resize((size + 1, size), Image.LANCZOS), float)
-    return (a[:, 1:] > a[:, :-1]).flatten()
-
-
-def build_groups(man, meta, by: str, max_ham: int, n_jobs: int):
-    """Group label per image, and the near-duplicate pairs found."""
-    from joblib import Parallel, delayed
-
-    ids = list(man.image_id)
-    H = np.array(Parallel(n_jobs=n_jobs)(delayed(dhash)(p) for p in man.path))
-    D = (H[:, None, :] != H[None, :, :]).sum(2)
-    iu = np.triu_indices(len(ids), 1)
-    close = np.where(D[iu] <= max_ham)[0]
-    pairs = pd.DataFrame({"image_a": [ids[iu[0][k]] for k in close], "image_b": [ids[iu[1][k]] for k in close],
-                          "hamming": D[iu][close]})
-    base = man.patient_id.astype(str).values.copy()                      # S0 stores lesion_id as patient_id
-    if by == "patient":
-        pid = meta.patient_id.reindex(ids).values
-        base = np.where(pd.notna(pid), pid.astype(str), base)
-    parent = {g: g for g in base}
-
-    def find(g):
-        while parent[g] != g:
-            parent[g] = parent[parent[g]]
-            g = parent[g]
-        return g
-    for a, b in zip(iu[0][close], iu[1][close]):
-        parent[find(base[a])] = find(base[b])
-    return np.array([find(g) for g in base]), pairs, int((D[iu] <= max_ham).sum())
+# ------------------------------------------------------------------ groups (qaemb/models/groups.py)
 
 
 # ------------------------------------------------------------------ models

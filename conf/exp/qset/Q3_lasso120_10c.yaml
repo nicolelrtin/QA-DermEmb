@@ -1,0 +1,11 @@
+# The 120 questions the lasso chose for the ten-subtype model, fitted on all 1,000 beta images (S10 ridge
+# 159decea7f3d, final_models/flat_10c_lasso120_weights.csv, frozen 2026-11-15), plus the control question DQC01 in its own
+# prompt. For MILK10k (decided 2026-11-20): the questions were chosen on the beta images, so on new images they are a
+# fixed questionnaire, not a choice made on the data scored. Use with Q0_orig's question files (no negations).
+questions:
+  csv: "inputs/questions/2026-11-11/DermQs_Source-1015FT_Prompt-C_N-500+control_Negated.csv"
+  annotations: "inputs/questions/2026-11-11/DermQs_Source-1015FT_Prompt-C_N-500+control_annotations.csv"
+  complements: false
+  scope: null
+  selected_from: null
+  ids: [DQ001, DQ017, DQ023, DQ026, DQ028, DQ031, DQ033, DQ043, DQ052, DQ057, DQ065, DQ067, DQ068, DQ070, DQ071, DQ076, DQ078, DQ080, DQ082, DQ090, DQ093, DQ096, DQ097, DQ098, DQ101, DQ104, DQ112, DQ113, DQ119, DQ120, DQ122, DQ123, DQ137, DQ144, DQ152, DQ153, DQ155, DQ156, DQ160, DQ171, DQ172, DQ173, DQ176, DQ178, DQ180, DQ182, DQ188, DQ190, DQ193, DQ197, DQ200, DQ207, DQ212, DQ222, DQ226, DQ236, DQ249, DQ290, DQ293, DQ294, DQ296, DQ298, DQ299, DQ301, DQ304, DQ305, DQ306, DQ311, DQ312, DQ314, DQ316, DQ324, DQ326, DQ333, DQ340, DQ345, DQ346, DQ355, DQ359, DQ363, DQ364, DQ367, DQ368, DQ370, DQ373, DQ374, DQ375, DQ376, DQ381, DQ383, DQ384, DQ385, DQ386, DQ390, DQ392, DQ397, DQ398, DQ410, DQ412, DQ413, DQ416, DQ418, DQ421, DQ424, DQ430, DQ432, DQ449, DQ450, DQ454, DQ471, DQ472, DQ476, DQ480, DQ482, DQ484, DQ486, DQ495, DQ497, DQ499, DQ500, DQC01]

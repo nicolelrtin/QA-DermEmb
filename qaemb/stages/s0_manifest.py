@@ -17,8 +17,10 @@ VERSION = 1  # bump when the stage's output changes for the same config
 
 def key(cfg, ctx) -> dict:
     manifest = ROOT / cfg.data.root / cfg.data.manifest
-    return {"data": cfg.data, "label": cfg.label, "split": cfg.split, "seed": cfg.seed,
-            "manifest_sha": file_hash(manifest)}
+    k = {"data": cfg.data, "label": cfg.label, "split": cfg.split, "seed": cfg.seed, "manifest_sha": file_hash(manifest)}
+    if cfg.data.get("exclude"):                   # only configs that set it gain the key, so other hashes are unchanged
+        k["exclude_sha"] = file_hash(ROOT / cfg.data.exclude.file)
+    return k
 
 
 def map_labels(raw: pd.Series, lcfg) -> pd.Series:
@@ -56,6 +58,19 @@ def run(cfg, out, inputs, ctx) -> dict:
         if missing:
             raise SystemExit(f"data.image_ids not in manifest: {sorted(missing)}")
         src = src[src[d.id_column].isin(set(d.image_ids))]
+    # data.filter (2026-11-22): keep rows whose manifest column takes one of the listed values, e.g. {split: [train]}.
+    # Set only in data configs that need it, so earlier manifests keep their hashes.
+    for col, vals in (d.get("filter") or {}).items():
+        src = src[src[col].isin([str(v) for v in vals])]
+    # data.exclude (2026-11-29): {file: <csv>, column: <id column>}; images listed there are set aside, e.g. validation
+    # images whose patient also has training images. Set only in data configs that need it.
+    if d.get("exclude"):
+        drop = set(pd.read_csv(ROOT / d.exclude.file, dtype=str)[d.exclude.get("column", d.id_column)])
+        n0 = len(src)
+        src = src[~src[d.id_column].isin(drop)]
+        print(f"  data.exclude: {n0 - len(src)} images set aside ({d.exclude.file}); {len(src)} kept")
+    if src.empty:
+        raise SystemExit("No images left after data.image_ids, data.filter and data.exclude")
 
     df = pd.DataFrame({
         "image_id": src[d.id_column].values,
@@ -64,6 +79,8 @@ def run(cfg, out, inputs, ctx) -> dict:
         "label": map_labels(src[cfg.label.column], cfg.label).values,
         "patient_id": src[cfg.split.group_column].values,
     })
+    if cfg.split.strategy == "manifest":  # keep the split the source manifest assigns (split.column)
+        df["split"] = src[cfg.split.get("column", "split")].values
     df = df[df.label != -2].reset_index(drop=True)
 
     missing = [p for p in df.path if not (ROOT / p).exists()]
@@ -74,6 +91,8 @@ def run(cfg, out, inputs, ctx) -> dict:
         df["split"] = df.label.map(lambda v: "loo" if v >= 0 else "holdout")
     elif cfg.split.strategy == "grouped":
         df["split"] = grouped_split(df, cfg.split.fractions, cfg.seed)
+    elif cfg.split.strategy == "manifest":
+        pass
     else:
         raise SystemExit(f"Unknown split.strategy {cfg.split.strategy!r}")
 

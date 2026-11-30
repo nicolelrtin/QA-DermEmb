@@ -42,7 +42,15 @@ def used_prompts(cfg) -> dict[str, str]:
     if a.mode not in ("stateless", "topic", "all"):
         raise SystemExit(f"answer.mode must be stateless, topic or all; got {a.mode!r}")
     if cfg.answerer.backend in CLAUDE:
-        names = {"whole": a.prompts.claude_whole if a.mode == "stateless" else a.prompts.claude_batched_whole, "patch": None}
+        fmt = cfg.claude.get("answer_format", "verbose")
+        if fmt not in ("verbose", "compact"):
+            raise SystemExit(f"claude.answer_format must be verbose or compact; got {fmt!r}")
+        if fmt == "compact" and a.mode == "stateless":
+            raise SystemExit("claude.answer_format=compact applies to the topic and all modes only")
+        batched = a.prompts.claude_batched_whole_compact if fmt == "compact" else a.prompts.claude_batched_whole
+        names = {"whole": a.prompts.claude_whole if a.mode == "stateless" else batched, "patch": None}
+        if a.prompts.get("claude_system"):
+            names["system"] = a.prompts.claude_system
     else:
         names = {"whole": a.prompts.whole, "patch": a.prompts.patch} if a.mode == "stateless" else \
                 {"whole": a.prompts.batched_whole, "patch": a.prompts.batched_patch}
@@ -62,6 +70,8 @@ def key(cfg, ctx) -> dict:
            "prompts": {k: prompt_hash(v) for k, v in used_prompts(cfg).items()}}
     if cfg.answerer.backend in CLAUDE:  # not deterministic: replicates are separate runs
         out["claude"] = {"model": cfg.claude.model, "effort": cfg.claude.effort, "max_tokens": cfg.claude.max_tokens}
+        if cfg.claude.get("answer_format", "verbose") != "verbose":  # verbose runs keep their earlier hashes
+            out["claude"]["answer_format"] = cfg.claude.answer_format
         out["replicate"] = a.replicate
     elif a.shuffle and a.replicate != 1:  # shuffled replicates differ by question order (replicate 1 keeps the old key)
         out["replicate"] = a.replicate
@@ -79,7 +89,11 @@ def plan_unit(cfg, unit_id: str, qs: pd.DataFrame) -> list[list[list[str]]]:
     keys = ["original", "topic"] if a.mode == "topic" else ["original"]
     if "topic" in keys and "topic" not in qs:
         raise SystemExit("answer.mode=topic needs a Topic column in the question CSV")
-    batches = [list(g.item_id) for _, g in qs.groupby(keys, sort=False)]
+    qs = qs.copy()
+    # the control question (kind = control) is always asked in a prompt of its own, also in all mode (2026-11-22), so it
+    # cannot influence the other answers; sets without it are batched as before
+    qs["_control"] = qs["kind"].eq("control") if "kind" in qs else False
+    batches = [list(g.item_id) for _, g in qs.groupby(keys + ["_control"], sort=False)]
     if a.shuffle:
         rng = random.Random(cfg.seed * 1_000_003 + zlib.crc32(unit_id.encode()) + 104_729 * (a.replicate - 1))
         for b in batches:
@@ -110,6 +124,8 @@ def run(cfg, out, inputs, ctx) -> dict:
         from ..answerers import claude, claude_cli
 
         backend = claude if cfg.answerer.backend == "anthropic" else claude_cli
+        if backend is claude_cli and ("system" in prompts or cfg.claude.get("answer_format", "verbose") != "verbose"):
+            raise SystemExit("claude_cli supports neither answer.prompts.claude_system nor claude.answer_format=compact")
         backend.answer_units(cfg, ctx, inputs, units, qs, plan_unit, prompt_text(prompts["whole"]), shard_dir)
         units_todo = units.iloc[0:0]
     else:

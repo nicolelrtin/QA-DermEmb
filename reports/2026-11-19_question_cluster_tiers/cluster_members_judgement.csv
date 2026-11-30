@@ -1,0 +1,422 @@
+cluster,tier,question_id,question,topic,direction,n_yes
+0,2,DQ125,Are orange-yellowish areas or globules present?,Inflammatory dermoscopy & general dermatology,1,6
+0,2,DQ076,Is a yellow or yellow-white structureless area present in the lesion?,Dermoscopy terminology consensus,1,38
+1,2,DQ300,Is the lesion flesh-coloured?,Spitz / pink / amelanotic & paediatric lesions,1,13
+1,2,DQ417,Is the lesion hypopigmented relative to the surrounding skin?,Public datasets & challenges,1,28
+2,2,DQ179,Is white or white-yellow the predominant colour of the lesion?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,18
+2,2,DQ176,Are whitish structureless areas present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,87
+2,2,DQ482,Does a thick keratin layer make the lesion surface look white or opaque?,Skin optical properties & chromophores,1,45
+2,2,DQ096,Are chalky-white macules or patches present?,ILDS morphology / lesion terminology,1,0
+2,2,DQ120,Is the plaque atrophic and depigmented?,Inflammatory dermoscopy & general dermatology,1,0
+2,2,DQ154,Does the lesion appear scar-like?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,2
+3,2,DQ102,Is a fissure present on the lesion surface?,ILDS morphology / lesion terminology,1,1
+3,2,DQ121,Is the plaque covered by adherent scale?,Inflammatory dermoscopy & general dermatology,1,23
+3,2,DQ119,Are white scales present on an inflamed plaque?,Inflammatory dermoscopy & general dermatology,1,44
+3,2,DQ135,Is diffuse white-yellowish scaling present?,Inflammatory dermoscopy & general dermatology,1,9
+3,2,DQ194,Is fine scale present on the lesion surface?,Seborrhoeic keratosis & benign mimics,1,142
+3,2,DQ078,Are whitish scales present (a correlate of hyperkeratosis)?,Histopathologic correlates of dermoscopic structures,1,191
+3,2,DQ162,Are white-to-yellow surface scales present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,125
+3,2,DQ177,Is surface keratin present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,96
+3,2,DQ182,Is prominent hyperkeratosis present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,19
+3,2,DQ352,Are actinic keratoses thick (raised and hyperkeratotic)?,Field cancerization & actinic damage scoring,1,10
+3,2,DQ353,Are scaly plaques present on sun-exposed skin?,Field cancerization & actinic damage scoring,1,97
+3,2,DQ484,Does the skin surface appear rough?,Skin surface texture & microrelief,1,246
+4,3,DQ103,Is lichenification (thickened skin with accentuated markings) present?,ILDS morphology / lesion terminology,1,0
+4,3,DQ347,Are scaly papules and plaques arranged in a continuous or intermittent line?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+5,2,DQ363,Is the skin immediately surrounding the lesion erythematous?,Lesion-body context & patient-level AI,1,432
+5,2,DQ180,Is pink-red the predominant colour of a keratinizing lesion?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,33
+5,2,DQ155,Does the lesion appear as an erythematous plaque or patch?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,201
+5,2,DQ113,Does an erythematous scaly plaque have a hyperpigmented border?,Inflammatory dermoscopy & general dermatology,1,1
+5,2,DQ137,"Are well-demarcated, scaly erythematous plaques present?",Inflammatory dermoscopy & general dermatology,1,4
+5,2,DQ131,Is diffuse silver-white scaling present?,Inflammatory dermoscopy & general dermatology,1,0
+6,2,DQ126,Is the lesion annular?,Inflammatory dermoscopy & general dermatology,1,1
+6,2,DQ108,Are white striae arranged in an annular or circular pattern?,Inflammatory dermoscopy & general dermatology,1,0
+6,2,DQ090,Is the lesion a plaque?,ILDS morphology / lesion terminology,1,84
+8,3,DQ132,Is perifollicular scaling present?,Inflammatory dermoscopy & general dermatology,1,0
+8,3,DQ136,Is perifollicular tubular scaling present?,Inflammatory dermoscopy & general dermatology,1,0
+8,3,DQ129,Are follicle-centred pustules present?,Inflammatory dermoscopy & general dermatology,1,0
+8,3,DQ128,Are non-follicular papules or pustules present on the scalp?,Inflammatory dermoscopy & general dermatology,1,0
+8,3,DQ127,Is diffuse erythema of the scalp present?,Inflammatory dermoscopy & general dermatology,1,0
+9,2,DQ065,Are vessels arranged in a reticular (net-like) pattern?,Dermoscopy terminology consensus,1,1
+9,2,DQ061,Are vessels arranged in a serpiginous (string-of-pearls) line?,Dermoscopy terminology consensus,1,0
+9,2,DQ062,Are vessels arranged radially around the lesion centre?,Dermoscopy terminology consensus,1,0
+9,2,DQ063,Are vessels arranged in a branched pattern?,Dermoscopy terminology consensus,1,18
+9,2,DQ067,Are curved vessels present in the lesion?,Dermoscopy terminology consensus,1,2
+9,2,DQ066,Are vessels distributed randomly without a specific arrangement?,Dermoscopy terminology consensus,1,4
+9,2,DQ064,Are vessels arranged in clusters?,Dermoscopy terminology consensus,1,1
+9,2,DQ060,Is only one vessel morphology present (a monomorphous vascular pattern)?,Dermoscopy terminology consensus,1,9
+9,2,DQ130,Are dilated capillaries surrounding papules present?,Inflammatory dermoscopy & general dermatology,1,0
+9,2,DQ118,Are telangiectatic vessels present on an inflamed plaque?,Inflammatory dermoscopy & general dermatology,1,22
+9,2,DQ133,Are red loops or dotted vessels regularly distributed across the field?,Inflammatory dermoscopy & general dermatology,1,1
+9,2,DQ305,"Are vessels poorly focused (blurred), suggesting a deep location?",Vascular structures in dermoscopy,1,1
+10,2,DQ313,"Is there a thick linear vessel with multiple short, thin side branches (caterpillar-like)?",Vascular structures in dermoscopy,1,0
+10,2,DQ303,Are linear irregular vessels present?,Vascular structures in dermoscopy,1,24
+10,2,DQ317,Are atypical non-branching red vessels present?,Vascular structures in dermoscopy,1,0
+10,2,DQ302,Is a polymorphous vascular pattern present?,Vascular structures in dermoscopy,1,2
+10,2,DQ318,Are tortuous arborizing vessels present?,Vascular structures in dermoscopy,1,7
+10,2,DQ322,Are linear vessels overlying translucent orange structures?,Vascular structures in dermoscopy,1,0
+13,3,DQ334,Is a large red plaque-type infantile haemangioma visible?,Congenital nevi & vascular anomalies/birthmarks,1,0
+13,3,DQ335,Does a haemangioma follow a facial segment?,Congenital nevi & vascular anomalies/birthmarks,1,0
+13,3,DQ336,Does a facial haemangioma involve both sides of the face?,Congenital nevi & vascular anomalies/birthmarks,1,0
+13,3,DQ339,Does a facial haemangioma involve the mandibular (S3) segment?,Congenital nevi & vascular anomalies/birthmarks,1,0
+13,3,DQ338,Is whitening visible along the midline of a segmental haemangioma?,Congenital nevi & vascular anomalies/birthmarks,1,0
+13,3,DQ337,Does a haemangioma show a C-shaped pattern on the scalp?,Congenital nevi & vascular anomalies/birthmarks,1,0
+14,2,DQ316,Are punctate haemorrhages (haemorrhagic dots) present?,Vascular structures in dermoscopy,1,18
+14,2,DQ314,Are red dots and globules present?,Vascular structures in dermoscopy,1,37
+15,2,DQ308,Are hairpin vessels present?,Vascular structures in dermoscopy,1,0
+15,2,DQ315,Are twisted red loops present?,Vascular structures in dermoscopy,1,0
+15,2,DQ320,Are loop vessels present?,Vascular structures in dermoscopy,1,1
+15,2,DQ309,Are comma-like vessels present?,Vascular structures in dermoscopy,1,0
+15,2,DQ306,Are dotted vessels present?,Vascular structures in dermoscopy,1,46
+15,2,DQ307,Are glomerular vessels present?,Vascular structures in dermoscopy,1,2
+15,2,DQ310,"Are dotted or glomerular vessels arranged in a curvilinear, necklace-like distribution?",Vascular structures in dermoscopy,1,0
+15,2,DQ115,Are follicular red dots present?,Inflammatory dermoscopy & general dermatology,1,6
+16,2,DQ141,"Are bright red, sharply focused vessels visible on the lesion surface?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,8
+16,2,DQ013,Is an atypical vascular pattern present?,Dermoscopy algorithms for melanoma,1,74
+16,2,DQ163,Are glomerular vessels arranged in clusters?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,2
+16,2,DQ054,Are small pink clods (milky-red globules) present in the lesion?,Dermoscopy terminology consensus,1,1
+16,2,DQ055,Is a structureless pink zone (milky-red area) present in the lesion?,Dermoscopy terminology consensus,1,14
+16,2,DQ312,Are vessels seen on a milky-red background?,Vascular structures in dermoscopy,1,7
+16,2,DQ304,Is a vascular blush (pink veil) present?,Vascular structures in dermoscopy,1,29
+16,2,DQ083,Do milky-red areas and blurred vessels suggest deep tumoral vessels?,Histopathologic correlates of dermoscopic structures,1,25
+16,2,DQ471,"Is the lesion redder than the surrounding skin, suggesting higher haemoglobin content?",Melanin/haemoglobin decomposition of RGB images,1,511
+16,2,DQ319,Are red structureless areas present?,Vascular structures in dermoscopy,1,58
+16,2,DQ052,Is a red structureless zone interrupted by follicular openings present?,Dermoscopy terminology consensus,1,4
+17,3,DQ245,Is the acral lesion a pink nodule?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+17,3,DQ246,Does the acral lesion resemble a non-healing ulcer?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+17,3,DQ248,Are polymorphous vessels present in an acral lesion?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+17,3,DQ247,Are milky-red areas present on acral skin?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+17,3,DQ253,Does an acral lesion lack any pigmented structures?,"Special sites (acral, face/LM, nail, mucosa)",1,2
+18,2,DQ365,Is at least one clinically atypical naevus visible in the image?,Nevus count & atypical mole phenotype,1,174
+18,2,DQ366,Is a naevus of 5 mm or more with irregular pigmentation or a hazy border visible?,Nevus count & atypical mole phenotype,1,110
+18,2,DQ370,Does the image show any naevus of at least 5 mm?,Nevus count & atypical mole phenotype,1,176
+18,2,DQ368,Is a congenital-appearing naevus visible in the image?,Nevus count & atypical mole phenotype,1,0
+19,3,DQ375,Do the naevi visible in the image share a predominantly globular pattern?,Nevus phenotypes / signature nevus / ugly duckling,1,9
+19,3,DQ376,Do the naevi in the image show an eclipse pattern (tan centre with a brown rim)?,Nevus phenotypes / signature nevus / ugly duckling,1,7
+21,2,DQ209,Does the lesion appear as a pigmented patch on dark skin?,Skin of colour presentation,1,11
+21,2,DQ345,Are café-au-lait macules visible?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+21,2,DQ421,"Is the melanocytic lesion flat and subtle, without obvious melanoma features?",Public datasets & challenges,1,269
+21,2,DQ020,Does the lesion show a pigmented homogeneous global pattern?,Dermoscopy algorithms for melanoma,1,123
+22,2,DQ134,Is yellow exudate present?,Inflammatory dermoscopy & general dermatology,1,7
+22,2,DQ138,Are pinpoint bleeding points visible where scale has been removed?,Inflammatory dermoscopy & general dermatology,1,0
+22,2,DQ170,Are dark necrotic or blood spots interspersed in the keratin?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,17
+22,2,DQ157,Are multiple small erosions present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,8
+22,2,DQ186,Is ulceration present in a non-pigmented lesion?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,28
+22,2,DQ058,Are erosions or ulcerations present in the lesion?,Dermoscopy terminology consensus,1,91
+22,2,DQ087,Are crusts or scabs present?,ILDS morphology / lesion terminology,1,80
+22,2,DQ098,Does the lesion present as an ulcer without a raised border?,ILDS morphology / lesion terminology,1,1
+23,2,DQ056,Is white colour visible around vessels (a perivascular white halo)?,Dermoscopy terminology consensus,1,0
+23,2,DQ171,Is a pinkish-white area present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,75
+23,2,DQ147,"Is a milky-pink, white-red translucent structureless background present?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,41
+23,2,DQ183,Are polarizing-specific white lines present in a non-pigmented lesion?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,1
+23,2,DQ297,Does a non-pigmented lesion show polymorphous vessels with milky-red areas?,Spitz / pink / amelanotic & paediatric lesions,1,0
+23,2,DQ159,Are central tumour vessels present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ140,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,2
+23,2,DQ150,Are comma-shaped vessels present within an ulcerated area?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ148,Are telangiectatic vessels arranged annularly around an ulcer?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ167,Are hairpin or linear vessels radiating symmetrically around a keratin core?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ149,Is annular hypopigmentation present around an ulcer?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ169,Are white clods (keratin pearls) present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ164,Is a central keratin plug present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,7
+23,2,DQ165,Does the lesion have a crater-like keratin core?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,3
+23,2,DQ166,Is an ivory-white peripheral zone present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+23,2,DQ168,Is a faint whitish halo present at the lesion periphery?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,1
+25,2,DQ387,Is senile purpura visible?,Photoaging scales & image grading,1,0
+25,2,DQ301,Does the lesion resemble a vascular lesion?,Spitz / pink / amelanotic & paediatric lesions,1,79
+25,2,DQ472,Does the lesion look like a vascular neoplasm (uniform red to purple colour)?,Melanin/haemoglobin decomposition of RGB images,1,63
+27,2,DQ291,Is the lesion smaller than 1 cm and elevated?,Spitz / pink / amelanotic & paediatric lesions,1,85
+27,2,DQ084,Are papules present?,ILDS morphology / lesion terminology,1,62
+27,2,DQ100,Is the lesion dome-shaped?,ILDS morphology / lesion terminology,1,40
+27,2,DQ093,Is the lesion polypoid or pedunculated?,ILDS morphology / lesion terminology,1,0
+27,2,DQ181,"Does the lesion show nodular, exophytic growth?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,28
+27,2,DQ092,Is the lesion a nodule?,ILDS morphology / lesion terminology,1,50
+27,2,DQ007,Is the lesion elevated above the skin surface?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,141
+27,2,DQ099,Is the lesion umbilicated (centrally depressed)?,ILDS morphology / lesion terminology,1,0
+27,2,DQ199,"Is the lesion a yellow, exophytic or polypoid nodule?",Seborrhoeic keratosis & benign mimics,1,2
+28,2,DQ088,Is an abscess present?,ILDS morphology / lesion terminology,1,0
+28,2,DQ086,Are pustules present?,ILDS morphology / lesion terminology,1,0
+28,2,DQ085,Are vesicles or blisters present?,ILDS morphology / lesion terminology,1,1
+28,2,DQ091,Is the lesion a flat macule?,ILDS morphology / lesion terminology,-1,556
+28,2,DQ185,Is a non-pigmented lesion raised and firm (nodular)?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,25
+28,2,DQ189,Does the lesion appear as an erythematous nodule?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,10
+28,2,DQ202,Is the lesion a solitary pinkish-red papule on the lower limb?,Seborrhoeic keratosis & benign mimics,1,3
+28,2,DQ311,Does a pink nodule lack any pigmented structures?,Vascular structures in dermoscopy,1,43
+28,2,DQ299,"Is the lesion a pinkish, soft papule or nodule?",Spitz / pink / amelanotic & paediatric lesions,1,18
+28,2,DQ292,Is pink to red the predominant colour of a small elevated lesion?,Spitz / pink / amelanotic & paediatric lesions,1,71
+28,2,DQ203,Is the lesion a firm-appearing pink to red papule?,Seborrhoeic keratosis & benign mimics,1,39
+28,2,DQ008,Does the lesion present as a red nodule?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,27
+28,2,DQ200,Is the lesion an erythematous crateriform nodule with central ulceration?,Seborrhoeic keratosis & benign mimics,1,14
+28,2,DQ201,Is the lesion a hyperkeratotic erythematous papule?,Seborrhoeic keratosis & benign mimics,1,14
+28,2,DQ204,Is a collarette of scale present around the lesion?,Seborrhoeic keratosis & benign mimics,1,7
+31,2,DQ392,Is grey or white hair visible in the image?,Photoaging scales & image grading,1,57
+31,2,DQ372,Is fair or red hair visible in the image?,Nevus count & atypical mole phenotype,1,8
+32,1,DQ346,Are the pigmented macules non-hairy?,"Distribution & configuration (Blaschko, segmental, mosaic)",-1,202
+32,1,DQ402,"Is the lesion unobstructed by hair, clothing or body folds?",Total body photography & 3D TBP,-1,667
+32,1,DQ463,Does hair obscure part of the lesion?,"Shortcut / artefact learning (markings, rulers, hair)",1,197
+32,1,DQ462,Is hair present?,"Shortcut / artefact learning (markings, rulers, hair)",1,659
+32,1,DQ464,Are many thin hairs crossing the lesion?,"Shortcut / artefact learning (markings, rulers, hair)",1,76
+34,2,DQ218,Does the visible skin appear to be Fitzpatrick type III–IV?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",-1,409
+34,2,DQ217,Does the visible skin appear to be Fitzpatrick type I–II?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",1,586
+34,2,DQ214,Does the visible skin match Monk Skin Tone 1–3?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",1,835
+34,2,DQ215,Does the visible skin match Monk Skin Tone 4–7?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",-1,179
+34,2,DQ220,Is the individual typology angle (ITA) of the visible normal skin above 28°?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",1,950
+34,2,DQ221,Is the individual typology angle (ITA) of the visible normal skin below 10°?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",-1,1
+34,2,DQ219,Does the visible skin appear to be Fitzpatrick type V–VI?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",-1,2
+36,3,DQ413,Does the image show an uncommon disease on dark skin?,Fairness & skin-tone bias,1,0
+36,3,DQ412,Is the skin in the image dark (a group where diagnostic accuracy is lower)?,Fairness & skin-tone bias,1,2
+37,3,DQ210,Is the background skin phototype IV or darker?,Skin of colour presentation,1,9
+37,3,DQ205,Is the contrast between epidermal structures and background low because of dark skin?,Skin of colour presentation,1,1
+37,3,DQ211,Is erythema less pronounced than expected because of skin pigmentation?,Skin of colour presentation,1,1
+42,2,DQ331,Is a nodule within a congenital naevus between 0.5 and 2 cm across?,Congenital nevi & vascular anomalies/birthmarks,1,6
+42,2,DQ330,Is a nodule within a congenital naevus lighter or pinker than the surrounding naevus?,Congenital nevi & vascular anomalies/birthmarks,1,9
+42,2,DQ329,Are nodules visible within a large congenital naevus?,Congenital nevi & vascular anomalies/birthmarks,1,13
+43,2,DQ332,"Is there a soft, diffuse overgrowth within a congenital naevus?",Congenital nevi & vascular anomalies/birthmarks,1,0
+43,2,DQ333,Is a large congenital melanocytic naevus visible?,Congenital nevi & vascular anomalies/birthmarks,1,14
+44,1,DQ396,Was the image taken with cross-polarized lighting?,Total body photography & 3D TBP,1,212
+44,1,DQ422,Was the image taken with polarized dermoscopy?,Public datasets & challenges,1,282
+47,1,DQ424,Is the background skin texture prominent?,Segmentation & handcrafted ABCD features,1,476
+47,1,DQ486,Are wrinkles closely spaced (short wrinkle pitch)?,Skin surface texture & microrelief,1,82
+47,1,DQ483,Is a network of skin furrows and ridges visible on the surrounding skin?,Skin surface texture & microrelief,1,451
+51,3,DQ386,"Is citrine (yellowish, thickened) skin visible?",Photoaging scales & image grading,1,3
+51,3,DQ382,Does the skin appear thick and leathery?,Photoaging scales & image grading,1,0
+53,2,DQ393,Does the skin show loss of elasticity (sagging)?,Photoaging scales & image grading,1,0
+53,2,DQ379,Are deep wrinkles visible?,Photoaging scales & image grading,1,0
+53,2,DQ378,Are fine wrinkles visible?,Photoaging scales & image grading,1,54
+53,2,DQ380,"Is xerosis (dry, rough skin) visible?",Photoaging scales & image grading,1,74
+54,2,DQ381,Does the skin appear thin?,Photoaging scales & image grading,1,14
+54,2,DQ359,Are signs of chronic sun damage visible around the lesions?,Field cancerization & actinic damage scoring,1,371
+54,2,DQ410,"Does the image contain visible demographic cues (e.g., age-related skin changes) that a model could exploit?","Domain shift, OOD & generalisation",1,213
+56,2,DQ326,Is the lesion located on the back?,Anatomic site & body-region lesion density,1,5
+56,2,DQ324,Is the lesion located on the trunk?,Anatomic site & body-region lesion density,1,193
+58,1,DQ323,Is the lesion located on the head or neck?,Anatomic site & body-region lesion density,1,171
+58,1,DQ327,Is the lesion located on the face?,Anatomic site & body-region lesion density,1,92
+58,1,DQ488,Are red areas (diffuse vascular redness) visible on the facial skin?,Skin surface texture & microrelief,1,231
+58,1,DQ489,Is facial skin texture uneven?,Skin surface texture & microrelief,1,158
+59,2,DQ357,Are scaly lesions present on the scalp?,Field cancerization & actinic damage scoring,1,13
+59,2,DQ355,Are scaly lesions present on the ear helix?,Field cancerization & actinic damage scoring,1,3
+59,2,DQ360,Are multiple actinic keratoses visible in one field?,Field cancerization & actinic damage scoring,1,63
+59,2,DQ358,Do actinic keratoses cover more than 30% of the visible area?,Field cancerization & actinic damage scoring,1,17
+59,2,DQ351,Is erythema present across the sun-exposed skin field?,Field cancerization & actinic damage scoring,1,356
+60,3,DQ178,Is a strawberry pattern (pink pseudonetwork around prominent follicles) present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,3
+60,3,DQ188,"Are follicular plugs present in a flat, scaly lesion on sun-damaged skin?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+60,3,DQ057,Are follicular plugs present in the lesion?,Dermoscopy terminology consensus,1,2
+60,3,DQ235,"Are white, wide follicular openings present?","Special sites (acral, face/LM, nail, mucosa)",1,8
+62,1,DQ005,Does the lesion have a hazy (ill-defined) border?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,709
+62,1,DQ190,Does the lesion have a sharply demarcated border?,Seborrhoeic keratosis & benign mimics,-1,138
+62,1,DQ423,Is the lesion border low in contrast with the surrounding skin?,Segmentation & handcrafted ABCD features,1,653
+62,1,DQ425,Is the lesion colour distinct from the surrounding skin colour?,Segmentation & handcrafted ABCD features,-1,422
+62,1,DQ420,Is the lesion clearly separable from the background for segmentation?,Public datasets & challenges,-1,651
+62,1,DQ418,Is the lesion border impossible to delineate (not segmentable)?,Public datasets & challenges,1,183
+66,1,DQ403,Does the image field of view include surrounding skin beyond the lesion?,Total body photography & 3D TBP,-1,969
+66,1,DQ453,Is the lesion's appearance dominated by one compact region?,"Pixel attribution in dermatology (saliency, Grad-CAM, LRP, SHAP)",-1,587
+66,1,DQ415,Is the lesion too large to fit within the dermatoscope aperture?,Public datasets & challenges,1,225
+66,1,DQ435,Does the lesion touch the image edge?,Segmentation & handcrafted ABCD features,1,81
+66,1,DQ428,Does the lesion bounding box cover most of the image?,Segmentation & handcrafted ABCD features,1,152
+66,1,DQ427,Does the lesion occupy more than half of the image area?,Segmentation & handcrafted ABCD features,1,124
+66,1,DQ429,Is the lesion diameter large relative to the image width?,Segmentation & handcrafted ABCD features,1,287
+67,2,DQ033,Are dotted vessels visible within a pigment network?,Dermoscopy algorithms for melanoma,1,0
+67,2,DQ025,Is pink colour present in a pigmented lesion?,Dermoscopy algorithms for melanoma,1,198
+67,2,DQ474,Does the lesion contain both brown (melanin-like) and red (blood-like) areas?,Melanin/haemoglobin decomposition of RGB images,1,321
+69,3,DQ295,Are dotted vessels located within the brown globular portions of a negative network?,Spitz / pink / amelanotic & paediatric lesions,1,0
+69,3,DQ290,Are dotted vessels present together with an inverse (negative) network?,Spitz / pink / amelanotic & paediatric lesions,1,0
+70,3,DQ043,Are white dots or clods clustered or disseminated across the lesion?,Dermoscopy terminology consensus,1,4
+70,3,DQ069,Are white circles present in the lesion?,Dermoscopy terminology consensus,1,1
+72,3,DQ116,Are white rosettes (four-dot clods) present?,Inflammatory dermoscopy & general dermatology,1,0
+72,3,DQ110,Are round white structures (corn pearls) present?,Inflammatory dermoscopy & general dermatology,1,0
+73,2,DQ075,Are white lines crossing each other at right angles present in the lesion?,Dermoscopy terminology consensus,1,0
+73,2,DQ068,Are shiny white clods present in the lesion?,Dermoscopy terminology consensus,1,0
+73,2,DQ294,Do shiny white structures coincide with hypopigmented lines in the lesion?,Spitz / pink / amelanotic & paediatric lesions,1,1
+73,2,DQ124,Are bright white streaks present?,Inflammatory dermoscopy & general dermatology,1,1
+73,2,DQ026,Are shiny white structures present?,Dermoscopy algorithms for melanoma,1,8
+73,2,DQ146,Are short white streaks (chrysalis structures) present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,2
+73,2,DQ080,Are white structureless areas present (a correlate of dermal fibrosis)?,Histopathologic correlates of dermoscopic structures,1,137
+75,2,DQ071,Is a grey-white structureless zone present in the lesion?,Dermoscopy terminology consensus,1,1
+75,2,DQ017,Are regression structures present?,Dermoscopy algorithms for melanoma,1,27
+77,3,DQ107,Are white striae arranged as scattered dots in a starry-sky pattern?,Inflammatory dermoscopy & general dermatology,1,0
+77,3,DQ104,Are reticulate white lines (Wickham striae) present?,Inflammatory dermoscopy & general dermatology,1,3
+77,3,DQ106,Are white striae arranged in a leaf-venation pattern?,Inflammatory dermoscopy & general dermatology,1,0
+77,3,DQ105,Are Wickham striae yellow or blue rather than white?,Inflammatory dermoscopy & general dermatology,1,0
+79,1,DQ400,Is the lesion's minor-axis diameter greater than 6 mm?,Total body photography & 3D TBP,1,715
+79,1,DQ001,Is the lesion diameter larger than 6 mm?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,647
+79,1,DQ452,Is the lesion small enough that a coarse attention map could not localise it within the image?,"Pixel attribution in dermatology (saliency, Grad-CAM, LRP, SHAP)",-1,80
+82,3,DQ034,Are comedo-like openings present in a lesion that also shows a pigment network?,Dermoscopy algorithms for melanoma,1,0
+82,3,DQ298,Are pigment remnants arranged in a cobblestone pattern?,Spitz / pink / amelanotic & paediatric lesions,1,1
+82,3,DQ289,Is a globular pattern with reticular depigmentation present?,Spitz / pink / amelanotic & paediatric lesions,1,0
+86,1,DQ343,Are the macules 1–5 mm in diameter?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,50
+86,1,DQ344,Are small brown macules arranged in clusters?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,27
+87,2,DQ385,Is melasma visible?,Photoaging scales & image grading,1,0
+87,2,DQ390,Are solar lentigines visible?,Photoaging scales & image grading,1,161
+87,2,DQ384,Are freckles visible?,Photoaging scales & image grading,1,6
+87,2,DQ480,Is epidermal pigmentation visibly heterogeneous across the normal skin?,Skin optical properties & chromophores,1,311
+93,3,DQ047,Are thick curved lines (a cerebriform pattern) present in the lesion?,Dermoscopy terminology consensus,1,2
+93,3,DQ045,"Are large polygonal clods, brown or skin-coloured, present in the lesion?",Dermoscopy terminology consensus,1,1
+97,2,DQ082,Are blue-grey or black ovoid nests of varying size present (correlates of dermal tumour islands)?,Histopathologic correlates of dermoscopic structures,1,11
+97,2,DQ143,Are large blue-grey ovoid nests present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,2
+98,2,DQ447,Is the presence of a blue-whitish veil unambiguous in the image?,Concept-based explanations,1,8
+98,2,DQ012,Is a blue-white veil present?,Dermoscopy algorithms for melanoma,1,9
+98,2,DQ030,Does a blue-white veil cover at least 30% of the lesion area?,Dermoscopy algorithms for melanoma,1,1
+98,2,DQ022,Does the lesion contain more than two colours?,Dermoscopy algorithms for melanoma,1,125
+98,2,DQ051,Is a polychromatic structureless zone present in the lesion?,Dermoscopy terminology consensus,1,11
+99,1,DQ029,Is at least one major 7-point checklist criterion present?,Dermoscopy algorithms for melanoma,1,142
+99,1,DQ028,Does the lesion score 3 or more on the revised 7-point checklist?,Dermoscopy algorithms for melanoma,1,66
+99,1,DQ398,Is colour variance inside the lesion high?,Total body photography & 3D TBP,1,280
+99,1,DQ003,Is the lesion colour heterogeneous?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,691
+99,1,DQ399,Is colour asymmetry within the lesion high?,Total body photography & 3D TBP,1,298
+99,1,DQ038,Is colour variegation present across the lesion?,Dermoscopy algorithms for melanoma,1,199
+99,1,DQ019,Does the lesion show a multicomponent global pattern?,Dermoscopy algorithms for melanoma,1,99
+99,1,DQ018,Is there asymmetry in the distribution of dermoscopic structures?,Dermoscopy algorithms for melanoma,1,448
+99,1,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",Concept-based explanations,1,444
+102,1,DQ496,Does the lesion contain many distinctive keypoints (corners and blobs)?,Texture descriptors & radiomics for lesions,1,444
+102,1,DQ498,Is lesion texture visible in a greyscale version of the image?,Texture descriptors & radiomics for lesions,1,891
+102,1,DQ494,Is the lesion texture less homogeneous than the surrounding skin texture?,Texture descriptors & radiomics for lesions,1,841
+102,1,DQ493,Is the grey-level co-occurrence contrast of the lesion higher than that of the surrounding skin?,Texture descriptors & radiomics for lesions,1,854
+102,1,DQ495,Is the intensity variance inside the lesion higher than in the surrounding skin?,Texture descriptors & radiomics for lesions,1,856
+104,2,DQ049,"Are grey, blue or black dots in a peppering pattern present in the lesion?",Dermoscopy terminology consensus,1,16
+104,2,DQ046,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,Dermoscopy terminology consensus,1,0
+104,2,DQ475,"Does the lesion appear blue-grey, consistent with pigment located deep in the dermis?",Monte Carlo light transport in skin,1,58
+104,2,DQ079,Are blue-grey dots present (a correlate of pigment incontinence)?,Histopathologic correlates of dermoscopic structures,1,29
+104,2,DQ031,Is grey colour present in the lesion?,Dermoscopy algorithms for melanoma,1,32
+104,2,DQ152,"Are blue, black and grey dots present together?",Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,5
+104,2,DQ145,Are multiple blue-grey dots and globules present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,8
+104,2,DQ073,Is a grey-black structureless area present in the lesion?,Dermoscopy terminology consensus,1,16
+104,2,DQ074,Is a combined brown and blue-grey structureless area present in the lesion?,Dermoscopy terminology consensus,1,10
+105,3,DQ233,Are follicular openings obliterated by black or blue blotches?,"Special sites (acral, face/LM, nail, mucosa)",1,2
+105,3,DQ232,Are follicular openings obliterated by pigment?,"Special sites (acral, face/LM, nail, mucosa)",1,3
+106,2,DQ021,Are areas of irregular homogeneous pigmentation present?,Dermoscopy algorithms for melanoma,1,76
+106,2,DQ016,Is an irregular blotch present?,Dermoscopy algorithms for melanoma,1,115
+106,2,DQ373,Is there a single darker or larger 'ugly duckling' lesion among the naevi visible?,Nevus phenotypes / signature nevus / ugly duckling,1,41
+106,2,DQ009,Does one pigmented lesion in the image look different from the other naevi visible in the same image?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,14
+109,2,DQ077,Is a blue structureless area present in the lesion?,Dermoscopy terminology consensus,1,13
+109,2,DQ208,Is a blue veil present in a pigmented nodule on dark skin?,Skin of colour presentation,1,0
+109,2,DQ367,Is a blue naevus visible in the image?,Nevus count & atypical mole phenotype,1,5
+110,2,DQ153,Does the lesion appear as a pigmented nodule?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,12
+110,2,DQ293,Is a small elevated lesion uniformly black?,Spitz / pink / amelanotic & paediatric lesions,1,4
+111,2,DQ040,Is the overall global dermoscopic pattern of the lesion globular?,Dermoscopy algorithms for melanoma,1,1
+111,2,DQ037,Are irregular dots and globules the dominant structure of the lesion?,Dermoscopy algorithms for melanoma,1,0
+111,2,DQ014,Are irregular dots or globules present?,Dermoscopy algorithms for melanoma,1,60
+111,2,DQ053,Are small black clods (black globules) present in the lesion?,Dermoscopy terminology consensus,1,5
+112,1,DQ024,Is dark brown or black colour present in the lesion?,Dermoscopy algorithms for melanoma,1,262
+112,1,DQ161,Is the lesion so heavily pigmented that vessels are hidden?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,21
+112,1,DQ397,Is the blue-yellow (b*) contrast between lesion and surrounding skin low?,Total body photography & 3D TBP,-1,415
+114,1,DQ430,Is the lesion outline approximately circular?,Segmentation & handcrafted ABCD features,1,305
+114,1,DQ095,Does the lesion have a well-defined edge and a round or oval outline?,ILDS morphology / lesion terminology,1,169
+115,1,DQ002,Is the lesion border irregular?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,692
+115,1,DQ004,Is the lesion outline asymmetric?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,741
+115,1,DQ432,Does the lesion border contain notches or indentations?,Segmentation & handcrafted ABCD features,1,436
+115,1,DQ401,Is the lesion border perimeter long relative to the lesion area?,Total body photography & 3D TBP,1,404
+120,1,DQ455,Are strong edges present outside the lesion?,"Saliency method validity (sanity checks, evaluation)",1,399
+120,1,DQ426,Is background noise present around the lesion region of interest?,Segmentation & handcrafted ABCD features,1,826
+121,3,DQ492,"Does the image show artefacts typical of generative models (repetitive textures, unnatural edges)?",Synthetic data: 3D rendering & generative models,1,1
+121,3,DQ491,Does the image appear to be synthetic (GAN-generated) rather than a real photograph?,Synthetic data: 3D rendering & generative models,1,1
+122,1,DQ469,Are two or more different artefact types present in the image?,"Shortcut / artefact learning (markings, rulers, hair)",1,474
+122,1,DQ468,Do the image borders contain non-lesion content such as frames or text?,"Shortcut / artefact learning (markings, rulers, hair)",1,252
+122,1,DQ446,Is there a source tag or watermark in the image that could act as a 'Clever Hans' cue?,Auditing classifiers / Clever Hans,1,236
+123,2,DQ459,Is a ruler visible?,"Shortcut / artefact learning (markings, rulers, hair)",1,231
+123,2,DQ466,Does a ruler overlap the lesion?,"Shortcut / artefact learning (markings, rulers, hair)",1,14
+124,3,DQ405,Is a grey reference card visible in the image?,Colour constancy & acquisition standards,1,2
+124,3,DQ404,Is a colour calibration chart visible in the image?,Colour constancy & acquisition standards,1,1
+126,2,DQ460,Are ink markings or staining present?,"Shortcut / artefact learning (markings, rulers, hair)",1,112
+126,2,DQ465,Do ink markings touch or overlap the lesion?,"Shortcut / artefact learning (markings, rulers, hair)",1,16
+127,2,DQ407,Is the dermatoscope illumination visibly uneven across the field?,Colour constancy & acquisition standards,1,179
+127,2,DQ408,"Is the image visibly distorted (e.g., barrel distortion at the edges)?",Colour constancy & acquisition standards,1,1
+128,2,DQ456,Are dark corners (vignetting) present?,"Shortcut / artefact learning (markings, rulers, hair)",1,353
+128,2,DQ467,Does a dark-corner vignette cut into the lesion?,"Shortcut / artefact learning (markings, rulers, hair)",1,2
+129,2,DQ395,Is the image resolution and detail comparable to a smartphone photograph?,Total body photography & 3D TBP,1,103
+129,2,DQ411,Does the image come from a non-specialist (community or smartphone) setting?,"Domain shift, OOD & generalisation",1,71
+129,2,DQ443,Was the image taken by the patient with a consumer app (non-standard framing and lighting)?,Smartphone / consumer apps & teledermatology,1,17
+130,1,DQ394,Is the image a lesion crop extracted from a total-body photograph?,Total body photography & 3D TBP,1,37
+130,1,DQ419,Is the image a dermoscopic (dermatoscopic) image?,Public datasets & challenges,-1,861
+131,1,DQ458,Are gel or air bubbles present?,"Shortcut / artefact learning (markings, rulers, hair)",1,263
+131,1,DQ457,Is a gel border visible?,"Shortcut / artefact learning (markings, rulers, hair)",1,107
+133,3,DQ277,Are several thin longitudinal grey bands present in one nail?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ272,Is a longitudinal nail band light brown?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ271,Is a longitudinal nail band homogeneous in colour intensity?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ261,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?","Special sites (acral, face/LM, nail, mucosa)",1,1
+133,3,DQ258,Is a longitudinal nail band heterogeneous in colour?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+133,3,DQ257,Does a longitudinal nail band have irregular borders?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+133,3,DQ255,Is a longitudinal nail band wider than 3 mm present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ260,Does pigment extend from the nail onto the periungual skin (Hutchinson's sign)?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ282,Is the entire nail plate pigmented (complete melanonychia)?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ262,"Does a longitudinal nail band have blurred, fading borders?","Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ259,Is a longitudinal nail band wider proximally than distally (triangular)?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ274,Are nail pits visible?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ285,Is brown-red discoloration visible proximal to an area of onycholysis?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ283,Does the nail plate appear wavy?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ278,Is the nail surface rough or shiny in a trachyonychia pattern?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ281,Is the pigmented nail on a thumb?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ276,Is hyperpigmentation of the proximal nail fold visible?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ286,Is the nail plate thickened?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ263,Is the nail plate split or notched?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ264,Is onycholysis (nail plate separation) present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ275,Is subungual hyperkeratosis visible?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ279,Is the nail plate absent?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+133,3,DQ280,Is pigmentation of the nail bed visible?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ273,Are splinter haemorrhages visible under the nail?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ266,Is a longitudinal red band (erythronychia) present in the nail?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ284,Is linear erythema of the nail bed visible?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+133,3,DQ254,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+133,3,DQ256,Does the nail show brown-black discoloration?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+135,3,DQ268,Is a whitish or milky-red veil present on the nail bed?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+135,3,DQ267,"Is a pink, red or flesh-coloured papule present in the nail unit?","Special sites (acral, face/LM, nail, mucosa)",1,0
+140,3,DQ241,Are thin lines in the furrows joined by lines crossing the ridges (lattice-like pattern)?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+140,3,DQ242,Are short parallel lines crossing the ridges (fibrillar pattern) present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+140,3,DQ240,Are thin parallel lines located in the furrows of acral skin (parallel furrow pattern)?,"Special sites (acral, face/LM, nail, mucosa)",1,2
+140,3,DQ239,Are thick parallel lines located on the ridges of acral skin (parallel ridge pattern)?,"Special sites (acral, face/LM, nail, mucosa)",1,3
+141,3,DQ251,Is the lesion located on the palm?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+141,3,DQ252,Is the lesion located on the sole?,"Special sites (acral, face/LM, nail, mucosa)",1,1
+141,3,DQ249,Is the lesion located on the heel?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+141,3,DQ250,Is the lesion located on a fingertip?,"Special sites (acral, face/LM, nail, mucosa)",1,2
+146,1,DQ223,Does the lighting visibly alter the apparent skin tone?,"Skin tone measurement (Fitzpatrick, Monk, ITA)",1,172
+146,1,DQ409,Does the image show colour and lighting variation typical of a multi-source dataset?,Colour constancy & acquisition standards,1,110
+147,2,DQ437,Is the lighting poor?,Smartphone / consumer apps & teledermatology,1,8
+147,2,DQ438,Is the image blurry?,Smartphone / consumer apps & teledermatology,1,142
+147,2,DQ439,Is the image resolution too low to resolve lesion detail?,Smartphone / consumer apps & teledermatology,1,28
+151,3,DQ341,Do the lesions follow the lines of Blaschko?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+151,3,DQ342,Do the lesions follow a dermatomal pattern?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+151,3,DQ349,Does the eruption stop sharply at the body midline?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+151,3,DQ348,Is depigmentation confined to one body segment?,"Distribution & configuration (Blaschko, segmental, mosaic)",1,0
+158,3,DQ288,Is a starburst pattern present?,Spitz / pink / amelanotic & paediatric lesions,1,1
+158,3,DQ142,Are leaf-like areas present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,1
+158,3,DQ015,Are irregular streaks present?,Dermoscopy algorithms for melanoma,1,2
+158,3,DQ448,Is the presence of irregular streaks unambiguous in the image?,Concept-based explanations,1,3
+160,3,DQ369,Does the image show more than 25 naevi of at least 2 mm?,Nevus count & atypical mole phenotype,1,0
+160,3,DQ364,Does the image show more than 50 common naevi?,Nevus count & atypical mole phenotype,1,0
+162,1,DQ383,Is dyspigmentation visible?,Photoaging scales & image grading,1,654
+162,1,DQ231,Is a pseudonetwork (pigmentation interrupted by follicular openings) present?,"Special sites (acral, face/LM, nail, mucosa)",1,203
+162,1,DQ117,Is a honeycomb pigmentation pattern present?,Inflammatory dermoscopy & general dermatology,1,41
+163,2,DQ027,Is a patchy (discontinuous) pigment network present?,Dermoscopy algorithms for melanoma,1,5
+163,2,DQ032,Is the pigment network irregular in line thickness or hole size?,Dermoscopy algorithms for melanoma,1,14
+163,2,DQ011,Is an atypical pigment network present?,Dermoscopy algorithms for melanoma,1,83
+163,2,DQ039,Is the overall global dermoscopic pattern of the lesion reticular?,Dermoscopy algorithms for melanoma,1,34
+163,2,DQ041,Are brown reticular lines (a pigment network) present in the lesion?,Dermoscopy terminology consensus,1,100
+163,2,DQ374,Do the naevi visible in the image share a predominantly reticular pattern?,Nevus phenotypes / signature nevus / ugly duckling,1,39
+163,2,DQ478,Does the lesion appear darker primarily because of melanin (brown-black) rather than blood (red-purple)?,Skin optical properties & chromophores,1,470
+163,2,DQ196,Is homogeneous brown pigmentation present?,Seborrhoeic keratosis & benign mimics,1,126
+163,2,DQ072,Is a brown structureless area present in the lesion?,Dermoscopy terminology consensus,1,396
+163,2,DQ111,Is diffuse structureless brownish pigmentation present?,Inflammatory dermoscopy & general dermatology,1,293
+163,2,DQ035,Is perifollicular pigmentation present in a flat pigmented lesion?,Dermoscopy algorithms for melanoma,1,1
+163,2,DQ023,Is light brown colour present in the lesion?,Dermoscopy algorithms for melanoma,1,630
+163,2,DQ192,Is a faint criss-cross reticulation present?,Seborrhoeic keratosis & benign mimics,1,2
+163,2,DQ036,Does the lesion appear as a flat pigmented macule with an irregular border?,Dermoscopy algorithms for melanoma,1,245
+163,2,DQ197,Are fine parallel lines present in a flat brown lesion?,Seborrhoeic keratosis & benign mimics,1,9
+163,2,DQ191,"Are thin, curved, parallel brown lines present?",Seborrhoeic keratosis & benign mimics,1,3
+164,2,DQ006,Is the pigmented lesion at least 5 mm in diameter with irregular pigmentation?,"Clinical melanoma criteria (ABCDE, EFG, ugly duckling)",1,294
+164,2,DQ473,"Is the lesion's pigmentation distribution uneven, with patchy dark and light areas?",Melanin/haemoglobin decomposition of RGB images,1,595
+164,2,DQ187,Is structureless pigmentation combined with dots in a pigmented scaly lesion?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,1
+164,2,DQ172,Is structureless pigmentation present in a scaly patch?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,18
+164,2,DQ175,Are clusters of brown structureless areas present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,98
+165,2,DQ195,Is a diffuse grey dotted pattern present?,Seborrhoeic keratosis & benign mimics,1,6
+165,2,DQ158,Are brown-grey globules present?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,8
+165,2,DQ173,Are brown globules arranged in a patchy distribution?,Keratinocyte tumour dermoscopy (BCC/SCC/AK/KA),1,0
+165,2,DQ070,Are brown dots present in the lesion?,Dermoscopy terminology consensus,1,58
+166,3,DQ230,Are perifollicular linear projections present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+166,3,DQ226,Are angulated lines present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+166,3,DQ234,Are grey dots or globules present around follicles?,"Special sites (acral, face/LM, nail, mucosa)",1,4
+167,2,DQ238,Is pigmentation surrounding hair follicles visible?,"Special sites (acral, face/LM, nail, mucosa)",1,22
+167,2,DQ225,Is an annular-granular pattern present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+167,2,DQ224,Are asymmetrical pigmented follicular openings present?,"Special sites (acral, face/LM, nail, mucosa)",1,24
+167,2,DQ227,Are rhomboidal structures present around follicles?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+167,2,DQ229,Is a zigzag pattern of pigmentation present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+167,2,DQ228,Is a circle-within-a-circle pattern present?,"Special sites (acral, face/LM, nail, mucosa)",1,0
+167,2,DQ236,Are reticular or parallel brown lines present on facial skin?,"Special sites (acral, face/LM, nail, mucosa)",1,40
+167,2,DQ237,Is bluish-grey pigmentation present in a facial macule?,"Special sites (acral, face/LM, nail, mucosa)",1,4

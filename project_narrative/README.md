@@ -21,6 +21,10 @@ The data on the page are identical to those of the explorer built in run `202611
 `a887c4d68972`); we checked that the embedded payloads match apart from the run hash. Nothing was recomputed: the page
 reads the same S7 importance, S10 ridge, S11 subtypes and S13 benchmark outputs as the explorer.
 
+## Companion page: the subtypes in the literature (2026-11-25)
+
+[literature.html](literature.html) presents the literature agent's feature profiles of the ten subtypes: every feature reported in at least two papers, the short list sent to the dermatologist, and the overlap between subtypes (matrix and Venn diagram). It is written by stage S16 (`python -m qaemb.run stage=litprofiles tag=<text>`, then `cp outputs/qaemb/litprofiles/<hash>/literature.html project_narrative/literature.html`) from its own template, `qaemb/templates/literature.html`, and is linked from the Methods tab of the narrative. Current build: run `20261125-213921_s16-litprofiles`, litprofiles `7fdf935db8ed` ([report](../reports/2026-11-25_literature_profiles/README.md)). The link was added to `narrative.html` and, by hand, to the built `index.html`; the narrative template's hash therefore changed, and the next S9 run will rebuild the explore stage.
+
 ## How it is built
 
 Stage S9 (`qaemb/stages/s9_explore.py`, version 7) fills two templates with the same data:

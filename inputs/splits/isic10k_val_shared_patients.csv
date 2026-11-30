@@ -1,0 +1,397 @@
+isic_id,file,label_10c,label_2c,image_type,patient_id,n_train_images_same_patient,patient_in_beta_1000
+ISIC_0021025,val/malignant_epidermal_proliferations/ISIC_0021025.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_0008022,1,0
+ISIC_0023194,val/indeterminate_epidermal_proliferations/ISIC_0023194.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_0044274,8,1
+ISIC_0023195,val/indeterminate_epidermal_proliferations/ISIC_0023195.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_0044274,8,1
+ISIC_0773647,val/benign_soft_tissue_proliferations_vascular/ISIC_0773647.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_0083916,4,1
+ISIC_2930182,val/benign_soft_tissue_proliferations_vascular/ISIC_2930182.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_0083916,4,1
+ISIC_0021956,val/indeterminate_melanocytic_proliferations/ISIC_0021956.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_0089577,2,1
+ISIC_0021300,val/indeterminate_melanocytic_proliferations/ISIC_0021300.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_0137949,2,0
+ISIC_7258709,val/indeterminate_epidermal_proliferations/ISIC_7258709.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_0168758,1,0
+ISIC_0020998,val/malignant_melanocytic_proliferations/ISIC_0020998.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_0202761,1,0
+ISIC_0021102,val/malignant_epidermal_proliferations/ISIC_0021102.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_0210508,4,1
+ISIC_4208886,val/benign_soft_tissue_proliferations_vascular/ISIC_4208886.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_0214625,1,0
+ISIC_0023984,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0023984.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_0215663,1,0
+ISIC_6618864,val/benign_melanocytic_proliferations/ISIC_6618864.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_0366016,1,0
+ISIC_7620187,val/indeterminate_epidermal_proliferations/ISIC_7620187.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_0367125,2,0
+ISIC_0022099,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022099.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_0390339,2,1
+ISIC_0023880,val/indeterminate_melanocytic_proliferations/ISIC_0023880.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_0416681,2,1
+ISIC_3174198,val/indeterminate_epidermal_proliferations/ISIC_3174198.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_0454517,1,0
+ISIC_8289408,val/indeterminate_melanocytic_proliferations/ISIC_8289408.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_0464165,1,0
+ISIC_1968416,val/malignant_melanocytic_proliferations/ISIC_1968416.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_0470198,1,0
+ISIC_2882223,val/indeterminate_epidermal_proliferations/ISIC_2882223.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_0494746,1,0
+ISIC_0021184,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021184.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_0497751,1,0
+ISIC_0021185,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021185.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_0497751,1,0
+ISIC_2659670,val/malignant_epidermal_proliferations/ISIC_2659670.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_0572760,1,0
+ISIC_0023091,val/malignant_epidermal_proliferations/ISIC_0023091.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_0642813,2,0
+ISIC_8520464,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_8520464.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,TBP tile: close-up,IP_0669361,3,0
+ISIC_2372585,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_2372585.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_0673258,2,0
+ISIC_1775932,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_1775932.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_0698655,1,0
+ISIC_0023148,val/malignant_epidermal_proliferations/ISIC_0023148.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_0702390,3,0
+ISIC_0023150,val/indeterminate_epidermal_proliferations/ISIC_0023150.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_0702390,3,0
+ISIC_0023565,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0023565.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_0717308,1,0
+ISIC_0022239,val/indeterminate_epidermal_proliferations/ISIC_0022239.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_0737584,6,0
+ISIC_0385415,val/benign_melanocytic_proliferations/ISIC_0385415.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_0743466,5,1
+ISIC_7132780,val/malignant_melanocytic_proliferations/ISIC_7132780.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_0743466,5,1
+ISIC_4230460,val/benign_melanocytic_proliferations/ISIC_4230460.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_0819807,1,0
+ISIC_0022469,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022469.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_1001643,5,0
+ISIC_5906912,val/benign_soft_tissue_proliferations_vascular/ISIC_5906912.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_1026992,1,0
+ISIC_7346228,val/malignant_melanocytic_proliferations/ISIC_7346228.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_1039004,1,0
+ISIC_4799545,val/benign_melanocytic_proliferations/ISIC_4799545.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_1047199,3,1
+ISIC_0022606,val/benign_soft_tissue_proliferations_vascular/ISIC_0022606.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_1049100,2,0
+ISIC_3631780,val/malignant_epidermal_proliferations/ISIC_3631780.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_1092190,3,0
+ISIC_0022270,val/indeterminate_epidermal_proliferations/ISIC_0022270.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_1190963,1,0
+ISIC_7732275,val/benign_soft_tissue_proliferations_vascular/ISIC_7732275.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_1213097,1,0
+ISIC_5458475,val/benign_melanocytic_proliferations/ISIC_5458475.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_1257597,1,0
+ISIC_3056758,val/indeterminate_epidermal_proliferations/ISIC_3056758.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_1323071,5,1
+ISIC_0800438,val/benign_melanocytic_proliferations/ISIC_0800438.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_1335984,1,0
+ISIC_0021164,val/malignant_epidermal_proliferations/ISIC_0021164.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_1351292,1,0
+ISIC_0020969,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0020969.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1362437,1,0
+ISIC_4064478,val/malignant_melanocytic_proliferations/ISIC_4064478.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_1363988,2,0
+ISIC_0024026,val/indeterminate_epidermal_proliferations/ISIC_0024026.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_1410411,3,0
+ISIC_0023756,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023756.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1422596,1,0
+ISIC_0021540,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021540.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1430648,1,1
+ISIC_0021575,val/malignant_epidermal_proliferations/ISIC_0021575.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_1466281,1,0
+ISIC_4326372,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_4326372.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,clinical: close-up,IP_1470501,1,0
+ISIC_8415892,val/benign_melanocytic_proliferations/ISIC_8415892.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_1477087,2,0
+ISIC_3178588,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_3178588.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1606768,1,0
+ISIC_7223369,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_7223369.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1622744,2,1
+ISIC_9003833,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_9003833.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_1684513,1,1
+ISIC_4422167,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_4422167.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1853262,1,0
+ISIC_2395017,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_2395017.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1858869,7,1
+ISIC_0022561,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022561.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_1865894,1,1
+ISIC_3202108,val/benign_soft_tissue_proliferations_vascular/ISIC_3202108.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_1871730,4,1
+ISIC_5887403,val/benign_soft_tissue_proliferations_vascular/ISIC_5887403.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_1871730,4,1
+ISIC_0021795,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021795.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_1895504,2,0
+ISIC_4954282,val/benign_melanocytic_proliferations/ISIC_4954282.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_1902763,1,0
+ISIC_3174935,val/benign_soft_tissue_proliferations_vascular/ISIC_3174935.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2022791,5,1
+ISIC_8575626,val/benign_soft_tissue_proliferations_vascular/ISIC_8575626.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037160,3,1
+ISIC_9821265,val/benign_soft_tissue_proliferations_vascular/ISIC_9821265.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037160,3,1
+ISIC_1225590,val/benign_soft_tissue_proliferations_vascular/ISIC_1225590.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037942,7,1
+ISIC_2687778,val/benign_soft_tissue_proliferations_vascular/ISIC_2687778.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037942,7,1
+ISIC_3874409,val/benign_soft_tissue_proliferations_vascular/ISIC_3874409.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037942,7,1
+ISIC_4066735,val/benign_soft_tissue_proliferations_vascular/ISIC_4066735.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037942,7,1
+ISIC_4732914,val/benign_soft_tissue_proliferations_vascular/ISIC_4732914.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2037942,7,1
+ISIC_0021276,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021276.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2041576,2,0
+ISIC_0022571,val/malignant_melanocytic_proliferations/ISIC_0022571.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2048981,1,0
+ISIC_9183084,val/malignant_melanocytic_proliferations/ISIC_9183084.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2053886,1,0
+ISIC_0022449,val/malignant_epidermal_proliferations/ISIC_0022449.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2078927,2,1
+ISIC_0022451,val/malignant_epidermal_proliferations/ISIC_0022451.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2078927,2,1
+ISIC_0023141,val/indeterminate_epidermal_proliferations/ISIC_0023141.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2086721,1,0
+ISIC_1564663,val/malignant_melanocytic_proliferations/ISIC_1564663.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2105369,1,0
+ISIC_4627596,val/benign_melanocytic_proliferations/ISIC_4627596.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2106614,1,0
+ISIC_0022440,val/malignant_melanocytic_proliferations/ISIC_0022440.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2139998,2,0
+ISIC_0021127,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021127.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2164147,2,1
+ISIC_0517264,val/benign_melanocytic_proliferations/ISIC_0517264.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2188795,4,0
+ISIC_0023651,val/benign_soft_tissue_proliferations_vascular/ISIC_0023651.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2244353,2,1
+ISIC_2178775,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_2178775.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_2262389,2,0
+ISIC_0022250,val/malignant_epidermal_proliferations/ISIC_0022250.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2266056,4,0
+ISIC_0022254,val/malignant_melanocytic_proliferations/ISIC_0022254.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2266056,4,0
+ISIC_0024036,val/malignant_epidermal_proliferations/ISIC_0024036.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2279080,5,0
+ISIC_0022978,val/indeterminate_epidermal_proliferations/ISIC_0022978.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2305026,2,0
+ISIC_0022979,val/indeterminate_epidermal_proliferations/ISIC_0022979.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2305026,2,0
+ISIC_0022946,val/malignant_epidermal_proliferations/ISIC_0022946.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2318141,2,0
+ISIC_0023404,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023404.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_0023410,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023410.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_0023414,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023414.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_0023424,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023424.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_0023426,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023426.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_0023429,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023429.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2344350,20,1
+ISIC_5023271,val/indeterminate_epidermal_proliferations/ISIC_5023271.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_2362246,1,0
+ISIC_0793445,val/malignant_epidermal_proliferations/ISIC_0793445.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_2456971,8,1
+ISIC_4750368,val/malignant_epidermal_proliferations/ISIC_4750368.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_2456971,8,1
+ISIC_6218923,val/malignant_epidermal_proliferations/ISIC_6218923.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_2456971,8,1
+ISIC_0250901,val/indeterminate_epidermal_proliferations/ISIC_0250901.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2463694,1,0
+ISIC_9786874,val/indeterminate_epidermal_proliferations/ISIC_9786874.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2464247,2,0
+ISIC_0023463,val/malignant_melanocytic_proliferations/ISIC_0023463.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_2486120,2,0
+ISIC_0021545,val/indeterminate_epidermal_proliferations/ISIC_0021545.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2487716,1,1
+ISIC_0021546,val/indeterminate_epidermal_proliferations/ISIC_0021546.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2487716,1,1
+ISIC_4796032,val/benign_melanocytic_proliferations/ISIC_4796032.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2506892,1,0
+ISIC_5762660,val/malignant_epidermal_proliferations/ISIC_5762660.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2512458,3,0
+ISIC_7115747,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_7115747.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2521639,4,1
+ISIC_4100884,val/benign_soft_tissue_proliferations_vascular/ISIC_4100884.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2538639,6,1
+ISIC_8649181,val/indeterminate_epidermal_proliferations/ISIC_8649181.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2538639,6,1
+ISIC_0022140,val/indeterminate_epidermal_proliferations/ISIC_0022140.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2547600,2,1
+ISIC_2546964,val/benign_melanocytic_proliferations/ISIC_2546964.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2569519,1,0
+ISIC_5576221,val/indeterminate_epidermal_proliferations/ISIC_5576221.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2606989,1,0
+ISIC_0022576,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022576.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2610200,1,0
+ISIC_1878950,val/benign_melanocytic_proliferations/ISIC_1878950.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2640696,1,0
+ISIC_2767271,val/benign_soft_tissue_proliferations_vascular/ISIC_2767271.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2650374,1,1
+ISIC_6901614,val/malignant_epidermal_proliferations/ISIC_6901614.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_2650374,1,1
+ISIC_0023945,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023945.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2702218,1,1
+ISIC_5880112,val/benign_melanocytic_proliferations/ISIC_5880112.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2737588,1,0
+ISIC_0021393,val/indeterminate_epidermal_proliferations/ISIC_0021393.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_2747236,4,0
+ISIC_8427066,val/benign_melanocytic_proliferations/ISIC_8427066.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_2762295,1,0
+ISIC_4774759,val/benign_soft_tissue_proliferations_vascular/ISIC_4774759.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2832476,10,1
+ISIC_6768858,val/benign_soft_tissue_proliferations_vascular/ISIC_6768858.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2832476,10,1
+ISIC_1719049,val/benign_soft_tissue_proliferations_vascular/ISIC_1719049.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_2933136,2,0
+ISIC_0021350,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021350.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_2955405,2,0
+ISIC_0995867,val/benign_melanocytic_proliferations/ISIC_0995867.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_3056920,2,0
+ISIC_0023637,val/malignant_melanocytic_proliferations/ISIC_0023637.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_3069248,1,0
+ISIC_0023567,val/indeterminate_epidermal_proliferations/ISIC_0023567.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_3070582,4,0
+ISIC_0215478,val/indeterminate_epidermal_proliferations/ISIC_0215478.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_3077324,1,1
+ISIC_1249996,val/malignant_epidermal_proliferations/ISIC_1249996.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3094417,10,0
+ISIC_7140686,val/malignant_epidermal_proliferations/ISIC_7140686.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_3094936,1,0
+ISIC_3520935,val/indeterminate_melanocytic_proliferations/ISIC_3520935.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_3118804,4,1
+ISIC_6981516,val/indeterminate_melanocytic_proliferations/ISIC_6981516.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_3118804,4,1
+ISIC_8344285,val/malignant_melanocytic_proliferations/ISIC_8344285.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_3118804,4,1
+ISIC_6015979,val/malignant_melanocytic_proliferations/ISIC_6015979.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,clinical: overview,IP_3150219,1,0
+ISIC_0021031,val/indeterminate_melanocytic_proliferations/ISIC_0021031.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_3168027,1,0
+ISIC_1440985,val/malignant_melanocytic_proliferations/ISIC_1440985.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_3237442,1,0
+ISIC_0021436,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0021436.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_3264488,1,0
+ISIC_0021239,val/malignant_epidermal_proliferations/ISIC_0021239.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3371759,1,0
+ISIC_0022406,val/inflammatory_or_infectious_diseases/ISIC_0022406.jpg,INFLAMMATORY OR INFECTIOUS DISEASES,benign,dermoscopic,IP_3382111,1,1
+ISIC_0022407,val/inflammatory_or_infectious_diseases/ISIC_0022407.jpg,INFLAMMATORY OR INFECTIOUS DISEASES,benign,dermoscopic,IP_3382111,1,1
+ISIC_8375281,val/benign_melanocytic_proliferations/ISIC_8375281.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_3385011,3,1
+ISIC_0022933,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022933.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_3442933,1,0
+ISIC_0022172,val/indeterminate_epidermal_proliferations/ISIC_0022172.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_3496322,3,0
+ISIC_7959545,val/indeterminate_epidermal_proliferations/ISIC_7959545.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_3516902,8,1
+ISIC_5209451,val/malignant_epidermal_proliferations/ISIC_5209451.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_3524636,1,0
+ISIC_6430136,val/malignant_epidermal_proliferations/ISIC_6430136.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3535434,3,1
+ISIC_7094047,val/malignant_epidermal_proliferations/ISIC_7094047.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3535434,3,1
+ISIC_0022841,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022841.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_3539358,1,0
+ISIC_0022163,val/indeterminate_melanocytic_proliferations/ISIC_0022163.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_3559793,3,1
+ISIC_4506388,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_4506388.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3571314,1,0
+ISIC_0023750,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023750.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3659971,1,0
+ISIC_1970830,val/benign_melanocytic_proliferations/ISIC_1970830.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_3669081,2,0
+ISIC_8919312,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_8919312.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3671412,3,0
+ISIC_0023240,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023240.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3705654,1,0
+ISIC_4450250,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_4450250.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3753605,3,0
+ISIC_8602205,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_8602205.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3753605,3,0
+ISIC_5857230,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_5857230.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_3783633,1,0
+ISIC_5384202,val/benign_melanocytic_proliferations/ISIC_5384202.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_3797596,1,0
+ISIC_1960969,val/benign_soft_tissue_proliferations_vascular/ISIC_1960969.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_3808021,3,1
+ISIC_2989123,val/benign_soft_tissue_proliferations_vascular/ISIC_2989123.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_3808021,3,1
+ISIC_6060796,val/benign_soft_tissue_proliferations_vascular/ISIC_6060796.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_3808021,3,1
+ISIC_0021177,val/malignant_epidermal_proliferations/ISIC_0021177.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3861646,1,0
+ISIC_7026299,val/malignant_epidermal_proliferations/ISIC_7026299.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_3905195,4,0
+ISIC_7499766,val/malignant_epidermal_proliferations/ISIC_7499766.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_3905195,4,0
+ISIC_3426109,val/malignant_epidermal_proliferations/ISIC_3426109.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3920785,9,1
+ISIC_3689495,val/malignant_epidermal_proliferations/ISIC_3689495.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_3920785,9,1
+ISIC_6845022,val/benign_soft_tissue_proliferations_vascular/ISIC_6845022.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_3942975,2,0
+ISIC_7110042,val/indeterminate_epidermal_proliferations/ISIC_7110042.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_3993584,1,1
+ISIC_6647242,val/indeterminate_epidermal_proliferations/ISIC_6647242.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_4059914,1,0
+ISIC_0023549,val/indeterminate_epidermal_proliferations/ISIC_0023549.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_4094854,4,0
+ISIC_7400037,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_7400037.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,TBP tile: close-up,IP_4106376,1,0
+ISIC_0022829,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022829.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_4112770,2,1
+ISIC_9934493,val/benign_soft_tissue_proliferations_vascular/ISIC_9934493.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_4167925,1,0
+ISIC_0022510,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022510.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4180986,6,0
+ISIC_0022516,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022516.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4180986,6,0
+ISIC_0022517,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022517.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4180986,6,0
+ISIC_5794890,val/indeterminate_epidermal_proliferations/ISIC_5794890.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_4243020,1,0
+ISIC_0023569,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0023569.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_4270070,2,0
+ISIC_4041670,val/indeterminate_melanocytic_proliferations/ISIC_4041670.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,TBP tile: close-up,IP_4295424,2,0
+ISIC_5053398,val/indeterminate_melanocytic_proliferations/ISIC_5053398.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,TBP tile: close-up,IP_4295424,2,0
+ISIC_9613205,val/indeterminate_epidermal_proliferations/ISIC_9613205.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_4328803,2,1
+ISIC_5863574,val/malignant_melanocytic_proliferations/ISIC_5863574.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_4454078,2,0
+ISIC_0022058,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022058.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4463786,8,0
+ISIC_0022061,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022061.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4463786,8,0
+ISIC_0022062,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022062.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4463786,8,0
+ISIC_4792052,val/malignant_epidermal_proliferations/ISIC_4792052.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_4521717,10,1
+ISIC_8105775,val/benign_soft_tissue_proliferations_vascular/ISIC_8105775.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_4545821,2,0
+ISIC_8682435,val/indeterminate_epidermal_proliferations/ISIC_8682435.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_4602826,1,0
+ISIC_2554218,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_2554218.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_4658392,3,1
+ISIC_9233848,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_9233848.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_4658392,3,1
+ISIC_3032193,val/indeterminate_epidermal_proliferations/ISIC_3032193.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_4664045,2,0
+ISIC_0022968,val/indeterminate_epidermal_proliferations/ISIC_0022968.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_4669648,5,0
+ISIC_0022971,val/indeterminate_epidermal_proliferations/ISIC_0022971.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_4669648,5,0
+ISIC_0021867,val/malignant_epidermal_proliferations/ISIC_0021867.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_4674679,1,0
+ISIC_0020992,val/malignant_epidermal_proliferations/ISIC_0020992.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_4715192,1,0
+ISIC_8186229,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_8186229.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4732939,2,1
+ISIC_0021036,val/malignant_epidermal_proliferations/ISIC_0021036.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_4795959,2,0
+ISIC_3852246,val/benign_soft_tissue_proliferations_vascular/ISIC_3852246.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_4796491,2,0
+ISIC_0024015,val/malignant_melanocytic_proliferations/ISIC_0024015.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_4822830,1,0
+ISIC_0020980,val/malignant_epidermal_proliferations/ISIC_0020980.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_4851075,2,0
+ISIC_0021827,val/indeterminate_melanocytic_proliferations/ISIC_0021827.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_4862221,2,0
+ISIC_2705044,val/flat_melanotic_pigmentations_not_melanocytic_nevus/ISIC_2705044.jpg,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,benign,dermoscopic,IP_4869668,2,1
+ISIC_2362375,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_2362375.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4917546,5,1
+ISIC_2887919,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_2887919.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4917546,5,1
+ISIC_2126077,val/benign_melanocytic_proliferations/ISIC_2126077.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_4934995,1,1
+ISIC_0023819,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023819.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_4943847,2,0
+ISIC_9327163,val/benign_melanocytic_proliferations/ISIC_9327163.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_4952506,2,1
+ISIC_0022068,val/malignant_melanocytic_proliferations/ISIC_0022068.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5004782,2,1
+ISIC_0022403,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022403.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_5034470,1,1
+ISIC_0021419,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021419.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_5064499,2,0
+ISIC_5699993,val/malignant_melanocytic_proliferations/ISIC_5699993.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5065585,2,0
+ISIC_7317366,val/malignant_melanocytic_proliferations/ISIC_7317366.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5065585,2,0
+ISIC_0023860,val/indeterminate_epidermal_proliferations/ISIC_0023860.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_5068037,5,0
+ISIC_0023084,val/benign_soft_tissue_proliferations_vascular/ISIC_0023084.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5085662,1,0
+ISIC_0023086,val/benign_soft_tissue_proliferations_vascular/ISIC_0023086.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5085662,1,0
+ISIC_5237674,val/benign_soft_tissue_proliferations_vascular/ISIC_5237674.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5086499,6,0
+ISIC_7720998,val/benign_soft_tissue_proliferations_vascular/ISIC_7720998.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5086499,6,0
+ISIC_8784182,val/indeterminate_epidermal_proliferations/ISIC_8784182.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_5110657,1,0
+ISIC_8907734,val/malignant_melanocytic_proliferations/ISIC_8907734.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5267811,2,0
+ISIC_7356722,val/indeterminate_epidermal_proliferations/ISIC_7356722.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_5338964,1,0
+ISIC_0021475,val/malignant_melanocytic_proliferations/ISIC_0021475.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5354286,1,0
+ISIC_3752411,val/malignant_epidermal_proliferations/ISIC_3752411.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_5437269,1,0
+ISIC_8966203,val/malignant_epidermal_proliferations/ISIC_8966203.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_5437269,1,0
+ISIC_8274317,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_8274317.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,clinical: close-up,IP_5456182,1,0
+ISIC_3587168,val/benign_soft_tissue_proliferations_vascular/ISIC_3587168.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5471194,1,1
+ISIC_7235790,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_7235790.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_5482687,2,0
+ISIC_9015660,val/benign_melanocytic_proliferations/ISIC_9015660.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_5489178,1,0
+ISIC_0023274,val/benign_melanocytic_proliferations/ISIC_0023274.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_5545593,2,0
+ISIC_0584401,val/benign_melanocytic_proliferations/ISIC_0584401.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_5555657,1,0
+ISIC_0022667,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022667.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_5556254,2,0
+ISIC_0405822,val/benign_soft_tissue_proliferations_vascular/ISIC_0405822.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_0631980,val/benign_soft_tissue_proliferations_vascular/ISIC_0631980.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_0677126,val/benign_soft_tissue_proliferations_vascular/ISIC_0677126.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_4982623,val/benign_soft_tissue_proliferations_vascular/ISIC_4982623.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_6425827,val/benign_soft_tissue_proliferations_vascular/ISIC_6425827.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_9861950,val/benign_soft_tissue_proliferations_vascular/ISIC_9861950.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5617166,15,1
+ISIC_9035829,val/malignant_epidermal_proliferations/ISIC_9035829.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_5642096,7,1
+ISIC_5166615,val/malignant_epidermal_proliferations/ISIC_5166615.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_5650207,1,0
+ISIC_8509709,val/benign_soft_tissue_proliferations_vascular/ISIC_8509709.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_5661199,5,1
+ISIC_9616412,val/malignant_epidermal_proliferations/ISIC_9616412.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_5661199,5,1
+ISIC_1206976,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_1206976.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_5671872,1,0
+ISIC_2596471,val/indeterminate_epidermal_proliferations/ISIC_2596471.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_5722309,1,0
+ISIC_7199177,val/indeterminate_epidermal_proliferations/ISIC_7199177.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_5722309,1,0
+ISIC_0021144,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021144.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_5754526,2,1
+ISIC_0022662,val/malignant_melanocytic_proliferations/ISIC_0022662.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5801453,1,0
+ISIC_5222471,val/indeterminate_epidermal_proliferations/ISIC_5222471.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,TBP tile: close-up,IP_5887935,2,0
+ISIC_0023300,val/malignant_melanocytic_proliferations/ISIC_0023300.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_5985699,3,0
+ISIC_9721171,val/malignant_epidermal_proliferations/ISIC_9721171.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_6032579,1,0
+ISIC_0022331,val/malignant_epidermal_proliferations/ISIC_0022331.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_6093545,4,0
+ISIC_7832143,val/benign_melanocytic_proliferations/ISIC_7832143.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_6105785,1,0
+ISIC_3676172,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_3676172.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_6124053,1,0
+ISIC_0023063,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0023063.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_6178394,3,1
+ISIC_0749272,val/benign_soft_tissue_proliferations_vascular/ISIC_0749272.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6184736,2,1
+ISIC_7899998,val/benign_soft_tissue_proliferations_vascular/ISIC_7899998.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6184736,2,1
+ISIC_1859641,val/flat_melanotic_pigmentations_not_melanocytic_nevus/ISIC_1859641.jpg,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,benign,dermoscopic,IP_6219396,1,0
+ISIC_2317322,val/flat_melanotic_pigmentations_not_melanocytic_nevus/ISIC_2317322.jpg,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,benign,dermoscopic,IP_6219396,1,0
+ISIC_2321240,val/indeterminate_epidermal_proliferations/ISIC_2321240.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_6242193,2,0
+ISIC_8937402,val/malignant_epidermal_proliferations/ISIC_8937402.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_6291087,4,0
+ISIC_0022943,val/indeterminate_epidermal_proliferations/ISIC_0022943.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_6321905,2,0
+ISIC_0023245,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023245.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_6336074,1,0
+ISIC_0023924,val/malignant_melanocytic_proliferations/ISIC_0023924.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_6338367,1,0
+ISIC_6012471,val/indeterminate_epidermal_proliferations/ISIC_6012471.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_6362157,5,0
+ISIC_8602689,val/indeterminate_epidermal_proliferations/ISIC_8602689.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_6362157,5,0
+ISIC_7508870,val/indeterminate_epidermal_proliferations/ISIC_7508870.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_6394621,4,0
+ISIC_0022291,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022291.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_6398099,1,0
+ISIC_0021476,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021476.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_6400337,11,1
+ISIC_5812198,val/benign_melanocytic_proliferations/ISIC_5812198.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_6445342,2,0
+ISIC_0022886,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022886.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_6458416,1,0
+ISIC_0021648,val/malignant_melanocytic_proliferations/ISIC_0021648.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_6493615,1,0
+ISIC_6284688,val/indeterminate_epidermal_proliferations/ISIC_6284688.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_6504759,1,0
+ISIC_0022666,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022666.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_6568074,2,0
+ISIC_5164664,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_5164664.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_6579706,1,0
+ISIC_0684365,val/benign_soft_tissue_proliferations_vascular/ISIC_0684365.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6585579,1,0
+ISIC_0023103,val/malignant_melanocytic_proliferations/ISIC_0023103.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_6611345,3,0
+ISIC_2818208,val/malignant_epidermal_proliferations/ISIC_2818208.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_6675158,1,0
+ISIC_1919245,val/benign_soft_tissue_proliferations_vascular/ISIC_1919245.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6697154,6,1
+ISIC_6298123,val/benign_soft_tissue_proliferations_vascular/ISIC_6298123.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6697154,6,1
+ISIC_7795866,val/benign_soft_tissue_proliferations_vascular/ISIC_7795866.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_6697154,6,1
+ISIC_0225593,val/indeterminate_epidermal_proliferations/ISIC_0225593.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_6712627,2,0
+ISIC_8650116,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_8650116.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,clinical: close-up,IP_6858158,1,0
+ISIC_0884222,val/benign_melanocytic_proliferations/ISIC_0884222.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_6879218,1,0
+ISIC_3789510,val/benign_melanocytic_proliferations/ISIC_3789510.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_6929103,4,0
+ISIC_8788604,val/benign_melanocytic_proliferations/ISIC_8788604.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_6929103,4,0
+ISIC_0021940,val/indeterminate_melanocytic_proliferations/ISIC_0021940.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_6941577,3,0
+ISIC_0021941,val/indeterminate_melanocytic_proliferations/ISIC_0021941.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_6941577,3,0
+ISIC_5587116,val/indeterminate_epidermal_proliferations/ISIC_5587116.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_6996584,1,0
+ISIC_8244796,val/benign_melanocytic_proliferations/ISIC_8244796.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7035571,3,0
+ISIC_3998585,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_3998585.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_7038353,3,1
+ISIC_7267879,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_7267879.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7062664,2,0
+ISIC_3835019,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_3835019.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_7142068,5,0
+ISIC_0022263,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022263.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7171517,2,0
+ISIC_2971275,val/inflammatory_or_infectious_diseases/ISIC_2971275.jpg,INFLAMMATORY OR INFECTIOUS DISEASES,benign,TBP tile: close-up,IP_7272992,1,0
+ISIC_1813089,val/benign_melanocytic_proliferations/ISIC_1813089.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7285836,2,0
+ISIC_4108032,val/indeterminate_epidermal_proliferations/ISIC_4108032.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_7308260,2,0
+ISIC_0510362,val/benign_melanocytic_proliferations/ISIC_0510362.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7357145,1,0
+ISIC_3684488,val/malignant_melanocytic_proliferations/ISIC_3684488.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_7375528,1,0
+ISIC_8163696,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_8163696.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7376270,1,0
+ISIC_4586633,val/benign_melanocytic_proliferations/ISIC_4586633.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7426723,1,0
+ISIC_0023238,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0023238.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_7444536,1,1
+ISIC_0022234,val/malignant_epidermal_proliferations/ISIC_0022234.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_7464114,3,0
+ISIC_0022237,val/malignant_epidermal_proliferations/ISIC_0022237.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_7464114,3,0
+ISIC_0022222,val/indeterminate_melanocytic_proliferations/ISIC_0022222.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_7464767,4,1
+ISIC_2719332,val/benign_soft_tissue_proliferations_vascular/ISIC_2719332.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_7506563,1,0
+ISIC_7160342,val/benign_soft_tissue_proliferations_vascular/ISIC_7160342.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_7513570,1,0
+ISIC_1635633,val/benign_melanocytic_proliferations/ISIC_1635633.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7518373,2,0
+ISIC_7789546,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_7789546.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7631131,1,1
+ISIC_0021308,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021308.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7662771,1,0
+ISIC_0021310,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021310.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_7662771,1,0
+ISIC_1257092,val/benign_melanocytic_proliferations/ISIC_1257092.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7689061,1,0
+ISIC_0023227,val/indeterminate_epidermal_proliferations/ISIC_0023227.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_7713310,1,1
+ISIC_2003991,val/malignant_melanocytic_proliferations/ISIC_2003991.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_7717848,1,0
+ISIC_0281471,val/benign_melanocytic_proliferations/ISIC_0281471.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_7723062,1,0
+ISIC_1553968,val/flat_melanotic_pigmentations_not_melanocytic_nevus/ISIC_1553968.jpg,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,benign,dermoscopic,IP_7732657,1,0
+ISIC_0023161,val/malignant_melanocytic_proliferations/ISIC_0023161.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_7847558,1,1
+ISIC_2748068,val/benign_soft_tissue_proliferations_vascular/ISIC_2748068.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_7970680,1,0
+ISIC_6390099,val/benign_soft_tissue_proliferations_vascular/ISIC_6390099.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_7970680,1,0
+ISIC_3121869,val/benign_soft_tissue_proliferations_vascular/ISIC_3121869.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8017354,3,1
+ISIC_0011593,val/malignant_epidermal_proliferations/ISIC_0011593.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_8085982,1,0
+ISIC_3388616,val/benign_soft_tissue_proliferations_vascular/ISIC_3388616.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,clinical: overview,IP_8107767,2,0
+ISIC_0021784,val/malignant_melanocytic_proliferations/ISIC_0021784.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_8153070,4,1
+ISIC_1612133,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_1612133.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8188394,3,1
+ISIC_1639563,val/malignant_epidermal_proliferations/ISIC_1639563.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_8195799,1,0
+ISIC_4922943,val/benign_soft_tissue_proliferations_vascular/ISIC_4922943.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8241562,2,0
+ISIC_7326983,val/benign_melanocytic_proliferations/ISIC_7326983.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_8279173,1,0
+ISIC_1749470,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_1749470.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8358966,5,0
+ISIC_4485087,val/malignant_melanocytic_proliferations/ISIC_4485087.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_8358966,5,0
+ISIC_8364943,val/malignant_epidermal_proliferations/ISIC_8364943.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_8359234,1,0
+ISIC_5535176,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_5535176.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8361669,1,0
+ISIC_5436671,val/benign_soft_tissue_proliferations_vascular/ISIC_5436671.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8417618,2,1
+ISIC_4393694,val/benign_melanocytic_proliferations/ISIC_4393694.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_8418493,1,0
+ISIC_0023659,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023659.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8418996,3,0
+ISIC_0023660,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023660.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8418996,3,0
+ISIC_0023667,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023667.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8418996,3,0
+ISIC_4174352,val/benign_melanocytic_proliferations/ISIC_4174352.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_8431469,2,0
+ISIC_9860211,val/benign_melanocytic_proliferations/ISIC_9860211.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_8431469,2,0
+ISIC_7528781,val/flat_melanotic_pigmentations_not_melanocytic_nevus/ISIC_7528781.jpg,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,benign,dermoscopic,IP_8449377,4,1
+ISIC_0022424,val/indeterminate_epidermal_proliferations/ISIC_0022424.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_8491038,1,0
+ISIC_6230191,val/malignant_melanocytic_proliferations/ISIC_6230191.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_8542863,1,0
+ISIC_0022882,val/malignant_epidermal_proliferations/ISIC_0022882.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_8562271,1,0
+ISIC_7910772,val/malignant_melanocytic_proliferations/ISIC_7910772.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_8571036,1,0
+ISIC_3826219,val/indeterminate_epidermal_proliferations/ISIC_3826219.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_8578550,1,0
+ISIC_6269100,val/malignant_epidermal_proliferations/ISIC_6269100.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,TBP tile: close-up,IP_8666903,1,1
+ISIC_7373227,val/malignant_melanocytic_proliferations/ISIC_7373227.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,TBP tile: close-up,IP_8683966,2,0
+ISIC_0021562,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0021562.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8686505,3,1
+ISIC_0021567,val/indeterminate_epidermal_proliferations/ISIC_0021567.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_8686505,3,1
+ISIC_3245953,val/benign_soft_tissue_proliferations_vascular/ISIC_3245953.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8694186,1,0
+ISIC_0024082,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0024082.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_8720223,2,0
+ISIC_4509695,val/benign_soft_tissue_proliferations_vascular/ISIC_4509695.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8807475,5,1
+ISIC_5490679,val/benign_soft_tissue_proliferations_vascular/ISIC_5490679.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,benign,dermoscopic,IP_8807475,5,1
+ISIC_0023319,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023319.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_8894407,3,0
+ISIC_5497432,val/benign_melanocytic_proliferations/ISIC_5497432.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_8937782,1,0
+ISIC_0023726,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023726.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9024186,1,0
+ISIC_0023262,val/malignant_melanocytic_proliferations/ISIC_0023262.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9057691,3,1
+ISIC_0023271,val/malignant_melanocytic_proliferations/ISIC_0023271.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9057691,3,1
+ISIC_0023278,val/malignant_melanocytic_proliferations/ISIC_0023278.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9057691,3,1
+ISIC_0023280,val/malignant_melanocytic_proliferations/ISIC_0023280.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9057691,3,1
+ISIC_0023289,val/malignant_melanocytic_proliferations/ISIC_0023289.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9057691,3,1
+ISIC_0022498,val/indeterminate_epidermal_proliferations/ISIC_0022498.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9095585,6,0
+ISIC_0020964,val/indeterminate_epidermal_proliferations/ISIC_0020964.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9121867,1,0
+ISIC_5943767,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_5943767.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9128493,3,0
+ISIC_5481617,val/indeterminate_epidermal_proliferations/ISIC_5481617.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,clinical: close-up,IP_9146497,2,0
+ISIC_2449483,val/malignant_melanocytic_proliferations/ISIC_2449483.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9199069,1,0
+ISIC_0022774,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0022774.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_9215902,7,1
+ISIC_9404249,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_9404249.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_9221459,2,0
+ISIC_0915906,val/benign_melanocytic_proliferations/ISIC_0915906.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9276991,1,1
+ISIC_0024175,val/indeterminate_epidermal_proliferations/ISIC_0024175.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9331545,4,0
+ISIC_5300774,val/benign_melanocytic_proliferations/ISIC_5300774.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9373614,1,0
+ISIC_0022426,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0022426.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9390425,2,0
+ISIC_0021847,val/malignant_adnexal_epithelial_proliferations_follicular/ISIC_0021847.jpg,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,malignant,dermoscopic,IP_9482701,1,0
+ISIC_3305055,val/indeterminate_epidermal_proliferations/ISIC_3305055.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9485229,1,1
+ISIC_0011500,val/malignant_melanocytic_proliferations/ISIC_0011500.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9525639,1,0
+ISIC_1753588,val/malignant_epidermal_proliferations/ISIC_1753588.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,clinical: close-up,IP_9532398,1,0
+ISIC_0629224,val/malignant_melanocytic_proliferations/ISIC_0629224.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9536752,2,0
+ISIC_0022575,val/indeterminate_epidermal_proliferations/ISIC_0022575.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9558045,1,0
+ISIC_0022577,val/indeterminate_epidermal_proliferations/ISIC_0022577.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9558045,1,0
+ISIC_1093305,val/benign_melanocytic_proliferations/ISIC_1093305.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9566227,1,0
+ISIC_0024088,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0024088.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9573310,2,1
+ISIC_9235283,val/malignant_melanocytic_proliferations/ISIC_9235283.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9592704,1,0
+ISIC_0022621,val/indeterminate_melanocytic_proliferations/ISIC_0022621.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_9601804,3,0
+ISIC_0022622,val/indeterminate_melanocytic_proliferations/ISIC_0022622.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_9601804,3,0
+ISIC_0023435,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023435.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9621687,16,1
+ISIC_0023436,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023436.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9621687,16,1
+ISIC_0023440,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023440.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9621687,16,1
+ISIC_0023454,val/benign_soft_tissue_proliferations_fibro_histiocytic/ISIC_0023454.jpg,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,benign,dermoscopic,IP_9621687,16,1
+ISIC_0024184,val/malignant_epidermal_proliferations/ISIC_0024184.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_9685474,1,0
+ISIC_5899851,val/benign_melanocytic_proliferations/ISIC_5899851.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9711675,4,1
+ISIC_0746506,val/benign_melanocytic_proliferations/ISIC_0746506.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9712606,2,0
+ISIC_3761263,val/indeterminate_melanocytic_proliferations/ISIC_3761263.jpg,INDETERMINATE MELANOCYTIC PROLIFERATIONS,,dermoscopic,IP_9716272,2,0
+ISIC_4882116,val/malignant_melanocytic_proliferations/ISIC_4882116.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,TBP tile: close-up,IP_9743101,1,0
+ISIC_0022259,val/indeterminate_epidermal_proliferations/ISIC_0022259.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9801601,2,0
+ISIC_0021243,val/indeterminate_epidermal_proliferations/ISIC_0021243.jpg,INDETERMINATE EPIDERMAL PROLIFERATIONS,,dermoscopic,IP_9908143,1,1
+ISIC_0023582,val/malignant_melanocytic_proliferations/ISIC_0023582.jpg,MALIGNANT MELANOCYTIC PROLIFERATIONS,malignant,dermoscopic,IP_9972430,2,0
+ISIC_2500772,val/benign_melanocytic_proliferations/ISIC_2500772.jpg,BENIGN MELANOCYTIC PROLIFERATIONS,benign,dermoscopic,IP_9977838,1,0
+ISIC_6441993,val/malignant_epidermal_proliferations/ISIC_6441993.jpg,MALIGNANT EPIDERMAL PROLIFERATIONS,malignant,dermoscopic,IP_9990538,1,0

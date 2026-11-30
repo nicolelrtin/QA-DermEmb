@@ -21,11 +21,12 @@ import pandas as pd
 from ..config import ROOT, file_hash
 from ..models import plots
 from ..models.metrics import task_metrics
+from ..models.groups import fold_groups
 from ..models.tuning import penalty_curves, select
 from .s5_model import feature_mask
 from .s6_classify import MODEL_NAMES, SOURCE_NAMES, define_tasks, load_labels, manifest_frame
 
-VERSION = 2
+VERSION = 3  # 3: folds grouped as S6 (classify.group_by)
 RULES = ["logloss", "primary", "one_se", "s6_grid"]
 RULE_NAMES = {"logloss": "lowest inner log loss (as in S6)", "primary": "best inner AUROC / balanced accuracy",
               "one_se": "strongest penalty within 1 SE of lowest log loss", "s6_grid": "S6's 7-value grid, log loss"}
@@ -39,6 +40,7 @@ def upstream(cfg) -> list[str]:
 def key(cfg, ctx) -> dict:
     c = cfg.classify
     return {"tune": cfg.tune, "outer": [c.outer_folds, c.outer_repeats], "label_columns": c.label_columns,
+            "group_by": [c.group_by, c.dup_hamming],
             "exclude_kinds": cfg.model.exclude_kinds, "exclude_scopes": cfg.model.exclude_scopes, "seed": cfg.seed,
             "labels_sha": file_hash(ROOT / cfg.data.root / cfg.data.manifest), "sens_target": c.sens_target,
             "sens_at_spec": cfg.model.sens_at_spec, "ece_bins": cfg.model.ece_bins}
@@ -64,7 +66,7 @@ def run(cfg, out, inputs, ctx) -> dict:
     sources = {s: pd.read_parquet(inputs["embed"] / f"X_image_{s}.parquet").loc[list(man.image_id)]
                for s in tc.sources}
     tasks = define_tasks(lab, list(tc.tasks))
-    groups = lab.lesion.values
+    groups, _ = fold_groups(cfg, man, cfg.classify.group_by, cfg.classify.dup_hamming)
     grid = grid_values(tc)
     spec, sens, bins = cfg.model.sens_at_spec, cc.sens_target, cfg.model.ece_bins
     (out / "figures").mkdir(exist_ok=True)

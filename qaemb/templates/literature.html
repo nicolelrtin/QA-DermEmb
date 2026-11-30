@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subtypes in the Literature</title>
+<style>
+/*__FONTS__*/
+:root {
+  color-scheme: light;
+  --surface-0: #f4f1e9; --surface-1: #fbfaf6; --surface-2: #ebe6da; --border: #d6cfbf; --grid: #e7e1d4;
+  --text-primary: #1a1713; --text-secondary: #4d4840; --text-muted: #7a7366;
+  --accent: #9b2c22; --accent-soft: #f2e1da; --gold: #94762c; --mark-muted: #c8c1b2; --mid: #eeeae2;
+  --c1: #2a78d6; --c2: #eb6834; --c3: #1baf7a;
+  --benign: #3f7d4e; --indet: #94762c; --malig: #9b2c22;
+  --serif: "Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary); font: 17.5px/1.55 var(--serif);
+  font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; }
+main { max-width: 1180px; margin: 0 auto; padding: 0 16px 80px; }
+p { margin: 0 0 12px; }
+b, strong { font-weight: 650; }
+a { color: var(--accent); }
+.muted { color: var(--text-muted); font-size: 14.5px; }
+.mast { padding: 34px 0 18px; text-align: center; }
+.mast .meta { font-variant: all-small-caps; letter-spacing: .14em; font-size: 15px; color: var(--text-muted); }
+.mast h1 { font-weight: 600; font-size: clamp(34px, 5vw, 54px); line-height: 1.05; margin: 10px 0 8px; }
+.mast .sub { font-style: italic; font-size: clamp(18px, 2.2vw, 21px); color: var(--text-secondary); margin: 0 auto; max-width: 820px; }
+.rule { display: flex; align-items: center; gap: 14px; color: var(--gold); margin: 16px auto 0; max-width: 520px; }
+.rule::before, .rule::after { content: ""; flex: 1; border-top: 1px solid var(--gold); opacity: .7; }
+
+nav.tabs { position: sticky; top: 0; z-index: 6; background: var(--surface-0); border-top: 1px solid var(--text-primary);
+  border-bottom: 1px solid var(--text-primary); box-shadow: 0 3px 0 -2px var(--surface-0), 0 4px 0 -2px var(--text-primary); margin-bottom: 8px; }
+nav.tabs .row { display: flex; justify-content: center; overflow-x: auto; scrollbar-width: none; }
+nav.tabs button { flex: none; font: 16px var(--serif); background: none; border: 0; color: var(--text-muted); cursor: pointer;
+  padding: 11px 10px 9px; border-bottom: 2px solid transparent; margin-bottom: -1px; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+nav.tabs button .rn { color: var(--accent); opacity: .7; }
+nav.tabs button:hover { color: var(--text-primary); }
+nav.tabs button[aria-selected="true"] { color: var(--text-primary); border-bottom-color: var(--accent); }
+nav.tabs button[aria-selected="true"] .rn { opacity: 1; }
+
+.abstract { max-width: 780px; margin: 30px auto 26px; font-size: 19px; line-height: 1.6; }
+.abstract::first-letter { float: left; font-size: 68px; line-height: .84; padding: 6px 10px 0 0; color: var(--accent); font-weight: 500; }
+.flowcard { border: 1px solid var(--border); background: var(--surface-1); padding: 14px 12px 8px; margin-bottom: 22px; }
+#flow { width: 100%; height: auto; display: block; }
+#flow .node { cursor: pointer; }
+#flow .node rect { fill: var(--surface-1); stroke: var(--text-secondary); stroke-width: 1; }
+#flow .node.data rect { fill: var(--surface-2); stroke: var(--border); }
+#flow .node.data { cursor: default; }
+#flow .node.ch:hover rect { stroke: var(--accent); fill: var(--accent-soft); }
+#flow .rn { fill: var(--accent); font-family: var(--serif); font-size: 17px; font-weight: 600; }
+#flow .t { fill: var(--text-primary); font-family: var(--serif); font-size: 16px; font-weight: 600; }
+#flow .s { fill: var(--text-primary); font-family: var(--serif); font-size: 22px; font-weight: 600; }
+#flow .u { fill: var(--text-muted); font-family: var(--serif); font-size: 13.5px; font-style: italic; }
+#flow .edge { fill: none; stroke: var(--mark-muted); stroke-width: 1.4; }
+
+.chapter[hidden] { display: none; }
+.chead { display: grid; grid-template-columns: 110px 1fr; gap: 0 26px; align-items: start; padding: 30px 0 22px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+.chead .initial { font-size: 76px; line-height: .95; color: var(--accent); text-align: right; padding-right: 22px; border-right: 1px solid var(--accent); }
+.chead .kicker { font-variant: all-small-caps; letter-spacing: .14em; font-size: 15px; color: var(--gold); }
+.chead h2 { font-size: clamp(24px, 2.8vw, 31px); line-height: 1.2; margin: 2px 0 10px; font-weight: 600; }
+.chead .aim { font-size: 18px; color: var(--text-secondary); margin: 0; max-width: 78ch; }
+@media (max-width: 700px) { .chead { grid-template-columns: 56px 1fr; gap: 0 14px; } .chead .initial { font-size: 40px; padding-right: 12px; } }
+
+.fig { background: var(--surface-1); border: 1px solid var(--border); padding: 18px 20px 16px; margin-bottom: 22px; }
+.fig h3 { font-size: 19px; margin: 0 0 4px; font-weight: 600; line-height: 1.25; }
+.fig h3 .fn { font-variant: all-small-caps; letter-spacing: .1em; color: var(--accent); font-weight: 500; margin-right: 6px; }
+.fig .cap { color: var(--text-secondary); font-size: 15px; margin: 0 0 14px; max-width: 92ch; line-height: 1.45; }
+.fig .take { font-size: 16.5px; margin: 14px 0 0; padding: 10px 0 0 14px; border-left: 2px solid var(--gold); }
+.fig .take::before { content: "Interpretation. "; font-variant: all-small-caps; letter-spacing: .08em; color: var(--gold); font-weight: 600; }
+.grid2 { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 22px; }
+@media (max-width: 950px) { .grid2 { grid-template-columns: 1fr; } }
+
+.controls, svg.plot, table, .tip, .legend, select, input, .seg, .rulebar, .chip { font-family: var(--sans); }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: end; margin: 4px 0 14px; }
+.control { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; color: var(--text-muted); }
+select, input[type=search], input[type=number] { font-size: 14px; padding: 5px 8px; border: 1px solid var(--border); background: #fff; color: var(--text-primary); border-radius: 3px; }
+input[type=number] { width: 64px; }
+input[type=search] { width: 240px; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 3px; overflow: hidden; background: #fff; }
+.seg button { font: 13.5px var(--sans); border: 0; background: none; padding: 6px 11px; cursor: pointer; color: var(--text-secondary); }
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button[aria-pressed="true"] { background: var(--text-primary); color: #fff; }
+.rulebar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 14px; color: var(--text-secondary);
+  background: var(--surface-2); border: 1px solid var(--border); padding: 8px 12px; margin: 0 0 16px; }
+.rulebar b { color: var(--text-primary); }
+.rulebar button { font: 13px var(--sans); border: 1px solid var(--border); background: #fff; padding: 4px 9px; cursor: pointer; border-radius: 3px; }
+
+svg.plot { display: block; width: 100%; height: auto; overflow: visible; }
+svg.plot text { fill: var(--text-secondary); font-size: 12.5px; }
+svg.plot .lab { fill: var(--text-primary); font-size: 13px; }
+svg.plot .ax { stroke: var(--grid); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--text-secondary); margin: 0 0 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+.tip { position: fixed; pointer-events: none; z-index: 20; background: #fff; border: 1px solid var(--border); box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  padding: 8px 10px; font-size: 13px; line-height: 1.4; max-width: 380px; color: var(--text-primary); display: none; }
+.tip b { font-weight: 650; }
+
+details.sub { margin: 0 0 14px; border: 1px solid var(--border); background: var(--surface-1); }
+details.sub > summary { list-style: none; cursor: pointer; padding: 12px 18px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+details.sub > summary::-webkit-details-marker { display: none; }
+details.sub > summary::before { content: "❧"; color: var(--accent); transition: transform .15s; display: inline-block; }
+details.sub[open] > summary::before { transform: rotate(90deg); }
+details.sub > summary .nm { font-size: 20px; font-weight: 600; }
+details.sub > summary .muted { font-style: italic; }
+details.sub[open] > summary { border-bottom: 1px solid var(--grid); }
+details.sub > .inner { padding: 6px 18px 16px; overflow-x: auto; }
+.grp { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; padding: 2px 7px; border-radius: 2px; color: #fff; vertical-align: 3px; }
+.grp.benign { background: var(--benign); } .grp.indeterminate { background: var(--indet); } .grp.malignant { background: var(--malig); }
+
+table.feat { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.feat th { text-align: left; font-weight: 600; color: var(--text-muted); font-size: 12px; border-bottom: 1px solid var(--text-secondary); padding: 6px 8px; white-space: nowrap; }
+table.feat td { padding: 7px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+table.feat tr.r { cursor: pointer; }
+table.feat tr.r:hover td { background: var(--mid); }
+table.feat td.q { font: 15.5px/1.35 var(--serif); color: var(--text-primary); min-width: 260px; }
+table.feat td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.feat tr.x td { background: var(--surface-0); font-size: 13.5px; color: var(--text-secondary); padding: 8px 14px 12px; }
+table.feat tr.x b { color: var(--text-primary); }
+.chip { font-size: 11.5px; padding: 1px 7px; border-radius: 9px; background: var(--surface-2); color: var(--text-secondary); white-space: nowrap; display: inline-block; }
+.chip.new { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.chip.only { background: #dfeadf; color: #2f5e3a; font-weight: 600; }
+.fbar { display: inline-block; width: 70px; height: 8px; background: var(--grid); border-radius: 2px; vertical-align: 1px; margin-right: 6px; position: relative; overflow: hidden; }
+.fbar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--text-secondary); border-radius: 0 4px 4px 0; }
+.pbar { display: inline-block; height: 8px; background: var(--c1); border-radius: 0 4px 4px 0; vertical-align: 1px; margin-left: 6px; }
+
+.venn-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px 22px; margin-top: 10px; }
+.venn-lists h4 { font: 600 13.5px var(--sans); margin: 0 0 6px; display: flex; gap: 6px; align-items: center; }
+.venn-lists h4 i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.venn-lists ol { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.35; max-height: 360px; overflow-y: auto; }
+.venn-lists li { margin-bottom: 4px; }
+.venn-lists li .muted { font-size: 12.5px; font-family: var(--sans); }
+
+.review h3.cls { font-size: 21px; margin: 22px 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--text-primary); display: flex; gap: 10px; align-items: baseline; }
+.review ol { margin: 0; padding-left: 26px; }
+.review li { padding: 5px 0; border-bottom: 1px dotted var(--border); display: list-item; }
+.review li .line { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; }
+.review li .boxes { font: 12.5px var(--sans); color: var(--text-muted); white-space: nowrap; }
+.review li .ev { font: 12.5px var(--sans); color: var(--text-muted); }
+.btn { font: 14px var(--sans); border: 1px solid var(--text-primary); background: var(--text-primary); color: #fff; padding: 7px 14px; cursor: pointer; border-radius: 3px; }
+.btn.ghost { background: #fff; color: var(--text-primary); }
+.methods p { max-width: 88ch; }
+.methods dl { display: grid; grid-template-columns: 220px 1fr; gap: 6px 18px; max-width: 980px; font-size: 16px; }
+.methods dt { font-weight: 600; } .methods dd { margin: 0; color: var(--text-secondary); }
+@media (max-width: 700px) { .methods dl { grid-template-columns: 1fr; } }
+@media print {
+  nav.tabs, .controls, .rulebar, .noprint, .mast .rule { display: none !important; }
+  body { background: #fff; font-size: 13pt; } .chapter[hidden] { display: none; } .fig { border: 0; padding: 0; }
+  .review li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="mast">
+  <div class="meta">QA-DermEmb · Literature profiles · <a href="index.html">Project narrative</a></div>
+  <h1>The Ten Subtypes in the Literature</h1>
+  <p class="sub">Features reported in at least two papers for lesions with a confirmed diagnosis, a short list for review by a dermatologist, and how far the subtypes' descriptions overlap</p>
+  <div class="rule">❦</div>
+</header>
+<nav class="tabs"><div class="row" id="tabs"></div></nav>
+
+<section class="chapter" id="ch-ov">
+  <p class="abstract" id="abstract"></p>
+  <div class="flowcard"><svg id="flow" viewBox="0 0 1100 245" role="img" aria-label="From the literature table to the three chapters"></svg>
+    <p class="muted" style="text-align:center;margin:6px 0 4px;font-style:italic">Select a chapter box to open it.</p></div>
+  <div class="fig">
+    <h3><span class="fn">Fig. 0.1</span>How many features the literature gives each subtype</h3>
+    <p class="cap">For each subtype, the features the literature agent recorded (any number of papers), those reported in at least two papers, and those on the short list under the current rule. Hover over a bar for the numbers.</p>
+    <div class="legend" id="leg-counts"></div>
+    <svg class="plot" id="counts"></svg>
+    <p class="take" id="take-counts"></p>
+  </div>
+</section>
+
+<section class="chapter" id="ch-1" hidden>
+  <div class="chead"><div class="initial">I</div><div><div class="kicker">Profiles</div><h2>The features of each subtype</h2>
+    <p class="aim">Every feature reported in at least two papers, by subtype, ordered by the number of supporting papers. Select a row to see its histopathological correlate and the other subtypes it is listed for.</p></div></div>
+  <div class="rulebar" data-rule></div>
+  <div class="controls">
+    <label class="control">Subtype<select id="p-cls"></select></label>
+    <div class="control">List<div class="seg" id="p-set"></div></div>
+    <div class="control">Source<div class="seg" id="p-src"></div></div>
+    <label class="control">Search<input type="search" id="p-q" placeholder="e.g. vessels, veil, scale"></label>
+  </div>
+  <div id="profiles"></div>
+</section>
+
+<section class="chapter" id="ch-2" hidden>
+  <div class="chead"><div class="initial">II</div><div><div class="kicker">Overlap</div><h2>How distinct the subtypes are</h2>
+    <p class="aim">Two subtypes share a feature when the literature lists it for both. The matrix shows every pair; the Venn diagram shows the shared and separate features of two or three subtypes chosen below or from the matrix.</p></div></div>
+  <div class="rulebar" data-rule></div>
+  <div class="controls">
+    <div class="control">Features compared<div class="seg" id="o-set"></div></div>
+    <div class="control">Measure<div class="seg" id="o-meas"></div></div>
+  </div>
+  <div class="fig">
+    <h3><span class="fn">Fig. 2.1</span>Overlap between every pair of subtypes</h3>
+    <p class="cap" id="cap-heat"></p>
+    <svg class="plot" id="heat"></svg>
+    <p class="take" id="take-heat"></p>
+  </div>
+  <div class="fig">
+    <h3><span class="fn">Fig. 2.2</span>Shared and separate features of chosen subtypes</h3>
+    <p class="cap">Choose two subtypes, or three. With two, the circles' areas are proportional to the number of features and the overlap to the number shared; with three, the circles are drawn equal and only the numbers carry the sizes. The lists below give the features in each region, with the frequency reported for each subtype where a frequency study exists.</p>
+    <div class="controls">
+      <label class="control"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c1)"></i> First</span><select id="v-a"></select></label>
+      <label class="control"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c2)"></i> Second</span><select id="v-b"></select></label>
+      <label class="control"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c3)"></i> Third (optional)</span><select id="v-c"></select></label>
+    </div>
+    <svg class="plot" id="venn" style="max-width:720px;margin:0 auto"></svg>
+    <div class="venn-lists" id="venn-lists"></div>
+  </div>
+  <div class="fig">
+    <h3><span class="fn">Fig. 2.3</span>Features listed for one subtype only</h3>
+    <p class="cap">For each subtype, the features listed for it and for no other subtype (dark), and those shared with at least one other (light), under the setting chosen above. The column at the right names the subtype whose list is most alike (highest Jaccard index).</p>
+    <div class="legend"><span><i style="background:var(--accent)"></i>listed for this subtype only</span><span><i style="background:var(--mark-muted)"></i>shared with another subtype</span></div>
+    <svg class="plot" id="uniq"></svg>
+    <p class="take" id="take-uniq"></p>
+  </div>
+</section>
+
+<section class="chapter review" id="ch-3" hidden>
+  <div class="chead"><div class="initial">III</div><div><div class="kicker">Review list</div><h2>The short list for the dermatologist</h2>
+    <p class="aim" id="rv-aim"></p></div></div>
+  <div class="rulebar" data-rule></div>
+  <div class="controls noprint">
+    <button class="btn" id="rv-csv">Download this list (CSV, with columns for her answers)</button>
+    <button class="btn ghost" id="rv-print">Print</button>
+  </div>
+  <p class="muted noprint" id="rv-note"></p>
+  <div id="review"></div>
+</section>
+
+<section class="chapter methods" id="ch-m" hidden>
+  <div class="chead"><div class="initial">M</div><div><div class="kicker">Methods</div><h2>Source, rules and caveats</h2>
+    <p class="aim">What the table contains, how the short list and the overlap are defined, and what the numbers can and cannot say.</p></div></div>
+  <div id="methods"></div>
+</section>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+const D = __DATA__;
+const M = D.meta;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+const NS = "http://www.w3.org/2000/svg";
+const fmt = (v, d = 2) => v == null || isNaN(v) ? "n/a" : Number(v).toFixed(d);
+const pct = v => v == null ? "" : Math.round(v * 100) + "%";
+const CL = D.classes, CID = CL.map(c => c.id), CN = Object.fromEntries(CL.map(c => [c.id, c.name]));
+const CG = Object.fromEntries(CL.map(c => [c.id, c.group]));
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const ROWS = D.rows.map(a => Object.fromEntries(D.row_cols.map((k, i) => [k, a[i]])));
+ROWS.forEach(r => r.ours = r.fid.startsWith("DQ"));
+const ST = {sup: M.short_min_supporting, strong: M.short_min_strong, pCls: "ALL", pSet: "short", pSrc: "all", pQ: "",
+  oSet: "short", oMeas: "jaccard", va: "NEVUS", vb: "MEL", vc: ""};
+const inShort = r => r.sup >= ST.sup && r.strong >= ST.strong;
+const rowsOf = set => set === "short" ? ROWS.filter(inShort) : ROWS;
+const SETNAME = {short: "short list", all: "all reported in 2+ papers"};
+
+// ------------------------------------------------------------------ helpers
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function txt(parent, x, y, s, attrs = {}) { const t = el("text", {x, y, ...attrs}, parent); t.textContent = s; return t; }
+const tip = $("tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.display = "block"; moveTip(ev); }
+function moveTip(ev) { const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(ev.clientX + 14, innerWidth - w - 8) + "px"; tip.style.top = Math.min(ev.clientY + 14, innerHeight - h - 8) + "px"; }
+function hideTip() { tip.style.display = "none"; }
+function hover(node, html) { node.addEventListener("mousemove", e => showTip(e, typeof html === "function" ? html() : html)); node.addEventListener("mouseleave", hideTip); }
+function seg(id, opts, key, onchange) {
+  const box = $(id); box.innerHTML = "";
+  for (const [v, label] of opts) {
+    const b = document.createElement("button"); b.textContent = label; b.setAttribute("aria-pressed", ST[key] === v);
+    b.onclick = () => { ST[key] = v; [...box.children].forEach(c => c.setAttribute("aria-pressed", c === b)); onchange(); };
+    box.appendChild(b);
+  }
+}
+function setsOf(rows) { const s = Object.fromEntries(CID.map(c => [c, new Set()])); rows.forEach(r => s[r.cls].add(r.fid)); return s; }
+function nClassesOf(rows) { const m = new Map(); rows.forEach(r => m.set(r.fid, (m.get(r.fid) || 0) + 1)); return m; }
+
+// ------------------------------------------------------------------ tabs
+const TABS = [["ov", "", "Overview"], ["1", "I", "Profiles"], ["2", "II", "Overlap"], ["3", "III", "Review list"], ["m", "", "Methods"]];
+function openTab(k) {
+  TABS.forEach(([t]) => { $("ch-" + t).hidden = t !== k; });
+  [...$("tabs").children].forEach((b, i) => b.setAttribute("aria-selected", TABS[i][0] === k));
+  try { history.replaceState(null, "", "#" + k); } catch (e) {}
+  window.scrollTo({top: 0});
+}
+TABS.forEach(([k, rn, name]) => { const b = document.createElement("button"); b.innerHTML = (rn ? `<span class="rn">${rn}</span>` : "") + name; b.onclick = () => openTab(k); $("tabs").appendChild(b); });
+
+// ------------------------------------------------------------------ rule bar (shared)
+function renderRuleBars() {
+  const n = ROWS.filter(inShort).length;
+  document.querySelectorAll("[data-rule]").forEach(bar => {
+    bar.innerHTML = `<span><b>Short list:</b> at least</span><input type="number" min="2" max="20" value="${ST.sup}" data-k="sup"><span>supporting papers, of which at least</span>
+      <input type="number" min="0" max="10" value="${ST.strong}" data-k="strong"><span>with a strong link to the subtype. <b>${n}</b> of ${ROWS.length} features.</span>
+      ${ST.sup !== M.short_min_supporting || ST.strong !== M.short_min_strong ? `<button data-reset>Reset to ${M.short_min_supporting} and ${M.short_min_strong}</button>` : `<span class="muted">(the rule used for the spreadsheet)</span>`}`;
+    bar.querySelectorAll("input").forEach(inp => inp.onchange = () => { const v = parseInt(inp.value); if (!isNaN(v)) { ST[inp.dataset.k] = v; renderAll(); } });
+    const rb = bar.querySelector("[data-reset]"); if (rb) rb.onclick = () => { ST.sup = M.short_min_supporting; ST.strong = M.short_min_strong; renderAll(); };
+  });
+}
+
+// ------------------------------------------------------------------ overview
+function renderOverview() {
+  const short = ROWS.filter(inShort), cnt = c => short.filter(r => r.cls === c).length;
+  const sizes = CID.map(c => [c, cnt(c)]).sort((a, b) => b[1] - a[1]);
+  const newN = short.filter(r => !r.ours).length;
+  $("abstract").innerHTML = `A literature search collected, for each of the ten subtypes, the clinical and dermoscopic features that published studies report for lesions with a confirmed diagnosis. The table holds ${M.n_rows.toLocaleString()} subtype and feature pairs over ${M.n_features_all} distinct features. Of these, ${M.n_2plus} pairs (${M.n_features_2plus} distinct features) are reported in at least two papers, and they form the profiles on this page. For review by a dermatologist we keep a short list of ${short.length} pairs that meet a stricter evidence rule (at least ${ST.sup} supporting papers, at least ${ST.strong} with a strong link). ${newN} of them are features that are not among our 500 questions. The rule keeps more features where the literature is larger: ${CN[sizes[0][0]]} keeps ${sizes[0][1]}, ${CN[sizes[sizes.length - 1][0]]} ${sizes[sizes.length - 1][1]}.`;
+  // flow
+  const f = $("flow"); f.innerHTML = "";
+  const node = (x, y, w, h, title, stat, unit, cls, onclick, rn) => {
+    const g = el("g", {class: "node " + cls, transform: `translate(${x},${y})`, tabindex: onclick ? 0 : -1}, f);
+    el("rect", {width: w, height: h, rx: 2}, g);
+    if (rn) txt(g, 14, 24, rn, {class: "rn"});
+    txt(g, rn ? 40 : 14, 24, title, {class: "t"});
+    if (stat != null) txt(g, 14, 54, stat, {class: "s"});
+    if (unit) txt(g, 14, stat != null ? 74 : 46, unit, {class: "u"});
+    if (onclick) { g.onclick = onclick; g.onkeydown = e => { if (e.key === "Enter") onclick(); }; }
+    return g;
+  };
+  const edge = d => el("path", {d, class: "edge"}, f);
+  edge("M250,62 L300,62"); edge("M550,62 L600,62"); edge("M850,62 C875,62 875,38 900,38"); edge("M850,62 C875,62 875,125 900,125"); edge("M850,62 C875,62 875,208 900,208");
+  node(10, 20, 240, 85, "Literature table", M.n_rows.toLocaleString(), `subtype–feature pairs, ${M.n_features_all} features`, "data");
+  node(300, 20, 250, 85, "Reported in 2+ papers", M.n_2plus, `pairs, ${M.n_features_2plus} distinct features`, "data");
+  node(600, 20, 250, 85, "Short list", short.length, `pairs (≥ ${ST.sup} papers, ≥ ${ST.strong} strong)`, "data");
+  node(900, 5, 190, 66, "Profiles", null, "lists by subtype", "ch", () => openTab("1"), "I");
+  node(900, 92, 190, 66, "Overlap", null, "matrix and Venn, on both sets", "ch", () => openTab("2"), "II");
+  node(900, 175, 190, 66, "Review list", null, "for the dermatologist", "ch", () => openTab("3"), "III");
+  // counts chart
+  const svg = $("counts"); svg.innerHTML = "";
+  const W = 1000, lm = 220, rm = 60, bh = 24, gap = 12, H = CID.length * (bh + gap) + 30;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const mx = Math.max(...CL.map(c => c.n_all)), x = v => lm + v / mx * (W - lm - rm);
+  [0, 50, 100, 150, 200, 250].filter(v => v <= mx).forEach(v => { el("line", {x1: x(v), x2: x(v), y1: 0, y2: H - 24, class: "ax"}, svg); txt(svg, x(v), H - 8, v, {"text-anchor": "middle"}); });
+  const two = ROWS.reduce((a, r) => (a[r.cls] = (a[r.cls] || 0) + 1, a), {});
+  CL.forEach((c, i) => {
+    const y = i * (bh + gap) + 4, s = cnt(c.id), t = two[c.id] || 0;
+    const g = el("g", {}, svg);
+    txt(g, lm - 10, y + bh / 2 + 4, cap(c.name), {"text-anchor": "end", class: "lab"});
+    el("rect", {x: lm, y, width: x(c.n_all) - lm, height: bh, fill: "var(--grid)"}, g);
+    el("rect", {x: lm, y: y + 4, width: Math.max(0, x(t) - lm), height: bh - 8, fill: "var(--mark-muted)"}, g);
+    el("rect", {x: lm, y: y + 7, width: Math.max(0, x(s) - lm), height: bh - 14, fill: "var(--accent)"}, g);
+    txt(g, x(c.n_all) + 6, y + bh / 2 + 4, `${s} / ${t} / ${c.n_all}`, {style: "font-size:11.5px"});
+    el("rect", {x: 0, y: y - 4, width: W, height: bh + 8, fill: "transparent"}, g);
+    hover(g, () => `<b>${esc(cap(c.name))}</b> <span class="muted">(${c.group})</span><br>${c.n_all} features recorded<br>${t} reported in at least two papers<br>${s} on the short list`);
+  });
+  $("leg-counts").innerHTML = `<span><i style="background:var(--grid)"></i>recorded</span><span><i style="background:var(--mark-muted)"></i>reported in 2+ papers</span><span><i style="background:var(--accent)"></i>short list</span>`;
+  const mel = cnt("MEL"), tot = short.length;
+  $("take-counts").textContent = `The short list is uneven because the rule counts papers, and some subtypes are studied far more than others: melanoma alone accounts for ${mel} of the ${tot} short-listed features. The thinly described subtypes (the indeterminate ones, vascular lesions) keep few or none, which says more about the size of their literature than about how distinctive they are.`;
+}
+
+// ------------------------------------------------------------------ I profiles
+function renderProfiles() {
+  const sel = $("p-cls");
+  if (!sel.options.length) {
+    sel.innerHTML = `<option value="ALL">All ten subtypes</option>` + CL.map(c => `<option value="${c.id}">${esc(cap(c.name))}</option>`).join("");
+    sel.onchange = () => { ST.pCls = sel.value; renderProfiles(); };
+    $("p-q").oninput = e => { ST.pQ = e.target.value.toLowerCase(); renderProfiles(); };
+    seg("p-set", [["short", "Short list"], ["all", "All 2+ papers"]], "pSet", renderProfiles);
+    seg("p-src", [["all", "All"], ["ours", "Our questions"], ["new", "New only"]], "pSrc", renderProfiles);
+  }
+  const set = rowsOf(ST.pSet), sets = setsOf(set);
+  const box = $("profiles"); box.innerHTML = "";
+  const show = ST.pCls === "ALL" ? CL : CL.filter(c => c.id === ST.pCls);
+  const maxSup = Math.max(...ROWS.map(r => r.sup));
+  show.forEach((c, ci) => {
+    let rows = set.filter(r => r.cls === c.id);
+    const nAll = rows.length;
+    if (ST.pSrc === "ours") rows = rows.filter(r => r.ours); else if (ST.pSrc === "new") rows = rows.filter(r => !r.ours);
+    if (ST.pQ) rows = rows.filter(r => (r.q + " " + r.topic + " " + r.expl).toLowerCase().includes(ST.pQ));
+    const d = document.createElement("details"); d.className = "sub"; d.open = show.length === 1 || ci < 1 || !!ST.pQ;
+    const only = rows.filter(r => CID.every(o => o === c.id || !sets[o].has(r.fid))).length;
+    d.innerHTML = `<summary><span class="nm">${esc(cap(c.name))}</span><span class="grp ${c.group}">${c.group}</span>
+      <span class="muted">${rows.length}${rows.length !== nAll ? " of " + nAll : ""} features (${SETNAME[ST.pSet]}); ${only} listed for this subtype only · ${esc(c.mapped.toLowerCase())}</span></summary><div class="inner"></div>`;
+    const inner = d.querySelector(".inner");
+    if (!rows.length) { inner.innerHTML = `<p class="muted" style="margin-top:10px">No feature of this subtype meets the current setting.${ST.pSet === "short" ? " Switch to “All 2+ papers” or relax the rule above to see its features." : ""}</p>`; box.appendChild(d); return; }
+    const t = document.createElement("table"); t.className = "feat";
+    t.innerHTML = `<thead><tr><th>#</th><th>Feature</th><th>Question set</th><th title="Papers that report the feature for this subtype">Supporting papers</th><th title="Papers whose link to this subtype was rated strong">Strong</th><th title="Papers that link the feature away from this subtype">Against</th><th title="Share of lesions of this subtype with the feature, pooled over frequency studies">Frequency</th><th>Other subtypes</th></tr></thead><tbody></tbody>`;
+    const tb = t.querySelector("tbody");
+    rows.forEach((r, i) => {
+      const others = CID.filter(o => o !== c.id && sets[o].has(r.fid));
+      const tr = document.createElement("tr"); tr.className = "r";
+      tr.innerHTML = `<td class="num muted">${i + 1}</td><td class="q">${esc(r.q)}</td>
+        <td>${r.ours ? `<span class="chip" title="${esc(r.topic)}">${r.fid}</span>` : `<span class="chip new" title="Found in the literature; not among our 500 questions">new</span>`}</td>
+        <td class="num">${r.sup}<span class="pbar" style="width:${Math.round(r.sup / maxSup * 60)}px"></span></td>
+        <td class="num">${r.strong}</td><td class="num">${r.away || ""}</td>
+        <td class="num">${r.freq == null ? `<span class="muted">none</span>` : `<span class="fbar"><i style="width:${r.freq * 100}%"></i></span>${pct(r.freq)}`}</td>
+        <td>${others.length ? `<span class="chip">${others.length} other${others.length > 1 ? "s" : ""}</span>` : `<span class="chip only">this one only</span>`}</td>`;
+      const x = document.createElement("tr"); x.className = "x"; x.hidden = true;
+      x.innerHTML = `<td></td><td colspan="7">${r.expl ? `<b>Histopathological correlate.</b> ${esc(r.expl)}<br>` : ""}
+        ${r.ours ? `<b>Question topic.</b> ${esc(r.topic)}<br>` : `<b>Not in our question set.</b> Worded as a question by the literature agent.<br>`}
+        <b>Evidence.</b> ${r.sup} supporting papers; ${r.towards} with a link towards the subtype, ${r.strong} of them strong; ${r.away} against; ${r.cases} case reports in which it is present.
+        ${r.freq != null ? `Pooled frequency ${pct(r.freq)} over ${r.lesions?.toLocaleString() ?? "?"} lesions in ${r.fpapers} stud${r.fpapers === 1 ? "y" : "ies"}.` : "No frequency study."}<br>
+        <b>Also listed for</b> (${SETNAME[ST.pSet]}): ${others.length ? others.map(o => esc(CN[o])).join(", ") : "no other subtype"}.</td>`;
+      tr.onclick = () => { x.hidden = !x.hidden; };
+      tb.append(tr, x);
+    });
+    inner.appendChild(t); box.appendChild(d);
+  });
+}
+
+// ------------------------------------------------------------------ II overlap
+function overlapStats(rows) {
+  const s = setsOf(rows), n = CID.length, M2 = {shared: [], jaccard: [], rowshare: []};
+  CID.forEach((a, i) => { ["shared", "jaccard", "rowshare"].forEach(k => M2[k][i] = []);
+    CID.forEach((b, j) => {
+      const sh = [...s[a]].filter(f => s[b].has(f)).length, un = new Set([...s[a], ...s[b]]).size;
+      const empty = !s[a].size || !s[b].size;   // an empty list overlaps nothing: shown as a dash, not as 0
+      M2.shared[i][j] = sh; M2.jaccard[i][j] = empty ? null : sh / un; M2.rowshare[i][j] = empty ? null : sh / s[a].size;
+    }); });
+  return {s, ...M2};
+}
+const SEQ = ["#f3f6fb", "#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d366b"];
+function seqColor(t) { if (t == null) return "var(--surface-2)"; const i = Math.min(SEQ.length - 1, Math.floor(t * (SEQ.length - 1) + 1e-9 + .5)); return SEQ[Math.max(0, i)]; }
+function renderOverlap() {
+  if (!$("o-set").children.length) {
+    seg("o-set", [["short", "Short list"], ["all", "All 2+ papers"]], "oSet", renderOverlap);
+    seg("o-meas", [["jaccard", "Jaccard index"], ["rowshare", "Share of row's list"], ["shared", "Shared features"]], "oMeas", renderOverlap);
+    const opt = (blank) => (blank ? `<option value="">none</option>` : "") + CL.map(c => `<option value="${c.id}">${esc(cap(c.name))}</option>`).join("");
+    $("v-a").innerHTML = opt(); $("v-b").innerHTML = opt(); $("v-c").innerHTML = opt(true);
+    ["a", "b", "c"].forEach(k => $("v-" + k).onchange = e => { ST["v" + k] = e.target.value; renderVenn(); });
+  }
+  $("v-a").value = ST.va; $("v-b").value = ST.vb; $("v-c").value = ST.vc;
+  const rows = rowsOf(ST.oSet), O = overlapStats(rows), n = CID.length, mat = O[ST.oMeas];
+  const measName = {jaccard: "Jaccard index", rowshare: "share of the row subtype's features also listed for the column subtype", shared: "number of shared features"}[ST.oMeas];
+  $("cap-heat").innerHTML = `Each cell gives the ${measName}, for the ${SETNAME[ST.oSet]}. ${ST.oMeas === "jaccard" ? "The Jaccard index is the number of shared features divided by the number listed for either subtype: 0 means no feature in common, 1 identical lists." : ST.oMeas === "rowshare" ? "Read along a row: 1 means every feature of the row subtype is also listed for the column subtype, so the row's list is a subset of the column's. The matrix is not symmetric." : "Counts depend on the length of the lists, so the large subtypes dominate; the Jaccard index corrects for this."} The diagonal gives the length of each list. Darker is more overlap. Select a cell to draw that pair as a Venn diagram below.`;
+  const svg = $("heat"); svg.innerHTML = "";
+  const lm = 210, tm = 150, cs = 62, W = lm + n * cs + 10, H = tm + n * cs + 10;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.maxWidth = W + "px";
+  const offd = []; CID.forEach((_, i) => CID.forEach((_, j) => { if (i !== j && mat[i][j] != null) offd.push(mat[i][j]); }));
+  const mx = ST.oMeas === "shared" ? Math.max(1, ...offd) : 1;
+  CID.forEach((c, i) => {
+    txt(svg, lm - 10, tm + i * cs + cs / 2 + 4, cap(CN[c]), {"text-anchor": "end", class: "lab"});
+    const tx = lm + i * cs + cs / 2, ty = tm - 10;
+    txt(svg, tx, ty, cap(CN[c]), {"text-anchor": "start", class: "lab", transform: `rotate(-40 ${tx} ${ty})`});
+  });
+  [["benign", 0, 5], ["indeterminate", 5, 7], ["malignant", 7, 10]].forEach(([g, a, b]) => {
+    el("rect", {x: 6, y: tm + a * cs + 3, width: 4, height: (b - a) * cs - 6, fill: `var(--${g === "benign" ? "benign" : g === "indeterminate" ? "indet" : "malig"})`}, svg);
+  });
+  CID.forEach((a, i) => CID.forEach((b, j) => {
+    const x = lm + j * cs, y = tm + i * cs, v = mat[i][j], diag = i === j;
+    const g = el("g", {style: diag ? "" : "cursor:pointer"}, svg);
+    const t = diag ? null : (v == null ? null : v / mx);
+    el("rect", {x: x + 1, y: y + 1, width: cs - 2, height: cs - 2, rx: 2, fill: diag ? "var(--surface-2)" : seqColor(t)}, g);
+    const label = diag ? O.s[a].size : v == null ? "–" : ST.oMeas === "shared" ? v : fmt(v);
+    txt(g, x + cs / 2, y + cs / 2 + 5, label, {"text-anchor": "middle", style: `font-size:${diag ? 13 : 14}px;font-weight:${diag ? 600 : 500};fill:${!diag && t != null && t > .5 ? "#fff" : "var(--text-primary)"}`});
+    hover(g, () => diag ? `<b>${esc(cap(CN[a]))}</b><br>${O.s[a].size} features (${SETNAME[ST.oSet]})` :
+      `<b>${esc(cap(CN[a]))}</b> and <b>${esc(cap(CN[b]))}</b><br>${O.shared[i][j]} shared features<br>${O.s[a].size} and ${O.s[b].size} listed in all<br>Jaccard ${fmt(O.jaccard[i][j])}<br>${pct(O.rowshare[i][j]) || "n/a"} of the first subtype's list is in the second's<br>${pct(O.rowshare[j][i]) || "n/a"} of the second's is in the first's<br><span class="muted">Select to draw as a Venn diagram</span>`);
+    if (!diag) g.onclick = () => { ST.va = a; ST.vb = b; ST.vc = ""; $("v-a").value = a; $("v-b").value = b; $("v-c").value = ""; renderVenn(); $("venn").scrollIntoView({behavior: "smooth", block: "center"}); };
+  }));
+  // interpretation
+  const pairs = []; CID.forEach((a, i) => CID.forEach((b, j) => { if (j > i && O.jaccard[i][j] != null) pairs.push([a, b, O.jaccard[i][j], O.shared[i][j]]); }));
+  pairs.sort((p, q) => q[2] - p[2]);
+  const top = pairs.slice(0, 3).map(p => `${CN[p[0]]} and ${CN[p[1]]} (${fmt(p[2])}, ${p[3]} shared)`).join("; ");
+  const subs = []; CID.forEach((a, i) => CID.forEach((b, j) => { if (i !== j && O.rowshare[i][j] >= .8 && O.s[a].size >= 3) subs.push(`${CN[a]} in ${CN[b]} (${pct(O.rowshare[i][j])})`); }));
+  const meanJ = pairs.reduce((s, p) => s + p[2], 0) / Math.max(1, pairs.length);
+  $("take-heat").textContent = `On the ${SETNAME[ST.oSet]}, the mean Jaccard index over the ${pairs.length} pairs in which both subtypes have features is ${fmt(meanJ)}. The most alike pairs are ${top}. ${subs.length ? "Lists that lie almost wholly (80% or more) inside another: " + subs.slice(0, 5).join("; ") + "." : "No list of three or more features lies 80% or more inside another."} Pairs of benign and malignant subtypes from the same lineage (for instance naevus and melanoma) share many features by name; whether the features differ in frequency between them is shown in the Venn lists.`;
+  renderVenn(); renderUniq(rows, O);
+}
+function lensArea(r1, r2, d) {
+  if (d >= r1 + r2) return 0; if (d <= Math.abs(r1 - r2)) return Math.PI * Math.min(r1, r2) ** 2;
+  const a = r1 * r1 * Math.acos((d * d + r1 * r1 - r2 * r2) / (2 * d * r1)), b = r2 * r2 * Math.acos((d * d + r2 * r2 - r1 * r1) / (2 * d * r2));
+  return a + b - .5 * Math.sqrt((-d + r1 + r2) * (d + r1 - r2) * (d - r1 + r2) * (d + r1 + r2));
+}
+function renderVenn() {
+  const rows = rowsOf(ST.oSet), s = setsOf(rows);
+  const ids = [ST.va, ST.vb, ST.vc].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i);
+  const svg = $("venn"); svg.innerHTML = ""; const lists = $("venn-lists"); lists.innerHTML = "";
+  const COL = ["var(--c1)", "var(--c2)", "var(--c3)"];
+  const byKey = {}; rows.forEach(r => byKey[r.cls + "|" + r.fid] = r);
+  const q = {}; rows.forEach(r => q[r.fid] = r.q);
+  if (ids.length < 2) { svg.setAttribute("viewBox", "0 0 720 60"); txt(svg, 360, 34, "Choose two different subtypes.", {"text-anchor": "middle"}); return; }
+  const all = new Set(ids.flatMap(c => [...s[c]]));
+  const region = {}; all.forEach(f => { const k = ids.map(c => s[c].has(f) ? 1 : 0).join(""); (region[k] = region[k] || []).push(f); });
+  const W = 720, H = 360; svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  let centres, radii, labelPos;
+  if (ids.length === 2) {
+    const [a, b] = ids, na = s[a].size, nb = s[b].size, nab = (region["11"] || []).length;
+    const k = 130 / Math.sqrt(Math.max(na, nb, 1)); const ra = Math.max(18, k * Math.sqrt(na)), rb = Math.max(18, k * Math.sqrt(nb));
+    // circle area = pi k^2 n, so the lens area for nab shared features is pi k^2 nab
+    const goal = Math.PI * k * k * nab, contained = nab > 0 && nab >= Math.min(na, nb);
+    let lo = Math.abs(ra - rb), hi = ra + rb;
+    if (nab === 0) lo = hi = ra + rb + 24;
+    else if (contained) lo = hi = Math.abs(ra - rb) * .35;
+    else for (let it = 0; it < 60; it++) { const m = (lo + hi) / 2; if (lensArea(ra, rb, m) > goal) lo = m; else hi = m; }
+    const d = (lo + hi) / 2, cy = 175, shift = W / 2 - (-ra + d + rb) / 2;
+    centres = [[shift, cy], [shift + d, cy]]; radii = [ra, rb];
+    const [xa, xb] = [centres[0][0], centres[1][0]];
+    if (contained) {
+      const small = na <= nb ? 0 : 1, big = 1 - small, sx = centres[small][0], bx = centres[big][0];
+      labelPos = {"11": [sx, cy]};
+      labelPos[big === 0 ? "10" : "01"] = [bx + (bx >= sx ? 1 : -1) * radii[big] * .62, cy];
+    } else {
+      labelPos = {"10": [(xa - ra + Math.min(xb - rb, xa + ra)) / 2, cy], "01": [(Math.max(xa + ra, xb - rb) + xb + rb) / 2, cy],
+                  "11": [(Math.max(xb - rb, xa - ra) + Math.min(xa + ra, xb + rb)) / 2, cy]};
+    }
+  } else {
+    const r = 120, cx = W / 2, cy = 190;
+    centres = [[cx - 70, cy - 40], [cx + 70, cy - 40], [cx, cy + 75]]; radii = [r, r, r];
+    labelPos = {"100": [cx - 135, cy - 70], "010": [cx + 135, cy - 70], "001": [cx, cy + 150], "110": [cx, cy - 95], "101": [cx - 75, cy + 55], "011": [cx + 75, cy + 55], "111": [cx, cy + 8]};
+    svg.setAttribute("viewBox", `0 0 ${W} 420`);
+  }
+  ids.forEach((c, i) => {
+    el("circle", {cx: centres[i][0], cy: centres[i][1], r: radii[i], fill: COL[i], "fill-opacity": .13, stroke: COL[i], "stroke-width": 2}, svg);
+  });
+  ids.forEach((c, i) => {
+    const [x, y] = centres[i], r = radii[i];
+    // three circles: the two upper labels sit outwards of the centre line so they cannot collide
+    const three = ids.length === 3, ly = three && i === 2 ? y + r + 22 : y - r - 12;
+    const lx = three && i === 0 ? W / 2 - 24 : three && i === 1 ? W / 2 + 24 : x;
+    const anchor = three && i === 0 ? "end" : three && i === 1 ? "start" : "middle";
+    txt(svg, lx, ly, `${cap(CN[c])} (${s[c].size})`, {"text-anchor": anchor, class: "lab", style: "font-weight:600"});
+  });
+  Object.entries(labelPos).forEach(([k, [x, y]]) => {
+    const n = (region[k] || []).length;
+    const t = txt(svg, x, y + 6, n, {"text-anchor": "middle", style: "font-size:20px;font-weight:600;fill:var(--text-primary);cursor:default"});
+    hover(t, () => `<b>${n} feature${n === 1 ? "" : "s"}</b> listed for ${ids.filter((_, i) => k[i] === "1").map(c => esc(CN[c])).join(" and ")}${k.includes("0") ? ", not for " + ids.filter((_, i) => k[i] === "0").map(c => esc(CN[c])).join(" or ") : ""}`);
+  });
+  // lists
+  const order = ids.length === 2 ? ["11", "10", "01"] : ["111", "110", "101", "011", "100", "010", "001"];
+  order.forEach(k => {
+    const fs = (region[k] || []).slice();
+    const inC = ids.filter((_, i) => k[i] === "1");
+    fs.sort((x, y) => Math.max(...inC.map(c => byKey[c + "|" + y]?.sup || 0)) - Math.max(...inC.map(c => byKey[c + "|" + x]?.sup || 0)));
+    const div = document.createElement("div");
+    const head = inC.length === ids.length ? "Shared by " + (ids.length === 2 ? "both" : "all three") : inC.length === 1 ? cap(CN[inC[0]]) + " only" : inC.map(c => cap(CN[c])).join(" and ") + " only";
+    div.innerHTML = `<h4>${inC.map(c => `<i style="background:${COL[ids.indexOf(c)]}"></i>`).join("")} ${esc(head)} · ${fs.length}</h4>` +
+      (fs.length ? `<ol>${fs.map(f => `<li>${esc(q[f])} <span class="muted">${inC.map(c => { const r = byKey[c + "|" + f]; return r && r.freq != null ? `${esc(CN[c])} ${pct(r.freq)}` : ""; }).filter(Boolean).join(" · ")}${f.startsWith("DQ") ? "" : " · new"}</span></li>`).join("")}</ol>` : `<p class="muted">none</p>`);
+    lists.appendChild(div);
+  });
+}
+function renderUniq(rows, O) {
+  const svg = $("uniq"); svg.innerHTML = "";
+  const nc = nClassesOf(rows);
+  const W = 1000, lm = 220, rm = 260, bh = 20, gap = 12, H = CID.length * (bh + gap) + 28;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const sizes = CID.map(c => O.s[c].size), mx = Math.max(1, ...sizes), x = v => lm + v / mx * (W - lm - rm);
+  txt(svg, W - rm + 20, 12, "most alike (Jaccard)", {style: "font-size:11.5px;font-style:italic"});
+  const res = [];
+  CID.forEach((c, i) => {
+    const y = i * (bh + gap) + 22, tot = O.s[c].size, u = [...O.s[c]].filter(f => nc.get(f) === 1).length;
+    let best = null; CID.forEach((b, j) => { if (j !== i && O.jaccard[i][j] != null && (!best || O.jaccard[i][j] > best[1])) best = [b, O.jaccard[i][j]]; });
+    res.push([c, u, tot]);
+    const g = el("g", {}, svg);
+    txt(g, lm - 10, y + bh / 2 + 4, cap(CN[c]), {"text-anchor": "end", class: "lab"});
+    if (u) el("rect", {x: lm, y, width: Math.max(1, x(u) - lm), height: bh, fill: "var(--accent)"}, g);
+    if (tot - u) el("rect", {x: x(u) + (u ? 2 : 0), y, width: Math.max(1, x(tot) - x(u) - (u ? 2 : 0)), height: bh, fill: "var(--mark-muted)", rx: 0}, g);
+    txt(g, x(tot) + 6, y + bh / 2 + 4, tot ? `${u} of ${tot} (${pct(u / tot)})` : "no features", {style: "font-size:12px"});
+    txt(g, W - rm + 20, y + bh / 2 + 4, best && best[1] > 0 ? `${cap(CN[best[0]])} (${fmt(best[1])})` : "–", {style: "font-size:12.5px"});
+    el("rect", {x: 0, y: y - 5, width: W, height: bh + 10, fill: "transparent"}, g);
+    hover(g, () => `<b>${esc(cap(CN[c]))}</b><br>${tot} features; ${u} listed for no other subtype, ${tot - u} shared${best && best[1] > 0 ? `<br>Most alike: ${esc(CN[best[0]])}, Jaccard ${fmt(best[1])}` : ""}`);
+  });
+  const withF = res.filter(r => r[2] >= 3).sort((a, b) => b[1] / b[2] - a[1] / a[2]);
+  const allShared = nc.size ? [...nc.values()].filter(v => v >= 5).length : 0;
+  $("take-uniq").textContent = withF.length ? `Among subtypes with at least three features, ${CN[withF[0][0]]} has the most distinctive list (${pct(withF[0][1] / withF[0][2])} of its features listed for no other subtype) and ${CN[withF[withF.length - 1][0]]} the least (${pct(withF[withF.length - 1][1] / withF[withF.length - 1][2])}). ${allShared} feature${allShared === 1 ? " is" : "s are"} listed for five or more subtypes; such features describe lesions in general (colour, border, size) rather than any one subtype.` : "Too few features under this setting to compare.";
+}
+
+// ------------------------------------------------------------------ III review
+function reviewRows() { return ROWS.filter(inShort); }
+function renderReview() {
+  const rows = reviewRows(), box = $("review"); box.innerHTML = "";
+  const sets = setsOf(ROWS);
+  const default_ = ST.sup === M.short_min_supporting && ST.strong === M.short_min_strong;
+  $("rv-aim").textContent = `${rows.length} features, each reported for its subtype in at least ${ST.sup} papers, at least ${ST.strong} of which tie the feature to the subtype strongly. For each we would like to know whether, in her experience, the feature is characteristic of the subtype (yes, no or unsure), and any comment: for instance, true only on dermoscopy or only in one variant, wording unclear, or a feature she would expect that is missing.`;
+  $("rv-note").textContent = default_ ? "The spreadsheet derm_review.xlsx in the stage output and the report folder holds this same list, with a drop-down for her answer." : "The rule differs from the one used for derm_review.xlsx; the CSV download follows the rule shown here.";
+  CL.forEach(c => {
+    const rs = rows.filter(r => r.cls === c.id);
+    const h = document.createElement("h3"); h.className = "cls";
+    h.innerHTML = `${esc(cap(c.name))} <span class="grp ${c.group}">${c.group}</span> <span class="muted" style="font-size:14px;font-weight:400">${rs.length} feature${rs.length === 1 ? "" : "s"}</span>`;
+    box.appendChild(h);
+    if (!rs.length) { const p = document.createElement("p"); p.className = "muted"; p.textContent = "No feature meets the rule; the literature on this subtype is thin. Its two-paper features are in chapter I."; box.appendChild(p); return; }
+    const ol = document.createElement("ol");
+    rs.forEach(r => {
+      const others = CID.filter(o => o !== c.id && sets[o].has(r.fid)).length;
+      const li = document.createElement("li");
+      li.innerHTML = `<div class="line"><span>${esc(r.q)} ${r.ours ? "" : `<span class="chip new">new</span>`}</span><span class="boxes">☐ yes ☐ no ☐ unsure</span></div>
+        <div class="ev">${r.sup} papers, ${r.strong} strong${r.away ? `, ${r.away} against` : ""}${r.freq != null ? ` · seen in ${pct(r.freq)} of ${r.lesions?.toLocaleString()} lesions` : ""} · ${others ? `also listed for ${others} other subtype${others > 1 ? "s" : ""}` : "listed for this subtype only"}</div>`;
+      ol.appendChild(li);
+    });
+    box.appendChild(ol);
+  });
+}
+$("rv-print").onclick = () => window.print();
+$("rv-csv").onclick = () => {
+  const sets = setsOf(ROWS);
+  const head = ["subtype", "group", "number", "feature", "question_set_id", "supporting_papers", "strong_links", "papers_against", "pooled_frequency", "lesions", "frequency_studies", "histopathological_correlate", "also_listed_for", "agree_yes_no_unsure", "comment"];
+  const q = v => { const s = String(v ?? ""); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const lines = [head.join(",")];
+  CL.forEach(c => reviewRows().filter(r => r.cls === c.id).forEach((r, i) => {
+    lines.push([c.name, c.group, i + 1, r.q, r.ours ? r.fid : "new", r.sup, r.strong, r.away, r.freq ?? "", r.lesions ?? "", r.fpapers, r.expl,
+      CID.filter(o => o !== c.id && sets[o].has(r.fid)).map(o => CN[o]).join("; "), "", ""].map(q).join(","));
+  }));
+  const blob = new Blob(["﻿" + lines.join("\n")], {type: "text/csv"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `literature_shortlist_${ST.sup}papers_${ST.strong}strong.csv`; a.click();
+};
+
+// ------------------------------------------------------------------ methods
+function renderMethods() {
+  $("methods").innerHTML = `
+  <div class="fig"><h3>Source</h3>
+  <p>The table <code>${esc(M.csv)}</code> (sha ${esc(M.csv_sha)}) was written by the literature agent in the fifth phase of Plan item F (prompt <code>inputs/prompts/claude_science_literature_controls_v1.md</code>). The agent searched the clinical and dermoscopic literature (frequency studies, dermoscopic and histopathological correlation studies, case reports and series, including atypical presentations), took notes on every presentation it found for lesions whose diagnosis was confirmed by histopathology or expert consensus, and pooled them into one row per subtype and feature. A feature is either one of our 500 questions (its ID begins with DQ) or a feature found in the literature that our question set lacks (ID beginning with B0, marked <i>new</i> on this page); the agent worded the latter as yes/no questions and folded duplicates of our questions into them (column <code>pooled_ids</code>).</p>
+  <p>The table was not filtered before this page: of its ${M.n_rows.toLocaleString()} rows, ${M.n_2plus} are reported in at least two papers. The agent's own selection columns (<code>shown</code>, <code>tier</code>, <code>rank</code>) are kept in the stage output but not used here.</p></div>
+  <div class="fig"><h3>Columns, as used here</h3><dl>
+  <dt>Supporting papers</dt><dd>Papers that support the feature for the subtype: frequency studies, papers that link the feature to the subtype, and case reports. The two-paper filter is on this count (the agent's <code>reported_2plus_papers</code> is the same filter; the stage checks that they agree).</dd>
+  <dt>Strong links</dt><dd>Papers whose link from the feature to the subtype the agent rated strong (strength 1 in the Phase 2 annotation): the feature is described as characteristic of the subtype, or follows directly from its histopathology.</dd>
+  <dt>Against</dt><dd>Papers that link the feature away from the subtype.</dd>
+  <dt>Frequency</dt><dd>Share of lesions of the subtype with the feature, pooled over the frequency studies that reported it, with the number of lesions and studies. Blank where no frequency study reported the feature.</dd>
+  <dt>Histopathological correlate</dt><dd>One explanation quoted by the agent, with the local ID of its source.</dd>
+  </dl><p class="muted">These definitions are read from the column names and the Phase 5 instructions; the agent's methods log is not in the repository and should be checked against them.</p></div>
+  <div class="fig"><h3>Short list</h3>
+  <p>A feature enters the short list when it has at least ${M.short_min_supporting} supporting papers and at least ${M.short_min_strong} papers with a strong link (configuration <code>litprofiles.short_min_supporting</code> and <code>short_min_strong</code>; the bars at the top of chapters I to III change the rule on this page only). The rule is a fixed evidence threshold rather than a fixed number per subtype, chosen on 2026-11-25. Its consequence is that list length follows the size of each subtype's literature: melanoma and basal cell carcinoma keep long lists, the indeterminate subtypes few or none. A fixed number per subtype (for example the ten best supported) would give an even list instead.</p></div>
+  <div class="fig"><h3>Overlap</h3>
+  <p>Two subtypes share a feature when it is listed for both in the set compared (the short list, or every feature reported in at least two papers). Presence in a list is all that counts: a feature seen in 80% of naevi and 30% of melanomas is shared, which is why the Venn lists give the frequencies beside it. <b>Jaccard index</b>: shared features over features listed for either; it does not depend on which subtype is larger. <b>Share of the row's list</b>: shared features over the row subtype's features; 1 means the row's list lies wholly inside the column's. <b>Listed for one subtype only</b>: among all ten subtypes, in the set compared. The three-circle Venn diagram is drawn with equal circles and is not proportional; the two-circle one is.</p></div>
+  <div class="fig"><h3>Caveats</h3>
+  <p>Counts of papers measure how much a feature has been written about, not how characteristic it is: well-studied subtypes and dermoscopic features dominate. Some features are near rewordings of each other (for instance a blue-white veil, DQ012, and an unambiguous blue-whitish veil, DQ447) and are counted separately. A feature reported for a subtype in a case report of an atypical presentation counts towards its support in the same way as one from a series.</p></div>
+  <div class="fig"><h3>Provenance</h3><p>Built by stage S16 <code>litprofiles</code> (<code>qaemb/stages/s16_litprofiles.py</code>) in run ${esc(M.run_id)}; DQ topics from <code>${esc(M.questions_csv)}</code>. Stage outputs: profiles_2plus.csv, shortlist.csv, derm_review.xlsx, overlap_pairs.csv, summary.md.</p></div>`;
+}
+
+function renderAll() { renderRuleBars(); renderOverview(); renderProfiles(); renderOverlap(); renderReview(); }
+renderMethods(); renderAll();
+const h = (location.hash || "").slice(1); if (TABS.some(t => t[0] === h)) openTab(h); else openTab("ov");
+</script>
+</body>
+</html>
