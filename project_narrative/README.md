@@ -1,6 +1,72 @@
-# Project narrative (2026-11-16)
+# Project narrative
 
-[index.html](index.html) is the project told in the order we intend for the paper: what Sonnet was asked and how it
+Three pages, each kept under a versioned name. `index.html` is always a copy of the current one.
+
+| Page | What it reports | Built by |
+|---|---|---|
+| [index.html](index.html) = [index_v3_isic10k_val.html](index_v3_isic10k_val.html) (2026-12-03) | The 10,000-image ISIC set: models and clusters fixed on the 7,000 training images and scored once on the 1,500 validation images, 120 questions, the ten subtypes first | S19 valscore and S20 valpage |
+| [index_v2_isic10k_train.html](index_v2_isic10k_train.html) (2026-12-02) | The 7,000 training images of the same set, cross-validation scores, the earlier cluster definitions | S18 trainpage |
+| [index_v1_beta1000.html](index_v1_beta1000.html) (2026-11-16, revised 2026-11-19) | The 1,000 beta images and 500 questions, in the five chapters first intended for the paper | S9 explore |
+
+[literature.html](literature.html) is a companion page; its link "Project narrative" leads to `index.html`, the current page.
+
+## Third page: validation scores of the 10,000-image ISIC set (2026-12-03)
+
+[index_v3_isic10k_val.html](index_v3_isic10k_val.html), also served as [index.html](index.html), is self-contained (about
+2 MB). Every score on it is computed on the validation images; cross-validation scores from the training images appear
+in one table under Methods and nowhere else. The test images are untouched.
+
+| Run | Experiments | Hashes |
+|---|---|---|
+| [20261203-182740_isic10k-valpage-sonnet](../outputs/qaemb/runs/20261203-182740_isic10k-valpage-sonnet/report.md) (the page; scores from [20261203-182631_isic10k-validation-sonnet](../outputs/qaemb/runs/20261203-182631_isic10k-validation-sonnet/report.md)) | `D3_isic10k_train` (the 7,000 training images, on which everything is fixed), `I1_claude_max` (images shrunk only, to at most 3.6 megapixels), `Q3_lasso120_10c` (the 120 lasso-chosen questions plus the direct question), `M_topic` (one prompt per topic), `ANS_claude_sonnet` (Claude Sonnet 5.5), `G1` (whole image), `R1` (one replicate); the validation images are `D4_isic10k_val` (1,104 with no patient in training) and `D4b_isic10k_val_shared` (396 whose patient also has training images) | valscore `a1b8317b3190`, valpage `7af201a4cfec`, dxclusters `5ebdece63f3e`, qclusters `a2588d4e8a0c`, ridge `19bc6e97b79d` |
+
+Structure of the page (order set by Nicole on 2026-12-03):
+
+- **Overview.** Abstract, a note on what "validation" means here, the graphical abstract, and one line per chapter.
+  The graphical abstract is a diagram of what each step is computed from, and each box opens its chapter and shows its
+  headline validation number. Its lines: questions and images lead to the answers; the answers lead to the ten-subtype
+  model, to the appendix on answering models (a side branch that ends there) and to the benign-against-malignant
+  reference model (a second ridge fitted on the same answers, which feeds nothing further); the ten-subtype model leads
+  to Importance and to Clusters; a lighter dashed line from the answers to Clusters says that which questions group
+  together comes from the answers alone, while which clusters are kept and how they are named uses the diagnoses and
+  the model's coefficients.
+- **I Answers.** Figs. 1.1 to 1.3: the stated P(yes), how often each question is affirmed, the direct question.
+- **Appendix to I: answering models** (its own tab). Fig. A.1 and Table A.2: Sonnet, Qwen2.5-VL-7B and SkinGPT-R1 on
+  the same validation images, on all 1,500 or on the 1,104 with no patient in training, with each model's difference
+  from Sonnet over the same bootstrap resamples.
+- **II The model: ten subtypes.** Fig. 2.1 performance by subtype, Fig. 2.2 confusion matrix, Table 2.3 fewer questions
+  and the images without a shared patient.
+- **III Reference model: benign against malignant.** Fig. 3.1 ROC with the cutoff fixed on training, Table 3.2; naevus
+  against melanoma is a row of that table, read from the ten-subtype model.
+- **IV Importance.** Fig. 4.1 and Table 4.2: the coefficients of the ten-subtype model (fitted on training, labelled
+  so), beside validation yes rates.
+- **V Clusters.** Fig. 5.1 (clusters by validation AUROC for the subtype they are named after and by agreement above
+  chance, with a slider per threshold and a view of the rarely affirmed findings; a point opens its cluster), Fig. 5.2
+  (cluster by subtype, with the questions and example images of a selected cluster), Table 5.3 (rarely affirmed
+  findings), and the checks. The grid of thresholds and the table of tiers of the second page are not carried over;
+  the grid is in the report folder.
+- **Methods.** What was fixed on the training images, the one table of training cross-validation beside validation,
+  checks on the scoring, limits, what is not rebuilt from the first page, provenance.
+
+To rebuild (everything upstream is cached; see [run.sh](../reports/2026-12-03_isic10k_validation/run.sh)):
+
+```
+python -m qaemb.run stage=valpage +exp=[D3_isic10k_train,I1_claude_max,Q3_lasso120_10c,M_topic,ANS_claude_sonnet,G1,R1] tag=<text> <ridge settings>
+cp outputs/qaemb/valpage/<hash>/page.html project_narrative/index_v3_isic10k_val.html
+cp outputs/qaemb/valpage/<hash>/page.html project_narrative/index.html
+```
+
+Stage S20 (`qaemb/stages/s20_valpage.py`) fills `qaemb/templates/val_narrative.html` with S19's page data and takes
+its typography from the style block of `narrative.html`. Report:
+[2026-12-03_isic10k_validation](../reports/2026-12-03_isic10k_validation/README.md).
+
+Edits made by hand on 2026-12-03, outside any stage: the first page was copied to `index_v1_beta1000.html` before
+`index.html` was replaced, and in `index_v2_isic10k_train.html` the link to the first page was changed from
+`index.html` to `index_v1_beta1000.html` (`trainpage.old_page` in `conf/base.yaml` was changed to match).
+
+## First page: the 1,000 beta images (2026-11-16)
+
+[index_v1_beta1000.html](index_v1_beta1000.html) (until 2026-12-03 this was `index.html`) is the project told in the order we intend for the paper: what Sonnet was asked and how it
 answered, what the questions measure, the classifier and how it compares with other models, the ten subtypes, and the
 questions that carry the decision. It is a self-contained page of about 6.5 MB; open it in any browser. The reports in
 [reports/](../reports/README.md), and above all the full [Answer Structure Explorer](../reports/2026-11-15_answer_structure/explorer.html),
@@ -13,7 +79,7 @@ the chapter that develops it.
 ## Second page: the training images of the 10,000-image ISIC set (2026-12-02)
 
 [index_v2_isic10k_train.html](index_v2_isic10k_train.html) reports Sonnet's answers to the 120 lasso-chosen questions on
-the 7,000 training images, with the ten subtypes first. It stands beside [index.html](index.html), which is unchanged and
+the 7,000 training images, with the ten subtypes first. It stands beside [the first page](index_v1_beta1000.html), which is unchanged and
 remains the page for the 1,000 beta images and 500 questions. It is self-contained (about 1.5 MB) and has its own stage and
 template, since stage S9 needs outputs (the six classifier families, SkinGPT-R1's embeddings, the cutoffs) that do not
 exist for these images.
@@ -70,7 +136,7 @@ rebuild after an upstream change:
 
 ```
 python -m qaemb.run stage=explore +exp=[D1_train,I1_claude_max,Q0_orig,M_topic,ANS_claude_sonnet,G1,R1] tag=<text>
-cp outputs/qaemb/explore/<hash>/narrative.html project_narrative/index.html
+cp outputs/qaemb/explore/<hash>/narrative.html project_narrative/index_v1_beta1000.html
 ```
 
 The narrative template was assembled once from the explorer's (the chart code is shared verbatim) and is now maintained

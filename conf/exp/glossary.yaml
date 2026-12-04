@@ -6,6 +6,8 @@ data:
   D0_poc2: 2 smoke images, ISIC_0000147 and ISIC_0000215 (Claude proof of concept)
   D1_train: full manifest, train/val/test split grouped by lesion
   D3_isic10k_train: training split of the lab's 10,000-image ISIC set (7,000 images, one per lesion, ten subtypes of unequal size; the 1,000 beta images are part of it)
+  D4_isic10k_val: validation split of the lab's 10,000-image ISIC set without the images whose patient also has training images (1,104 images); scored since the decision of 2026-12-03
+  D4b_isic10k_val_shared: the 396 validation images of that set whose patient also has other lesions among the training images; with D4_isic10k_val they make the 1,500 validation images
 qset:
   Q0_all: all 500 questions, each asked as the original and as its negated complement (1,000 items)
   Q0_orig: "all 500 questions as written, no complements; from 2026-11-11 plus the control question DQC01 'Is this a malignant lesion?' in its own topic (a benchmark, never a feature)"

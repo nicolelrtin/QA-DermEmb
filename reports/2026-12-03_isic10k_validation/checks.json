@@ -1,0 +1,162 @@
+{
+  "images_in_both_splits": 0,
+  "lesions_in_both_splits": 0,
+  "duplicate_validation_images": 0,
+  "validation_images_whose_patient_is_in_training": 396,
+  "of_which_in_the_shared_part": 396,
+  "class_counts": {
+    "benign fibro-histiocytic": 142,
+    "benign melanocytic": 227,
+    "benign vascular": 92,
+    "flat melanotic pigmentation": 44,
+    "inflammatory or infectious": 22,
+    "indeterminate epidermal": 226,
+    "indeterminate melanocytic": 67,
+    "malignant adnexal follicular": 227,
+    "malignant epidermal": 226,
+    "malignant melanocytic": 227
+  },
+  "class_counts_unshared": {
+    "benign fibro-histiocytic": 69,
+    "benign melanocytic": 180,
+    "benign vascular": 34,
+    "flat melanotic pigmentation": 39,
+    "inflammatory or infectious": 19,
+    "indeterminate epidermal": 162,
+    "indeterminate melanocytic": 50,
+    "malignant adnexal follicular": 197,
+    "malignant epidermal": 173,
+    "malignant melanocytic": 181
+  },
+  "class_counts_training": {
+    "benign fibro-histiocytic": 666,
+    "benign melanocytic": 1056,
+    "benign vascular": 429,
+    "flat melanotic pigmentation": 209,
+    "inflammatory or infectious": 105,
+    "indeterminate epidermal": 1055,
+    "indeterminate melanocytic": 314,
+    "malignant adnexal follicular": 1056,
+    "malignant epidermal": 1055,
+    "malignant melanocytic": 1055
+  },
+  "question_alignment": [
+    {
+      "answering model": "Claude Sonnet 5.5",
+      "score": "Directional Score",
+      "validation_images_answered": 1500,
+      "questions_same_ids_text_and_order_as_training": true,
+      "same_columns_in_every_part": true,
+      "all_model_questions_present": true,
+      "missing_values": 0
+    },
+    {
+      "answering model": "Claude Sonnet 5.5",
+      "score": "P(yes)",
+      "validation_images_answered": 1500,
+      "questions_same_ids_text_and_order_as_training": true,
+      "same_columns_in_every_part": true,
+      "all_model_questions_present": true,
+      "missing_values": 0
+    },
+    {
+      "answering model": "Qwen2.5-VL-7B",
+      "score": "P(yes)",
+      "validation_images_answered": 1500,
+      "questions_same_ids_text_and_order_as_training": true,
+      "same_columns_in_every_part": true,
+      "all_model_questions_present": true,
+      "missing_values": 0
+    },
+    {
+      "answering model": "SkinGPT-R1",
+      "score": "P(yes)",
+      "validation_images_answered": 1500,
+      "questions_same_ids_text_and_order_as_training": true,
+      "same_columns_in_every_part": true,
+      "all_model_questions_present": true,
+      "missing_values": 0
+    }
+  ],
+  "score_definition": {
+    "training": "confidence",
+    "validation": [
+      "confidence",
+      "confidence"
+    ],
+    "same": true
+  },
+  "shuffled_validation_labels": {
+    "n_perm": 200,
+    "balanced_accuracy_mean": 0.09915739864833042,
+    "balanced_accuracy_max": 0.1273647538026922,
+    "auroc_mean": 0.4992384194664583,
+    "auroc_max": 0.5576933809576962
+  },
+  "clusters": {
+    "validation_clustering_ari_with_training": 0.6618399882989615,
+    "training_subsamples_of_validation_size_ari": {
+      "n": 20,
+      "mean": 0.8613755397506351,
+      "min": 0.6158255694117355,
+      "max": 0.9896539282469494
+    },
+    "pairs_together_on_training": 99,
+    "of_which_together_on_validation": 68,
+    "pairs_together_on_validation": 105,
+    "training_subsamples_share_of_pairs_kept": 0.8595959595959597,
+    "clusters_on_validation": 32,
+    "sign_conflicts_on_validation": {
+      "0.4": 0,
+      "0.5": 0,
+      "0.6": 0,
+      "0.7": 0,
+      "0.8": 0
+    },
+    "pairs_inside_clusters_on_validation": 99,
+    "training_shortlist": [
+      4,
+      10,
+      13,
+      14,
+      22,
+      27,
+      30
+    ],
+    "of_which_pass_on_validation": [
+      4,
+      10,
+      13,
+      14,
+      22,
+      27
+    ],
+    "pass_on_validation_not_on_training": [
+      24
+    ],
+    "named_subtype_is_highest_on_validation": {
+      "n": 29,
+      "of": 33
+    },
+    "named_subtype_auroc_training_vs_validation": {
+      "spearman": 0.8832232748403235,
+      "mean_change": -0.003393939393939397
+    },
+    "shuffled_labels": {
+      "n_perm": 200,
+      "mean_auroc": 0.49991350541449575,
+      "mean_dist": 0.024233847093582665,
+      "max_dist": 0.2470629843769221,
+      "best_dist_95": 0.12582267191536467,
+      "best_dist_max": 0.2470629843769221
+    },
+    "yes_floor_images": 20,
+    "rare": {
+      "items": 47,
+      "with_enough_images": 30,
+      "strong_on_training": 30,
+      "strong_on_training_with_enough_images": 18,
+      "of_which_strong_on_validation": 16
+    }
+  }
+}

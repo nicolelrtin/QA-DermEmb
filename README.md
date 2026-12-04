@@ -17,7 +17,7 @@ Project status, current decisions and plan: [PROJECT.md](PROJECT.md). Running re
 | `qaemb/` | code workflow | QA-Emb pipeline: stages, answerers, models, reports, the Claude queue |
 | `analysis/` | code workflow | Earlier stand-alone analyses: question embeddings + UMAP (`question_embeddings/`), PanDerm image analysis (`image_analysis/`), shared DermLIP loader (`dermlip.py`) |
 | `reports/` | reports | One folder per experiment batch (`<date>_<name>/`), index in `reports/README.md`, one row per run in `reports/experiments_log.md` |
-| `project_narrative/` | reports | The project told in the order of the paper: `index.html` (built by stage S9 from `qaemb/templates/narrative.html`), with the reports as its supplement |
+| `project_narrative/` | reports | The project told in the order of the paper, one page per version: `index.html` is the current page (validation scores of the 10,000-image ISIC set, stages S19 and S20), `index_v2_isic10k_train.html` the training images of that set (S18) and `index_v1_beta1000.html` the 1,000 beta images (S9); the reports are their supplement |
 | `outputs/` | generated | Stage caches, run records, MLflow, the queue (not in git) |
 | `infra/` | infrastructure | Environment setup (`setup_derm1m.sh`) and the cron entry for the Claude queue (`crontab.txt`); `pyproject.toml`/`poetry.lock` stay at the root |
 | `third_party/` | infrastructure | Derm1M fork fetched by `infra/setup_derm1m.sh` (not in git) |
