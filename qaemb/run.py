@@ -3,7 +3,7 @@
   python -m qaemb.run stage=<stage|all> +exp=[<ID>,<ID>,...] tag=<free_text> [key=value ...]
   python -m qaemb.run stage=all +exp=[...] dry_run=true      # resolved config + cache hits, runs nothing
 
-Stages: manifest -> prepare -> answer -> embed -> model | classify -> importance; tune (penalty curves, after classify); explore (answer structure and interactive page); ridge (main model, leakage-controlled, final models); subtypes (10-subtype detail, naevus against melanoma); vlmfeat (SkinGPT-R1 embeddings and candidate-label diagnosis, GPU); bench (ridge on the questions against SkinGPT-R1, same folds); thresholds (P(malignant) cutoffs chosen in the training split, and a sweep of fixed cutoffs); qclusters (questions answered alike at a minimum correlation, and whether that reflects the images or the prompts); litprofiles (the literature's features of each subtype, a short list for dermatologist review, and their overlap between subtypes; needs no images). Asking for a stage runs its upstream chain
+Stages: manifest -> prepare -> answer -> embed -> model | classify -> importance; tune (penalty curves, after classify); explore (answer structure and interactive page); ridge (main model, leakage-controlled, final models); subtypes (10-subtype detail, naevus against melanoma); vlmfeat (SkinGPT-R1 embeddings and candidate-label diagnosis, GPU); bench (ridge on the questions against SkinGPT-R1, same folds); thresholds (P(malignant) cutoffs chosen in the training split, and a sweep of fixed cutoffs); qclusters (questions answered alike at a minimum correlation, and whether that reflects the images or the prompts); dxclusters (which clusters of questions distinguish the ten subtypes: one-versus-rest AUROC, summed ridge weight, how often the questions are affirmed, a shortened list; training images only); trainpage (the versioned page on the training images of the 10,000-image set, with the comparison of the three answering models); litprofiles (the literature's features of each subtype, a short list for dermatologist review, and their overlap between subtypes; needs no images). Asking for a stage runs its upstream chain
 (classify with classify.synthetic set needs only the manifest);
 stages whose content-addressed output dir is already complete are skipped.
 """
@@ -20,7 +20,7 @@ from omegaconf import OmegaConf
 
 from .config import ROOT, compose, parse_cli, stable_hash
 
-ORDER = ["manifest", "prepare", "answer", "embed", "model", "classify", "importance", "tune", "ridge", "vlmfeat", "bench", "subtypes", "thresholds", "qclusters", "explore", "litprofiles"]
+ORDER = ["manifest", "prepare", "answer", "embed", "model", "classify", "importance", "tune", "ridge", "vlmfeat", "bench", "subtypes", "thresholds", "qclusters", "dxclusters", "explore", "trainpage", "litprofiles"]
 MODULES = {
     "manifest": "qaemb.stages.s0_manifest",
     "prepare": "qaemb.stages.s1_prepare",
@@ -37,6 +37,8 @@ MODULES = {
     "subtypes": "qaemb.stages.s11_subtypes",
     "thresholds": "qaemb.stages.s14_thresholds",
     "qclusters": "qaemb.stages.s15_qclusters",
+    "dxclusters": "qaemb.stages.s17_dxclusters",
+    "trainpage": "qaemb.stages.s18_trainpage",
     "litprofiles": "qaemb.stages.s16_litprofiles",
 }
 DONE = "_DONE"
@@ -221,7 +223,7 @@ def write_run_meta(cfg, ctx: Context, chain: list[str], summaries: dict, wall_s:
         meta["answerer"] = {"checkpoint": cfg.answerer.checkpoint, "revision": ctx.answerer_revision,
                             "dtype": cfg.answerer.dtype, "attn": cfg.answerer.attn}
         meta["prompts"] = summaries.get("answer", {}).get("prompts")
-    if any(s in chain for s in ("answer", "embed", "model", "classify", "importance", "tune", "explore", "ridge", "subtypes", "bench", "thresholds", "qclusters")):
+    if any(s in chain for s in ("answer", "embed", "model", "classify", "importance", "tune", "explore", "ridge", "subtypes", "bench", "thresholds", "qclusters", "dxclusters", "trainpage")):
         meta["question_set"] = {"hash": ctx.qset_hash, "count": len(ctx.questions), "csv": cfg.questions.csv}
 
     run_dir = ROOT / cfg.paths.out_root / "runs" / ctx.run_id
@@ -271,7 +273,7 @@ def log_markdown(cfg, meta: dict, summaries: dict, report: Path) -> None:
     if not path.exists():
         path.write_text("# Experiments log\n\n| run_id | experiments | stage hashes | key metric | notes |\n|---|---|---|---|---|\n")
     hashes = " ".join(f"{k[:3]}:{v[:6]}" for k, v in meta["stage_hashes"].items())
-    key = summaries.get("litprofiles", {}).get("key_metric") or summaries.get("bench", {}).get("key_metric") or summaries.get("subtypes", {}).get("key_metric") or summaries.get("ridge", {}).get("key_metric") or summaries.get("explore", {}).get("key_metric") or summaries.get("tune", {}).get("key_metric") or summaries.get("importance", {}).get("key_metric") or summaries.get("classify", {}).get("key_metric") or summaries.get("model", {}).get("key_metric") or summaries.get("answer", {}).get("key_metric") or ""
+    key = summaries.get("trainpage", {}).get("key_metric") or summaries.get("dxclusters", {}).get("key_metric") or summaries.get("litprofiles", {}).get("key_metric") or summaries.get("bench", {}).get("key_metric") or summaries.get("subtypes", {}).get("key_metric") or summaries.get("ridge", {}).get("key_metric") or summaries.get("explore", {}).get("key_metric") or summaries.get("tune", {}).get("key_metric") or summaries.get("importance", {}).get("key_metric") or summaries.get("classify", {}).get("key_metric") or summaries.get("model", {}).get("key_metric") or summaries.get("answer", {}).get("key_metric") or ""
     exps = ",".join(meta["experiments"].values())
     with open(path, "a") as f:
         link = Path(os.path.relpath(report, path.parent)).as_posix().replace(" ", "%20")

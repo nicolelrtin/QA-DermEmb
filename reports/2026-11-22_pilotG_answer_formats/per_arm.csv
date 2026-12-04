@@ -1,0 +1,8 @@
+arm,how,run,complete,usd,usd_per_image,reference,n_images,n_pairs,verdict_agreement,r_directional,median_r_per_question,mean_abs_diff_p_yes,frac_yes,frac_yes_ref,mean_conf,mean_conf_ref
+topic_r1,"121 questions in their topic prompts (34), verbose format",20261122-200156_pilotG-topic-r1,True,1.4700,0.0294,beta,50,6000,0.9540,0.9206,0.8489,0.0522,0.1310,0.1090,0.6325,0.6572
+topic_r2,"the same, a second replicate",20261122-200757_pilotG-topic-r2,True,1.5500,0.0310,beta,50,6000,0.9517,0.9206,0.8530,0.0523,0.1343,0.1090,0.6325,0.6572
+all_indep,"all 121 in one prompt, system prompt to judge each on its own",20261122-200757_pilotG-all-indep,True,1.2300,0.0246,beta,50,6000,0.9483,0.8542,0.7294,0.0594,0.0687,0.1090,0.5897,0.6572
+stateless,one question per prompt (20 of the 50 images),20261122-202458_pilotG-stateless,True,0.9200,0.0460,beta,20,2400,0.8912,0.8478,0.8219,0.1038,0.1975,0.1079,0.6414,0.6524
+topic_r2,"the same, a second replicate",20261122-200757_pilotG-topic-r2,,,,topic_r1,50,6000,0.9807,0.9857,0.9520,0.0171,0.1343,0.1310,0.6325,0.6325
+all_indep,"all 121 in one prompt, system prompt to judge each on its own",20261122-200757_pilotG-all-indep,,,,topic_r1,50,6000,0.9283,0.8515,0.7733,0.0858,0.0687,0.1310,0.5897,0.6325
+stateless,one question per prompt (20 of the 50 images),20261122-202458_pilotG-stateless,,,,topic_r1,20,2400,0.9146,0.9063,0.8697,0.0749,0.1975,0.1296,0.6414,0.6250

@@ -58,6 +58,11 @@ Revision 4 (2026-11-19): (1) clustering on |r| instead of r, so that inverse rel
 statistics inside a cluster reverse its opposite members; (2) cluster tiers by how often the questions are answered
 "yes", and the count of tiers at every r_min and under every robustness criterion.
 
+Revision 5 (2026-12-02): the tier lines and the yes/no line (tier_yes.high, tier_yes.low, min_yes) are shares of the
+images instead of counts, so that they mean the same on 1,000 and on 7,000 images: 2% and 1%, which are the 20 and
+10 images used on the 1,000 beta images (values of 1 or more are still read as counts). Nothing else changed; the
+subtype-level reading of the clusters is in S17 dxclusters.
+
 Outputs: pairs_summary.csv, wording_matched.csv, rewordings.csv, confidence_by_prompt.csv, clusters_<component>.csv,
 cluster_members_<component>.csv, thresholds.csv, stability.csv, payload.json (for S9), summary.md.
 """
@@ -73,7 +78,7 @@ from ..models import qclusters as qc
 from .s6_classify import GROUPS, load_labels
 
 UPSTREAM = ["manifest", "embed"]
-VERSION = 4                                       # 4: |r| clustering and tiers (2026-11-19); 3: after independent review (2026-11-17)
+VERSION = 5                                       # 5: tier and yes/no lines as shares of the images (2026-12-02); 4: |r| clustering and tiers (2026-11-19); 3: after independent review (2026-11-17)
 COMPONENTS = ["judgement", "directional", "confidence"]
 
 
@@ -82,6 +87,12 @@ def key(cfg, ctx) -> dict:
     return {"qclusters": cfg.qclusters, "kinds": e.kinds, "seed": cfg.seed, "label_columns": cfg.classify.label_columns,
             "labels_sha": file_hash(ROOT / cfg.data.root / cfg.data.manifest), "metadata_sha": file_hash(ROOT / e.metadata),
             "text": {n: file_hash(ROOT / p) for n, p in e.text_embeddings.items()}, "questions_sha": file_hash(ROOT / cfg.questions.csv)}
+
+
+def as_count(v, n_images: int) -> int:
+    """A line on the number of "yes" images: values below 1 are shares of the images, values of 1 or more are counts."""
+    v = float(v)
+    return int(round(v * n_images)) if v < 1 else int(v)
 
 
 def run(cfg, out, inputs, ctx) -> dict:
@@ -109,6 +120,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     qt = qt[qt.question_id.isin(keep)].reset_index(drop=True)
     qids = list(qt.question_id)
     Q, N = len(qids), len(ids)
+    min_yes = as_count(c.min_yes, N)
     F = {"judgement": P[qids].values.astype(float), "directional": Xd[qids].values.astype(float), "confidence": C[qids].values.astype(float)}
     Fr = {m: qc.zscore(qc.ranks(F[m])) for m in COMPONENTS}
     print(f"  {N} images x {Q} questions ({len(dropped)} without variation in some component dropped)", flush=True)
@@ -199,7 +211,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     Rcap = qc.corr(qc.ranks(np.minimum(Pj, c.graded_cap)))
     Rbin = qc.corr((Pj >= 0.5).astype(float))
     nyes = (Pj >= 0.5).sum(0)
-    both = (nyes[iu[0]] >= c.min_yes) & (nyes[iu[1]] >= c.min_yes)
+    both = (nyes[iu[0]] >= min_yes) & (nyes[iu[1]] >= min_yes)
     rj = R["judgement"][iu]
     sj = np.sign(rj)
     hiJ = (np.abs(rj) >= float(c.r_main)) & ~same                          # strong pairs either way; sign-adjusted below
@@ -208,7 +220,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
               "kept_with_yes_no_only": float((sj * Rbin[iu] >= c.r_main)[hiJ].mean()), "graded_cap": float(c.graded_cap),
               "pairs_both_min_yes": int((hiJ & both).sum()), "median_phi_those": float(np.median((sj * Rbin[iu])[hiJ & both])) if (hiJ & both).any() else None,
               "median_rho_those": float(np.median(np.abs(rj)[hiJ & both])) if (hiJ & both).any() else None,
-              "min_yes": int(c.min_yes), "never_yes": int((nyes == 0).sum()), "share_answers_below_half": float((Pj < 0.5).mean())}
+              "min_yes": min_yes, "never_yes": int((nyes == 0).sum()), "share_answers_below_half": float((Pj < 0.5).mean())}
 
     # chance
     null_r = {m: qc.null_max_r(F[m], rng, c.n_perm_null) for m in COMPONENTS}
@@ -216,7 +228,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     # ---------------- clustering
     r0 = float(c.r_main)
     absolute = bool(c.absolute)
-    hi_yes, lo_yes = int(c.tier_yes.high), int(c.tier_yes.low)
+    hi_yes, lo_yes = as_count(c.tier_yes.high, N), as_count(c.tier_yes.low, N)
     trees = {m: qc.complete_tree(R[m], absolute) for m in COMPONENTS}
     thr_rows = []
     for m in COMPONENTS:
@@ -233,7 +245,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     pd.DataFrame(thr_rows).to_csv(out / "thresholds.csv", index=False)
 
     payload = {"meta": {"r_min": r0, "r_thresholds": list(c.r_thresholds), "components": COMPONENTS, "main": c.main_component,
-                        "absolute": absolute, "tier_yes": {"high": hi_yes, "low": lo_yes},
+                        "absolute": absolute, "tier_yes": {"high": hi_yes, "low": lo_yes, "high_share": hi_yes / N, "low_share": lo_yes / N},
                         "n_images": N, "n_questions": Q, "qids": qids, "dropped": dropped, "text_model": tname,
                         "n_boot": int(c.n_boot), "n_split": int(c.n_split), "reword_cos_min": float(rw.cos_min.iloc[0])},
                "pairs": pairs.round(4).to_dict("records"), "wording": wm.round(4).to_dict("records"),
@@ -270,7 +282,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
             others = np.where(~np.isin(topics, topics[mem]))[0]
             U = np.linalg.svd(Fr[m][:, others] - Fr[m][:, others].mean(0), full_matrices=False)[0][:, :c.n_pcs_impression]
             r_imp = qc.pair_mean(qc.corr(qc.residualise(Fr[m][:, mem], [U])), np.arange(len(mem)), sg)
-            elig = (nyes[mem[pi]] >= c.min_yes) & (nyes[mem[pj]] >= c.min_yes)
+            elig = (nyes[mem[pi]] >= min_yes) & (nyes[mem[pj]] >= min_yes)
             ny = nyes[mem]
             d = {"k": int(k), "n": int(len(mem)), "n_pairs": int(len(pi)), "cross_pairs": int(xp.sum()),
                  "tier": qc.tier(ny, hi_yes, lo_yes), "yes_min": int(ny.min()), "yes_median": float(np.median(ny)), "yes_max": int(ny.max()),
@@ -370,8 +382,9 @@ def write_summary(out, payload, pairs, wm, rw, vp, thr_rows, stab_rows, null_r, 
          f"{payload['meta']['n_questions']} questions (clinical and artefact) on {payload['meta']['n_images']} images. Complete linkage on 1 - |r|, "
          f"cut at |r| = {r0}: every pair inside a cluster correlates at |r| >= {r0}; questions that move against the cluster's central question "
          f"are reversed before any statistic of the cluster is computed.", "",
-         f"Tiers: 1 = every question in the cluster is answered yes (P(yes) >= 0.5) on at least {ty['high']} images; 3 = every question on fewer "
-         f"than {ty['low']} images, so the agreement can only lie in how firm the 'no' is; 2 = the rest.", "",
+         f"Tiers: 1 = every question in the cluster is answered yes (P(yes) >= 0.5) on at least {ty['high']} images "
+         f"({100 * ty['high_share']:.3g}% of the images); 3 = every question on fewer than {ty['low']} images ({100 * ty['low_share']:.3g}%), "
+         f"so the agreement can only lie in how firm the 'no' is; 2 = the rest.", "",
          "## Same prompt or separate prompts", "",
          "Questions of one topic are asked in one prompt; different topics are separate requests, so a correlation between "
          "questions of different topics cannot come from a shared prompt.", "",

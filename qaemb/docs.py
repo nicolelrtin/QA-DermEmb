@@ -105,6 +105,16 @@ def write_run_report(meta: dict, status: dict, run_dir: Path) -> Path:
             L += ["## Classifiers", "", f"Full stage output: [{meta['stage_dirs']['classify']}]({_rel(d, run_dir)}) "
                   f"([summary.md]({_rel(summ, run_dir)}))", "", body.replace("\n## ", "\n### "), ""]
 
+    for s in ("qclusters", "dxclusters", "trainpage"):       # these stages write their own readable summary
+        if s in meta["stages"] and status.get(s) != "cached":
+            d = ROOT / meta["stage_dirs"][s]
+            summ = d / "summary.md"
+            if summ.exists():
+                head, _, body = summ.read_text(encoding="utf-8").partition("\n")
+                body = body.replace("](", f"]({_rel(d, run_dir)}/").replace(f"]({_rel(d, run_dir)}/http", "](http")
+                L += [f"## {head.lstrip('# ')}", "", f"Full stage output: [{meta['stage_dirs'][s]}]({_rel(d, run_dir)}) "
+                      f"([summary.md]({_rel(summ, run_dir)}))", "", body.replace("\n## ", "\n### "), ""]
+
     if "answer" in meta["stages"]:
         L += token_section(ROOT / meta["stage_dirs"]["answer"], run_dir)
 

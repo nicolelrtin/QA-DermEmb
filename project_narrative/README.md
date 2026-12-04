@@ -10,7 +10,44 @@ The structure follows Nicole's notes of 2026-11-16 (tabs and the figures kept un
 data-driven version of her graphical abstract (`graphical abstract.png` at the repository root), in which each panel opens
 the chapter that develops it.
 
-## Run covered
+## Second page: the training images of the 10,000-image ISIC set (2026-12-02)
+
+[index_v2_isic10k_train.html](index_v2_isic10k_train.html) reports Sonnet's answers to the 120 lasso-chosen questions on
+the 7,000 training images, with the ten subtypes first. It stands beside [index.html](index.html), which is unchanged and
+remains the page for the 1,000 beta images and 500 questions. It is self-contained (about 1.5 MB) and has its own stage and
+template, since stage S9 needs outputs (the six classifier families, SkinGPT-R1's embeddings, the cutoffs) that do not
+exist for these images.
+
+| Run | Experiments | Hashes |
+|---|---|---|
+| [20261202-220456_isic10k-trainpage-sonnet](../outputs/qaemb/runs/20261202-220456_isic10k-trainpage-sonnet/report.md) | `D3_isic10k_train` (the 7,000 training images of the lab's 10,000-image ISIC set), `I1_claude_max` (images shrunk only, to at most 3.6 MP), `Q3_lasso120_10c` (the 120 questions the lasso kept for the ten subtypes on the beta images, plus the control question), `M_topic` (one prompt per topic), `ANS_claude_sonnet` (Claude Sonnet 5.5 through the Batch API), `G1` (whole image), `R1` (replicate 1). Stage `trainpage`. | trainpage `f5022fc24949`, reading dxclusters `04d7a6177742`, qclusters `a2588d4e8a0c`, ridge `19bc6e97b79d`, embed `c92d1c279545` |
+
+Tabs: Overview (flow diagram); I Answers; II Clusters (Fig. 2.1, the clusters by how well they single out one subtype and
+how far their members agree in yes and no, with a slider for each threshold and a view of the rarely affirmed questions;
+Fig. 2.2, cluster by subtype, showing AUROC, summed ridge coefficient or the share of the subtype's images affirming the
+cluster, with the questions and example images of a selected cluster; the grid of thresholds; the rarely affirmed
+questions; the checks); III Ten subtypes; IV Importance (the ten-subtype ridge); V Benign against malignant and naevus
+against melanoma, as secondary readings; VI Three answering models (Sonnet, Qwen2.5-VL-7B, SkinGPT-R1 on the same folds);
+Methods. Every score is a cross-validation score on the training images. The validation images are answered but not
+scored, and the page says so on its first tab.
+
+Not rebuilt from the first page, and listed as such in the Methods tab: the six classifier families, the comparison with
+SkinGPT-R1's embeddings and diagnosis, the choice of the P(malignant) cutoff, the two worked cases and the consensus
+ranking, the supplement on naevus against melanoma, and the dimensions and wording of the answers.
+
+To rebuild (everything upstream is cached, so no model is asked anything; see
+[run.sh](../reports/2026-12-02_isic10k_train_clusters/run.sh) for the ridge settings that must be passed):
+
+```
+python -m qaemb.run stage=trainpage +exp=[D3_isic10k_train,I1_claude_max,Q3_lasso120_10c,M_topic,ANS_claude_sonnet,G1,R1] tag=<text> <ridge settings>
+cp outputs/qaemb/trainpage/<hash>/page.html project_narrative/index_v2_isic10k_train.html
+```
+
+Stage S18 (`qaemb/stages/s18_trainpage.py`) fills `qaemb/templates/train_narrative.html`; it takes its typography from the
+style block of `narrative.html`, so a change of style there carries over at the next build. Report:
+[2026-12-02_isic10k_train_clusters](../reports/2026-12-02_isic10k_train_clusters/README.md).
+
+## Run covered (first page)
 
 | Run | Experiments | Hashes |
 |---|---|---|

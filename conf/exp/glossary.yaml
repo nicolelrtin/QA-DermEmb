@@ -5,11 +5,13 @@ data:
   D0_poc1: 1 smoke image, ISIC_0000147 (melanoma), for single-image answerer tests
   D0_poc2: 2 smoke images, ISIC_0000147 and ISIC_0000215 (Claude proof of concept)
   D1_train: full manifest, train/val/test split grouped by lesion
+  D3_isic10k_train: training split of the lab's 10,000-image ISIC set (7,000 images, one per lesion, ten subtypes of unequal size; the 1,000 beta images are part of it)
 qset:
   Q0_all: all 500 questions, each asked as the original and as its negated complement (1,000 items)
   Q0_orig: "all 500 questions as written, no complements; from 2026-11-11 plus the control question DQC01 'Is this a malignant lesion?' in its own topic (a benchmark, never a feature)"
   Q1_local: only questions about a local region of the lesion (233 of 500)
   Q2_selected: questions selected by an earlier model run
+  Q3_lasso120_10c: the 120 questions the lasso kept for the ten-subtype model on the 1,000 beta images, plus the control question in its own prompt
   Q9_smoke50: 50-question subset (every 10th question, all topics), original + complement
 answerer:
   ANS_qwen7b: Qwen2.5-VL-7B-Instruct, local; P(yes) read from the Yes/No word probabilities

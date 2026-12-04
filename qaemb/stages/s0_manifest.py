@@ -20,6 +20,8 @@ def key(cfg, ctx) -> dict:
     k = {"data": cfg.data, "label": cfg.label, "split": cfg.split, "seed": cfg.seed, "manifest_sha": file_hash(manifest)}
     if cfg.data.get("exclude"):                   # only configs that set it gain the key, so other hashes are unchanged
         k["exclude_sha"] = file_hash(ROOT / cfg.data.exclude.file)
+    if cfg.data.get("include"):
+        k["include_sha"] = file_hash(ROOT / cfg.data.include.file)
     return k
 
 
@@ -69,8 +71,15 @@ def run(cfg, out, inputs, ctx) -> dict:
         n0 = len(src)
         src = src[~src[d.id_column].isin(drop)]
         print(f"  data.exclude: {n0 - len(src)} images set aside ({d.exclude.file}); {len(src)} kept")
+    # data.include (2026-11-30): {file: <csv>, column: <id column>}; only images listed there are kept, e.g. the
+    # validation images that data.exclude set aside, answered on their own once shared patients were accepted.
+    if d.get("include"):
+        keep = set(pd.read_csv(ROOT / d.include.file, dtype=str)[d.include.get("column", d.id_column)])
+        n0 = len(src)
+        src = src[src[d.id_column].isin(keep)]
+        print(f"  data.include: {len(src)} of {n0} images kept ({d.include.file})")
     if src.empty:
-        raise SystemExit("No images left after data.image_ids, data.filter and data.exclude")
+        raise SystemExit("No images left after data.image_ids, data.filter, data.exclude and data.include")
 
     df = pd.DataFrame({
         "image_id": src[d.id_column].values,
