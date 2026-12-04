@@ -59,7 +59,7 @@ from ..models import qclusters as qc
 from .s6_classify import GROUPS, load_labels
 
 UPSTREAM = ["manifest", "embed", "ridge", "qclusters"]
-VERSION = 1
+VERSION = 2                                       # 2: clusters named after the subtype in which they are most present; overlap in excess of chance (2026-12-03)
 
 
 def key(cfg, ctx) -> dict:
@@ -127,39 +127,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     pq = dx.peak(Aq)
 
     def describe(r_min: float) -> tuple[list[dict], np.ndarray]:
-        groups = dx.groups_at(L, R, r_min)
-        S = dx.group_scores(Z, groups)
-        A = dx.auroc_matrix(S, y, K)
-        pk = dx.peak(A)
-        RS = dx.ridge_sums(W, groups)
-        rows, no = [], 0
-        for i, g in enumerate(groups):
-            mem, sg = g["members"], g["signs"]
-            multi = len(mem) >= 2
-            no += multi
-            yr = nyes[mem] / N
-            ys = np.sort(yr)[::-1]
-            on = dx.affirmed(B, mem, sg)
-            yo = dx.yes_overlap(B, mem, sg, floor) if multi else {"overlap": np.nan, "expected": np.nan, "phi": np.nan, "n_pairs_overlap": 0, "n_pairs_phi": 0, "pairs": []}
-            pv = qc.pair_values(R, mem, sg) if multi else np.array([np.nan])
-            pi, pj = np.triu_indices(len(mem), 1)
-            tc = pd.Series(topics[mem]).value_counts()
-            top = np.argsort(-S[:, i], kind="stable")[: int(c.n_examples)]
-            rows.append({
-                "r_min": r_min, "no": int(no) if multi else None, "n": int(len(mem)), "members": [int(v) for v in mem],
-                "signs": [int(v) for v in sg], "central": int(g["central"]), "n_reversed": int((sg < 0).sum()),
-                "mean_abs_rho": float(np.mean(pv)), "min_abs_rho": float(np.min(pv)), "sign_conflicts": int((pv < 0).sum()) if multi else 0,
-                "n_topics": int(len(tc)), "same_prompt_pair_share": float((topics[mem][pi] == topics[mem][pj]).mean()) if multi else np.nan,
-                "yes": [float(v) for v in yr], "yes_top": float(ys[0]), "yes_second": float(ys[1]) if multi else float(ys[0]),
-                "set_aside": bool(ys[0] < float(c.yes_floor)),
-                "overlap": yo["overlap"], "expected": yo["expected"], "phi": yo["phi"], "n_pairs_overlap": yo["n_pairs_overlap"],
-                "n_pairs_phi": yo["n_pairs_phi"], "pairs": yo["pairs"],
-                "affirmed": float(on.mean()), "aff_sub": [float(on[y == k].mean()) for k in range(K)],
-                "auroc": [float(v) for v in A[i]], "best": int(pk.best[i]), "best_auroc": float(pk.best_auroc[i]),
-                "best_dist": float(pk.best_dist[i]), "second": int(pk.second[i]), "second_auroc": float(pk.second_auroc[i]), "gap": float(pk.gap[i]),
-                "ridge": [float(v) for v in RS[i]], "ridge_total": float(np.abs(RS[i]).sum()),
-                "ridge_best": float(RS[i][pk.best[i]]), "examples": [ids[j] for j in top]})
-        return rows, S
+        return dx.describe_groups(dx.groups_at(L, R, r_min), F, Z, R, y, K, W, topics, ids, floor, int(c.n_examples), r_min)
 
     cuts, scores = {}, {}
     for r_min in c.r_grid:
@@ -191,7 +159,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
     shuf = dx.shuffled_label_auroc(S0, y, K, rng, int(c.n_perm))
     st15 = next(s for s in s15["stability"] if s["component"] == cfg.qclusters.main_component)
     pr15 = next(p for p in s15["pairs"] if p["component"] == cfg.qclusters.main_component and p["control"] == "none" and abs(p["r_min"] - r0) < 1e-9)
-    agree = [np.sign(d["ridge_best"]) == np.sign(d["best_auroc"] - 0.5) for d in cl]
+    agree = [d["ridge_pres"] > 0 for d in cl]
     checks = {
         "clusters_equal_s15": same15, "sign_conflicts": {str(r): int(sum(d["sign_conflicts"] for d in v)) for r, v in cuts.items()},
         "auroc_vs_sklearn_max_abs_diff": float(sk), "shuffled_labels": shuf,
@@ -221,12 +189,11 @@ def _run(cfg, out, inputs, ctx) -> dict:
                "yes_rates": " ".join(f"{v:.3f}" for v in d["yes"]), "set_aside_never_affirmed": d["set_aside"],
                "yes_no_overlap": d["overlap"], "overlap_expected_if_unrelated": d["expected"], "phi": d["phi"],
                "share_of_images_affirmed": d["affirmed"],
-               "best_subtype": sub_order[d["best"]], "best_auroc": d["best_auroc"],
-               "direction_in_best_subtype": "higher" if d["best_auroc"] > 0.5 else "lower", "best_distance_from_half": d["best_dist"],
-               "highest_subtype": sub_order[int(np.argmax(d["auroc"]))], "highest_auroc": float(np.max(d["auroc"])),
-               "lowest_subtype": sub_order[int(np.argmin(d["auroc"]))], "lowest_auroc": float(np.min(d["auroc"])),
-               "second_subtype": sub_order[d["second"]], "second_auroc": d["second_auroc"], "gap_to_second": d["gap"],
-               "ridge_total": d["ridge_total"], "ridge_in_best_subtype": d["ridge_best"]}
+               "overlap_in_excess_of_unrelated": d["excess"],
+               "most_present_in": sub_order[d["pres"]], "auroc_most_present": d["pres_auroc"],
+               "second_most_present_in": sub_order[d["pres2"]], "auroc_second": d["pres2_auroc"], "gap_to_second": d["pres_gap"],
+               "most_absent_in": sub_order[d["absent"]], "auroc_most_absent": d["absent_auroc"],
+               "ridge_total": d["ridge_total"], "ridge_in_most_present": d["ridge_pres"]}
         if "half_same_peak" in d:
             row["same_best_subtype_in_two_halves"] = d["half_same_peak"]
         row |= {f"auroc_{s}": d["auroc"][k] for k, s in enumerate(sub_order)}
@@ -236,18 +203,17 @@ def _run(cfg, out, inputs, ctx) -> dict:
 
     dflt = c.default
     tab = pd.DataFrame([flat(d) for d in cl])
-    stat = pd.DataFrame({"best_dist": [d["best_dist"] for d in cl], "yes_second": [d["yes_second"] for d in cl],
-                         "overlap": [d["overlap"] for d in cl], "ridge_total": [d["ridge_total"] for d in cl]})
-    ok0 = dx.passes(stat, float(dflt.auroc_dist), float(dflt.yes), float(dflt.overlap), float(dflt.ridge))
+    stat = pd.DataFrame({k: [d[k] for d in cl] for k in ("pres_dist", "yes_second", "excess", "ridge_total")})
+    ok0 = dx.passes(stat, float(dflt.auroc_dist), float(dflt.yes), float(dflt.excess), float(dflt.ridge))
     tab["on_shortened_list"] = ok0
     for d, v in zip(cl, ok0):
         d["pass_default"] = bool(v)
     tab.to_csv(out / "clusters.csv", index=False)
-    short = tab[tab.on_shortened_list].sort_values(["best_subtype", "best_distance_from_half"], ascending=[True, False])
+    short = tab[tab.on_shortened_list].sort_values(["most_present_in", "auroc_most_present"], ascending=[True, False])
     short.to_csv(out / "shortlist.csv", index=False)
     pd.DataFrame([flat(d) | {"question_id": qids[d["central"]], "topic": topics[d["central"]]} for d in singles]).drop(
         columns=["cluster", "questions", "question_ids", "n_reversed", "n_topics", "same_prompt_pair_share", "mean_abs_rho", "min_abs_rho",
-                 "yes_rate_second", "yes_rates", "yes_no_overlap", "overlap_expected_if_unrelated", "phi"]).rename(
+                 "yes_rate_second", "yes_rates", "yes_no_overlap", "overlap_expected_if_unrelated", "overlap_in_excess_of_unrelated", "phi"]).rename(
         columns={"central_question": "question", "yes_rate_highest": "yes_rate"}).to_csv(out / "single_questions.csv", index=False)
     pd.DataFrame([flat(d) for r in cuts for d in cuts[r] if d["n"] >= 2]).to_csv(out / "clusters_all_cuts.csv", index=False)
     pd.DataFrame([{"cluster": d["no"], "question_id": qids[i], "question": qtext[i], "topic": topics[i],
@@ -265,17 +231,16 @@ def _run(cfg, out, inputs, ctx) -> dict:
     grid = []
     for r_min in g.r_min:
         cc = [d for d in cuts[float(r_min)] if d["n"] >= 2]
-        st = pd.DataFrame({"best_dist": [d["best_dist"] for d in cc], "yes_second": [d["yes_second"] for d in cc],
-                           "overlap": [d["overlap"] for d in cc], "ridge_total": [d["ridge_total"] for d in cc]})
+        st = pd.DataFrame({k: [d[k] for d in cc] for k in ("pres_dist", "yes_second", "excess", "ridge_total")})
         for ad in g.auroc_dist:
             for ye in g.yes:
-                for ov in g.overlap:
+                for ov in g.excess:
                     for rd in g.ridge:
                         ok = dx.passes(st, float(ad), float(ye), float(ov), float(rd))
-                        grid.append({"r_min": float(r_min), "auroc_distance_from_half": float(ad), "yes_rate_two_members": float(ye),
-                                     "yes_no_overlap": float(ov), "ridge_total": float(rd), "clusters": len(cc), "surviving": int(ok.sum()),
+                        grid.append({"r_min": float(r_min), "auroc_above_half": float(ad), "yes_rate_two_members": float(ye),
+                                     "overlap_in_excess": float(ov), "ridge_total": float(rd), "clusters": len(cc), "surviving": int(ok.sum()),
                                      "questions_in_them": int(sum(d["n"] for d, v in zip(cc, ok) if v)),
-                                     "subtypes_covered": int(len({d["best"] for d, v in zip(cc, ok) if v}))})
+                                     "subtypes_covered": int(len({d["pres"] for d, v in zip(cc, ok) if v}))})
     grid = pd.DataFrame(grid)
     grid.to_csv(out / "survivors_grid.csv", index=False)
 
@@ -307,7 +272,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
         if part:
             j, inside, base = dx.best_partner(on, np.column_stack(part), np.zeros(len(part), bool))
             h = names[j]
-            row |= {"partner": (f"cluster {h['no']}: " if h["n"] >= 2 else "question: ") + member_text(h) + (" (without this question)" if pinfo[j] else ""),
+            row |= {"partner": (f"cluster {h['no']}: " if h["n"] >= 2 else "question: ") + member_text(h) + (" (without this finding)" if pinfo[j] else ""),
                     "partner_cluster": h["no"], "partner_central": int(h["central"]), "partner_is_own_cluster": bool(pinfo[j]),
                     "share_of_its_yes_inside_partner": inside, "partner_share_of_all_images": base, "excess_inside_partner": inside - base}
         else:
@@ -327,13 +292,21 @@ def _run(cfg, out, inputs, ctx) -> dict:
     rare["strong"] = rare.strong_partner | rare.strong_subtype
     rare["n_strong"] = rare.strong_partner.astype(int) + rare.strong_subtype.astype(int)
     rare = rare.sort_values(["n_strong", "top_subtype_share_of_its_yes"], ascending=[False, False]).drop(columns="n_strong").reset_index(drop=True)
-    rare.drop(columns=[x for x in rare.columns if x.startswith("x_")]).to_csv(out / "rare_yes.csv", index=False)
+    rare.drop(columns=[x for x in rare.columns if x.startswith("x_")]).rename(columns={
+        "question_or_cluster": "finding", "n_yes": "images_with_the_finding", "yes_rate": "frequency_in_all_images", "partner": "cluster_it_occurs_with",
+        "partner_cluster": "number_of_that_cluster", "partner_central": "central_question_index_of_that_cluster", "partner_is_own_cluster": "that_cluster_is_the_findings_own",
+        "share_of_its_yes_inside_partner": "share_of_the_findings_images_on_which_the_cluster_is_also_present", "partner_share_of_all_images": "cluster_share_of_all_images",
+        "excess_inside_partner": "excess_over_the_cluster_share", "top_subtype": "subtype_it_points_to", "top_subtype_images": "images_with_the_finding_in_that_subtype",
+        "top_subtype_share_of_its_yes": "share_of_images_with_the_finding_that_are_that_subtype", "top_subtype_base_share": "that_subtype_share_of_all_images",
+        "top_subtype_ratio_to_base": "ratio_of_the_two", "share_of_top_subtype_affirmed": "frequency_in_that_subtype",
+        "strong_partner": "strongly_tied_to_the_cluster", "strong_subtype": "strongly_tied_to_the_subtype", "strong": "strongly_associated"}).to_csv(out / "rare_yes.csv", index=False)
 
     # ---------------- payload for the page
     def slim(d):
-        o = {k: d[k] for k in ("no", "n", "members", "signs", "central", "n_topics", "set_aside", "best", "second", "examples") if k in d}
-        o |= {k: _r(d[k]) for k in ("mean_abs_rho", "min_abs_rho", "same_prompt_pair_share", "yes_top", "yes_second", "overlap", "expected", "phi",
-                                     "affirmed", "best_auroc", "best_dist", "second_auroc", "gap", "ridge_total", "ridge_best", "half_same_peak") if k in d}
+        o = {k: d[k] for k in ("no", "n", "members", "signs", "central", "n_topics", "set_aside", "pres", "pres2", "absent", "best", "second", "examples", "pass_default") if k in d}
+        o |= {k: _r(d[k]) for k in ("mean_abs_rho", "min_abs_rho", "same_prompt_pair_share", "yes_top", "yes_second", "overlap", "expected", "excess", "phi",
+                                     "affirmed", "pres_auroc", "pres_dist", "pres2_auroc", "pres_gap", "absent_auroc", "best_auroc", "best_dist", "second_auroc",
+                                     "gap", "ridge_total", "ridge_pres", "ridge_best", "half_same_peak") if k in d}
         o |= {"yes": [_r(v, 4) for v in d["yes"]], "auroc": [_r(v) for v in d["auroc"]], "ridge": [_r(v) for v in d["ridge"]],
               "aff_sub": [_r(v, 4) for v in d["aff_sub"]]}
         return o
@@ -347,6 +320,7 @@ def _run(cfg, out, inputs, ctx) -> dict:
                  "default": {k: float(v) for k, v in dflt.items()}, "grid": {k: [float(x) for x in v] for k, v in g.items()},
                  "ridge": checks["ridge_coefficients"], "single_question_ridge_median": float(np.median(q_ridge_total))},
         "questions": {"id": qids, "text": list(qtext), "topic": list(topics), "n_yes": [int(v) for v in nyes],
+                      "p_mean": [float(v) for v in F.mean(0)], "p_sd": [float(v) for v in F.std(0)],
                       "auroc": np.round(Aq, 3).tolist(), "ridge": np.round(W, 3).tolist(),
                       "best": [int(v) for v in pq.best], "best_auroc": [_r(v) for v in pq.best_auroc]},
         "cuts": {f"{r:g}": {"clusters": [slim(d) for d in v if d["n"] >= 2], "singles": [slim(d) for d in v if d["n"] == 1]} for r, v in cuts.items()},
@@ -404,44 +378,48 @@ def write_summary(out, cfg, payload, tab, short, rare, grid, checks, cl, singles
          f"{checks['ridge_coefficients']['max_abs_sum_over_subtypes']:.1e} at most (they should sum to zero). These are all-train coefficients: "
          "S10 does not keep the coefficients of its cross-validation fits.",
          f"- Images read: split {checks['splits_read']} only. No validation or test image enters this stage.",
-         f"- Best subtype in two halves: across {int(c.n_split)} splits of the images into disjoint halves, the median cluster names the same "
-         f"best subtype in both halves in {pc(checks['half_same_peak_median_clusters'])} of splits (per cluster in clusters.csv).", "",
+         f"- Subtype named in two halves: across {int(c.n_split)} splits of the images into disjoint halves, the median cluster is most present in the same "
+         f"subtype in both halves in {pc(checks['half_same_peak_median_clusters'])} of splits (per cluster in clusters.csv).", "",
          "## Results", "",
          f"### The clusters at |rho| = {r0:g}", "",
          f"Of the {len(cl)} clusters, {sum(d['set_aside'] for d in cl)} are set aside because no member is answered \"yes\" on at least "
          f"{pc(m['yes_floor'])} of the images ({m['yes_floor_images']} images): their agreement can only lie in how firmly the model says \"no\". "
          f"In {sum(d['yes_second'] >= m['yes_floor'] for d in cl)} clusters at least two members reach that line.", "",
          "How to read the columns: AUROC is the cluster's score for one subtype against the other nine; 0.5 means no separation, above 0.5 the "
-         "cluster is higher in that subtype (in the direction of its central question), below 0.5 lower. Gap is how much further from 0.5 the "
-         "best subtype is than the second best. Overlap is the share of images where a second member agrees, given that one member is "
-         "answered \"yes\"; the value in brackets is what unrelated questions would give. Ridge is the total of the summed coefficients over the "
+         "cluster is higher in that subtype (in the direction of its central question), below 0.5 lower. A cluster is named after the subtype "
+         "in which it is most present, the one with the highest AUROC; the subtype in which it is most absent (lowest AUROC) is given beside it. "
+         "Gap is how far the highest AUROC is above the second highest. Overlap is the share of images where a second member agrees, given "
+         "that one member is answered \"yes\"; expected is what unrelated questions with the same yes rates would give, and excess is the "
+         "difference, which is what the shortened list uses. Ridge is the total of the summed coefficients over the "
          f"ten subtypes; a single question has a median of {f(m['single_question_ridge_median'])}.", "",
-         "| cluster | questions | central question | best subtype | AUROC | gap | yes rate (highest, second) | overlap (expected) | phi | ridge | on the list |",
-         "|---|---|---|---|---|---|---|---|---|---|---|"]
-    for d in sorted(cl, key=lambda d: -d["best_dist"]):
+         "| cluster | questions | central question | most present in | AUROC | gap | most absent in (AUROC) | yes rate (highest, second) | overlap, expected, excess | phi | ridge | on the list |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for d in sorted(cl, key=lambda d: -d["pres_auroc"]):
         L.append(f"| {d['no']} | {d['n']}{' (' + str(d['n_reversed']) + ' reversed)' if d['n_reversed'] else ''} | {qtext[d['central']]} | "
-                 f"{sub_order[d['best']]} ({'higher' if d['best_auroc'] > .5 else 'lower'}) | {f(d['best_auroc'], 3)} | {f(d['gap'], 3)} | "
-                 f"{pc(d['yes_top'], 1)}, {pc(d['yes_second'], 1)} | {f(d['overlap'])} ({f(d['expected'])}) | {f(d['phi'])} | {f(d['ridge_total'])} | "
+                 f"{sub_order[d['pres']]} | {f(d['pres_auroc'], 3)} | {f(d['pres_gap'], 3)} | {sub_order[d['absent']]} ({f(d['absent_auroc'], 3)}) | "
+                 f"{pc(d['yes_top'], 1)}, {pc(d['yes_second'], 1)} | {f(d['overlap'])}, {f(d['expected'])}, {f(d['excess'])} | {f(d['phi'])} | {f(d['ridge_total'])} | "
                  f"{'yes' if d.get('pass_default') else 'set aside' if d['set_aside'] else 'no'} |")
     agree = checks["ridge_and_auroc_same_direction"]
-    L += ["", f"In {agree['n']} of {agree['of']} clusters the summed ridge coefficient for the best subtype has the same direction as the AUROC "
-          "(positive where the cluster is higher in the subtype). Ridge weighs each question given all the others, so disagreement is "
-          "possible and is not an error.", "",
+    ex = sorted((d["excess"] for d in cl if np.isfinite(d["excess"])), reverse=True)
+    L += ["", f"In {agree['n']} of {agree['of']} clusters the summed ridge coefficient for the subtype the cluster is named after is positive, as the AUROC "
+          "suggests. Ridge weighs each question given all the others, so disagreement is possible and is not an error.", "",
           "### The shortened list", "",
-          f"Lines at the default setting: |rho| >= {r0:g}; best subtype's AUROC at least {d0['auroc_dist']:g} from 0.5 (at or above {0.5 + d0['auroc_dist']:g}, or at or "
-          f"below {0.5 - d0['auroc_dist']:g}); at least two members each affirmed on {pc(d0['yes'])} of the images or more; yes/no overlap at least "
-          f"{d0['overlap']:g}; summed ridge weight at least {d0['ridge']:g}. {len(short)} of {len(cl)} clusters pass ([shortlist.csv](shortlist.csv), with "
-          "every member question in full).", ""]
+          f"Lines at the default setting: |rho| >= {r0:g}; AUROC for the subtype in which the cluster is most present at least {0.5 + d0['auroc_dist']:g}; "
+          f"at least two members each affirmed on {pc(d0['yes'])} of the images or more; yes/no overlap at least {d0['excess']:g} above what unrelated "
+          f"questions would give; summed ridge weight at least {d0['ridge']:g}. {len(short)} of {len(cl)} clusters pass ([shortlist.csv](shortlist.csv), with "
+          "every member question in full).", "",
+          "The excess overlaps of the clusters in which it can be measured, largest first: " + ", ".join(f"{v:.2f}" for v in ex) + ".", ""]
     for r in short.itertuples():
-        L.append(f"- **Cluster {r.cluster}, {r.best_subtype} ({r.direction_in_best_subtype}), AUROC {r.best_auroc:.3f}** (highest in {r.highest_subtype} "
-                 f"{r.highest_auroc:.3f}, lowest in {r.lowest_subtype} {r.lowest_auroc:.3f}; overlap {r.yes_no_overlap:.2f} against {r.overlap_expected_if_unrelated:.2f} expected; ridge {r.ridge_total:.2f}): {r.questions.replace(' | ', '; ')}")
+        L.append(f"- **Cluster {r.cluster}, most present in {r.most_present_in}, AUROC {r.auroc_most_present:.3f}** (most absent in {r.most_absent_in}, "
+                 f"{r.auroc_most_absent:.3f}; overlap {r.yes_no_overlap:.2f} against {r.overlap_expected_if_unrelated:.2f} expected, excess "
+                 f"{r.overlap_in_excess_of_unrelated:.2f}; ridge {r.ridge_total:.2f}): {r.questions.replace(' | ', '; ')}")
     gm = grid
     L += ["", f"Over the grid of lines ({len(gm)} settings; [survivors_grid.csv](survivors_grid.csv)) between {gm.surviving.min()} and {gm.surviving.max()} "
           f"clusters survive (median {gm.surviving.median():.0f}). Holding the other lines at their default:", "",
           "| line varied | values | clusters surviving |", "|---|---|---|"]
-    base = {"r_min": r0, "auroc_distance_from_half": d0["auroc_dist"], "yes_rate_two_members": d0["yes"], "yes_no_overlap": d0["overlap"], "ridge_total": d0["ridge"]}
-    names = {"r_min": "cut on absolute rho", "auroc_distance_from_half": "AUROC distance from 0.5", "yes_rate_two_members": "yes rate of two members",
-             "yes_no_overlap": "yes/no overlap", "ridge_total": "summed ridge weight"}
+    base = {"r_min": r0, "auroc_above_half": d0["auroc_dist"], "yes_rate_two_members": d0["yes"], "overlap_in_excess": d0["excess"], "ridge_total": d0["ridge"]}
+    names = {"r_min": "cut on absolute rho", "auroc_above_half": "AUROC above 0.5", "yes_rate_two_members": "yes rate of two members",
+             "overlap_in_excess": "overlap in excess of unrelated", "ridge_total": "summed ridge weight"}
     for k in base:
         sel = np.ones(len(gm), bool)
         for kk, v in base.items():
@@ -451,25 +429,25 @@ def write_summary(out, cfg, payload, tab, short, rare, grid, checks, cl, singles
         L.append(f"| {names[k]} | {', '.join(f'{v:g}' for v in sub[k])} | {', '.join(str(v) for v in sub.surviving)} |")
     rr = m["rare"]
     strong = rare[rare.strong]
-    L += ["", "### Rarely affirmed questions (\"rare yes\")", "",
-          f"Band: answered \"yes\" on at least {rr['min_images']} images but on fewer than {pc(rr['max_share'])} of them (at most {rr['max_images']} of {N}). "
-          f"{(rare.kind == 'question').sum()} questions and {(rare.kind == 'cluster').sum()} clusters fall in it ([rare_yes.csv](rare_yes.csv)). "
-          f"We call the association strong when at least {pc(rr['partner_inside'])} of the \"yes\" images lie inside an often-affirmed partner and that is "
-          f"at least {100 * rr['partner_excess']:.0f} percentage points more than the partner's own share of all images, or when one subtype holds at least "
-          f"{pc(rr['subtype_share'])} of the \"yes\" images and at least {rr['subtype_ratio']:g} times its share of all images. "
-          f"{len(strong)} are strong by one or both ({int(rare.strong_partner.sum())} by partner, {int(rare.strong_subtype.sum())} by subtype, "
-          f"{int((rare.strong_partner & rare.strong_subtype).sum())} by both; those by both are listed first).", "",
-          "| question or cluster | yes images | partner (share of its yes inside; partner's share of all images) | top subtype (share of its yes; base share; ratio) |",
-          "|---|---|---|---|"]
+    L += ["", "### Rarely affirmed findings", "",
+          f"These are findings the model reports on only a few images: answered \"yes\" on at least {rr['min_images']} images but on fewer than {pc(rr['max_share'])} of them "
+          f"(at most {rr['max_images']} of {N}). {(rare.kind == 'question').sum()} questions and {(rare.kind == 'cluster').sum()} clusters fall in this band ([rare_yes.csv](rare_yes.csv)). "
+          "For each we name the subtype that is most over-represented among its images, and the common cluster (affirmed on at least "
+          f"{pc(rr['max_share'])} of images) on whose images it mostly occurs. We call the association strong when at least {pc(rr['partner_inside'])} of the finding's "
+          f"images are images on which that cluster is also affirmed and that is at least {100 * rr['partner_excess']:.0f} percentage points above the cluster's share of all "
+          f"images, or when one subtype holds at least {pc(rr['subtype_share'])} of the finding's images and at least {rr['subtype_ratio']:g} times its share of all images. "
+          f"{len(strong)} are strong by one or both ({int(rare.strong_partner.sum())} by the cluster, {int(rare.strong_subtype.sum())} by the subtype, "
+          f"{int((rare.strong_partner & rare.strong_subtype).sum())} by both; those by both are listed first). Each \"x against y\" compares the finding in the named group with the whole set.", "",
+          "| finding | images | subtype it points to | images with the finding that are that subtype | cluster it occurs with | finding's images on which the cluster is also present |",
+          "|---|---|---|---|---|---|"]
     md = lambda t, n: (t[:n] + ("..." if len(t) > n else "")).replace(" | ", "; ")
     for r in strong.head(30).itertuples():
-        partner = f"{md(r.partner, 130)} ({pc(r.share_of_its_yes_inside_partner)}; {pc(r.partner_share_of_all_images)})" if r.partner else "none"
-        L.append(f"| {md(r.question_or_cluster, 200)} | {r.n_yes} | {partner} | {r.top_subtype} ({pc(r.top_subtype_share_of_its_yes)}; "
-                 f"{pc(r.top_subtype_base_share, 1)}; {r.top_subtype_ratio_to_base:.1f}) |")
+        occ = f"{md(r.partner, 130)} | {pc(r.share_of_its_yes_inside_partner)} against {pc(r.partner_share_of_all_images)}" if r.partner else "none | n/a"
+        L.append(f"| {md(r.question_or_cluster, 200)} | {r.n_yes} | {r.top_subtype} | {pc(r.top_subtype_share_of_its_yes)} against {pc(r.top_subtype_base_share, 1)} | {occ} |")
     L += ["", "### Questions that join no cluster", "",
-          f"{len(singles)} questions stand alone at |rho| = {r0:g} ([single_questions.csv](single_questions.csv)). The ones furthest from 0.5 for one subtype:", ""]
-    for d in sorted(singles, key=lambda d: -d["best_dist"])[:8]:
-        L.append(f"- {qtext[d['central']]} {sub_order[d['best']]} ({'higher' if d['best_auroc'] > .5 else 'lower'}), AUROC {d['best_auroc']:.3f}; yes on {pc(d['yes_top'], 1)} of images.")
+          f"{len(singles)} questions stand alone at |rho| = {r0:g} ([single_questions.csv](single_questions.csv)). The ones with the highest AUROC for one subtype:", ""]
+    for d in sorted(singles, key=lambda d: -d["pres_auroc"])[:8]:
+        L.append(f"- {qtext[d['central']]} Most present in {sub_order[d['pres']]}, AUROC {d['pres_auroc']:.3f}; yes on {pc(d['yes_top'], 1)} of images.")
     L += ["", "## Files", "",
           "- clusters.csv: every cluster at the main cut with all statistics, the ten AUROCs, the ten summed ridge coefficients and the share of each subtype's images that affirm it.",
           "- cluster_members.csv: every member question with its direction, yes rate and own best subtype.",

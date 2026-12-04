@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions as a Representation: validation</title>
+<style>
+/*__FONTS__*/
+/*__BASE_CSS__*/
+/* ---------------------------------------------------------------- additions shared with the page on the training images */
+.notice { border: 1px solid var(--gold); background: var(--surface-1); padding: 12px 18px; margin: 18px auto 22px; max-width: 860px; font-size: 16.5px; }
+.notice b { font-variant: all-small-caps; letter-spacing: .08em; color: var(--accent); font-weight: 600; font-size: 17px; margin-right: 6px; }
+.sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px 22px; margin: 6px 0 12px; font-family: var(--sans); }
+.sliders label { display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--text-secondary); font-weight: 600; }
+.sliders label output { font-weight: 400; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.sliders label small { font-weight: 400; color: var(--text-muted); }
+.sliders input[type="range"] { width: 100%; accent-color: var(--accent); }
+.sliders label.off { opacity: .4; }
+.count { font: 600 15px var(--sans); margin: 4px 0 10px; }
+.count b { font: 600 26px var(--serif); color: var(--accent); margin-right: 6px; }
+details.cli { border-bottom: 1px solid var(--grid); font-family: var(--sans); }
+details.cli > summary { list-style: none; cursor: pointer; padding: 8px 4px; font-size: 13px; line-height: 1.4; display: grid; grid-template-columns: 16px 1fr; gap: 8px; align-items: start; }
+details.cli > summary::-webkit-details-marker { display: none; }
+details.cli > summary:hover, details.cli[open] > summary { background: var(--surface-2); }
+details.cli .st { color: var(--text-secondary); font-size: 12px; display: block; }
+details.cli .body { padding: 4px 8px 12px 28px; }
+.rev { font: 600 10px var(--sans); color: var(--neg); border: 1px solid var(--neg); border-radius: 2px; padding: 0 4px; margin-right: 6px; white-space: nowrap; }
+.always { font: 600 10px var(--sans); color: var(--gold); border: 1px solid var(--gold); border-radius: 2px; padding: 0 4px; margin-left: 6px; white-space: nowrap; }
+table.mx { font-size: 11.5px; table-layout: fixed; }
+table.mx th.sub { width: 74px; font-size: 10px; hyphens: auto; overflow-wrap: anywhere; line-height: 1.15; vertical-align: bottom; text-align: center; white-space: normal; font-weight: 600; padding: 4px 2px; }
+table.mx th.sub i { display: block; width: 100%; height: 4px; margin-bottom: 3px; border-radius: 1px; }
+table.mx td.cell { padding: 5px 2px; min-width: 0; }
+table.mx td.rl { cursor: pointer; font-size: 12px; line-height: 1.3; }
+table.mx tr:hover td.rl, table.mx tr.sel td.rl { background: var(--surface-2); }
+table.mx tr.sel td.rl { box-shadow: inset 3px 0 0 var(--accent); }
+table.mx td.rl small { color: var(--text-muted); display: block; font-size: 11px; }
+table.mx tr.grp td { background: var(--surface-2); font: 600 12px var(--sans); color: var(--text-secondary); padding: 3px 8px; }
+table.plain { font-size: 13px; width: auto; min-width: 60%; }
+table.plain td, table.plain th { padding: 5px 12px 5px 8px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0 26px; margin: 0 0 22px; }
+.tiles div { border-top: 1px solid var(--border); padding: 10px 0 12px; }
+.tiles b { font: 500 34px var(--serif); display: block; line-height: 1.05; font-variant-numeric: lining-nums tabular-nums; }
+.tiles span { font: 12.5px/1.35 var(--sans); color: var(--text-secondary); display: block; margin-top: 4px; }
+.detail { border: 1px solid var(--border); background: var(--surface-1); padding: 14px 16px; margin-top: 14px; font-family: var(--sans); font-size: 13px; }
+.detail h4 { font: 600 17px var(--serif); margin: 0 0 6px; }
+.detail .thumbgrid figure { width: 110px; cursor: default; } .detail .thumbgrid img { width: 110px; height: 110px; }
+.dropped li { margin-bottom: 8px; }
+ul.prose { font-size: 16.5px; max-width: 86ch; padding-left: 22px; }
+#flow .node.dash rect.box { stroke-dasharray: 5 4; }
+.subkey { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 6px 0 10px; }
+/* ---------------------------------------------------------------- additions for the validation page: the graphical abstract as a diagram of dependencies */
+.ga.dg { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: 34px 46px; align-items: start; padding: 22px; }
+.ga.dg .pn { z-index: 1; }
+.ga.dg .stack { grid-area: 1 / 1 / 4 / 2; display: flex; flex-direction: column; gap: 18px; }
+.ga.dg .thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ga.dg .thumbs figcaption { font-size: 10.5px; overflow-wrap: anywhere; }
+.ga.dg .k .go { white-space: nowrap; }
+.ga.dg [data-box="an"] { grid-area: 1 / 2 / 4 / 3; align-self: stretch; }
+.ga.dg [data-box="ten"] { grid-area: 1 / 3; } .ga.dg [data-box="imp"] { grid-area: 1 / 4; }
+.ga.dg [data-box="cl"] { grid-area: 2 / 4; min-height: 128px; margin-top: 34px; }
+.ga.dg [data-box="two"] { grid-area: 3 / 3; align-self: end; } .ga.dg [data-box="app"] { grid-area: 4 / 2; }
+.ga.dg .lg { grid-area: 4 / 3 / 5 / 5; align-self: center; display: flex; flex-direction: column; gap: 4px; font: 12px/1.3 var(--sans); color: var(--text-secondary); }
+.ga.dg .lg .ln { display: inline-block; width: 30px; border-top: 1.7px solid var(--text-secondary); vertical-align: middle; margin-right: 8px; }
+.ga.dg .lg .ln.light { border-top: 1.3px dashed var(--mark-muted); }
+.ga.dg svg.edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.ga.dg .elab { position: absolute; font: italic 11.5px/1.25 var(--sans); color: var(--text-secondary); pointer-events: none; }
+@media (max-width: 960px) {
+  .ga.dg { grid-template-columns: 1fr; gap: 14px; }
+  .ga.dg .pn, .ga.dg .lg, .ga.dg .stack { grid-area: auto !important; margin-top: 0 !important; }
+  .ga.dg svg.edges, .ga.dg .elab, .ga.dg .lg { display: none; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="mast" id="top">
+  <div class="meta" id="hero-eyebrow"></div>
+  <h1>Questions as a Representation</h1>
+  <p class="sub" id="hero-sub"></p>
+  <div class="rule">❦</div>
+</header>
+<nav class="tabs" aria-label="Chapters"><div class="row" id="tabs" role="tablist"></div></nav>
+<p id="errors" style="color:#d03b3b;font-weight:600;margin:0;font-family:var(--sans)"></p>
+<script>window.onerror = (m, s, l) => { const e = document.getElementById("errors"); if (e) e.textContent += `Error: ${m} (line ${l}). `; };</script>
+
+<!-- overview -->
+<section class="chapter" id="c0" data-title="Overview" data-rn="" hidden>
+  <p class="abstract" id="hero-lede"></p>
+  <div class="notice" id="val-note"></div>
+  <div class="ga dg" id="ga" role="group" aria-label="Graphical abstract; each box opens its chapter"></div>
+  <p class="muted flowhint" id="ga-cap"></p>
+  <div class="summary" id="summary"></div>
+</section>
+
+<!-- I answers -->
+<section class="chapter" id="c1" data-long="The Answers" data-title="Answers" data-rn="I" hidden>
+  <header class="chead"><div class="initial">I</div><div><div class="kicker">The data</div><h2>What the model was asked on the validation images, and how it answered</h2>
+    <p class="aim" id="c1-aim"></p></div></header>
+  <div class="finding" id="c1-find"></div>
+  <div class="grid2">
+    <div class="fig"><h3><span class="fn">Fig. 1.1</span>Distribution of the stated P(yes)</h3><p class="cap" id="c1-cap1"></p><svg class="plot" id="c1-hist" viewBox="0 0 480 220"></svg>
+      <p class="take" id="c1-take1"></p></div>
+    <div class="fig"><h3><span class="fn">Fig. 1.2</span>How often each question is affirmed</h3><p class="cap" id="c1-cap2"></p>
+      <div id="c1-yleg"></div><svg class="plot" id="c1-yes" viewBox="0 0 480 240"></svg>
+      <p class="take" id="c1-take2"></p></div>
+  </div>
+  <div class="fig"><h3><span class="fn">Fig. 1.3</span>The direct question, by diagnostic group</h3><p class="cap" id="c1-cap3"></p>
+    <div class="grid2" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="c1-direct"></div>
+    <p class="take" id="c1-take3"></p></div>
+</section>
+
+<!-- appendix to I: answering models -->
+<section class="chapter" id="ca" data-long="Appendix to Chapter I: Three Answering Models" data-title="Appendix: answering models" data-rn="I a" hidden>
+  <header class="chead"><div class="initial">A</div><div><div class="kicker">A side branch: these answers are used nowhere else on the page</div><h2>Sonnet, Qwen and SkinGPT-R1 on the same validation images and questions</h2>
+    <p class="aim" id="ca-aim"></p></div></header>
+  <div class="finding sub" id="ca-find"></div>
+  <div class="notice" id="ca-note"></div>
+  <div class="fig"><h3><span class="fn">Fig. A.1</span>Validation scores with their bootstrap intervals</h3><p class="cap" id="ca-cap1"></p>
+    <div class="controls"><div class="control"><span>Validation images</span><div class="seg" id="ca-sub"></div></div></div>
+    <div id="ca-leg"></div>
+    <svg class="plot" id="ca-svg" viewBox="0 0 980 300"></svg></div>
+  <div class="fig"><h3><span class="fn">Table A.2</span>The same scores, with each model's difference from Sonnet's Directional Score</h3><p class="cap" id="ca-cap2"></p><div class="cmpwrap" id="ca-tab"></div>
+    <p class="take" id="ca-take"></p></div>
+</section>
+
+<!-- II ten subtypes -->
+<section class="chapter" id="c2" data-long="The Ten Subtypes" data-title="Ten subtypes" data-rn="II" hidden>
+  <header class="chead"><div class="initial">II</div><div><div class="kicker">The model</div><h2>How well do the answers name the subtype of an image the model has not seen?</h2>
+    <p class="aim" id="c2-aim"></p></div></header>
+  <div class="finding" id="c2-find"></div>
+  <div class="tiles" id="c2-tiles"></div>
+  <div class="fig"><h3><span class="fn">Fig. 2.1</span>Performance by subtype</h3><p class="cap" id="c2-cap1"></p>
+    <div class="controls"><div class="control"><span>Measure</span><div class="seg" id="c2-met"></div></div></div>
+    <svg class="plot" id="c2-per" viewBox="0 0 980 330"></svg><p class="take" id="c2-take1"></p></div>
+  <div class="fig"><h3><span class="fn">Fig. 2.2</span>Confusion matrix</h3><p class="cap" id="c2-cap2"></p>
+    <div class="cmpwrap"><table class="mx" id="c2-cm"></table></div><p class="take" id="c2-take2"></p></div>
+  <div class="fig"><h3><span class="fn">Table 2.3</span>Fewer questions, and the images without a patient in the training split</h3><p class="cap" id="c2-cap3"></p><div id="c2-sets"></div></div>
+</section>
+
+<!-- III two classes -->
+<section class="chapter" id="c3" data-long="Reference Model: Benign against Malignant" data-title="Benign v. malignant" data-rn="III" hidden>
+  <header class="chead"><div class="initial">III</div><div><div class="kicker">Reference model</div><h2>Benign against malignant, with naevus against melanoma as a secondary reading</h2>
+    <p class="aim" id="c3-aim"></p></div></header>
+  <div class="finding sub" id="c3-find"></div>
+  <div class="grid2 wide-r">
+    <div class="fig"><h3><span class="fn">Fig. 3.1</span>ROC curves on the validation images, benign against malignant</h3><p class="cap" id="c3-cap1"></p><div id="c3-leg"></div>
+      <svg class="plot" id="c3-roc" viewBox="0 0 440 400"></svg></div>
+    <div class="fig"><h3><span class="fn">Table 3.2</span>The same comparison in numbers</h3><p class="cap" id="c3-cap2"></p><div id="c3-tab"></div>
+      <p class="take" id="c3-take"></p></div>
+  </div>
+</section>
+
+<!-- IV importance -->
+<section class="chapter" id="c4" data-long="Questions That Carry the Subtypes" data-title="Importance" data-rn="IV" hidden>
+  <header class="chead"><div class="initial">IV</div><div><div class="kicker">Reading the model</div><h2>Which questions speak for each subtype?</h2>
+    <p class="aim" id="c4-aim"></p></div></header>
+  <div class="fig"><h3><span class="fn">Fig. 4.1</span>The questions with the largest positive coefficient for each subtype</h3><p class="cap" id="c4-cap1"></p>
+    <div class="markers" id="c4-markers"></div><p class="take" id="c4-take1"></p></div>
+  <div class="fig"><h3><span class="fn">Table 4.2</span>All questions for one subtype</h3><p class="cap" id="c4-cap2"></p>
+    <div class="controls"><div class="control"><span>Subtype</span><select id="c4-sub"></select></div>
+      <div class="control"><span>Order by</span><div class="seg" id="c4-sort"></div></div>
+      <div class="control"><span>Find a question</span><input type="search" id="c4-find" placeholder="type part of a question"></div></div>
+    <div class="scroll"><table id="c4-tab"></table></div></div>
+</section>
+
+<!-- V clusters -->
+<section class="chapter" id="c5" data-long="Clusters of Questions" data-title="Clusters" data-rn="V" hidden>
+  <header class="chead"><div class="initial">V</div><div><div class="kicker">Structure of the questions</div><h2>Which groups of questions distinguish the diagnoses?</h2>
+    <p class="aim" id="c5-aim"></p></div></header>
+  <div class="finding" id="c5-find"></div>
+  <div class="notice" id="c5-caveat"></div>
+
+  <h3 class="subhead"><span class="sn">i</span>Filtering the clusters</h3>
+  <div class="fig" id="f21"><h3><span class="fn">Fig. 5.1</span>Clusters by how well they single out the subtype they are named after and how far their members agree in plain yes and no</h3>
+    <p class="cap" id="c5-cap1"></p>
+    <div class="controls">
+      <div class="control"><span>Shown</span><div class="seg" id="sc-view"></div></div>
+      <div class="control"><span>Cut on |ρ| (every pair in a cluster correlates at least this strongly on the training images)</span><div class="seg" id="sc-r"></div></div>
+    </div>
+    <div class="sliders" id="sc-sliders"></div>
+    <div class="subkey" id="sc-key"></div>
+    <svg class="plot" id="sc-svg" viewBox="0 0 980 440"></svg>
+    <p class="count" id="sc-count"></p>
+    <div id="sc-list"></div>
+    <p class="take" id="c5-take1"></p>
+  </div>
+
+  <h3 class="subhead"><span class="sn">ii</span>Clusters against subtypes</h3>
+  <div class="fig" id="f22"><h3><span class="fn">Fig. 5.2</span>Cluster by subtype</h3>
+    <p class="cap" id="c5-cap2"></p>
+    <div class="controls">
+      <div class="control"><span>Value shown</span><div class="seg" id="mx-val"></div></div>
+      <div class="control"><span>Rows</span><div class="seg" id="mx-rows"></div></div>
+    </div>
+    <div id="mx-grad"></div>
+    <div class="cmpwrap"><table class="mx" id="mx"></table></div>
+    <div class="detail" id="mx-detail"></div>
+    <p class="take" id="c5-take2"></p>
+  </div>
+
+  <h3 class="subhead"><span class="sn">iii</span>Rarely affirmed findings</h3>
+  <div class="fig"><h3><span class="fn">Table 5.3</span>Findings reported on few images, the subtype they point to and the cluster they occur with</h3>
+    <p class="cap" id="c5-cap4"></p>
+    <div class="controls"><div class="control"><span>Rows</span><div class="seg" id="rare-rows"></div></div></div>
+    <p class="muted" style="font:12.5px var(--sans);margin:4px 0 6px" id="rare-legend"></p>
+    <div class="scroll"><table id="rare-tab"></table></div>
+    <p class="take" id="c5-take4"></p></div>
+
+  <h3 class="subhead"><span class="sn">iv</span>Checks that the analysis did what it should</h3>
+  <p class="lead">These are checks on the method, kept apart from the results above. Each states what would have gone wrong had it failed.</p>
+  <ul class="checks" id="c5-checks"></ul>
+</section>
+
+<!-- methods -->
+<section class="chapter" id="c7" data-long="Methods and Limits" data-title="Methods" data-rn="" hidden>
+  <header class="chead"><div class="initial">❦</div><div><div class="kicker">Methods, limits and provenance</div><h2>How the numbers were obtained, what was fixed beforehand, and what this page does not contain</h2><p class="aim"></p></div></header>
+  <div id="methods"></div>
+</section>
+
+<footer id="foot"></footer>
+</main>
+<div class="tip" id="tip" role="status"></div>
+
+<script>
+const D = __DATA__;
+const M = D.meta, CL = D.cl, CM = CL.meta, QS = CL.questions, SUB = M.subtypes, K = SUB.length, NI = M.n_images, NQ = M.n_questions;
+const fmt = (v, d = 2) => v === null || v === undefined || Number.isNaN(v) ? "n/a" : (+v).toFixed(d);
+const pct = (v, d = 0) => v === null || v === undefined ? "n/a" : (100 * v).toFixed(d) + "%";
+const num = v => (+v).toLocaleString("en-US");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const $ = id => document.getElementById(id);
+const el = (tag, attrs = {}, html) => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (html !== undefined) e.innerHTML = html; return e; };
+const svgEl = (tag, attrs = {}) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+const svgText = (parent, x, y, txt, attrs = {}) => { const t = svgEl("text", {x, y, ...attrs}); t.textContent = txt; parent.appendChild(t); return t; };
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const hex2rgb = h => { h = h.replace("#", ""); return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)]; };
+const rgb = a => `rgb(${a.map(Math.round).join(",")})`;
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const PAL = {neg: hex2rgb(css("--neg")), pos: hex2rgb(css("--pos")), mid: hex2rgb(css("--mid")), seq: css("--seq").split(",").map(s => hex2rgb(s.trim())),
+  ink: css("--text-primary"), ink2: css("--text-secondary"), ink3: css("--text-muted"), muted: css("--mark-muted"), grid: css("--grid"), accent: css("--accent"),
+  surf: css("--surface-1"), c: [css("--c1"), css("--c2"), css("--c3")], gold: css("--gold")};
+// one colour per subtype, fixed for the whole page (the order is that of the subtypes: benign, indeterminate, malignant)
+const SUBCOL = ["#8c6d31", "#2a78d6", "#d6336c", "#7a8b99", "#1baf7a", "#e0a100", "#7b4fc4", "#17a2b8", "#eb6834", "#1a1713"];
+const GRPCOL = {benign: PAL.c[0], indeterminate: PAL.c[2], malignant: PAL.c[1]};
+const onFill = c => (0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]) > 150 ? "#0b0b0b" : "#ffffff";
+const divRGB = t => { t = Math.max(-1, Math.min(1, t)); return t < 0 ? mix(PAL.mid, PAL.neg, -t) : mix(PAL.mid, PAL.pos, t); };
+const seqRGB = t => { t = Math.max(0, Math.min(1, t)) * (PAL.seq.length - 1); const i = Math.min(Math.floor(t), PAL.seq.length - 2); return mix(PAL.seq[i], PAL.seq[i + 1], t - i); };
+const cellStyle = c => `background:${rgb(c)};color:${onFill(c)}`;
+const dot = c => `<span class="dot" style="background:${c}"></span>`;
+const subDot = k => dot(SUBCOL[k]);
+const tip = $("tip");
+function showTip(html, ev) { tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight; let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - 14; if (y + h > innerHeight - 8) y = ev.clientY - h - 14;
+  tip.style.left = Math.max(4, x) + "px"; tip.style.top = Math.max(4, y) + "px"; }
+function hideTip() { tip.style.display = "none"; }
+function hoverPoints(svg, list) {
+  const near = ev => { const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    let best = null, bd = 400; list.forEach(l => { const d = (l[0] - p.x) ** 2 + (l[1] - p.y) ** 2; if (d < bd) { bd = d; best = l; } }); return best; };
+  svg.onmousemove = ev => { const b = near(ev); if (b) { showTip(b[2], ev); svg.style.cursor = b[3] ? "pointer" : "default"; } else { hideTip(); svg.style.cursor = "default"; } };
+  svg.onmouseleave = hideTip;
+  svg.onclick = ev => { const b = near(ev); if (b && b[3]) b[3](); };
+}
+function seg(container, options, value, onChange) {
+  container.innerHTML = "";
+  options.forEach(([v, label]) => { const b = el("button", {"aria-pressed": String(v) === String(value)}, label);
+    b.onclick = () => { container.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); onChange(v); }; container.appendChild(b); });
+}
+function axes(svg, W, H, m, xs, ys, xl, yl, o = {}) {
+  const g = svgEl("g", {class: "axis"}); svg.appendChild(g);
+  const X = v => m.l + (v - xs[0]) / (xs[1] - xs[0]) * (W - m.l - m.r);
+  const Y = v => H - m.b - (v - ys[0]) / (ys[1] - ys[0]) * (H - m.t - m.b);
+  (o.yt || []).forEach(v => { g.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v)})); svgText(g, m.l - 6, Y(v) + 4, o.yf ? o.yf(v) : v, {"text-anchor": "end"}); });
+  (o.xt || []).forEach(v => { if (o.xgrid) g.appendChild(svgEl("line", {x1: X(v), x2: X(v), y1: m.t, y2: H - m.b})); svgText(g, X(v), H - m.b + 16, o.xf ? o.xf(v) : v, {"text-anchor": "middle"}); });
+  if (xl) svgText(g, (m.l + W - m.r) / 2, H - 4, xl, {"text-anchor": "middle"});
+  if (yl) svgText(g, 12, (m.t + H - m.b) / 2, yl, {"text-anchor": "middle", transform: `rotate(-90 12 ${(m.t + H - m.b) / 2})`});
+  return {X, Y};
+}
+const chips = items => `<div class="legend" style="max-height:none">` + items.map(([c, t]) => `<span class="chip" style="cursor:default"><span class="sw" style="background:${c}"></span>${esc(t)}</span>`).join("") + `</div>`;
+const lineKey = items => `<div class="legend">` + items.map(([c, t, dash]) => `<span class="chip" style="cursor:default"><svg width="22" height="8"><line x1="1" x2="21" y1="4" y2="4" stroke="${c}" stroke-width="2.5" ${dash ? 'stroke-dasharray="3 3"' : ""}/></svg>${esc(t)}</span>`).join("") + `</div>`;
+function gradHTML(kind, lo, hi, label) {
+  const stops = kind === "div" ? [-1, -.5, 0, .5, 1].map(t => rgb(divRGB(t))) : [0, .25, .5, .75, 1].map(t => rgb(seqRGB(t)));
+  return `<div class="grad"><span>${lo}</span><span class="bar" style="background:linear-gradient(90deg,${stops.join(",")})"></span><span>${hi}</span><span class="muted">${label}</span></div>`;
+}
+function hist(svg, counts, xl, color, tipf) {
+  svg.innerHTML = ""; const W = 480, H = 220, m = {l: 54, r: 10, t: 10, b: 36}, n = counts.length, mx = Math.max(...counts), tot = counts.reduce((a, b) => a + b, 0);
+  const ax = axes(svg, W, H, m, [0, 1], [0, mx * 1.05], xl, "", {xt: [0, .25, .5, .75, 1], yt: [0, mx / 2, mx], yf: v => pct(v / tot)});
+  const bw = (W - m.l - m.r) / n, pts = [];
+  counts.forEach((c, i) => { svg.appendChild(svgEl("rect", {x: m.l + i * bw + 1, width: bw - 2, y: ax.Y(c), height: Math.max(ax.Y(0) - ax.Y(c), 0), rx: 2, fill: color}));
+    pts.push([m.l + (i + .5) * bw, ax.Y(c / 2), tipf ? tipf(i, c, tot) : `${fmt(i / n)} to ${fmt((i + 1) / n)}: <b>${num(c)}</b> (${pct(c / tot, 1)})`]); });
+  hoverPoints(svg, pts);
+}
+const qText = i => QS.text[i], yesRate = i => QS.n_yes[i] / NI;
+const dirWord = a => a > .5 ? "higher" : "lower";
+const cut = () => CL.cuts[String(+ST.r)];
+const sName = k => SUB[k];
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+
+// ------------------------------------------------------------------ tabs
+const CHAPTERS = [...document.querySelectorAll("section.chapter")];
+let current = "c0";
+const RENDERED = {};
+function renderTabs() {
+  CHAPTERS.forEach(s => { const h = s.querySelector(".chead h2"); if (h) h.before(el("div", {class: "ctitle"}, esc(s.dataset.long || s.dataset.title))); });
+  $("tabs").innerHTML = CHAPTERS.map(s => `<button role="tab" data-id="${s.id}" aria-selected="${s.id === current}">${s.dataset.rn ? `<span class="rn">${s.dataset.rn}</span>` : ""}${esc(s.dataset.title)}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => showTab(b.dataset.id));
+  CHAPTERS.forEach((s, i) => { if (s.id === "c0") return;
+    const nav = el("nav", {class: "pager"}), btn = (t, label) => { const b = el("button", {}, `<span class="rn">${t.dataset.rn || "❦"}</span><span><small>${label}</small>${esc(t.dataset.title)}</span>`); b.onclick = () => { showTab(t.id); scrollTo(0, 0); }; return b; };
+    if (CHAPTERS[i - 1]) nav.appendChild(btn(CHAPTERS[i - 1], "previous"));
+    if (CHAPTERS[i + 1]) nav.appendChild(btn(CHAPTERS[i + 1], "next"));
+    s.appendChild(nav); });
+}
+function showTab(id) {
+  if (!$(id) || !$(id).classList.contains("chapter")) id = "c0";
+  current = id;
+  CHAPTERS.forEach(s => s.hidden = s.id !== id);
+  $("tabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.id === id));
+  if (history.replaceState) history.replaceState(null, "", "#" + id);
+  if (!RENDERED[id]) { RENDERED[id] = true; ({c0: renderC0, c1: renderC1, ca: renderCA, c2: renderC2, c3: renderC3, c4: renderC4, c5: renderC5, c7: renderC7})[id](); }
+}
+
+
+// ------------------------------------------------------------------ shared by the chapters
+const MAINCUT = CL.cuts[String(CM.r_main)], CC = CL.checks, MINN = M.min_n, NT = M.n_training;
+const has = v => v !== null && v !== undefined;
+const ivs = (x, d = 3) => x && has(x.value) ? `${fmt(x.value, d)} <span class="muted">(${fmt(x.lo, d)} to ${fmt(x.hi, d)})</span>` : "n/a";
+const ivp = x => x && has(x.value) ? `${pct(x.value)} <span class="muted">(${pct(x.lo)} to ${pct(x.hi)})</span>` : "n/a";
+const few = `<span class="muted" title="fewer than ${MINN} validation images">too few</span>`;
+const passAt = (d, t) => has(d.pres_dist) && d.pres_dist >= t.auroc_dist && d.yes_second >= t.yes && has(d.excess) && d.excess >= t.excess && d.ridge_total >= t.ridge;
+const SON = D.cmp.find(r => r.this), TEN = D.ten, TWO = D.two;
+const TRSHORT = MAINCUT.clusters.filter(d => d.pass_train), HELD = TRSHORT.filter(d => d.pass_val);
+const shortName = r => r.name.replace("Claude ", "");
+const mLabel = r => `${r.name}, ${r.score}`;
+const others3 = () => D.cmp.filter(r => r.this || !/Sonnet/.test(r.name));
+
+// ------------------------------------------------------------------ overview
+function renderC0() {
+  const T = TEN.all;
+  $("hero-eyebrow").textContent = `${M.version} · built ${M.built.slice(0, 10)} · scores on the validation images`;
+  $("hero-sub").textContent = `Claude Sonnet's answers to ${NQ} questions on dermoscopic and clinical images: models and clusters fixed on ${num(NT)} training images and scored once on ${num(NI)} validation images, the ten diagnostic subtypes first`;
+  $("hero-lede").innerHTML = `Each image is described by Sonnet's answers to ${NQ} yes-or-no questions. A ridge classifier fitted on the answers for ${num(NT)} training images names the correct one of ten subtypes on ${num(NI)} validation images it had not seen with a balanced accuracy of <b>${fmt(T.bacc.value)}</b> (95% interval ${fmt(T.bacc.lo)} to ${fmt(T.bacc.hi)}; macro-F1 ${fmt(T.f1.value)}; chance 0.10), and places the true subtype among its first three choices in ${pct(T.top3.value)} of them. `
+    + `Grouping the questions by how alike they are answered on the training images gives <b>${MAINCUT.clusters.length} clusters</b>; ${TRSHORT.length} of them single out one subtype, are affirmed together and carry weight in the classifier, and <b>${HELD.length} of these ${TRSHORT.length}</b> meet the same thresholds on the validation images. `
+    + `<span class="kw">Keywords: question-answer embedding; vision-language model; dermoscopy; interpretable classification; ten diagnostic subtypes.</span>`;
+  $("val-note").innerHTML = `<b>Validation.</b> Every score on this page is computed on the ${num(NI)} validation images of the 10,000-image ISIC set, which took no part in fitting the models, choosing a cutoff or defining the clusters; all of that was fixed on the training images and written down first (Methods). Intervals are 95% bootstrap intervals over patients. The one place where cross-validation scores on the training images appear is a table in Methods that sets them beside the validation scores. The test images have not been touched.`;
+  renderAbstract();
+  const rr = CC.rare, q = D.cmp.find(r => /Qwen/.test(r.name)), sub = q && q.all ? "all" : "unshared";
+  const lines = [["I", "c1", `<b>The answers.</b> ${pct(D.ans.yes_share)} of the ${num(D.ans.n_answers)} validation answers are "yes"; ${D.ans.under_5pct} of the ${NQ} questions are affirmed on fewer than 5% of the images.`],
+    ["I a", "ca", `<b>Appendix: three answering models.</b> Balanced accuracy over the ten subtypes on ${sub === "all" ? "all " + num(NI) : "the " + num(M.n_unshared) + " common"} validation images: ${others3().filter(r => r[sub]).map(r => `${shortName(r)} ${fmt(r[sub].bacc.value)}`).join(", ")}. Only Sonnet's answers are used in the chapters that follow.`],
+    ["II", "c2", `<b>The model: ten subtypes.</b> Balanced accuracy ${fmt(T.bacc.value)} (${fmt(T.bacc.lo)} to ${fmt(T.bacc.hi)}); per-subtype sensitivity from ${fmt(Math.min(...TEN.per.map(p => p.sens)))} to ${fmt(Math.max(...TEN.per.map(p => p.sens)))}.`],
+    ["III", "c3", `<b>Reference model: benign against malignant.</b> AUROC ${fmt(TWO.all.auroc.value, 3)}, against ${fmt(TWO.all.direct_auroc ? TWO.all.direct_auroc.value : null, 3)} for asking the model directly; at the cutoff fixed on the training images, sensitivity ${pct(TWO.all.sens_at_cutoff.value)} and specificity ${pct(TWO.all.spec_at_cutoff.value)}.`],
+    ["IV", "c4", `<b>Importance.</b> The coefficients of the ten-subtype model, read per subtype.`],
+    ["V", "c5", `<b>Clusters.</b> ${HELD.length} of the ${TRSHORT.length} clusters shortlisted on the training images pass the same thresholds on validation, and ${rr.of_which_strong_on_validation} of ${rr.strong_on_training_with_enough_images} rarely affirmed findings keep their tie to a subtype or a common cluster.`]];
+  $("summary").innerHTML = lines.map(([rn, id, t]) => `<div data-go="${id}"><span class="rn">${rn}</span><p>${t}</p></div>`).join("");
+  $("summary").querySelectorAll("div").forEach(d => d.onclick = () => { showTab(d.dataset.go); scrollTo(0, 0); });
+  $("foot").innerHTML = `${esc(M.title)}. ${esc(M.version)}. Built ${M.built} by stage S20 (run ${esc(M.run_id)}). Earlier pages: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first, on 1,000 images and 500 questions</a>; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second, on the training images with cross-validation scores</a>.`;
+}
+function renderAbstract() {
+  const ims = D.ga, thumb = g => `data:image/jpeg;base64,${D.thumbs[g.id].b}`;
+  const pn = (box, id, cls, k, body) => `<div class="pn ${cls}" tabindex="0" role="link" data-id="${id}" data-box="${box}"><div class="k"><span>${k}</span><span class="go">${$(id).dataset.rn || ""}</span></div>${body}</div>`;
+  const g3n = g => M.groups3.reduce((a, x, k) => a + (x === g ? M.sub_n[k] : 0), 0);
+  const last = NQ - 1, three = others3();
+  const gB = M.groups3.map((g, k) => g === "benign" ? k : -1).filter(k => k >= 0), gM = M.groups3.map((g, k) => g === "malignant" ? k : -1).filter(k => k >= 0);
+  const contrast = QS.ridge.map(r => mean(gM.map(k => r[k])) - mean(gB.map(k => r[k])));
+  const ix = contrast.map((v, q) => [q, v]).sort((a, b) => b[1] - a[1]);
+  const pick = [...ix.slice(0, 2), ...ix.slice(-2)], wmax = Math.max(...pick.map(([, v]) => Math.abs(v)));
+  const bar = w => { const f = Math.abs(w) / wmax * 40; return `<svg width="88" height="12"><line x1="44" x2="44" y1="0" y2="12" stroke="${PAL.ink3}"/><rect x="${w > 0 ? 44 : 44 - f}" y="2" width="${f}" height="8" rx="2" fill="${rgb(w > 0 ? PAL.pos : PAL.neg)}"/></svg>`; };
+  const stat = (b, s) => `<div class="stat3" style="margin-top:0"><div style="border:0;padding:0"><b>${b}</b><span>${s}</span></div></div>`;
+  $("ga").innerHTML =
+    `<div class="stack">` + pn("q", "c1", "dash", "Questions", `<div class="big">${NQ} questions <small>in ${D.ans.topics} topics</small></div>
+      <ol>${[0, 1, 2].map(q => `<li>${esc(qText(q))}</li>`).join("")}<li class="more">… and ${NQ - 3} more, each answered yes or no</li></ol>`)
+    + pn("im", "c1", "", "Images", `<div class="big">${num(NT)} + ${num(NI)} <small>ISIC images, ten subtypes</small></div>
+      <div class="thumbs">${ims.map(g => `<figure><img src="${thumb(g)}" alt="" style="border-color:${GRPCOL[g.group]}"><figcaption>${g.group}</figcaption></figure>`).join("")}</div>
+      <div class="s">${num(NT)} training images fix the models and the clusters; ${num(NI)} validation images score them (${g3n("benign")} benign, ${g3n("indeterminate")} indeterminate, ${g3n("malignant")} malignant)</div>`) + `</div>`
+    + pn("an", "c1", "", "Answers", `<div class="big">Claude Sonnet 5.5 <small>answers every question on every image</small></div>
+      ${ims.map(g => `<div class="ans"><img src="${thumb(g)}" alt="" style="border-color:${GRPCOL[g.group]}"><table>${[0, 1].map(q => `<tr><td>Q${q + 1}</td><td class="num">${fmt(g.p_yes[q])}</td></tr>`).join("")}<tr><td>…</td><td></td></tr><tr><td>Q${last + 1}</td><td class="num">${fmt(g.p_yes[last])}</td></tr></table></div>`).join("")}
+      ${stat(pct(D.ans.yes_share), `of the ${num(D.ans.n_answers)} validation answers are "yes"; each answer is a stated P(yes) with a confidence`)}`)
+    + pn("ten", "c2", "", "The model: ten subtypes", `<div class="big">Ridge regression <small>on the ${NQ} answers, fitted on the training images</small></div>
+      ${stat(fmt(TEN.all.bacc.value), `balanced accuracy over ten subtypes on validation (chance 0.10); true subtype among the first three choices for ${pct(TEN.all.top3.value)}`)}`)
+    + pn("imp", "c4", "", "Importance", `<div class="s">the coefficients of the ten-subtype model: which questions speak for each subtype</div>
+      <div class="wq"><div class="h">question</div><div class="h">benign | malignant</div>${pick.map(([q, w]) => `<div>${esc(qText(q))}</div><div>${bar(w)}</div>`).join("")}</div>`)
+    + pn("cl", "c5", "", "Clusters", stat(`${HELD.length} of ${TRSHORT.length}`, `clusters of questions that single out one subtype on the training images do so again on validation (${MAINCUT.clusters.length} clusters in all)`))
+    + pn("two", "c3", "", "Reference model: benign v. malignant", stat(`AUROC ${fmt(TWO.all.auroc.value)}`, `on validation, for a second ridge fitted on the same answers; a side reading that feeds nothing further`))
+    + pn("app", "ca", "", "Appendix: answering models", `<div class="s">${three.map(r => { const x = r.all || r.unshared; return `${esc(shortName(r))} <b style="font:600 16px var(--serif);color:var(--text-primary)">${fmt(x.bacc.value)}</b>`; }).join(" · ")}<br>balanced accuracy over ten subtypes on validation, same questions; a side branch that ends here</div>`)
+    + `<div class="lg"><span><i class="ln"></i>the main line of the analysis and its side branches</span><span><i class="ln light"></i>what the clusters take from the answers alone</span></div>`
+    + `<span class="elab" data-lab="sel">which clusters are kept and how they are named: diagnoses and the model's coefficients</span>`
+    + `<span class="elab" data-lab="grp">which questions group together: the answers alone</span>`
+    + `<svg class="edges" aria-hidden="true"></svg>`;
+  $("ga-cap").innerHTML = `Graphical abstract. Each box opens its chapter and shows its headline number on the validation images. Lines show what each step is computed from. The benign-against-malignant reference model is drawn from the answers because it is a second ridge fitted on them, not a reading of the ten-subtype model (that reading, and naevus against melanoma, are given inside chapter III). The answers of Qwen and SkinGPT-R1 in the appendix are used for nothing else on the page. Importance has the ten-subtype model as its only source. For the clusters, which questions group together comes from the correlations of the answers on the training images; which clusters are kept and how they are named uses the diagnoses and the model's coefficients.`;
+  $("ga").querySelectorAll(".pn[data-id]").forEach(p => { p.onclick = () => { showTab(p.dataset.id); scrollTo(0, 0); }; p.onkeydown = e => { if (e.key === "Enter") p.click(); }; });
+  if (window.ResizeObserver) new ResizeObserver(drawEdges).observe($("ga"));
+  requestAnimationFrame(drawEdges);
+}
+// Edges of the graphical abstract: [from, to, kind]. Drawn from the laid-out boxes, so they follow the grid.
+const EDGES = [["q", "an"], ["im", "an"], ["an", "ten"], ["ten", "imp"], ["ten", "cl"], ["an", "cl", "light"], ["an", "two"], ["an", "app"]];
+function drawEdges() {
+  const g = $("ga"), svg = g.querySelector("svg.edges"); if (!svg || !g.offsetWidth || getComputedStyle(svg).display === "none") return;
+  const R = g.getBoundingClientRect(), W = R.width, H = R.height;
+  const B = k => { const r = g.querySelector(`[data-box="${k}"]`).getBoundingClientRect(); return {l: r.left - R.left, r: r.right - R.left, t: r.top - R.top, b: r.bottom - R.top, cx: (r.left + r.right) / 2 - R.left, cy: (r.top + r.bottom) / 2 - R.top, w: r.width, h: r.height}; };
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", W); svg.setAttribute("height", H);
+  svg.innerHTML = `<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="${PAL.ink2}" stroke-width="1.6"/></marker><marker id="ahl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="${PAL.muted}" stroke-width="1.6"/></marker></defs>`;
+  const an = B("an"), ten = B("ten"), cl = B("cl"), y1 = cl.t + Math.min(30, cl.h * .3), y2 = cl.b - Math.min(26, cl.h * .25), xv = ten.l + ten.w * .22;
+  const path = {"q>an": b => `M${B("q").r},${B("q").cy} H${an.l}`, "im>an": b => `M${B("im").r},${B("im").cy} H${an.l}`,
+    "an>ten": () => `M${an.r},${ten.cy} H${ten.l}`, "ten>imp": () => { const i = B("imp"), y = Math.min(ten.cy, i.b - 12); return `M${ten.r},${y} H${i.l}`; },
+    "ten>cl": () => `M${xv},${ten.b} V${y1} H${cl.l}`, "an>cl": () => `M${an.r},${y2} H${cl.l}`,
+    "an>two": () => { const t = B("two"); return `M${an.r},${t.cy} H${t.l}`; }, "an>app": () => { const a = B("app"); return `M${an.cx},${an.b} V${a.t}`; }};
+  EDGES.forEach(([a, b, kind]) => svg.appendChild(svgEl("path", {d: path[`${a}>${b}`](), fill: "none", stroke: kind ? PAL.muted : PAL.ink2, "stroke-width": kind ? 1.3 : 1.7, "stroke-dasharray": kind ? "5 4" : "", "marker-end": `url(#${kind ? "ahl" : "ah"})`, "data-edge": `${a}>${b}`})));
+  const sel = g.querySelector('[data-lab="sel"]'), grp = g.querySelector('[data-lab="grp"]'), x0 = xv + 8, wl = cl.l - x0 - 12;
+  sel.style.cssText = `left:${x0}px;width:${wl}px;top:${y1 + 5}px`;
+  grp.style.cssText = `left:${an.r + 10}px;width:${xv - an.r - 16 + wl}px;top:${y2 + 5}px`;
+}
+
+// ------------------------------------------------------------------ I answers
+function renderC1() {
+  const A = D.ans;
+  $("c1-aim").innerHTML = `Claude Sonnet 5.5 was shown each of the ${num(NI)} validation images at full resolution and asked the same ${NQ} questions as on the training images, grouped into ${A.topics} topic prompts, plus one direct question ("Is this a malignant lesion?") in a prompt of its own. For every question it stated a probability that the answer is yes and a confidence. The validation images are one per lesion, from lesions that do not occur in the training split; ${num(NI - M.n_unshared)} of them come from patients who also have other lesions among the training images.`;
+  $("c1-find").innerHTML = `<div class="stat">${pct(A.yes_share)}<small>of validation answers are "yes"</small></div><div class="say">Sonnet affirms ${fmt(A.yes_per_image.mean, 1)} of the ${NQ} questions on an average validation image (on the training images the share of "yes" was ${pct(A.yes_share_training)}). ${A.under_5pct} questions are affirmed on fewer than 5% of the images and ${A.never_yes} on none, while ${A.over_50pct} are affirmed on more than half. How often a question is affirmed matters for chapter V: two questions that are almost never affirmed can only agree in how firmly the model says "no".</div>`;
+  $("c1-cap1").textContent = `All ${num(A.n_answers)} validation answers (${num(NI)} images × ${NQ} questions), in bins of 0.05. Hover for counts.`;
+  hist($("c1-hist"), A.p_hist, "stated P(yes)", PAL.c[0]);
+  const lowShare = A.p_hist.slice(0, 4).reduce((a, b) => a + b, 0) / A.n_answers;
+  $("c1-take1").textContent = `${pct(lowShare)} of the answers have P(yes) below 0.2, and the mean stated confidence is ${fmt(A.mean_conf)}. Most of what varies between images is therefore the degree of a "no".`;
+  const R = CM.rare, order = [...Array(NQ).keys()].sort((a, b) => QS.n_yes[b] - QS.n_yes[a]);
+  const band = i => QS.n_yes_training[i] < R.min_images ? 0 : QS.n_yes_training[i] <= R.max_images ? 1 : 2, bcol = [PAL.muted, PAL.c[1], PAL.c[0]];
+  const nb = [0, 1, 2].map(b => order.filter(i => band(i) === b).length);
+  $("c1-cap2").textContent = `Each of the ${NQ} questions, ordered by the share of validation images on which it is answered "yes" (P(yes) ≥ 0.5). The colour gives the group the question was placed in on the training images. Hover for the question.`;
+  $("c1-yleg").innerHTML = chips([[bcol[2], `often affirmed on training: ${pct(R.max_share)} of images or more (${nb[2]})`], [bcol[1], `rarely affirmed on training: ${R.min_images} images to ${pct(R.max_share)} (${nb[1]})`], [bcol[0], `fewer than ${R.min_images} training images (${nb[0]})`]]);
+  const svg = $("c1-yes"); svg.innerHTML = ""; const W = 480, H = 240, m = {l: 46, r: 10, t: 10, b: 34};
+  const ax = axes(svg, W, H, m, [0, NQ], [0, 1], "questions, most often affirmed first", "", {yt: [0, .25, .5, .75, 1], yf: v => pct(v)});
+  const pts = [];
+  order.forEach((i, r) => { const x = ax.X(r + .5), y = ax.Y(yesRate(i));
+    svg.appendChild(svgEl("rect", {x: x - 1.4, width: 2.8, y, height: Math.max(ax.Y(0) - y, 1.5), fill: bcol[band(i)]}));
+    pts.push([x, Math.min(y + 6, ax.Y(0)), `${esc(qText(i))}<br><span class="k">yes on</span> <b>${num(QS.n_yes[i])}</b> validation images (${pct(yesRate(i), 1)})<br><span class="k">on training</span> ${pct(QS.n_yes_training[i] / NT, 1)}`]); });
+  hoverPoints(svg, pts);
+  $("c1-take2").textContent = `The questions keep their place: those often affirmed on the training images are the ones often affirmed here. The middle group, affirmed on few images but on enough to study, is examined on its own in chapter V.`;
+  if (A.direct) {
+    $("c1-cap3").textContent = `Stated P(yes) to "Is this a malignant lesion?" on the validation images, asked in its own prompt and never used as a feature. One panel per diagnostic group.`;
+    $("c1-direct").innerHTML = "";
+    ["benign", "indeterminate", "malignant"].forEach(g => { const box = el("div", {}, `<p class="muted" style="margin:0 0 2px">${dot(GRPCOL[g])} ${g}: ${num(A.direct.n[g])} images, ${pct(A.direct.yes_share[g])} called malignant</p>`);
+      const s = svgEl("svg", {class: "plot", viewBox: "0 0 480 220"}); box.appendChild(s); $("c1-direct").appendChild(box); hist(s, A.direct.hist[g], "stated P(malignant)", GRPCOL[g]); });
+    $("c1-take3").textContent = `Asked directly, Sonnet calls ${pct(A.direct.yes_share.malignant)} of malignant and ${pct(A.direct.yes_share.benign)} of benign validation lesions malignant. This single answer is the reference that the question-based classifiers are compared with in chapter III.`;
+  }
+}
+
+// ------------------------------------------------------------------ II clusters
+const ST = {r: CM.r_main, view: "clusters", t: {...CM.default}, mxVal: "auroc", mxRows: "pass", sel: null, rare: "strong"};
+const passes = d => passAt(d, ST.t);
+const clName = d => d.n >= 2 ? `Cluster ${d.no}` : "Single question";
+const peakTxt = d => `most present in ${sName(d.pres)}, AUROC ${has(d.pres_auroc) ? fmt(d.pres_auroc, 3) : "not given"}`;
+const trTag = d => d.pass_train ? '<span class="always" title="passes the thresholds on the training images">training shortlist</span>' : "";
+const MXROWS = [["pass", "Clusters passing the thresholds of Fig. 5.1"], ["train", "The training shortlist"], ["all", "All clusters"], ["single", "All clusters and single questions"]];
+function memberRows(d) {
+  return d.members.map((q, j) => { const yr = d.yes[j], yin = D.ans.yes_by_subtype[q][d.pres], a = QS.auroc[q][d.pres];
+    return `<tr><td>${d.signs[j] < 0 ? '<span class="rev">reversed</span>' : ""}${esc(qText(q))}${q === d.central && d.n > 1 ? ' <span class="muted">(central)</span>' : ""}${yr >= .95 ? '<span class="always">nearly always yes</span>' : ""}<br><span class="muted">${esc(QS.topic[q])}</span></td>`
+      + `<td class="num">${pct(yr, 1)}<br><span class="muted">${num(QS.n_yes[q])} images</span></td>`
+      + `<td class="num">${has(yin) ? pct(yin, 1) : few}</td><td class="num">${has(a) ? fmt(a, 3) : few}</td></tr>`; }).join("");
+}
+function renderC5() {
+  const m = MAINCUT, nq = m.clusters.reduce((a, d) => a + d.n, 0), d0 = CM.default, onlyVal = CC.pass_on_validation_not_on_training, lost = TRSHORT.filter(d => !d.pass_val);
+  $("c5-aim").innerHTML = `This chapter comes after the model because it draws on it. It has two steps, and they use different information. Which questions group together is decided from the answers alone: no diagnosis and no model enters. Which clusters are then kept, and what each is called, uses the diagnoses (how well a cluster singles out one subtype) and the coefficients of the ten-subtype model of chapter II. For the grouping, questions are joined by agglomerative clustering on the distance 1 − |<i>ρ</i>| (Spearman correlation of the stated P(yes) across the ${num(NT)} training images), with complete linkage, so that every pair of questions in a cluster correlates at least as strongly as the cut, in the same or in the opposite direction. Members that move against a cluster's central question are reversed before anything is computed and are marked "reversed". Each cluster is named after the subtype in which it is most present, the one with the highest one-versus-rest AUROC on the training images. The clusters, their directions and their names are fixed there; every statistic shown in this chapter is then computed on the ${num(NI)} validation images.`;
+  $("c5-find").innerHTML = `<div class="stat">${HELD.length} of ${TRSHORT.length}<small>shortlisted clusters that pass again on validation</small></div><div class="say">On the training images, ${nq} of the ${NQ} questions form ${m.clusters.length} clusters at |<i>ρ</i>| ≥ ${CM.r_main} and ${m.singles.length} stand alone. ${TRSHORT.length} clusters met four thresholds there: an AUROC of at least ${fmt(.5 + d0.auroc_dist)} for the subtype they are named after, two questions each affirmed on at least ${pct(d0.yes)} of images, agreement between their yes and no answers at least ${fmt(d0.excess)} above chance, and a summed ridge weight of at least ${fmt(d0.ridge, 1)}. On the validation images ${HELD.length} of them meet the same thresholds${lost.length ? ` (cluster ${lost.map(d => d.no).join(", ")} falls just short: its agreement above chance is ${lost.map(d => fmt(d.excess)).join(", ")} against the threshold of ${fmt(d0.excess)})` : ""}${onlyVal.length ? `, and cluster ${onlyVal.join(", ")} passes on validation without having been on the training list` : ""}.</div>`;
+  $("c5-caveat").innerHTML = `<b>How to read this chapter.</b> The shortlist was selected by the diagnosis on the training images, so what counts here is whether it holds on images that played no part in the selection. The summed ridge weights are a property of the model fitted on the training images and are the same as there; everything else is a validation value. With ${num(NI)} images some counts are small: an AUROC is not given for a subtype with fewer than ${MINN} validation images, nor a share whose denominator is below ${MINN}, and agreement is measured only from questions affirmed on at least ${CM.yes_floor_images} validation images.`;
+  seg($("sc-view"), [["clusters", "Clusters"], ["rare", "Rarely affirmed findings"]], ST.view, v => { ST.view = v; drawSliders(); drawScatter(); });
+  seg($("sc-r"), CM.r_grid.map(r => [r, r.toFixed(1)]), ST.r, v => { ST.r = +v; ST.sel = null; drawScatter(); drawMatrix(); });
+  drawSliders(); drawScatter();
+  const na = CC.named_subtype_auroc_training_vs_validation, nh = CC.named_subtype_is_highest_on_validation;
+  $("c5-take1").innerHTML = `The clusters behave on the validation images much as they did on the training images: the AUROC for the named subtype changes by ${na.mean_change > 0 ? "+" : ""}${fmt(na.mean_change, 3)} on average (rank correlation between the two sets ${fmt(na.spearman)}), and in ${nh.n} of ${nh.of} clusters the named subtype is again the one with the highest AUROC. What separates the clusters is still the vertical axis: many join one often-affirmed question to others that are almost never affirmed, so that their agreement lies in the degree of a "no" and not in shared "yes" answers.`;
+  seg($("mx-val"), [["auroc", "One-versus-rest AUROC (validation)"], ["ridge", "Summed ridge coefficient (model fitted on training)"], ["aff", "Share of the subtype's validation images affirming it"]], ST.mxVal, v => { ST.mxVal = v; drawMatrix(); });
+  seg($("mx-rows"), MXROWS, ST.mxRows, v => { ST.mxRows = v; drawMatrix(); });
+  $("c5-cap2").innerHTML = `Rows are clusters, ordered by the subtype they are named after (outlined cell); columns are the ten subtypes with their number of validation images. Red marks subtypes in which the cluster is present more than elsewhere, blue those in which it is absent. The thresholds and the cut are those set in Fig. 5.1. Select a row for its questions, their yes rates and example images. Cluster numbers follow the clustering tree and change with the cut.`;
+  drawMatrix();
+  $("c5-take2").innerHTML = `A row that is red in one column and blue in others describes a feature group present in one subtype and absent elsewhere. The clusters of keratinising and sun-damaged skin are named after the epidermal subtypes in which they are present; their deepest blue is in the benign melanocytic column, since naevi lack them. The ridge view shows the same clusters as the classifier weighs them once every other question is accounted for, so the two views need not agree in sign.`;
+  drawRare(); drawChecks();
+}
+const SL = [["auroc_dist", "AUROC for the named subtype at least", 0, .45, .01, v => fmt(.5 + v)],
+  ["yes", "Two members each affirmed on at least", 0, .5, .005, v => `${pct(v, 1)} of images (${num(Math.round(v * NI))})`],
+  ["excess", "Agreement in yes and no above chance, at least", 0, .8, .01, v => fmt(v)],
+  ["ridge", "Summed ridge weight at least", 0, 3.5, .1, v => `${fmt(v, 1)} (one question: median ${fmt(CM.single_question_ridge_median, 1)})`]];
+function drawSliders() {
+  const box = $("sc-sliders"); box.innerHTML = "";
+  SL.forEach(([k, label, lo, hi, step, f]) => { const lab = el("label", {class: ST.view === "rare" ? "off" : ""}, `${label} <output>${f(ST.t[k])}</output>`);
+    const inp = el("input", {type: "range", min: lo, max: hi, step, value: ST.t[k], "aria-label": label}); if (ST.view === "rare") inp.disabled = true;
+    inp.oninput = () => { ST.t[k] = +inp.value; lab.querySelector("output").textContent = f(ST.t[k]); drawScatter(); if (ST.mxRows === "pass") drawMatrix(); };
+    lab.appendChild(inp); box.appendChild(lab); });
+  const b = el("button", {class: "dl", style: "align-self:end;justify-self:start"}, "Reset to the thresholds fixed on the training images");
+  b.onclick = () => { ST.t = {...CM.default}; drawSliders(); drawScatter(); drawMatrix(); }; box.appendChild(b);
+}
+function openCluster(d, ok) {
+  ST.sel = d.no;
+  if ((ST.mxRows === "pass" && !ok) || (ST.mxRows === "train" && !d.pass_train)) { ST.mxRows = "all"; seg($("mx-rows"), MXROWS, ST.mxRows, v => { ST.mxRows = v; drawMatrix(); }); }
+  drawMatrix(); $("mx-detail").scrollIntoView({behavior: "smooth", block: "center"});
+}
+function drawScatter() {
+  const svg = $("sc-svg"); svg.innerHTML = ""; const W = 980, H = 440, m = {l: 62, r: 30, t: 14, b: 78}, rare = ST.view === "rare";
+  const xs = rare ? [0, 1] : [0, .5], ys = rare ? [0, 1] : [-.1, .7];
+  const ax = axes(svg, W, H, m, xs, ys, rare ? "share of the images with the finding that are the subtype it points to" : "one-versus-rest AUROC on validation for the subtype the cluster is named after",
+    rare ? "share of the finding's images on which its cluster is also present" : "agreement in yes and no above chance (validation)",
+    rare ? {xt: [0, .25, .5, .75, 1], xgrid: true, yt: [0, .25, .5, .75, 1], xf: v => pct(v), yf: v => pct(v)}
+      : {xt: [0, .1, .2, .3, .4, .5], xgrid: true, yt: [0, .2, .4, .6], xf: v => fmt(.5 + v, 1), yf: v => fmt(v, 1)});
+  const items = rare ? CL.rare.filter(r => r.enough && has(r.top_share)).map(r => ({r, x: r.top_share, y: r.inside, sub: r.top, ok: r.strong_occurs_with || r.strong_subtype, ring: r.tr.strong_occurs_with || r.tr.strong_subtype}))
+    : cut().clusters.map(d => ({d, x: has(d.pres_dist) ? Math.max(d.pres_dist, 0) : 0, y: d.excess, sub: d.pres, ok: passes(d), ring: d.pass_train}));
+  const yNA = H - m.b + 44;
+  svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: yNA, y2: yNA, stroke: PAL.grid, "stroke-dasharray": "2 3"}));
+  svgText(svg, m.l - 6, yNA + 4, "n/a", {"text-anchor": "end", style: `font-size:11px;fill:${PAL.ink3}`});
+  const dash = {stroke: PAL.accent, "stroke-dasharray": "4 3", "stroke-width": 1.2};
+  if (!rare) { const tx = ax.X(ST.t.auroc_dist), ty = ax.Y(Math.min(ST.t.excess, ys[1]));
+    svg.appendChild(svgEl("line", {x1: tx, x2: tx, y1: m.t, y2: H - m.b, ...dash})); svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: ty, y2: ty, ...dash}));
+    svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: ax.Y(0), y2: ax.Y(0), stroke: PAL.ink3, "stroke-width": 1})); }
+  else { const ty = ax.Y(CM.rare.occurs_with_inside), tx = ax.X(CM.rare.subtype_share); svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: ty, y2: ty, ...dash})); svg.appendChild(svgEl("line", {x1: tx, x2: tx, y1: m.t, y2: H - m.b, ...dash})); }
+  const pts = [];
+  items.sort((a, b) => a.ok - b.ok).forEach(it => { const x = ax.X(Math.min(it.x, xs[1])), y = has(it.y) ? ax.Y(Math.max(ys[0], Math.min(ys[1], it.y))) : yNA;
+    svg.appendChild(svgEl("circle", {cx: x, cy: y, r: 7, fill: SUBCOL[it.sub], "fill-opacity": it.ok ? 1 : .25, stroke: it.ring ? PAL.ink : PAL.surf, "stroke-width": it.ring ? 2.2 : 2, "stroke-opacity": it.ring ? 1 : 1}));
+    let html;
+    if (rare) { const r = it.r; html = `<b>${esc(findingName(r))}</b><br><span class="k">yes on</span> ${num(r.n_yes)} validation images<br><span class="k">of these,</span> ${pct(r.top_share)} <span class="k">are</span> ${esc(sName(r.top))} <span class="k">(${pct(r.top_base, 1)} of all images)</span><br><span class="k">cluster also present on</span> ${has(r.inside) ? pct(r.inside) : "n/a"} <span class="k">of them (${has(r.base) ? pct(r.base) : "n/a"} of all images)</span>`; }
+    else { const d = it.d; html = `<b>${clName(d)}</b>: ${esc(qText(d.central))} <span class="k">(${d.n} questions)</span><br><span class="k">named after</span> ${esc(sName(d.pres))}: <span class="k">AUROC</span> ${fmt(d.pres_auroc, 3)} <span class="k">(training ${fmt(d.tr.pres_auroc, 3)})</span><br><span class="k">agreement above chance</span> ${fmt(d.excess)} <span class="k">(training ${fmt(d.tr.excess)}); overlap ${fmt(d.overlap)}, expected ${fmt(d.expected)}, φ ${fmt(d.phi)}</span><br><span class="k">yes rates, highest and second</span> ${pct(d.yes_top, 1)}, ${pct(d.yes_second, 1)}<br><span class="k">summed ridge weight</span> ${fmt(d.ridge_total)}${d.pass_train ? "<br><i>on the training shortlist</i>" : ""}${d.set_aside ? "<br><i>set aside: no member affirmed often enough</i>" : ""}`; }
+    pts.push([x, y, html, rare ? null : () => openCluster(it.d, it.ok)]); });
+  hoverPoints(svg, pts);
+  $("sc-key").innerHTML = chips(SUB.map((s, k) => [SUBCOL[k], s])) + `<span class="muted" style="font:12px var(--sans)">Colour: the subtype ${rare ? "the finding points to" : "the cluster is named after"}. Dark outline: ${rare ? "strongly associated" : "on the shortlist"} on the training images. Faded: does not pass ${rare ? "either rule" : "the thresholds"} on validation. Dashed lines mark the thresholds.</span>`;
+  $("c5-cap1").innerHTML = rare ? `One point per rarely affirmed finding with at least ${MINN} validation images. Horizontal: of the validation images on which the finding is reported, the share that belong to the subtype it points to. Vertical: the share of those images on which the common cluster it occurs with is also affirmed. The sliders do not apply to this view; the full list is Table 5.3.`
+    : `One point per cluster at the chosen cut. Horizontal: the one-versus-rest AUROC, on the validation images, for the subtype the cluster is named after. Vertical: how much more often the members agree in plain yes and no than unrelated questions with the same yes rates would. Of the images on which one member is answered "yes", we take the share on which another member agrees, and subtract the share expected by chance; 0 means no agreement beyond chance. Clusters whose agreement cannot be measured, because no member is affirmed on enough images, sit on the strip marked n/a. Move the sliders to change the thresholds; the list beneath follows. Selecting a point opens the cluster in Fig. 5.2.`;
+  const box = $("sc-list"); box.innerHTML = "";
+  if (rare) { const rr = CC.rare; $("sc-count").innerHTML = `<b>${rr.of_which_strong_on_validation}</b> of the ${rr.strong_on_training_with_enough_images} findings that were strongly associated on the training images and have at least ${MINN} validation images are strongly associated again (Table 5.3).`; return; }
+  const all = cut().clusters, ok = all.filter(passes).sort((a, b) => a.pres - b.pres || b.pres_auroc - a.pres_auroc), tr = all.filter(d => d.pass_train);
+  $("sc-count").innerHTML = `<b>${ok.length}</b> of ${all.length} clusters at |ρ| ≥ ${(+ST.r).toFixed(1)} pass all four thresholds on the validation images, holding ${ok.reduce((a, d) => a + d.n, 0)} questions and named after ${new Set(ok.map(d => d.pres)).size} of the ten subtypes. ${tr.filter(passes).length} of the ${tr.length} on the training shortlist are among them.`;
+  ok.concat(tr.filter(d => !passes(d))).forEach(d => { const det = el("details", {class: "cli"}), okk = passes(d);
+    det.innerHTML = `<summary>${subDot(d.pres)}<span><b>${clName(d)}</b>: ${esc(peakTxt(d))} <span class="muted">· ${d.n} questions</span> ${trTag(d)}${okk ? "" : ' <span class="rev">does not pass on validation</span>'}<span class="st">${d.members.map((q, j) => (d.signs[j] < 0 ? "(reversed) " : "") + esc(qText(q))).join(" · ")}</span>`
+      + `<span class="st">agreement above chance ${fmt(d.excess)} (overlap ${fmt(d.overlap)}, expected ${fmt(d.expected)}; φ ${fmt(d.phi)}); most absent in ${esc(sName(d.absent))} (${fmt(d.absent_auroc, 3)}); summed ridge weight ${fmt(d.ridge_total)}; on training: AUROC ${fmt(d.tr.pres_auroc, 3)}, agreement above chance ${fmt(d.tr.excess)}</span></span></summary>`
+      + `<div class="body"><table><tr><th>Question</th><th class="num">Answered yes (validation)</th><th class="num">Yes within ${esc(sName(d.pres))}</th><th class="num">Own AUROC for it</th></tr>${memberRows(d)}</table></div>`;
+    box.appendChild(det); });
+}
+function matrixRows() {
+  const c = cut(); let rows = ST.mxRows === "pass" ? c.clusters.filter(passes) : ST.mxRows === "train" ? c.clusters.filter(d => d.pass_train) : c.clusters.slice();
+  if (ST.mxRows === "single") rows = rows.concat(c.singles);
+  return rows.sort((a, b) => a.pres - b.pres || (b.pres_auroc || 0) - (a.pres_auroc || 0));
+}
+const isSel = d => ST.sel !== null && (d.n >= 2 ? ST.sel === d.no : ST.sel === "q" + d.central);
+function drawMatrix() {
+  const rows = matrixRows(), v = ST.mxVal, tab = $("mx");
+  const rmax = Math.max(...cut().clusters.concat(cut().singles).flatMap(d => d.ridge.map(Math.abs)), .1);
+  $("mx-grad").innerHTML = v === "auroc" ? gradHTML("div", "0.1", "0.9", "AUROC on validation of the cluster's score for the subtype against the other nine; neutral at 0.5 (no separation), red where the cluster is present more in the subtype, blue where it is absent")
+    : v === "ridge" ? gradHTML("div", "−" + fmt(rmax, 1), "+" + fmt(rmax, 1), "members' standardised ridge coefficients for the subtype in the model fitted on the training images, summed with reversed members sign-aligned; red speaks for the subtype, blue against")
+    : gradHTML("seq", "0%", "60% or more", "share of the subtype's validation images on which more than half of the cluster's members are answered in its direction");
+  const blank = [[236, 233, 226], "–"];
+  const cellOf = (d, k) => v === "auroc" ? (has(d.auroc[k]) ? [divRGB((d.auroc[k] - .5) / .4), fmt(d.auroc[k], 2)] : blank) : v === "ridge" ? [divRGB(d.ridge[k] / rmax), (d.ridge[k] > 0 ? "+" : "") + fmt(d.ridge[k], 2)] : (has(d.aff_sub[k]) ? [seqRGB(d.aff_sub[k] / .6), pct(d.aff_sub[k])] : blank);
+  let h = `<tr><th style="width:auto">Cluster (central question)</th>${SUB.map((s, k) => `<th class="sub"><i style="background:${SUBCOL[k]}"></i>${esc(s)}<br><span class="muted" style="font-weight:400">${num(M.sub_n[k])}</span></th>`).join("")}</tr>`;
+  if (!rows.length) h += `<tr><td colspan="${K + 1}" class="muted" style="padding:16px">No cluster passes the present thresholds. Lower a threshold in Fig. 5.1 or show all clusters.</td></tr>`;
+  let last = -1;
+  rows.forEach((d, i) => { if (d.pres !== last) { last = d.pres; h += `<tr class="grp"><td colspan="${K + 1}">${subDot(d.pres)} named after ${esc(sName(d.pres))}, the subtype in which they are most present</td></tr>`; }
+    h += `<tr data-i="${i}" class="${isSel(d) ? "sel" : ""}"><td class="rl" title="${esc(d.members.map(q => qText(q)).join(" | "))}"><b>${d.n >= 2 ? "Cluster " + d.no : "Single"}</b> · ${esc(qText(d.central))} ${trTag(d)}<small>${d.n >= 2 ? `${d.n} questions${d.signs.some(s => s < 0) ? ", " + d.signs.filter(s => s < 0).length + " reversed" : ""}; ` : ""}yes on ${pct(d.yes_top, 1)}${d.n >= 2 ? " and " + pct(d.yes_second, 1) : ""} of validation images${d.set_aside ? "; set aside" : ""}</small></td>`
+      + SUB.map((s, k) => { const [c, t] = cellOf(d, k); return `<td class="cell" style="${cellStyle(c)}${k === d.pres ? ";outline:2px solid " + PAL.ink + ";outline-offset:-2px" : ""}" title="${esc(s)} (${M.sub_n[k]} validation images): AUROC ${has(d.auroc[k]) ? fmt(d.auroc[k], 3) : "not given"}, summed ridge ${fmt(d.ridge[k], 2)}, affirmed on ${has(d.aff_sub[k]) ? pct(d.aff_sub[k], 1) : "n/a"} of its images">${t}</td>`; }).join("") + `</tr>`; });
+  tab.innerHTML = h;
+  tab.querySelectorAll("tr[data-i]").forEach(tr => tr.onclick = () => { const d = rows[+tr.dataset.i]; ST.sel = d.n >= 2 ? d.no : "q" + d.central; drawMatrix(); });
+  drawDetail(rows.find(isSel) || cut().clusters.concat(cut().singles).find(isSel));
+}
+function drawDetail(d) {
+  const box = $("mx-detail");
+  if (!d) { box.innerHTML = `<span class="muted">Select a row of the matrix, or a point of Fig. 5.1, to see the cluster's questions, how often each is affirmed, and example images.</span>`; return; }
+  const bars = `<div class="bars" style="grid-template-columns:200px 1fr 46px">` + SUB.map((s, k) => { const a = d.auroc[k]; if (!has(a)) return `<span>${subDot(k)} ${esc(s)}</span><span class="muted">fewer than ${MINN} images</span><span></span>`; const w = Math.min(Math.abs(a - .5) / .5, 1) * 50;
+    return `<span>${subDot(k)} ${esc(s)}</span><span class="track"><span class="zero"></span><span class="b" style="left:${a < .5 ? 50 - w : 50}%;width:${w}%;background:${rgb(a < .5 ? PAL.neg : PAL.pos)}"></span></span><span class="num">${fmt(a, 3)}</span>`; }).join("") + `</div>`;
+  const ex = (d.examples || []).filter(i => D.thumbs[i]);
+  box.innerHTML = `<h4>${clName(d)}: ${esc(qText(d.central))} ${trTag(d)}</h4>`
+    + `<dl class="kv"><dt>Named after</dt><dd>${subDot(d.pres)} ${esc(sName(d.pres))}, in which it is most present: AUROC ${fmt(d.pres_auroc, 3)} on validation, ${fmt(d.tr.pres_auroc, 3)} on training. Next highest on validation: ${esc(sName(d.pres2))} (${fmt(d.pres2_auroc, 3)})${d.val_pres !== d.pres ? `; on validation the highest is ${esc(sName(d.val_pres))}` : ""}</dd>`
+    + `<dt>Most absent in</dt><dd>${subDot(d.absent)} ${esc(sName(d.absent))}, AUROC ${fmt(d.absent_auroc, 3)}</dd>`
+    + (d.n >= 2 ? `<dt>Correlation inside</dt><dd>on validation, mean |ρ| ${fmt(d.mean_abs_rho)}, smallest ${fmt(d.min_abs_rho)}; ${pct(d.same_prompt_pair_share)} of its pairs were asked in the same prompt</dd>`
+      + `<dt>Agreement in yes and no</dt><dd>${has(d.excess) ? `${fmt(d.excess)} above chance on validation (overlap ${fmt(d.overlap)} against ${fmt(d.expected)} expected for unrelated questions; φ ${fmt(d.phi)}); on training ${fmt(d.tr.excess)} above chance` : `not measured: no member is affirmed on at least ${CM.yes_floor_images} validation images`}</dd>` : "")
+    + `<dt>Affirmed</dt><dd>on ${pct(d.affirmed, 1)} of all validation images${has(d.aff_sub[d.pres]) ? `, and on ${pct(d.aff_sub[d.pres], 1)} of ${esc(sName(d.pres))} images` : ""}</dd>`
+    + `<dt>Ridge</dt><dd>in the model fitted on the training images: summed coefficient for ${esc(sName(d.pres))} ${d.ridge_pres > 0 ? "+" : ""}${fmt(d.ridge_pres)}; total over the ten subtypes ${fmt(d.ridge_total)}</dd>`
+    + (d.n >= 2 ? `<dt>Thresholds</dt><dd>${d.pass_train ? "passed" : "not passed"} on the training images; ${d.pass_val ? "passed" : "not passed"} on the validation images</dd>` : "") + `</dl>`
+    + `<div class="grid2 wide-l" style="gap:18px"><div><table><tr><th>Question</th><th class="num">Answered yes (validation)</th><th class="num">Yes within the named subtype</th><th class="num">Own AUROC for it</th></tr>${memberRows(d)}</table></div>`
+    + `<div><p class="muted" style="margin:0 0 4px">AUROC on validation of the cluster's score for each subtype against the rest (0.5 at the centre line)</p>${bars}</div></div>`
+    + (ex.length ? `<p class="muted" style="margin:12px 0 4px">The ${ex.length} validation images with the highest score for this cluster (among ties, the first in the list), with their subtype</p><div class="thumbgrid">${ex.map(i => `<figure><img alt="" src="data:image/jpeg;base64,${D.thumbs[i].b}" style="border-color:${SUBCOL[D.thumbs[i].s]}"><figcaption>${esc(i)}<br>${esc(sName(D.thumbs[i].s))}</figcaption></figure>`).join("")}</div>` : "");
+}
+const TRCL = {}; MAINCUT.clusters.concat(MAINCUT.singles).forEach(d => TRCL[d.central] = d);
+const findingName = r => r.kind === "question" ? qText(r.ref) : qText(MAINCUT.clusters.find(d => d.no === r.ref).central);
+function drawRare() {
+  const R = CM.rare, rr = CC.rare;
+  seg($("rare-rows"), [["strong", "Strongly associated on the training images"], ["all", "All in the band"]], ST.rare, v => { ST.rare = v; drawRare(); });
+  const all = CL.rare, rows = (ST.rare === "strong" ? all.filter(r => r.tr.strong_occurs_with || r.tr.strong_subtype) : all).slice().sort((a, b) => b.enough - a.enough || (b.top_share || 0) - (a.top_share || 0));
+  $("c5-cap4").innerHTML = `These are findings the model reports on only a few images: on the training images, at least ${R.min_images} of them but fewer than ${pct(R.max_share)}. Rare as they are, many point strongly to one subtype, or occur almost only on images where a common cluster of questions is also affirmed. ${all.filter(r => r.kind === "question").length} questions and ${all.filter(r => r.kind === "cluster").length} clusters fall in the band; the subtype and the cluster named for each were fixed on the training images, and the numbers are from the validation images. ${rr.with_enough_images} of the ${rr.items} are reported on at least ${MINN} validation images; for the others no percentage is given. Of the ${rr.strong_on_training_with_enough_images} that were strongly associated on the training images and have enough validation images, ${rr.of_which_strong_on_validation} are again (at least ${pct(R.subtype_share)} of the finding's images in one subtype and ${R.subtype_ratio} times that subtype's share of the set, or at least ${pct(R.occurs_with_inside)} of them on images where the cluster is also present, ${Math.round(100 * R.occurs_with_excess)} points above the cluster's share of the set).`;
+  $("rare-legend").innerHTML = `Each "x against y" cell compares the finding in the named group (x) with the whole validation set (y). <i>n</i> is the number of validation images on which the finding is answered "yes".`;
+  const ag = (a, b, d = 0) => has(a) ? `<b>${pct(a, d)}</b> against ${pct(b, d)}` : few;
+  const cname = r => { if (!has(r.occurs_with_central)) return `<span class="muted">none</span>`; const c = TRCL[r.occurs_with_central]; return (c.n >= 2 ? `Cluster ${c.no}: ` : "") + esc(qText(c.central)) + (r.occurs_with_own ? ` <span class="muted">(its own cluster, without this finding)</span>` : ""); };
+  $("rare-tab").innerHTML = `<tr><th>Finding</th><th>Subtype it points to</th><th class="num">Frequency in that subtype, against all images</th><th class="num">Images with the finding that are that subtype</th><th>Cluster it occurs with</th><th class="num">Frequency when that cluster is present</th><th class="num">Finding's images on which the cluster is also present</th></tr>`
+    + rows.map(r => `<tr><td>${esc(findingName(r))}${r.kind === "cluster" ? ` <span class="muted">(cluster ${r.ref}, ${MAINCUT.clusters.find(d => d.no === r.ref).n} questions)</span>` : ""}</td>`
+      + `<td>${subDot(r.top)} ${esc(sName(r.top))}</td>`
+      + `<td class="num">${has(r.within) ? ag(r.within, r.rate, 1) : few}<br><span class="muted"><i>n</i> = ${num(r.n_yes)}</span></td>`
+      + `<td class="num">${r.enough ? ag(r.top_share, r.top_base) : few}</td>`
+      + `<td>${cname(r)}</td>`
+      + `<td class="num">${has(r.given) ? `<b>${pct(r.given, 1)}</b> <span class="muted">of ${num(r.cluster_n)} images</span>` : (has(r.occurs_with_central) ? few : "")}</td>`
+      + `<td class="num">${has(r.occurs_with_central) ? (r.enough ? ag(r.inside, r.base) : few) : ""}</td></tr>`).join("");
+  $("c5-take4").innerHTML = `These are specific features that the model reports on few images, but not at random: where a finding is reported, the image is far more often of one subtype than the subtype's share of the set would give, and the finding sits inside a broader, often-affirmed group. They are candidates for the named dermoscopic structures a dermatologist would recognise, and a list to review individually rather than a set selected by a threshold.`;
+}
+function drawChecks() {
+  const c = D.checks, cc = CC, tc = CL.train_checks, sa = cc.training_subsamples_of_validation_size_ari, sh = cc.shuffled_labels, s15 = tc.s15;
+  const items = [["No image or lesion in both sets", `${c.images_in_both_splits} images and ${c.lesions_in_both_splits} lesions occur in both the training and the validation split. ${c.validation_images_whose_patient_is_in_training} validation images come from a patient who has other lesions in training; scores without them are given in chapter II.`],
+    ["Clusters fixed beforehand", `The clusters, the direction of every member and the subtype each cluster is named after were computed on the training images and read from that stage's output; the validation answers were only described with them.`],
+    ["Direction of the reversed members", `Of the ${cc.pairs_inside_clusters_on_validation} pairs of questions inside a cluster, ${cc.sign_conflicts_on_validation[String(CM.r_main)]} correlate against the cluster's direction on the validation images. A value above zero would mean that a reversal fixed on training does not hold.`],
+    ["The same clusters from the validation answers", `Clustering the validation answers afresh gives a partition that agrees with the training clusters at an adjusted Rand index of ${fmt(cc.validation_clustering_ari_with_training)} (1 is identical, 0 is chance). The yardstick is a random ${num(NI)} of the training images clustered the same way, which agree with the full training clustering at ${fmt(sa.mean)} on average (${fmt(sa.min)} to ${fmt(sa.max)} over ${sa.n} draws). ${cc.of_which_together_on_validation} of the ${cc.pairs_together_on_training} pairs that share a training cluster share one on validation; training subsamples keep ${pct(cc.training_subsamples_share_of_pairs_kept)}. So the validation clustering is somewhat less alike than sample size alone explains, with about two thirds of the pairings recovered.`],
+    ["Named subtype", `In ${cc.named_subtype_is_highest_on_validation.n} of ${cc.named_subtype_is_highest_on_validation.of} clusters the subtype the cluster was named after on training has the highest AUROC on validation too.`],
+    ["AUROC with shuffled labels", `With the validation subtype labels shuffled across images (${sh.n_perm} times) the cluster AUROCs average ${fmt(sh.mean_auroc, 3)}, and a cluster's largest distance from 0.5 over the ten subtypes reaches ${fmt(sh.best_dist_95, 3)} in 5% of shuffles. That is larger than on the training images (${fmt(tc.shuffled_labels.best_dist_95, 3)}) because the smallest subtype has ${Math.min(...M.sub_n)} validation images; the threshold of ${fmt(.5 + CM.default.auroc_dist)} applies to the named subtype only, which is fixed beforehand.`],
+    ["Chance level of the correlations (training)", `With each question's answers shuffled across the training images, the largest |ρ| between any two questions is ${fmt(s15.null_max_abs_rho)}, far below the cut of ${CM.r_main}.`],
+    ["Questions asked in the same prompt (training)", `${pct(s15.same_prompt_share_of_strong_pairs)} of the pairs at ρ ≥ ${CM.r_main} share a prompt, against ${pct(s15.same_prompt_base_rate)} of all pairs. Sharing a prompt raises agreement, so each cluster's share of same-prompt pairs is given in its detail.`],
+    ["Ridge coefficients", `All ${tc.ridge_coefficients.questions_covered} questions have coefficients in the ten-subtype model fitted on the ${num(tc.ridge_coefficients.n_images)} training images (λ = ${fmt(tc.ridge_coefficients.lambda, 0)}); they are not refitted on validation.`]];
+  $("c5-checks").innerHTML = items.map(([t, d]) => `<li><b>${t}</b>${d}</li>`).join("");
+}
+
+// ------------------------------------------------------------------ III ten subtypes
+const TENST = {m: "sens"};
+function renderC2() {
+  const T = TEN.all, U = TEN.unshared;
+  $("c2-aim").innerHTML = `L2-penalised multinomial logistic regression (ridge) on the standardised Directional Scores of the ${NQ} questions, fitted once on all ${num(NT)} training images with its penalty chosen by cross-validation there, and then applied unchanged to the ${num(NI)} validation images. The subtypes are of unequal size (${Math.min(...M.sub_n)} to ${Math.max(...M.sub_n)} validation images), so balanced accuracy, the mean of the ten sensitivities, is the main score. Intervals are 95% bootstrap intervals from ${num(M.n_boot)} resamples of the validation patients.`;
+  $("c2-find").innerHTML = `<div class="stat">${fmt(T.bacc.value)}<small>balanced accuracy on validation, ten subtypes (chance 0.10)</small></div><div class="say">On the ${num(NI)} validation images the balanced accuracy is ${fmt(T.bacc.value, 3)} (95% interval ${fmt(T.bacc.lo, 3)} to ${fmt(T.bacc.hi, 3)}) and the macro-F1 ${fmt(T.f1.value, 3)} (${fmt(T.f1.lo, 3)} to ${fmt(T.f1.hi, 3)}). The true subtype is among the first three choices in ${pct(T.top3.value)} of images. ${U ? `Leaving out the ${num(NI - M.n_unshared)} images whose patient also has training images gives ${fmt(U.bacc.value, 3)} (${fmt(U.bacc.lo, 3)} to ${fmt(U.bacc.hi, 3)}).` : ""}</div>`;
+  const tiles = [[fmt(T.bacc.value), `balanced accuracy: the mean of the ten sensitivities, so each subtype counts equally (${fmt(T.bacc.lo)} to ${fmt(T.bacc.hi)})`], [fmt(T.f1.value), `macro-F1: the mean over subtypes of the harmonic mean of sensitivity and precision (${fmt(T.f1.lo)} to ${fmt(T.f1.hi)})`],
+    [pct(T.accuracy.value), "of images given their true subtype (plain accuracy, dominated by the large subtypes)"], [pct(T.top2.value), "with the true subtype among the first two choices"], [pct(T.top3.value), "among the first three"],
+    [pct(TEN.errors_same_group), `of the ${num(TEN.n_errors)} errors stay within the same group (benign, indeterminate or malignant)`]];
+  $("c2-tiles").innerHTML = tiles.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  seg($("c2-met"), [["sens", "Sensitivity"], ["prec", "Precision"], ["f1", "F1"], ["auroc", "AUROC against the rest"]], TENST.m, v => { TENST.m = v; drawPer(); });
+  $("c2-cap1").textContent = `One bar per subtype, coloured as elsewhere on the page, with the number of validation images beneath the name. Sensitivity is the share of a subtype's images assigned to it (the line is its 95% bootstrap interval); precision is the share of images assigned to a subtype that belong to it.`;
+  drawPer();
+  const best = [...TEN.per].sort((a, b) => b.sens - a.sens), worst = best[best.length - 1], au = TEN.per.filter(p => has(p.auroc)).map(p => p.auroc), small = TEN.per.filter(p => p.n < 50);
+  $("c2-take1").innerHTML = `Of the ten, ${esc(best[0].subtype)} is recognised best (sensitivity ${fmt(best[0].sens)}) and ${esc(worst.subtype)} worst (${fmt(worst.sens)}; most often taken for ${esc(worst.confused)}). Every subtype is nonetheless ranked well above chance against the rest (AUROC ${fmt(Math.min(...au))} to ${fmt(Math.max(...au))}), so the errors are mostly near misses between neighbouring entities.${small.length ? ` The intervals of ${small.map(p => esc(p.subtype) + " (" + p.n + " images)").join(" and ")} are wide, and their precision is low because they are few among many.` : ""}`;
+  $("c2-cap2").textContent = `Rows are the true subtype, columns the assigned one; each cell is the share of the row's validation images. The diagonal is the sensitivity. Hover for counts.`;
+  let h = `<tr><th style="width:auto">True subtype</th>${SUB.map((s, k) => `<th class="sub"><i style="background:${SUBCOL[k]}"></i>${esc(s)}</th>`).join("")}</tr>`;
+  TEN.cm.forEach((row, i) => { const tot = row.reduce((a, b) => a + b, 0);
+    h += `<tr><td class="rl" style="cursor:default">${subDot(i)} ${esc(SUB[i])}<small>${num(M.sub_n[i])} images</small></td>` + row.map((v, j) => { const s = v / tot, c = seqRGB(s / .8);
+      return `<td class="cell" style="${cellStyle(c)}${i === j ? ";outline:2px solid " + PAL.ink + ";outline-offset:-2px" : ""}" title="${esc(SUB[i])} assigned to ${esc(SUB[j])}: ${v} of ${tot} images (${pct(s, 1)})">${pct(s)}</td>`; }).join("") + `</tr>`; });
+  $("c2-cm").innerHTML = h;
+  $("c2-take2").innerHTML = `${pct(TEN.errors_same_lineage)} of the errors stay within the same lineage (melanocytic or not), but only ${pct(TEN.errors_same_group)} within the same group of benign, indeterminate or malignant.`;
+  const nm = {all: `all ${NQ} questions`, lasso27: "the 27 a lasso keeps first on the training images", lasso60: "the 60 a lasso keeps first on the training images"};
+  $("c2-cap3").innerHTML = `The same model on fewer questions, each fitted on the training images and scored on all ${num(NI)} validation images; and the full model on the ${num(M.n_unshared)} validation images that share no patient with the training split.`;
+  $("c2-sets").innerHTML = `<table class="plain"><tr><th>Questions</th><th>Validation images</th><th class="num">Balanced accuracy</th><th class="num">Macro-F1</th><th class="num">AUROC, benign against malignant</th><th class="num">λ</th></tr>`
+    + D.sets.map(s => `<tr><td>${nm[s.set] || esc(s.set)}</td><td>all ${num(NI)}</td><td class="num">${ivs(s.bacc)}</td><td class="num">${ivs(s.f1)}</td><td class="num">${ivs(s.auroc)}</td><td class="num">${fmt(s.lambda, 0)}</td></tr>`).join("")
+    + (U ? `<tr><td>${nm.all}</td><td>the ${num(M.n_unshared)} without a patient in training</td><td class="num">${ivs(U.bacc)}</td><td class="num">${ivs(U.f1)}</td><td class="num">${ivs(TWO.unshared.auroc)}</td><td class="num">${fmt(D.sets[0].lambda, 0)}</td></tr>` : "") + `</table>`;
+}
+function drawPer() {
+  const svg = $("c2-per"); svg.innerHTML = ""; const W = 980, H = 330, m = {l: 46, r: 10, t: 14, b: 92}, P = TEN.per, k = TENST.m, lo = k === "auroc" ? .5 : 0;
+  const ax = axes(svg, W, H, m, [0, K], [lo, 1], "", "", {yt: k === "auroc" ? [.5, .6, .7, .8, .9, 1] : [0, .25, .5, .75, 1], yf: v => fmt(v, 2)});
+  const bw = (W - m.l - m.r) / K, pts = [];
+  P.forEach((p, i) => { const v = p[k], x = m.l + i * bw + bw * .2, cx = x + bw * .3;
+    if (has(v)) { const y = ax.Y(Math.max(v, lo));
+      svg.appendChild(svgEl("rect", {x, width: bw * .6, y, height: Math.max(ax.Y(lo) - y, 0), rx: 3, fill: SUBCOL[i]}));
+      if (k === "sens") { svg.appendChild(svgEl("line", {x1: cx, x2: cx, y1: ax.Y(p.sens_lo), y2: ax.Y(p.sens_hi), stroke: PAL.ink, "stroke-width": 1.6})); svg.appendChild(svgEl("line", {x1: cx, x2: cx, y1: ax.Y(p.sens_lo), y2: ax.Y(p.sens_hi), stroke: PAL.surf, "stroke-width": 4, "stroke-opacity": .35})); svg.appendChild(svgEl("line", {x1: cx, x2: cx, y1: ax.Y(p.sens_lo), y2: ax.Y(p.sens_hi), stroke: PAL.ink, "stroke-width": 1.6})); }
+      svgText(svg, cx, (k === "sens" ? ax.Y(p.sens_hi) : y) - 5, fmt(v, 2), {"text-anchor": "middle", style: `font-size:12px;fill:${PAL.ink};font-weight:600`});
+      pts.push([cx, (y + ax.Y(lo)) / 2, `<b>${esc(p.subtype)}</b> (${num(p.n)} validation images)<br><span class="k">sensitivity</span> ${fmt(p.sens)} <span class="k">(${fmt(p.sens_lo)} to ${fmt(p.sens_hi)})</span><br><span class="k">precision</span> ${fmt(p.prec)} <span class="k">(${num(p.n_assigned)} images assigned)</span> · <span class="k">F1</span> ${fmt(p.f1)}<br><span class="k">AUROC against the rest</span> ${has(p.auroc) ? fmt(p.auroc, 3) : "not given"}<br><span class="k">most often taken for</span> ${esc(p.confused)} (${pct(p.confused_share)})`]);
+    } else svgText(svg, cx, ax.Y(lo) - 8, "too few", {"text-anchor": "middle", style: `font-size:11px;fill:${PAL.ink3}`});
+    const words = p.subtype.split(" "), mid = Math.ceil(words.length / 2);
+    [words.slice(0, mid).join(" "), words.slice(mid).join(" "), num(p.n) + " images"].forEach((t, j) => svgText(svg, cx, H - m.b + 18 + j * 15, t, {"text-anchor": "middle", style: `font-size:11.5px;fill:${j === 2 ? PAL.ink3 : PAL.ink2}`})); });
+  hoverPoints(svg, pts);
+}
+
+// ------------------------------------------------------------------ IV importance
+const C4 = {sub: 0, sort: "w", find: ""};
+const yesIn = (q, k) => D.ans.yes_by_subtype[q][k], yesOut = (q, k) => has(yesIn(q, k)) ? (QS.n_yes[q] - yesIn(q, k) * M.sub_n[k]) / (NI - M.sub_n[k]) : null;
+function renderC4() {
+  const r = CM.ridge;
+  $("c4-aim").innerHTML = `The coefficients are those of the ten-subtype ridge fitted on the ${num(r.n_images)} training images (λ = ${fmt(r.lambda, 0)}), on standardised Directional Scores, so that they are comparable between questions. A positive coefficient means that a more confident "yes" speaks for the subtype. They are a property of the fitted model and are not re-estimated on validation; the yes rates and the AUROCs beside them are from the validation images. Because ridge divides its weight among correlated questions, the cluster sums of chapter V are the better guide to how much a feature group carries.`;
+  $("c4-cap1").innerHTML = `For each subtype, the five questions with the largest positive coefficient. Beside each: the share of that subtype's validation images on which the question is answered "yes", against the share among all other validation images. A question can carry weight although it is rarely affirmed; its signal then lies in the degree of the "no".`;
+  $("c4-markers").innerHTML = SUB.map((s, k) => { const top = [...Array(NQ).keys()].sort((a, b) => QS.ridge[b][k] - QS.ridge[a][k]).slice(0, 5);
+    return `<div class="mk"><h4>${subDot(k)} ${esc(s)} <span class="muted" style="font:12px var(--sans)">${M.sub_n[k]} images</span></h4><ol>` + top.map(q => `<li style="cursor:default">${esc(qText(q))} <span class="muted">+${fmt(QS.ridge[q][k])}; ${has(yesIn(q, k)) ? `yes on ${pct(yesIn(q, k))} against ${pct(yesOut(q, k))}` : "too few images for a share"}</span></li>`).join("") + `</ol></div>`; }).join("");
+  $("c4-take1").innerHTML = `The leading questions are for the most part ones a dermatologist would name for the subtype, which is the sense in which the classifier can be read. Where a leading question is affirmed on almost no image of the subtype, it should be read with the caution stated above.`;
+  const sel = $("c4-sub"); sel.innerHTML = SUB.map((s, k) => `<option value="${k}">${esc(s)}</option>`).join(""); sel.onchange = () => { C4.sub = +sel.value; drawC4(); };
+  seg($("c4-sort"), [["w", "Coefficient"], ["a", "Own AUROC, highest first"], ["y", "Yes rate"]], C4.sort, v => { C4.sort = v; drawC4(); });
+  $("c4-find").oninput = e => { C4.find = e.target.value.toLowerCase(); drawC4(); };
+  $("c4-cap2").textContent = `Every question with its coefficient for the chosen subtype (model fitted on training), and on the validation images its own one-versus-rest AUROC for that subtype and how often it is affirmed within and outside the subtype; last, the cluster it belongs to at |ρ| ≥ ${CM.r_main}.`;
+  drawC4();
+}
+function drawC4() {
+  const k = C4.sub, clOf = {}; MAINCUT.clusters.forEach(d => d.members.forEach(q => clOf[q] = d.no));
+  const key = {w: q => -QS.ridge[q][k], a: q => -(has(QS.auroc[q][k]) ? QS.auroc[q][k] : 0), y: q => -QS.n_yes[q]}[C4.sort];
+  const rows = [...Array(NQ).keys()].filter(q => !C4.find || qText(q).toLowerCase().includes(C4.find)).sort((a, b) => key(a) - key(b));
+  const wmax = Math.max(...QS.ridge.map(r => Math.abs(r[k])));
+  $("c4-tab").innerHTML = `<tr><th>Question</th><th>Coefficient for ${esc(SUB[k])}</th><th class="num">Own AUROC (validation)</th><th class="num">Yes within</th><th class="num">Yes outside</th><th class="num">Cluster</th></tr>`
+    + rows.map(q => { const w = QS.ridge[q][k], pin = yesIn(q, k), pout = yesOut(q, k), bw = Math.min(Math.abs(w) / wmax, 1) * 50, a = QS.auroc[q][k];
+      return `<tr><td>${esc(qText(q))}<br><span class="muted">${esc(QS.topic[q])}</span></td><td style="min-width:190px"><span class="bars" style="grid-template-columns:1fr 46px"><span class="track"><span class="zero"></span><span class="b" style="left:${w < 0 ? 50 - bw : 50}%;width:${bw}%;background:${rgb(w < 0 ? PAL.neg : PAL.pos)}"></span></span><span class="num">${w > 0 ? "+" : ""}${fmt(w)}</span></span></td>`
+        + `<td class="num">${has(a) ? fmt(a, 3) : few}</td><td class="num">${has(pin) ? pct(pin, 1) : few}</td><td class="num">${has(pout) ? pct(pout, 1) : few}</td><td class="num">${clOf[q] || "none"}</td></tr>`; }).join("");
+}
+
+// ------------------------------------------------------------------ V two classes
+function renderC3() {
+  const A = TWO.all, U = TWO.unshared, nm = TWO.nm;
+  $("c3-aim").innerHTML = `The paper leads with the ten subtypes; these two coarser readings are kept as reference points. Benign against malignant uses the ${num(TWO.n_benign)} benign and ${num(TWO.n_malignant)} malignant validation images (the ${num(TWO.n_indeterminate)} of the indeterminate subtypes are left out). The model was fitted on the training images, and the cutoff on its P(malignant) was fixed there too, at the value that called 95% of malignant training images malignant in cross-validation. Naevus against melanoma was a check on differentiation asked for by the collaborating dermatologist, and is read from the ten-subtype model rather than fitted separately.`;
+  $("c3-find").innerHTML = `<div class="stat">${fmt(A.auroc.value, 3)}<small>AUROC on validation, benign against malignant</small></div><div class="say">Ridge on the ${NQ} answers separates malignant from benign validation lesions with an AUROC of ${fmt(A.auroc.value, 3)} (95% interval ${fmt(A.auroc.lo, 3)} to ${fmt(A.auroc.hi, 3)}). At the cutoff fixed on the training images (P(malignant) ≥ ${fmt(TWO.cutoff, 3)}) it calls ${pct(A.sens_at_cutoff.value)} of malignant lesions malignant and clears ${pct(A.spec_at_cutoff.value)} of benign ones. Asking Sonnet directly whether the lesion is malignant gives an AUROC of ${fmt(A.direct_auroc ? A.direct_auroc.value : null, 3)}. The clinical target stated for this project is an AUROC above 0.9.</div>`;
+  $("c3-cap1").textContent = `Predictions of the frozen models on the benign and malignant validation images. The filled point on a curve is its cutoff fixed on the training images. Hover along a curve for sensitivity and specificity.`;
+  const curves = [["two", "Ridge trained on benign against malignant", PAL.c[1], ""], ["ten", "Ten-subtype ridge, read as benign against malignant", PAL.c[0], ""], ["direct", "Direct question to Sonnet", PAL.ink3, "4 3"]].filter(c => TWO.roc[c[0]]);
+  $("c3-leg").innerHTML = lineKey(curves.map(c => [c[2], c[1], c[3]]));
+  const svg = $("c3-roc"); svg.innerHTML = ""; const W = 440, H = 400, m = {l: 48, r: 12, t: 10, b: 40};
+  const ax = axes(svg, W, H, m, [0, 1], [0, 1], "1 − specificity", "sensitivity", {xt: [0, .25, .5, .75, 1], yt: [0, .25, .5, .75, 1], xgrid: true});
+  svg.appendChild(svgEl("line", {x1: ax.X(0), y1: ax.Y(0), x2: ax.X(1), y2: ax.Y(1), stroke: PAL.muted, "stroke-dasharray": "2 4"}));
+  const pts = [];
+  curves.forEach(([k, name, col, dash]) => { const p = TWO.roc[k].pts, op = TWO.roc[k].op;
+    svg.appendChild(svgEl("polyline", {points: p.map(q => `${ax.X(q[0])},${ax.Y(q[1])}`).join(" "), fill: "none", stroke: col, "stroke-width": 2, "stroke-dasharray": dash, "stroke-linejoin": "round"}));
+    p.forEach(q => pts.push([ax.X(q[0]), ax.Y(q[1]), `<b>${esc(name)}</b><br><span class="k">sensitivity</span> ${fmt(q[1])} · <span class="k">specificity</span> ${fmt(1 - q[0])}`]));
+    if (op) { svg.appendChild(svgEl("circle", {cx: ax.X(op.fpr), cy: ax.Y(op.tpr), r: 6, fill: col, stroke: PAL.surf, "stroke-width": 2}));
+      pts.push([ax.X(op.fpr), ax.Y(op.tpr), `<b>${esc(name)}</b> at the cutoff fixed on training (${fmt(op.cutoff, 3)})<br><span class="k">sensitivity</span> ${fmt(op.tpr)} · <span class="k">specificity</span> ${fmt(op.spec)}`]); } });
+  hoverPoints(svg, pts);
+  $("c3-cap2").innerHTML = `Validation scores with 95% bootstrap intervals over patients. The cutoffs were fixed on the training images: ${fmt(TWO.cutoff, 3)} for the ridge and ${has(TWO.direct_cutoff) ? fmt(TWO.direct_cutoff, 2) : "n/a"} for the direct question, each the value at which 95% of malignant training images were called malignant.`;
+  const row = (name, a, s, sp) => `<tr><td>${name}</td><td class="num">${ivs(a)}</td><td class="num">${s ? ivp(s) : ""}</td><td class="num">${sp ? ivp(sp) : ""}</td></tr>`;
+  $("c3-tab").innerHTML = `<table class="plain" style="min-width:0;width:100%"><tr><th>Score</th><th class="num">AUROC</th><th class="num">Sensitivity at the training cutoff</th><th class="num">Specificity at it</th></tr>`
+    + row("Ridge trained on benign against malignant", A.auroc, A.sens_at_cutoff, A.spec_at_cutoff)
+    + (U ? row(`The same, on the ${num(M.n_unshared)} images without a patient in training (${num(TWO.n_benign_unshared)} benign, ${num(TWO.n_malignant_unshared)} malignant)`, U.auroc, U.sens_at_cutoff, U.spec_at_cutoff) : "")
+    + `<tr><td>The same, dermoscopic images only (${num(TWO.n_derm_bm)} of the ${num(TWO.n_benign + TWO.n_malignant)})</td><td class="num">${fmt(TWO.auroc_derm, 3)}</td><td></td><td></td></tr>`
+    + row("Ten-subtype ridge, read as benign against malignant", A.auroc_ten_collapsed)
+    + (A.direct_auroc ? row("Direct question to Sonnet", A.direct_auroc, A.direct_sens, A.direct_spec) : "")
+    + row(`${esc(nm.pos)} against ${esc(nm.neg)}, from the ten-subtype ridge (${num(nm.n_pos)} and ${num(nm.n_neg)} images)`, A.auroc_nm) + `</table>`;
+  $("c3-take").innerHTML = `The cutoff chosen on the training images does on validation what it was chosen for: ${pct(A.sens_at_cutoff.value)} of malignant lesions are caught, against the target of 95%. Training on the finer target costs nothing on the coarser one: the ten-subtype model, read as benign against malignant, reaches ${fmt(A.auroc_ten_collapsed.value, 3)} against ${fmt(A.auroc.value, 3)} for the model trained on the two groups. Melanoma is told from naevus with an AUROC of ${fmt(A.auroc_nm.value, 3)} by the same ten-subtype model.`;
+}
+
+// ------------------------------------------------------------------ VI answering models
+const MCOL = ["#9b2c22", "#eb6834", "#2a78d6", "#1baf7a", "#7b4fc4"];
+const APST = {sub: null};
+function renderCA() {
+  const R = D.cmp, full = R.every(r => r.all);
+  APST.sub = full ? "all" : "unshared";
+  const sub = APST.sub, nsub = sub === "all" ? NI : M.n_unshared, three = others3();
+  $("ca-aim").innerHTML = `The same ${NQ} questions were answered on the same images by two local models, Qwen2.5-VL-7B and SkinGPT-R1 (a dermatology fine-tune of it). For each answering model a ridge was fitted on its own answers to the ${num(NT)} training images and applied unchanged to its answers on the validation images.${full ? "" : ` The two local models have answered the ${num(M.n_unshared)} validation images that share no patient with the training split, not the other ${num(NI - M.n_unshared)}, so the three are compared on those ${num(M.n_unshared)}.`}`;
+  $("ca-find").innerHTML = `<div class="stat">${three.map(r => fmt(r[sub].bacc.value)).join(" · ")}<small>balanced accuracy over ten subtypes on ${num(nsub)} validation images: ${three.map(shortName).join(", ")}</small></div>`
+    + `<div class="say">On the ten subtypes Sonnet's answers give a validation balanced accuracy of ${fmt(SON[sub].bacc.value, 3)} and a macro-F1 of ${fmt(SON[sub].f1.value, 3)}; ${three.filter(r => !r.this).map(r => `${r.name}'s give ${fmt(r[sub].bacc.value, 3)} and ${fmt(r[sub].f1.value, 3)}`).join(", and ")}. For benign against malignant the AUROCs are ${three.map(r => fmt(r[sub].auroc.value, 3)).join(", ")}.</div>`;
+  $("ca-note").innerHTML = `<b>Reading these numbers.</b> The models were not asked in the same way. Sonnet received one prompt per topic, listing that topic's questions, and states a probability and a confidence; the two local models received one question per prompt, and their P(yes) is read from the probabilities of the words "Yes" and "No". The local models have no stated confidence, so they have no Directional Score; Sonnet is therefore shown on both scores. With ${num(nsub)} images the intervals are wide: read the differences with their own intervals in Table A.2, which come from the same resamples of patients for every model.`;
+  seg($("ca-sub"), [["all", `All ${num(NI)}`], ["unshared", `The ${num(M.n_unshared)} without a patient in training`]], APST.sub, v => { APST.sub = v; drawC6(); });
+  $("ca-leg").innerHTML = chips(R.map((r, i) => [MCOL[i], `${mLabel(r)} (${r.mode})`]));
+  drawC6();
+  $("ca-cap2").textContent = `Validation scores with 95% bootstrap intervals over patients, on all validation images where a model has answered them and on those without a patient in training. The difference column is each model's balanced accuracy minus that of Sonnet's Directional Score on the same resamples, with its interval, and the share of resamples in which the model is the higher of the two.`;
+  const subs = [["all", `all ${num(NI)}`], ["unshared", `${num(M.n_unshared)} without a patient in training`]];
+  $("ca-tab").innerHTML = `<table class="cmp"><tr><th>Answering model</th><th>How the questions were asked</th><th>Score</th><th>Validation images</th><th class="num">Balanced accuracy, ten subtypes</th><th class="num">Macro-F1, ten subtypes</th><th class="num">AUROC, benign against malignant</th><th class="num">Specificity at the training cutoff</th><th class="num">AUROC of the direct question</th><th class="num">Balanced accuracy minus Sonnet's</th><th class="num">Resamples in which it is higher</th></tr>`
+    + R.map((r, i) => subs.map(([s, sn], j) => { const x = r[s], d = r.vs_this && r.vs_this[s] ? r.vs_this[s].bacc : null;
+      return `<tr>${j === 0 ? `<td class="mname" rowspan="2"><span class="kdot" style="background:${MCOL[i]}"></span>${esc(r.name)}</td><td class="meta" rowspan="2">${esc(r.mode)}</td><td class="meta" rowspan="2">${esc(r.score)}</td>` : ""}<td class="meta">${sn}</td>`
+        + (x ? ["bacc", "f1", "auroc"].map(k => `<td class="num">${ivs(x[k])}</td>`).join("") + `<td class="num">${fmt(x.spec_at_cutoff.value)}</td><td class="num">${x.direct_auroc ? fmt(x.direct_auroc.value, 3) : "n/a"}</td>`
+          + (r.this ? `<td class="num">reference</td><td class="num">reference</td>` : d ? `<td class="num">${d.value > 0 ? "+" : ""}${fmt(d.value, 3)} <span class="muted">(${d.lo > 0 ? "+" : ""}${fmt(d.lo, 3)} to ${d.hi > 0 ? "+" : ""}${fmt(d.hi, 3)})</span></td><td class="num">${pct(d.share_higher)}</td>` : `<td></td><td></td>`)
+          : `<td colspan="7" class="muted">not answered by this model</td>`) + `</tr>`; }).join("")).join("") + `</table>`;
+  const q = R.find(r => /Qwen/.test(r.name)), s = R.find(r => /SkinGPT/.test(r.name)), sp = R.find(r => /Sonnet/.test(r.name) && !r.this);
+  const dq = q.vs_this[sub].bacc, ds = s.vs_this[sub].bacc, clear = d => d.hi < 0 ? "an interval that excludes zero" : "an interval that includes zero";
+  $("ca-take").innerHTML = `The order of the three is the one seen on the training images: Sonnet, then Qwen, then SkinGPT-R1. On these ${num(nsub)} images Qwen's balanced accuracy is ${fmt(-dq.value, 3)} below Sonnet's, with ${clear(dq)} (${fmt(dq.lo, 3)} to ${fmt(dq.hi, 3)}), and SkinGPT-R1's ${fmt(-ds.value, 3)} below, with ${clear(ds)}. For benign against malignant the order is the same (AUROC ${fmt(SON[sub].auroc.value, 3)} against ${fmt(q[sub].auroc.value, 3)} and ${fmt(s[sub].auroc.value, 3)}).${sp ? ` Using Sonnet's P(yes) without its stated confidence changes little (${fmt(sp[sub].bacc.value, 3)} against ${fmt(SON[sub].bacc.value, 3)}).` : ""} The general model, Qwen, does better than its dermatology fine-tune on these questions. As direct diagnosticians the local models are near chance (AUROC ${q[sub].direct_auroc ? fmt(q[sub].direct_auroc.value, 2) : "n/a"} and ${s[sub].direct_auroc ? fmt(s[sub].direct_auroc.value, 2) : "n/a"} for the direct question, against ${SON[sub].direct_auroc ? fmt(SON[sub].direct_auroc.value, 2) : "n/a"} for Sonnet), yet their answers to the ${NQ} questions support a classifier far above chance: the questions extract information that the direct question does not.`;
+}
+function drawC6() {
+  const R = D.cmp, sub = APST.sub, svg = $("ca-svg"); svg.innerHTML = "";
+  const W = 980, H = 300, panels = [["bacc", "Balanced accuracy, ten subtypes"], ["f1", "Macro-F1, ten subtypes"], ["auroc", "AUROC, benign against malignant"]], pw = W / 3, pts = [];
+  const shown = R.filter(r => r[sub]);
+  $("ca-cap1").textContent = `Each point is one answering model's validation score on ${sub === "all" ? "all " + num(NI) + " validation images" : "the " + num(M.n_unshared) + " validation images without a patient in training"}; the line is its 95% bootstrap interval over patients. One colour per answering model and score.${shown.length < R.length ? " Models that have not answered all of these images are not shown; choose the other set of images to see them." : ""}`;
+  panels.forEach(([k, title], pi) => { const all = shown.flatMap(r => [r[sub][k].lo, r[sub][k].hi]), lo = Math.floor(Math.min(...all) * 20) / 20, hi = Math.ceil(Math.max(...all) * 20) / 20, x0 = pi * pw, m = {l: 44, r: 12, t: 30, b: 16};
+    const Y = v => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b), g = svgEl("g", {class: "axis"}); svg.appendChild(g);
+    svgText(svg, x0 + m.l, 16, title, {style: `font-size:12.5px;font-weight:600;fill:${PAL.ink}`});
+    for (let v = lo; v <= hi + 1e-9; v += .05) { g.appendChild(svgEl("line", {x1: x0 + m.l, x2: x0 + pw - m.r, y1: Y(v), y2: Y(v)})); svgText(g, x0 + m.l - 6, Y(v) + 4, fmt(v), {"text-anchor": "end"}); }
+    const cw = (pw - m.l - m.r) / R.length;
+    R.forEach((r, i) => { if (!r[sub]) return; const cx = x0 + m.l + (i + .5) * cw, x = r[sub][k];
+      svg.appendChild(svgEl("line", {x1: cx, x2: cx, y1: Y(x.lo), y2: Y(x.hi), stroke: MCOL[i], "stroke-width": 2.5, "stroke-linecap": "round"}));
+      svg.appendChild(svgEl("circle", {cx, cy: Y(x.value), r: 6, fill: MCOL[i], stroke: PAL.surf, "stroke-width": 2}));
+      svgText(svg, cx, Y(x.hi) - 8, fmt(x.value, 3), {"text-anchor": "middle", style: `font-size:12px;font-weight:600;fill:${PAL.ink}`});
+      pts.push([cx, Y(x.value), `<b>${esc(mLabel(r))}</b><br>${esc(title)}: ${fmt(x.value, 3)}<br><span class="k">95% interval</span> ${fmt(x.lo, 3)} to ${fmt(x.hi, 3)}`]); }); });
+  hoverPoints(svg, pts);
+}
+
+// ------------------------------------------------------------------ methods
+function renderC7() {
+  const h = M.hashes, r = CM.ridge, F = D.frozen, c = D.checks, sh = c.shuffled_validation_labels, t = F.shortlist.thresholds;
+  const P = t => `<p>${t}</p>`;
+  const tn = {s1_2c: "benign against malignant", flat_10c: "ten subtypes"};
+  $("methods").innerHTML =
+    P(`<b>Images.</b> The laboratory's 10,000-image ISIC set, one image per lesion, split by lesion into training (${num(NT)}), validation (${num(NI)}) and test images. This page fits everything on the training images and scores it on the validation images; the test images have not been answered or scored. Validation images per subtype: ${SUB.map((s, k) => `${esc(s)} ${num(M.sub_n[k])}`).join("; ")}. ${num(M.n_derm)} are dermoscopic. The split is by lesion, so a patient can have lesions in both sets: ${num(NI - M.n_unshared)} validation images come from such patients, and the headline scores are also given without them.`)
+    + P(`<b>Questions and answers.</b> ${NQ} questions, those kept by a lasso for the ten-subtype model on an earlier set of 1,000 images, and the direct question in its own prompt. Claude Sonnet 5.5 answered them one prompt per topic on the whole image, shrunk only if larger than 3.6 megapixels, stating P(yes) and a confidence for each question; the validation images were answered with exactly the prompts of the training images. The Directional Score is (2 P(yes) − 1) × confidence.`)
+    + P(`<b>Classifier.</b> L2-penalised logistic regression on standardised Directional Scores, classes weighted equally, fitted on all training images with the penalty chosen by grouped cross-validation there (λ = ${fmt(r.lambda, 0)} for the ten subtypes). The fitted model, including its standardisation, is applied unchanged to the validation answers.`)
+    + P(`<b>Clusters.</b> Spearman's ρ between questions across the training images on the stated P(yes); complete linkage on 1 − |ρ|; cuts at |ρ| = ${CM.r_grid.join(", ")}, the main one at ${CM.r_main}. A cluster's score is the mean of its members' P(yes), standardised with the training means and standard deviations, with reversed members sign-aligned. A cluster is named after the subtype with the highest one-versus-rest AUROC on the training images. On the validation images: the one-versus-rest AUROC by the rank-sum statistic; a member counts as affirmed where P(yes) ≥ 0.5; overlap is, for every member affirmed on at least ${CM.yes_floor_images} validation images and every other member, the share of the first member's "yes" images on which the second agrees, averaged over these ordered pairs; the agreement above chance is this overlap minus the value expected of unrelated questions with the same yes rates. A cluster is affirmed on an image when more than half of its members are answered in its direction.`)
+    + P(`<b>Uncertainty.</b> ${num(M.n_boot)} bootstrap resamples of the validation images, drawn patient by patient (${num(M.n_patient_groups)} patients, or lesions where no patient is recorded); intervals are the 2.5th to 97.5th percentiles. Differences between answering models use the same resamples.`)
+    + P(`<b>Small counts.</b> An AUROC is not given for a subtype with fewer than ${MINN} validation images, nor a share whose denominator is below ${MINN}; such cells read "too few". The smallest subtype has ${Math.min(...M.sub_n)} validation images.`)
+    + `<h3 class="subhead"><span class="sn">i</span>What was fixed on the training images before validation was scored</h3>`
+    + P(`${esc(M.decision)} The scoring stage wrote the following specification before it read any validation label (${esc(F.written)}).`)
+    + `<ul class="prose"><li><b>Final models.</b> ${F.final_models.length} ridge models, all written between ${F.final_models.map(m => m.file_written).sort()[0].slice(0, 10)} and ${F.final_models.map(m => m.file_written).sort().pop().slice(0, 10)} and identified by the hash of their files: for each of ${D.cmp.length} sets of answers, benign against malignant and ten subtypes, on all ${NQ} questions and on the 27 and 60 a lasso keeps first.</li>`
+    + `<li><b>Cutoffs.</b> P(malignant) ≥ ${fmt(TWO.cutoff, 3)} for the ridge on Sonnet's Directional Score, the mean over the five repeats of the training cross-validation of the value at which 95% of malignant images were called malignant; ${has(TWO.direct_cutoff) ? fmt(TWO.direct_cutoff, 2) : "n/a"} for the direct question.</li>`
+    + `<li><b>Clusters.</b> ${F.clusters.clusters_at_main_cut} clusters and ${F.clusters.single_questions_at_main_cut} single questions at the main cut, with members, directions and names.</li>`
+    + `<li><b>Shortlist.</b> AUROC for the named subtype at least ${fmt(.5 + t.auroc_dist)}; two members each affirmed on at least ${pct(t.yes)} of images; agreement above chance at least ${fmt(t.excess)}; summed ridge weight at least ${fmt(t.ridge, 1)}. Clusters ${F.shortlist.clusters_on_training_shortlist.join(", ")} on the training images. The threshold on agreement above chance was set at ${fmt(t.excess)} on the training images, where it keeps the clusters whose members agree a quarter more often than chance and falls in a gap of the observed values.</li>`
+    + `<li><b>Rarely affirmed findings.</b> The band (${F.rarely_affirmed.band.min_images} training images to ${pct(F.rarely_affirmed.band.max_share)}), the ${F.rarely_affirmed.items} findings in it, and for each the subtype it points to and the cluster it occurs with.</li>`
+    + `<li><b>Rules.</b> The smallest count for an AUROC or a share (${MINN}) and the bootstrap.</li></ul>`
+    + P(`Nothing was refitted, retuned or reselected after the validation images were scored.`)
+    + `<h3 class="subhead"><span class="sn">ii</span>Cross-validation on the training images beside validation</h3>`
+    + P(`This is the only place on the page where scores from the training images appear. It shows how well the cross-validation predicted what the frozen models would do on new images.`)
+    + `<table class="plain"><tr><th>Score (Sonnet, Directional Score)</th><th class="num">Training cross-validation (SD over 25 folds)</th><th class="num">Validation (95% interval)</th></tr>`
+    + D.cv_vs_val.map(x => `<tr><td>${esc(x.metric)}</td><td class="num">${fmt(x.cv, 3)}${has(x.cv_sd) ? ` <span class="muted">(${fmt(x.cv_sd, 3)})</span>` : ""}</td><td class="num">${ivs({value: x.val, lo: x.lo, hi: x.hi})}</td></tr>`).join("") + `</table>`
+    + P(`For the three answering models, balanced accuracy over the ten subtypes in training cross-validation and on the ${num(M.n_unshared)} validation images all of them have answered: ${D.cmp.map(x => `${esc(mLabel(x))} ${fmt(x.cv.bacc, 3)} and ${x.unshared ? fmt(x.unshared.bacc.value, 3) : "n/a"}`).join("; ")}.`)
+    + `<h3 class="subhead"><span class="sn">iii</span>Checks on the scoring</h3><ul class="checks">`
+    + `<li><b>No overlap</b>${c.images_in_both_splits} images and ${c.lesions_in_both_splits} lesions are in both the training and the validation split; no validation image is duplicated.</li>`
+    + `<li><b>Same questions</b>For every answering model the validation answers hold the same ${NQ} questions and the direct question, with the same identifiers, wording and order as the training answers, and no missing value (${c.question_alignment.map(a => `${esc(a["answering model"])}, ${esc(a.score)}: ${num(a.validation_images_answered)} images`).join("; ")}). The Directional Score is computed in the same way in both sets.</li>`
+    + `<li><b>Shuffled labels</b>With the validation labels shuffled across images (${sh.n_perm} times) the balanced accuracy averages ${fmt(sh.balanced_accuracy_mean, 3)} (chance 0.100) and the benign-against-malignant AUROC ${fmt(sh.auroc_mean, 3)} (chance 0.500).</li>`
+    + `<li><b>Cutoff</b>The cutoff fixed on training gives a validation sensitivity of ${pct(TWO.all.sens_at_cutoff.value, 1)} against the target of 95%.</li></ul>`
+    + `<h3 class="subhead"><span class="sn">iv</span>What limits these results</h3><ul class="prose">`
+    + `<li>The validation images come from the same archive and the same sampling as the training images. They show that the models and clusters hold on new lesions of this set, not on another population or camera. The test images, kept untouched, and an external set remain for that.</li>`
+    + `<li>The ${NQ} questions were chosen by a lasso on an earlier 1,000 images that belong to the same archive; some of those images are in the training split and none of the selection used validation labels.</li>`
+    + `<li>With ${num(NI)} images, several subtypes have fewer than 100 validation images and one has ${Math.min(...M.sub_n)}; their sensitivities and AUROCs carry wide intervals.</li>`
+    + `<li>One replicate of the answers. The questions of one topic share a prompt, which raises their agreement.</li>`
+    + `<li>A cluster's direction is that of its central question, a convention.</li>`
+    + `<li>The three answering models were asked differently (one prompt per topic against one question per prompt), so the appendix to chapter I compares answering pipelines, not models under identical conditions.</li></ul>`
+    + `<h3 class="subhead"><span class="sn">v</span>Chapters of the first page that are not rebuilt here</h3><ul class="prose dropped">`
+    + `<li><b>The six classifier families</b> (lasso, ridge, elastic net, random forest, gradient boosting, MLP): only ridge was fitted as a final model on these images.</li>`
+    + `<li><b>The comparison with SkinGPT-R1's image embeddings and its own diagnosis</b>: its embeddings were not extracted for these images. The appendix to chapter I compares answering models instead.</li>`
+    + `<li><b>The two worked cases</b> and the consensus ranking of questions over six model families. Chapter IV reads the ten-subtype ridge alone.</li>`
+    + `<li><b>The supplement on naevus against melanoma</b>: one figure read from the ten-subtype model is kept in chapter III.</li>`
+    + `<li><b>Dimensions of the answers, wording of the questions, and the correlation heat-map</b>: not recomputed.</li></ul>`
+    + `<p>Earlier pages are kept unchanged: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first page</a>, on 1,000 images and 500 questions; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second</a>, on the training images of this set with cross-validation scores and the earlier cluster definitions. <a href="${esc(M.pages.literature)}" style="color:var(--accent)">The subtypes in the literature</a> is a companion page.</p>`
+    + `<h3 class="subhead"><span class="sn">vi</span>Provenance</h3>`
+    + `<dl class="kv big"><dt>Built</dt><dd>${M.built}, run ${esc(M.run_id)}</dd><dt>Experiments</dt><dd>${Object.values(M.experiments).map(esc).join(", ")} (training); validation images from the manifests ${M.parts.map(p => `<code>${esc(p.manifest)}</code> (${esc(p.name)})`).join(" and ")}</dd>`
+    + Object.entries(h).map(([k, v]) => `<dt>${esc(k)}</dt><dd><code>${esc(v)}</code></dd>`).join("")
+    + D.cmp.map(c => `<dt>${esc(mLabel(c))}</dt><dd>frozen ridge <code>${esc(c.ridge)}</code>; validation answers ${c.val_embeds.map(e => `<code>${esc(e)}</code>`).join(", ")} (${num(c.n_answered)} images)</dd>`).join("") + `</dl>`
+    + `<details style="margin-top:14px"><summary style="cursor:pointer;font-family:var(--sans);font-size:13px">The ${F.final_models.length} frozen model files</summary><div class="scroll"><table><tr><th>Answering model</th><th>Score</th><th>Task</th><th>Questions</th><th class="num">λ</th><th>Written</th><th>sha256 (first 16)</th></tr>`
+    + F.final_models.map(m => `<tr><td>${esc(m["answering model"])}</td><td>${esc(m.score)}</td><td>${tn[m.task] || esc(m.task)}</td><td>${esc(m.set)} (${m.n_questions})</td><td class="num">${fmt(m.lambda, 0)}</td><td>${esc(m.file_written)}</td><td><code>${esc(m.file_sha256_16)}</code></td></tr>`).join("") + `</table></div></details>`;
+}
+
+renderTabs();
+showTab((location.hash || "#c0").slice(1));
+addEventListener("hashchange", () => showTab((location.hash || "#c0").slice(1)));
+</script>
+</body>
+</html>

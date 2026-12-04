@@ -239,13 +239,15 @@ dxclusters:                      # S17: which clusters of questions distinguish 
   r_grid: [0.4, 0.5, 0.6, 0.7, 0.8]   # cuts at which the clusters and all their statistics are computed (the page's |rho| slider)
   yes_floor: 0.01                # a member counts as affirmed on a meaningful number of images from this share of them (1%; 70 of 7,000);
                                  # clusters with no such member are set aside, and overlap is measured from such members
-  default: {auroc_dist: 0.15, "yes": 0.02, overlap: 0.5, ridge: 1.5}   # the shortened list: best subtype's AUROC at least this far from 0.5,
-                                 # two members each affirmed on at least `yes` of the images, yes/no overlap, total summed ridge weight
+  default: {auroc_dist: 0.15, "yes": 0.02, excess: 0.25, ridge: 1.5}   # the shortened list (definitions of 2026-12-03): AUROC for the subtype
+                                 # in which the cluster is most present at least this far above 0.5; two members each affirmed on at least
+                                 # `yes` of the images; yes/no overlap at least `excess` above what unrelated questions with the same yes
+                                 # rates would give; total summed ridge weight. Chosen on the training images, before validation was scored
   grid:                          # the list is counted at every combination of these lines (each must include the default)
     r_min: [0.5, 0.6, 0.7]
     auroc_dist: [0.10, 0.15, 0.20, 0.25]
     "yes": [0.01, 0.02, 0.05]
-    overlap: [0.3, 0.5, 0.7]
+    excess: [0.15, 0.25, 0.35]
     ridge: [0, 1.5, 2.0]
   rare:                          # rarely affirmed questions and clusters
     min_images: 30               # affirmed on at least this many images ...
@@ -261,7 +263,7 @@ dxclusters:                      # S17: which clusters of questions distinguish 
 trainpage:                       # S18: the page on the training images of the 10,000-image set (qaemb/stages/s18_trainpage.py)
   title: "Questions as a Representation: the training images"
   version: "Second page (ISIC 10,000-image set, training split)"
-  old_page: index.html           # the first page (1,000 images, 500 questions), which stays as it is
+  old_page: index_v1_beta1000.html  # the first page (1,000 images, 500 questions), kept under this name since 2026-12-03
   validation_note: "The validation images have been answered but are not scored: by decision of the project they are scored once, after the models are fixed. No validation number is available yet, and every figure on this page is computed on the training images alone."
   this: {name: "Claude Sonnet 5.5", mode: "one prompt per topic", score: "Directional Score"}
   compare:                       # other sets of answers on the same images, questions and folds (existing S10 outputs, read only)
@@ -270,6 +272,29 @@ trainpage:                       # S18: the page on the training images of the 1
     - {name: "SkinGPT-R1", mode: "one question per prompt", score: "P(yes)", ridge: 6b4c40df7d09, run: 20261130-005121_isic10k-ridge-skingpt-pyes}
   thumb_px: 132                  # side of the example thumbnails embedded in the page
   n_jobs: 16
+
+valpage:                         # S20: the page with the validation scores (qaemb/stages/s20_valpage.py); copied to project_narrative/index_v3_isic10k_val.html and index.html
+  title: "Questions as a Representation: validation"
+  version: "Third page (ISIC 10,000-image set, scored on the validation split)"
+  pages: {v1: index_v1_beta1000.html, v2: index_v2_isic10k_train.html, literature: literature.html}
+  thumb_px: 132
+  n_jobs: 16
+
+valscore:                        # S19: the frozen models and cluster definitions scored once on the validation images (qaemb/stages/s19_valscore.py)
+  decision: "Decision of 2026-12-03 (Nicole): the validation images of the 10,000-image ISIC set are scored, once, with everything fixed on the training images beforehand; the test images stay untouched."
+  parts:                         # S0 manifests of the validation images; the first is the part without a patient in the training split
+    - {key: unshared, name: "no patient in the training split", manifest: e5e429eded73}
+    - {key: shared, name: "patient also has training images", manifest: 340c17e7c3d4}
+  answerers:                     # each answering model's S10 output on the training images (its frozen final models) and its validation embeds, in the order of parts
+    - {name: "Claude Sonnet 5.5", mode: "one prompt per topic", source: dir, ridge: this, val_embeds: [fc9b83e7d5c8, 4e8b772afe0a]}
+    - {name: "Claude Sonnet 5.5", mode: "one prompt per topic", source: orig, ridge: 1d243a0790dd, val_embeds: [fc9b83e7d5c8, 4e8b772afe0a]}
+    - {name: "Qwen2.5-VL-7B", mode: "one question per prompt", source: orig, ridge: c5245eb1e07a, val_embeds: [765922e1d9a5, 224949ccbd62]}
+    - {name: "SkinGPT-R1", mode: "one question per prompt", source: orig, ridge: 6b4c40df7d09, val_embeds: [60ba90c53c03, dec7bf1dd12d]}
+  n_boot: 1000                   # bootstrap resamples of the validation images, drawn patient by patient
+  min_n: 20                      # no AUROC for a subtype with fewer validation images than this, no share with a smaller denominator
+  n_perm: 200                    # shuffles of the validation labels (chance level)
+  n_subsample: 20                # random subsets of the training images of the validation set's size: the yardstick for the clustering agreement
+  n_examples: 6                  # validation images with the highest cluster score, for the page
 
 thresholds:                      # S14: P(malignant) cutoffs chosen in the training split; fixed-cutoff sweep (qaemb/stages/s14_thresholds.py)
   sweep: [0.05, 0.95, 0.05]      # fixed cutoffs: from, to, step
