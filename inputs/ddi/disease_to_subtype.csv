@@ -1,0 +1,12 @@
+pattern,subtype,note
+melanoma,malignant melanocytic,"any melanoma, in situ and acral included"
+basal cell carcinoma,malignant adnexal follicular,
+squamous cell carcinoma|keratoacanthoma|bowen,malignant epidermal,"in situ and keratoacanthoma type included"
+actinic keratosis|solar keratosis,indeterminate epidermal,
+atypical melanocytic|melanocytic neoplasm of uncertain|melanocytic tumou?r of uncertain,indeterminate melanocytic,
+epidermal nev|nevus lipomatosus|nevus sebaceus|naevus sebaceus,,"not melanocytic; none of the ten subtypes"
+nevus|nevi|naevus|naevi,benign melanocytic,"common, blue, Spitz, Reed and dysplastic naevi (ISIC files dysplastic naevi under naevus)"
+dermatofibroma|\bscar\b|keloid|acrochordon|fibroepithelial polyp|skin tag|fibrous papule|angiofibroma|fibrokeratoma|xanthogranuloma,benign fibro-histiocytic,
+hemangioma|haemangioma|angioma|pyogenic granuloma|angiokeratoma,benign vascular,
+lentigo|melanotic macule|cafe au lait,flat melanotic pigmentation,
+verruca|wart|molluscum|condyloma|eczema|dermatitis|folliculitis|tinea|onychomycosis|coccidioidomycosis|abscess|prurigo|psoriasis|lichen planus\b|graft vs host|graft versus host|acne|morphea|dermatomyositis|lupus,inflammatory or infectious,

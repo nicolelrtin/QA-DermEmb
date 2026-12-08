@@ -13,6 +13,13 @@ ROOT = Path(__file__).resolve().parent.parent
 CONF = ROOT / "conf"
 
 
+def rel(path) -> str:
+    """A path as written in logs and tables: relative to the repository where it lies inside it, otherwise absolute
+    (restricted data such as the Stanford set is kept, with all its stage outputs, outside the repository)."""
+    path = Path(path)
+    return str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
+
+
 def known_experiments() -> dict[str, str]:
     return {p.stem: p.parent.name for p in sorted((CONF / "exp").glob("*/*.yaml"))}
 

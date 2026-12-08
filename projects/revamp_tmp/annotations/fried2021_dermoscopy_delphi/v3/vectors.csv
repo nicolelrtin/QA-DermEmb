@@ -1,0 +1,201 @@
+paper_id,record_id,vector_id,expanded,record_kind,diagnosis_as_written,class,feature_as_written,value,firmness,how_seen,note_id
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Leaflike structures,present,stated,dermoscopy,N1
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Blue-gray ovoid nests,present,stated,dermoscopy,N2
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Multiple blue-gray dots and globules (buckshot scatter),present,stated,dermoscopy,N3
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Spoke-wheellike structures/concentric structures,present,stated,dermoscopy,N4
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Ulceration/erosion,present,stated,dermoscopy,N5
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,White shiny blotches and strands,present,stated,dermoscopy,N6
+fried2021_dermoscopy_delphi,R1,R1.1,yes,typical_presentation,Basal cell carcinoma,BCC,Arborizing blood vessels,present,stated,dermoscopy,N7
+fried2021_dermoscopy_delphi,R2,R2.1,yes,typical_presentation,Actinic keratosis,INDET_EPI,Rosette sign,present,stated,dermoscopy,N8
+fried2021_dermoscopy_delphi,R2,R2.1,yes,typical_presentation,Actinic keratosis,INDET_EPI,Surface scale,present,stated,dermoscopy,N9
+fried2021_dermoscopy_delphi,R2,R2.1,yes,typical_presentation,Actinic keratosis,INDET_EPI,"Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles])",present,stated,dermoscopy,N10
+fried2021_dermoscopy_delphi,R3,R3.1,yes,typical_presentation,Pigmented actinic keratosis,INDET_EPI,Gray dots,present,stated,dermoscopy,N11
+fried2021_dermoscopy_delphi,R3,R3.1,yes,typical_presentation,Pigmented actinic keratosis,INDET_EPI,Annular-granular pattern (gray dots around follicular openings),present,stated,dermoscopy,N12
+fried2021_dermoscopy_delphi,R3,R3.1,yes,typical_presentation,Pigmented actinic keratosis,INDET_EPI,Rosette sign,present,stated,dermoscopy,N13
+fried2021_dermoscopy_delphi,R4,R4.1,yes,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,Surface scale,present,stated,dermoscopy,N14
+fried2021_dermoscopy_delphi,R4,R4.1,yes,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,Glomerular (coiled)/dotted blood vessels,present,stated,dermoscopy,N16
+fried2021_dermoscopy_delphi,R4,R4.2,yes,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,Surface scale,present,stated,dermoscopy,N14
+fried2021_dermoscopy_delphi,R4,R4.2,yes,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,Glomerular (coiled)/dotted blood vessels,present,stated,dermoscopy,N16
+fried2021_dermoscopy_delphi,R4,R4.2,yes,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,Peripheral brown/gray dots arranged linearly (pigmented SCCIS),present,stated,dermoscopy,N15
+fried2021_dermoscopy_delphi,R5,R5.1,yes,typical_presentation,Keratoacanthoma,SCC,Central keratin mass,present,stated,dermoscopy,N17
+fried2021_dermoscopy_delphi,R5,R5.1,yes,typical_presentation,Keratoacanthoma,SCC,"Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo",present,stated,dermoscopy,N18
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,Yellow keratin mass/scale-crust,present,stated,dermoscopy,N19
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,Ulceration/blood spots/hemorrhage,present,stated,dermoscopy,N20
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,White circles (“keratin pearls”),present,stated,dermoscopy,N21
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,Rosette sign,present,stated,dermoscopy,N22
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,Glomerular (coiled) blood vessels,present,stated,dermoscopy,N23
+fried2021_dermoscopy_delphi,R6,R6.1,yes,typical_presentation,Squamous cell carcinoma,SCC,"Hairpin vessels, usually with whitish halo",present,stated,dermoscopy,N24
+fried2021_dermoscopy_delphi,R7,R7.1,yes,typical_presentation,Solar lentigo,FLAT_PIG,Moth-eaten (sharply demarcated) borders,present,stated,dermoscopy,N25
+fried2021_dermoscopy_delphi,R7,R7.1,yes,typical_presentation,Solar lentigo,FLAT_PIG,Homogenous light brown pigmentation,present,stated,dermoscopy,N26
+fried2021_dermoscopy_delphi,R7,R7.1,yes,typical_presentation,Solar lentigo,FLAT_PIG,Networklike structures,present,stated,dermoscopy,N27
+fried2021_dermoscopy_delphi,R7,R7.1,yes,typical_presentation,Solar lentigo,FLAT_PIG,Fingerprintlike structures (parallel lines),present,stated,dermoscopy,N28
+fried2021_dermoscopy_delphi,R8,R8.1,yes,typical_presentation,Simple lentigo (lentigo simplex),FLAT_PIG,Symmetric with uniform pigment network,present,stated,dermoscopy,N29
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,Milialike cysts,present,stated,dermoscopy,N30
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,Comedolike openings,present,stated,dermoscopy,N31
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,Moth-eaten (sharply demarcated) borders,present,stated,dermoscopy,N32
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,“Fissures and ridges”/gyri and sulci/cerebriform pattern,present,stated,dermoscopy,N33
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,Fat-fingers,present,stated,dermoscopy,N34
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,Fingerprintlike structures,present,stated,dermoscopy,N35
+fried2021_dermoscopy_delphi,R9,R9.1,yes,typical_presentation,Seborrheic keratosis,OTHER,"Hairpin (looped) vessels, usually with whitish halo",present,stated,dermoscopy,N36
+fried2021_dermoscopy_delphi,R10,R10.1,yes,typical_presentation,Lichen planuswlike keratosis/benign lichenoid keratosis,OTHER,Coarse gray granularity,present,stated,dermoscopy,N37
+fried2021_dermoscopy_delphi,R10,R10.1,yes,typical_presentation,Lichen planuswlike keratosis/benign lichenoid keratosis,OTHER,Peppering (evenly spaced gray dots),present,stated,dermoscopy,N38
+fried2021_dermoscopy_delphi,R11,R11.1,yes,typical_presentation,Hemangioma/angioma,VASC,"Red, blue-red, or maroon lacunae/lagoons with white septae",present,stated,dermoscopy,N39
+fried2021_dermoscopy_delphi,R11,R11.2,yes,typical_presentation,Hemangioma/angioma,VASC,"Red, blue-red, or maroon lacunae/lagoons with white septae",present,stated,dermoscopy,N39
+fried2021_dermoscopy_delphi,R11,R11.2,yes,typical_presentation,Hemangioma/angioma,VASC,Blue-black coloring (when thrombosed),present,stated,dermoscopy,N40
+fried2021_dermoscopy_delphi,R12,R12.1,yes,typical_presentation,Angiokeratoma,VASC,Red/purple/black (“dark”) lacunae,present,stated,dermoscopy,N41
+fried2021_dermoscopy_delphi,R12,R12.1,yes,typical_presentation,Angiokeratoma,VASC,Hemorrhagic crust,present,stated,dermoscopy,N42
+fried2021_dermoscopy_delphi,R13,R13.1,yes,typical_presentation,Dermatofibroma,DF,Central scarlike white patch with delicate surrounding networklike structures,present,stated,dermoscopy,N43
+fried2021_dermoscopy_delphi,R13,R13.1,yes,typical_presentation,Dermatofibroma,DF,Ringlike globules,present,stated,dermoscopy,N44
+fried2021_dermoscopy_delphi,R13,R13.1,yes,typical_presentation,Dermatofibroma,DF,Central shiny white lines (crystalline structures),present,stated,dermoscopy,N45
+fried2021_dermoscopy_delphi,R14,R14.1,yes,typical_presentation,Clear cell acanthoma,OTHER,String of pearls (serpiginous) blood vessel pattern,present,stated,dermoscopy,N46
+fried2021_dermoscopy_delphi,R15,R15.1,yes,typical_presentation,Sebaceous hyperplasia,OTHER,Pale yellow lobules around a central follicular opening,present,stated,dermoscopy,N47
+fried2021_dermoscopy_delphi,R15,R15.1,yes,typical_presentation,Sebaceous hyperplasia,OTHER,Crown vessels,present,stated,dermoscopy,N48
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Diffuse reticular network,optional,stated,dermoscopy,N49
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Patchy reticular network,optional,stated,dermoscopy,N50
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Peripheral reticular network with central hypopigmentation,optional,stated,dermoscopy,N51
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Peripheral reticular network with central hyperpigmentation,optional,stated,dermoscopy,N52
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Peripheral reticular network with central globules,optional,stated,dermoscopy,N53
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,"Homogenous (tan, brown, blue, or pink)",optional,stated,dermoscopy,N54
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Central network with evenly distributed peripheral globules,optional,stated,dermoscopy,N55
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Globular pattern,optional,stated,dermoscopy,N56
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Two-component pattern,optional,stated,dermoscopy,N57
+fried2021_dermoscopy_delphi,R16,R16.all,no,typical_presentation,benign nevi,NEVUS,Symmetric multicomponent pattern,optional,stated,dermoscopy,N58
+fried2021_dermoscopy_delphi,R17,R17.1,yes,typical_presentation,Congenital melanocytic nevi,NEVUS,Cobblestone pattern/globular pattern,present,stated,dermoscopy,N59
+fried2021_dermoscopy_delphi,R17,R17.1,yes,typical_presentation,Congenital melanocytic nevi,NEVUS,Reticular network,present,stated,dermoscopy,N60
+fried2021_dermoscopy_delphi,R17,R17.1,yes,typical_presentation,Congenital melanocytic nevi,NEVUS,Diffuse background pigmentation,present,stated,dermoscopy,N61
+fried2021_dermoscopy_delphi,R17,R17.1,yes,typical_presentation,Congenital melanocytic nevi,NEVUS,Hypertrichosis,present,stated,dermoscopy,N62
+fried2021_dermoscopy_delphi,R17,R17.1,yes,typical_presentation,Congenital melanocytic nevi,NEVUS,Perifollicular hyper/hypopigmentation,present,stated,dermoscopy,N63
+fried2021_dermoscopy_delphi,R18,R18.1,yes,typical_presentation,Intradermal nevi,NEVUS,Comma-shaped (curved) blood vessels,present,stated,dermoscopy,N64
+fried2021_dermoscopy_delphi,R18,R18.1,yes,typical_presentation,Intradermal nevi,NEVUS,Homogenous (structureless) brown/tan pigmentation,present,stated,dermoscopy,N65
+fried2021_dermoscopy_delphi,R19,R19.1,yes,typical_presentation,Blue nevi,NEVUS,Homogenous blue pigmentation,present,stated,dermoscopy,N66
+fried2021_dermoscopy_delphi,R20,R20.1,yes,typical_presentation,Spitz nevi,NEVUS,Vascular pattern (pink homogenous with dotted vessels),present,stated,dermoscopy,N67
+fried2021_dermoscopy_delphi,R20,R20.1,yes,typical_presentation,Spitz nevi,NEVUS,Starburst pattern (with tiered globules/streaks) (radial streaming),present,stated,dermoscopy,N68
+fried2021_dermoscopy_delphi,R20,R20.1,yes,typical_presentation,Spitz nevi,NEVUS,Negative network (reticular depigmentation),present,stated,dermoscopy,N69
+fried2021_dermoscopy_delphi,R20,R20.1,yes,typical_presentation,Spitz nevi,NEVUS,White shiny lines (crystalline structures),present,stated,dermoscopy,N70
+fried2021_dermoscopy_delphi,R21,R21.1,yes,typical_presentation,Recurrent (persistent) nevi,NEVUS,"Pigment within the scar, not extending beyond",present,stated,dermoscopy,N71
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Atypical pigment network,present,stated,dermoscopy,N72
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,"Blue structures (blue-white veil, blue-gray structures)",present,stated,dermoscopy,N73
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,White shiny lines (crystalline structures),present,stated,dermoscopy,N74
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Negative network,present,stated,dermoscopy,N75
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Irregular dots/globules,present,stated,dermoscopy,N76
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,"Irregular streaks (radial streaming, pseudopods)",present,stated,dermoscopy,N77
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Regression structures (white scarlike area and/or peppering),present,stated,dermoscopy,N78
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Peripheral brown structureless area,present,stated,dermoscopy,N79
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",present,stated,dermoscopy,N81
+fried2021_dermoscopy_delphi,R22,R22.1,yes,typical_presentation,Melanoma,MEL,Atypical blotch,present,stated,dermoscopy,N82
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Atypical pigment network,present,stated,dermoscopy,N72
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,"Blue structures (blue-white veil, blue-gray structures)",present,stated,dermoscopy,N73
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,White shiny lines (crystalline structures),present,stated,dermoscopy,N74
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Negative network,present,stated,dermoscopy,N75
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Irregular dots/globules,present,stated,dermoscopy,N76
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,"Irregular streaks (radial streaming, pseudopods)",present,stated,dermoscopy,N77
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Regression structures (white scarlike area and/or peppering),present,stated,dermoscopy,N78
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Peripheral brown structureless area,present,stated,dermoscopy,N79
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",present,stated,dermoscopy,N81
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Atypical blotch,present,stated,dermoscopy,N82
+fried2021_dermoscopy_delphi,R22,R22.2,yes,typical_presentation,Melanoma,MEL,Angulated lines (extrafacial),present,stated,dermoscopy,N80
+fried2021_dermoscopy_delphi,R23,R23.1,yes,typical_presentation,Acral lentiginous melanoma,MEL,Parallel ridge pattern,present,stated,dermoscopy,N83
+fried2021_dermoscopy_delphi,R23,R23.1,yes,typical_presentation,Acral lentiginous melanoma,MEL,Irregular diffuse pigmentation,present,stated,dermoscopy,N84
+fried2021_dermoscopy_delphi,R23,R23.1,yes,typical_presentation,Acral lentiginous melanoma,MEL,Multicomponent pattern,present,stated,dermoscopy,N85
+fried2021_dermoscopy_delphi,R23,R23.1,yes,typical_presentation,Acral lentiginous melanoma,MEL,Atypical fibrillar pattern,present,stated,dermoscopy,N86
+fried2021_dermoscopy_delphi,R24,R24.1,yes,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,Annular-granular pattern (gray dots around follicular openings),present,stated,dermoscopy,N87
+fried2021_dermoscopy_delphi,R24,R24.1,yes,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,Asymmetric pigmentation around follicular openings,present,stated,dermoscopy,N88
+fried2021_dermoscopy_delphi,R24,R24.1,yes,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,Rhomboidal structures (angulated lines),present,stated,dermoscopy,N89
+fried2021_dermoscopy_delphi,R24,R24.1,yes,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,Circle within a circle (isobar),present,stated,dermoscopy,N90
+fried2021_dermoscopy_delphi,R24,R24.1,yes,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,Dark blotches with or without obliterated hair follicles,present,stated,dermoscopy,N91
+fried2021_dermoscopy_delphi,R25,R25.1,yes,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,Scarlike depigmentation,present,stated,dermoscopy,N92
+fried2021_dermoscopy_delphi,R25,R25.1,yes,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,Milky red areas,present,stated,dermoscopy,N93
+fried2021_dermoscopy_delphi,R25,R25.1,yes,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,White shiny lines (crystalline structures),present,stated,dermoscopy,N94
+fried2021_dermoscopy_delphi,R25,R25.1,yes,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",present,stated,dermoscopy,N95
+fried2021_dermoscopy_delphi,R26,R26.2,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.3,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.4,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.5,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.6,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.7,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.7,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.8,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.8,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.9,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.9,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.10,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.10,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.11,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.11,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.12,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.12,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.13,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.13,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.14,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.14,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.15,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.15,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.16,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.16,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.17,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.17,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.17,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.18,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.18,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.18,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.19,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.19,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.19,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.20,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.20,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.20,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.21,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.21,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.21,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.22,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.22,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.22,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.23,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.23,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.23,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.24,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.24,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.24,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.25,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.25,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.25,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.26,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.26,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.26,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.27,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.27,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.27,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.27,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.28,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.28,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.28,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.28,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.29,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.29,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.29,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.29,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.30,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.30,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.30,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.30,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.31,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.31,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.31,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.31,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R26,R26.32,yes,typical_presentation,acral nevi,NEVUS,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",present,stated,dermoscopy,N96
+fried2021_dermoscopy_delphi,R26,R26.32,yes,typical_presentation,acral nevi,NEVUS,Latticelike pattern,present,stated,dermoscopy,N97
+fried2021_dermoscopy_delphi,R26,R26.32,yes,typical_presentation,acral nevi,NEVUS,Fibrillar pattern (soles only),present,stated,dermoscopy,N98
+fried2021_dermoscopy_delphi,R26,R26.32,yes,typical_presentation,acral nevi,NEVUS,Homogenous pattern,present,stated,dermoscopy,N99
+fried2021_dermoscopy_delphi,R26,R26.32,yes,typical_presentation,acral nevi,NEVUS,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),present,stated,dermoscopy,N100
+fried2021_dermoscopy_delphi,R27,R27.1,yes,typical_presentation,Nevus of the nail,NEVUS,Homogenous brown background coloration,present,stated,dermoscopy,N101
+fried2021_dermoscopy_delphi,R27,R27.1,yes,typical_presentation,Nevus of the nail,NEVUS,"Uniform band thickness, color, and spacing with parallel band configuration",present,stated,dermoscopy,N102
+fried2021_dermoscopy_delphi,R28,R28.1,yes,typical_presentation,Lentigo of the nail (melanotic macule of the nail),FLAT_PIG,Multiple thin homogenous gray lines (or single gray band) +/– gray background,present,stated,dermoscopy,N103
+fried2021_dermoscopy_delphi,R29,R29.1,yes,typical_presentation,Melanoma of the nail,MEL,Triangular shape of pigment band (band diameter wider at proximal end),present,stated,dermoscopy,N104
+fried2021_dermoscopy_delphi,R29,R29.1,yes,typical_presentation,Melanoma of the nail,MEL,Pigmentation of periungual skin (micro-Hutchinson’s sign),present,stated,dermoscopy,N105
+fried2021_dermoscopy_delphi,R29,R29.1,yes,typical_presentation,Melanoma of the nail,MEL,Brown to black dots/globules associated with longitudinal lines,present,stated,dermoscopy,N106
+fried2021_dermoscopy_delphi,R29,R29.1,yes,typical_presentation,Melanoma of the nail,MEL,"Longitudinal brown/black lines with irregular spacing, width, coloration, or parallelism",present,stated,dermoscopy,N107
+fried2021_dermoscopy_delphi,R29,R29.1,yes,typical_presentation,Melanoma of the nail,MEL,Band width >3mm or >2/3 of nail plate width,present,stated,dermoscopy,N108
+fried2021_dermoscopy_delphi,R30,R30.1,yes,typical_presentation,Subungual hemorrhage,OTHER,Well-circumscribed red-black dots or blotches,present,stated,dermoscopy,N109
+fried2021_dermoscopy_delphi,R30,R30.1,yes,typical_presentation,Subungual hemorrhage,OTHER,Distal streaks of red-brown coloration (“filamentous” distal end),present,stated,dermoscopy,N110
+fried2021_dermoscopy_delphi,R30,R30.1,yes,typical_presentation,Subungual hemorrhage,OTHER,Homogenous red/purple/black coloration without melanin granules,present,stated,dermoscopy,N111
+fried2021_dermoscopy_delphi,R31,R31.1,yes,typical_presentation,Scabies,INFLAM,Delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines),present,stated,dermoscopy,N112

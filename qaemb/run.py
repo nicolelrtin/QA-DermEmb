@@ -3,7 +3,7 @@
   python -m qaemb.run stage=<stage|all> +exp=[<ID>,<ID>,...] tag=<free_text> [key=value ...]
   python -m qaemb.run stage=all +exp=[...] dry_run=true      # resolved config + cache hits, runs nothing
 
-Stages: manifest -> prepare -> answer -> embed -> model | classify -> importance; tune (penalty curves, after classify); explore (answer structure and interactive page); ridge (main model, leakage-controlled, final models); subtypes (10-subtype detail, naevus against melanoma); vlmfeat (SkinGPT-R1 embeddings and candidate-label diagnosis, GPU); bench (ridge on the questions against SkinGPT-R1, same folds); thresholds (P(malignant) cutoffs chosen in the training split, and a sweep of fixed cutoffs); qclusters (questions answered alike at a minimum correlation, and whether that reflects the images or the prompts); dxclusters (which clusters of questions distinguish the ten subtypes: one-versus-rest AUROC, summed ridge weight, how often the questions are affirmed, a shortened list; training images only); trainpage (the versioned page on the training images of the 10,000-image set, with the comparison of the three answering models); valscore (everything fixed on the training images written down, then the validation images scored once, with bootstrap intervals over patients); valpage (the page of the validation scores, the current project_narrative/index.html); litprofiles (the literature's features of each subtype, a short list for dermatologist review, and their overlap between subtypes; needs no images). Asking for a stage runs its upstream chain
+Stages: manifest -> prepare -> answer -> embed -> model | classify -> importance; tune (penalty curves, after classify); explore (answer structure and interactive page); ridge (main model, leakage-controlled, final models); subtypes (10-subtype detail, naevus against melanoma); vlmfeat (SkinGPT-R1 embeddings and candidate-label diagnosis, GPU); bench (ridge on the questions against SkinGPT-R1, same folds); thresholds (P(malignant) cutoffs chosen in the training split, and a sweep of fixed cutoffs); qclusters (questions answered alike at a minimum correlation, and whether that reflects the images or the prompts); dxclusters (which clusters of questions distinguish the ten subtypes: one-versus-rest AUROC, summed ridge weight, how often the questions are affirmed, a shortened list; training images only); trainpage (the versioned page on the training images of the 10,000-image set, with the comparison of the three answering models); valscore (everything fixed on the training images written down, then the validation images scored once, with bootstrap intervals over patients); skintone (case study 1: the frozen models by recorded Fitzpatrick skin type, a false-alarm stress test on benign images of darker skin from the ISIC Archive, and a tone estimate from the image checked against the recorded type; post hoc, nothing refitted); valpage (the page of the validation scores, the current project_narrative/index.html); litprofiles (the literature's features of each subtype, a short list for dermatologist review, and their overlap between subtypes; needs no images); ddi (the frozen models of a local answering model on Stanford's Diverse Dermatology Images, by skin tone group; restricted data kept outside the repository, only aggregate tables are written into it); toneread (Sonnet's answers to the eight skin tone questions on the training and validation images, against the recorded Fitzpatrick type and by kind of image; no model is scored). Asking for a stage runs its upstream chain
 (classify with classify.synthetic set needs only the manifest);
 stages whose content-addressed output dir is already complete are skipped.
 """
@@ -18,9 +18,9 @@ from pathlib import Path
 
 from omegaconf import OmegaConf
 
-from .config import ROOT, compose, parse_cli, stable_hash
+from .config import ROOT, compose, parse_cli, rel, stable_hash
 
-ORDER = ["manifest", "prepare", "answer", "embed", "model", "classify", "importance", "tune", "ridge", "vlmfeat", "bench", "subtypes", "thresholds", "qclusters", "dxclusters", "explore", "trainpage", "valscore", "valpage", "litprofiles"]
+ORDER = ["manifest", "prepare", "answer", "embed", "model", "classify", "importance", "tune", "ridge", "vlmfeat", "bench", "subtypes", "thresholds", "qclusters", "dxclusters", "explore", "trainpage", "valscore", "skintone", "valpage", "litprofiles", "ddi", "toneread"]
 MODULES = {
     "manifest": "qaemb.stages.s0_manifest",
     "prepare": "qaemb.stages.s1_prepare",
@@ -40,8 +40,11 @@ MODULES = {
     "dxclusters": "qaemb.stages.s17_dxclusters",
     "trainpage": "qaemb.stages.s18_trainpage",
     "valscore": "qaemb.stages.s19_valscore",
+    "skintone": "qaemb.stages.s21_skintone",
     "valpage": "qaemb.stages.s20_valpage",
     "litprofiles": "qaemb.stages.s16_litprofiles",
+    "ddi": "qaemb.stages.s22_ddi",
+    "toneread": "qaemb.stages.s23_toneread",
 }
 DONE = "_DONE"
 os.environ.setdefault("MLFLOW_DISABLE_AGENT_HINT", "1")
@@ -150,9 +153,27 @@ def git_state() -> dict:
     return {"commit": git("rev-parse", "HEAD"), "dirty": bool(git("status", "--porcelain", "--untracked-files=no"))}
 
 
+RESTRICTED_STAGES = ("manifest", "prepare", "answer", "embed", "ddi")
+
+
+def check_restricted(cfg) -> None:
+    """Data under a use agreement that forbids passing it on (data.restricted, e.g. D6_ddi): only a model run on this
+    machine may answer, every stage output stays outside the repository, and only the stages that keep to this run."""
+    if not cfg.data.get("restricted"):
+        return
+    if cfg.answerer.backend != "qwen_vl":
+        raise SystemExit(f"{cfg.data.name} is restricted data: it may be answered by a local model only, not by {cfg.answerer.backend}")
+    if (ROOT / cfg.paths.out_root).resolve().is_relative_to(ROOT):
+        raise SystemExit(f"{cfg.data.name} is restricted data: paths.out_root must lie outside the repository")
+    if cfg.stage not in RESTRICTED_STAGES:
+        raise SystemExit(f"{cfg.data.name} is restricted data: only the stages {', '.join(RESTRICTED_STAGES)} run on it")
+    os.environ.pop("ANTHROPIC_API_KEY", None)
+
+
 def main(argv: list[str] | None = None) -> None:
     exp_ids, overrides = parse_cli(sys.argv[1:] if argv is None else argv)
     cfg = compose(exp_ids, overrides)
+    check_restricted(cfg)
     chain = stage_chain(cfg.stage, cfg)
     run_id = datetime.now().strftime("%Y%m%d-%H%M%S") + (f"_{cfg.tag}" if cfg.tag else "")
     ctx = Context(cfg, run_id)
@@ -161,7 +182,7 @@ def main(argv: list[str] | None = None) -> None:
     status = {n: ("cached" if (ctx.stage_dirs[n] / DONE).exists() else "to run") for n in chain}
     print(f"run {run_id}  exp={dict(cfg.exp)}")
     for n in chain:
-        print(f"  {n:9s} {ctx.stage_hashes[n]}  {status[n]:7s}  {ctx.stage_dirs[n].relative_to(ROOT)}")
+        print(f"  {n:9s} {ctx.stage_hashes[n]}  {status[n]:7s}  {rel(ctx.stage_dirs[n])}")
     if cfg.dry_run:
         print(OmegaConf.to_yaml(cfg))
         return
@@ -188,7 +209,7 @@ def main(argv: list[str] | None = None) -> None:
             summaries[name] = json.loads(meta.read_text()).get("summary", {}) if meta.exists() else {}
             continue
         out.mkdir(parents=True, exist_ok=True)
-        print(f"[{name}] -> {out.relative_to(ROOT)}")
+        print(f"[{name}] -> {rel(out)}")
         ts = time.time()
         inputs = {u: ctx.stage_dirs[u] for u in upstream_of(modules[name], cfg)}
         summary = modules[name].run(cfg, out, inputs, ctx) or {}
@@ -211,7 +232,7 @@ def write_run_meta(cfg, ctx: Context, chain: list[str], summaries: dict, wall_s:
         "experiments": dict(cfg.exp),
         "stages": chain,
         "stage_hashes": ctx.stage_hashes,
-        "stage_dirs": {k: str(v.relative_to(ROOT)) for k, v in ctx.stage_dirs.items()},
+        "stage_dirs": {k: rel(v) for k, v in ctx.stage_dirs.items()},
         "config": resolved,
         "data_provenance": resolved["data"]["provenance"],
         "seed": cfg.seed,
@@ -225,7 +246,7 @@ def write_run_meta(cfg, ctx: Context, chain: list[str], summaries: dict, wall_s:
         meta["answerer"] = {"checkpoint": cfg.answerer.checkpoint, "revision": ctx.answerer_revision,
                             "dtype": cfg.answerer.dtype, "attn": cfg.answerer.attn}
         meta["prompts"] = summaries.get("answer", {}).get("prompts")
-    if any(s in chain for s in ("answer", "embed", "model", "classify", "importance", "tune", "explore", "ridge", "subtypes", "bench", "thresholds", "qclusters", "dxclusters", "trainpage", "valscore", "valpage")):
+    if any(s in chain for s in ("answer", "embed", "model", "classify", "importance", "tune", "explore", "ridge", "subtypes", "bench", "thresholds", "qclusters", "dxclusters", "trainpage", "valscore", "skintone", "valpage", "ddi")):
         meta["question_set"] = {"hash": ctx.qset_hash, "count": len(ctx.questions), "csv": cfg.questions.csv}
 
     run_dir = ROOT / cfg.paths.out_root / "runs" / ctx.run_id
@@ -236,7 +257,7 @@ def write_run_meta(cfg, ctx: Context, chain: list[str], summaries: dict, wall_s:
     report = write_run_report(meta, status, run_dir)
     log_mlflow(cfg, meta, summaries)
     log_markdown(cfg, meta, summaries, report)
-    print(f"report   -> {report.relative_to(ROOT)}")
+    print(f"report   -> {rel(report)}")
 
 
 def _flat(d: dict, prefix: str = "") -> dict:
@@ -275,7 +296,7 @@ def log_markdown(cfg, meta: dict, summaries: dict, report: Path) -> None:
     if not path.exists():
         path.write_text("# Experiments log\n\n| run_id | experiments | stage hashes | key metric | notes |\n|---|---|---|---|---|\n")
     hashes = " ".join(f"{k[:3]}:{v[:6]}" for k, v in meta["stage_hashes"].items())
-    key = summaries.get("valpage", {}).get("key_metric") or summaries.get("valscore", {}).get("key_metric") or summaries.get("trainpage", {}).get("key_metric") or summaries.get("dxclusters", {}).get("key_metric") or summaries.get("litprofiles", {}).get("key_metric") or summaries.get("bench", {}).get("key_metric") or summaries.get("subtypes", {}).get("key_metric") or summaries.get("ridge", {}).get("key_metric") or summaries.get("explore", {}).get("key_metric") or summaries.get("tune", {}).get("key_metric") or summaries.get("importance", {}).get("key_metric") or summaries.get("classify", {}).get("key_metric") or summaries.get("model", {}).get("key_metric") or summaries.get("answer", {}).get("key_metric") or ""
+    key = summaries.get("toneread", {}).get("key_metric") or summaries.get("ddi", {}).get("key_metric") or summaries.get("valpage", {}).get("key_metric") or summaries.get("skintone", {}).get("key_metric") or summaries.get("valscore", {}).get("key_metric") or summaries.get("trainpage", {}).get("key_metric") or summaries.get("dxclusters", {}).get("key_metric") or summaries.get("litprofiles", {}).get("key_metric") or summaries.get("bench", {}).get("key_metric") or summaries.get("subtypes", {}).get("key_metric") or summaries.get("ridge", {}).get("key_metric") or summaries.get("explore", {}).get("key_metric") or summaries.get("tune", {}).get("key_metric") or summaries.get("importance", {}).get("key_metric") or summaries.get("classify", {}).get("key_metric") or summaries.get("model", {}).get("key_metric") or summaries.get("answer", {}).get("key_metric") or ""
     exps = ",".join(meta["experiments"].values())
     with open(path, "a") as f:
         link = Path(os.path.relpath(report, path.parent)).as_posix().replace(" ", "%20")

@@ -1,18 +1,53 @@
 # Project narrative
 
-Three pages, each kept under a versioned name. `index.html` is always a copy of the current one.
+Four pages, each kept under a versioned name. `index.html` is always a copy of the current one.
 
 | Page | What it reports | Built by |
 |---|---|---|
-| [index.html](index.html) = [index_v3_isic10k_val.html](index_v3_isic10k_val.html) (2026-12-03) | The 10,000-image ISIC set: models and clusters fixed on the 7,000 training images and scored once on the 1,500 validation images, 120 questions, the ten subtypes first | S19 valscore and S20 valpage |
+| [index.html](index.html) = [index_v4_isic10k_val_cases.html](index_v4_isic10k_val_cases.html) (2026-12-04) | The validation page with a new chapter VI, Case studies; case study 1 is model performance by skin tone | S19 valscore, S21 skintone and S20 valpage |
+| [index_v3_isic10k_val.html](index_v3_isic10k_val.html) (2026-12-03) | The 10,000-image ISIC set: models and clusters fixed on the 7,000 training images and scored once on the 1,500 validation images, 120 questions, the ten subtypes first | S19 valscore and S20 valpage |
 | [index_v2_isic10k_train.html](index_v2_isic10k_train.html) (2026-12-02) | The 7,000 training images of the same set, cross-validation scores, the earlier cluster definitions | S18 trainpage |
 | [index_v1_beta1000.html](index_v1_beta1000.html) (2026-11-16, revised 2026-11-19) | The 1,000 beta images and 500 questions, in the five chapters first intended for the paper | S9 explore |
 
 [literature.html](literature.html) is a companion page; its link "Project narrative" leads to `index.html`, the current page.
 
+## Fourth page: the validation page with case studies (2026-12-04)
+
+[index_v4_isic10k_val_cases.html](index_v4_isic10k_val_cases.html), also served as [index.html](index.html), is the
+third page with one chapter added and is self-contained (about 2.3 MB). Run
+[20261204-184223_isic10k-skintone-case-study-rev4](../outputs/qaemb/runs/20261204-184223_isic10k-skintone-case-study-rev4/report.md)
+(the experiment labels of the third page, below; skintone `999fdacb1e09`, valpage `a7a1d25916d8`; revised on 2026-12-04 after Nicole's review). Report:
+[reports/2026-12-03_skintone_case_study](../reports/2026-12-03_skintone_case_study/README.md).
+
+What changed against the third page:
+
+- **VI Case studies**, a new tab after Clusters and before Methods. It opens with an index of the case studies and
+  holds one `<article class="cs">` for each; a further case study is added as another article, an entry in `CASES` and
+  a render function in `qaemb/templates/val_narrative.html`, with its data under a new key of the page data in S20.
+- **Case study 1, model performance by skin tone** (data from S21 skintone, post hoc on the frozen models; Sonnet's
+  answers only). It opens with the question and Table 6.1, the three sets of images it uses. Section i: Table 6.2
+  recorded Fitzpatrick type in the training and validation images; Fig. 6.3 validation scores by recorded type, with a
+  toggle of five measures and of all or dermoscopic images, and subtype by type folded away beneath it. Section ii:
+  specificity on 397 benign lesions of type IV to VI and controls from outside the set, always beside the benign
+  validation images (Figs. 6.4 and 6.5 with a toggle of the kind of image; Table 6.6 by skin type and kind of image), and
+  Table 6.6 a, a check on answering: yes rates by skin type and the direct question on dark skin by kind of image.
+  Section iii: Table 6.7, the subtype the ten-subtype model names first, by skin type. Section iv: Fig. 6.8
+  (highlighted), the questions whose answers drove the false alarms within types IV to VI, as evidence for and against
+  with no running total, and Fig. 6.9 for type VI dermoscopic images and for the ten-subtype model. Section v: a short
+  note on the tone estimate (Fig. 6.10, Table 6.11) and Table 6.12, Sonnet's answers to eight skin tone questions
+  against the recorded type. Section vi: checks. Colour stands for the recorded skin type; no
+  marker shapes are used.
+- **Overview.** The diagram has a Case studies box in the fourth column under Clusters, with a line from the
+  ten-subtype model and a second from the reference model, which moved beside the appendix; the legend moved under the
+  first column. A sixth summary line opens the chapter.
+- **Methods.** A paragraph on the case studies; the sentence on the frozen models now says that Qwen2.5-VL-7B has only
+  the two models on all 120 questions.
+
+The third page is kept unchanged as `index_v3_isic10k_val.html`.
+
 ## Third page: validation scores of the 10,000-image ISIC set (2026-12-03)
 
-[index_v3_isic10k_val.html](index_v3_isic10k_val.html), also served as [index.html](index.html), is self-contained (about
+[index_v3_isic10k_val.html](index_v3_isic10k_val.html), served as index.html until 2026-12-04, is self-contained (about
 2 MB). Every score on it is computed on the validation images; cross-validation scores from the training images appear
 in one table under Methods and nowhere else. The test images are untouched.
 

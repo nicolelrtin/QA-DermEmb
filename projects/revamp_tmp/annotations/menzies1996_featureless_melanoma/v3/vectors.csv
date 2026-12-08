@@ -1,0 +1,89 @@
+paper_id,record_id,vector_id,expanded,record_kind,diagnosis_as_written,class,feature_as_written,value,firmness,how_seen,note_id
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,point and axial symmetry of pigmentation,absent,stated,dermoscopy,N1
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,presence of only a single color,absent,stated,dermoscopy,N2
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,blue-white veil,counted,stated,dermoscopy,N3
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,multiple brown dots,counted,stated,dermoscopy,N4
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,pseudopods,counted,stated,dermoscopy,N5
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,radial streaming,counted,stated,dermoscopy,N6
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,scarlike depigmentation,counted,stated,dermoscopy,N7
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,peripheral black dots/globules,counted,stated,dermoscopy,N8
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,multiple (5-6) colors,counted,stated,dermoscopy,N9
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,multiple blue/gray dots,counted,stated,dermoscopy,N10
+menzies1996_featureless_melanoma,R1,R1.all,no,diagnostic_rule,invasive melanoma,MEL,broadened network,counted,stated,dermoscopy,N11
+menzies1996_featureless_melanoma,R2,R2.2,yes,study_group,"invasive melanomas lacking surface microscopic features (""featureless"" melanomas)",MEL,"changed in color, size, or shape",present,stated,history,N12
+menzies1996_featureless_melanoma,R2,R2.3,yes,study_group,"invasive melanomas lacking surface microscopic features (""featureless"" melanomas)",MEL,diameter less than 6 mm,present,stated,naked_eye,N13
+menzies1996_featureless_melanoma,R2,R2.4,yes,study_group,"invasive melanomas lacking surface microscopic features (""featureless"" melanomas)",MEL,"changed in color, size, or shape",present,stated,history,N12
+menzies1996_featureless_melanoma,R2,R2.4,yes,study_group,"invasive melanomas lacking surface microscopic features (""featureless"" melanomas)",MEL,diameter less than 6 mm,present,stated,naked_eye,N13
+menzies1996_featureless_melanoma,R3,R3.1,yes,study_group,pigmented featureless melanomas,MEL,pigmented,present,stated,dermoscopy,N14
+menzies1996_featureless_melanoma,R3,R3.1,yes,study_group,pigmented featureless melanomas,MEL,pigmented network,present,stated,dermoscopy,N15
+menzies1996_featureless_melanoma,R3,R3.1,yes,study_group,pigmented featureless melanomas,MEL,gross asymmetry of pigmentation pattern,absent,stated,dermoscopy,N16
+menzies1996_featureless_melanoma,R4,R4.1,yes,study_group,hypomelanotic featureless melanomas,MEL,hypomelanotic,present,stated,dermoscopy,N17
+menzies1996_featureless_melanoma,R4,R4.1,yes,study_group,hypomelanotic featureless melanomas,MEL,some pigment under surface microscopy,present,stated,dermoscopy,N18
+menzies1996_featureless_melanoma,R4,R4.1,yes,study_group,hypomelanotic featureless melanomas,MEL,pigment network visible,absent,stated,dermoscopy,N19
+menzies1996_featureless_melanoma,R4,R4.2,yes,study_group,hypomelanotic featureless melanomas,MEL,hypomelanotic,present,stated,dermoscopy,N17
+menzies1996_featureless_melanoma,R4,R4.2,yes,study_group,hypomelanotic featureless melanomas,MEL,some pigment under surface microscopy,present,stated,dermoscopy,N18
+menzies1996_featureless_melanoma,R4,R4.2,yes,study_group,hypomelanotic featureless melanomas,MEL,pigment network visible,absent,stated,dermoscopy,N19
+menzies1996_featureless_melanoma,R4,R4.2,yes,study_group,hypomelanotic featureless melanomas,MEL,abundant telangiectases,present,stated,dermoscopy,N20
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,blue-white veil,absent,stated,dermoscopy,N21
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,multiple brown dots,absent,stated,dermoscopy,N22
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,pseudopods,absent,stated,dermoscopy,N23
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,radial streaming,absent,stated,dermoscopy,N24
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,scarlike depigmentation,absent,stated,dermoscopy,N25
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,peripheral black dots/globules,absent,stated,dermoscopy,N26
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,multiple (5-6) colors,absent,stated,dermoscopy,N27
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,multiple blue/gray dots,absent,stated,dermoscopy,N28
+menzies1996_featureless_melanoma,R5,R5.1,yes,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,broadened network,absent,stated,dermoscopy,N29
+menzies1996_featureless_melanoma,R6,R6.1,yes,case,early invasive melanoma arising from a dysplastic junctional nevus,MEL,true pseudopods arising from a network,present,stated,dermoscopy,N30
+menzies1996_featureless_melanoma,R6,R6.1,yes,case,early invasive melanoma arising from a dysplastic junctional nevus,MEL,network,present,stated,dermoscopy,N31
+menzies1996_featureless_melanoma,R6,R6.1,yes,case,early invasive melanoma arising from a dysplastic junctional nevus,MEL,point and axial symmetry of pigmentation,present,stated,dermoscopy,N32
+menzies1996_featureless_melanoma,R6,R6.1,yes,case,early invasive melanoma arising from a dysplastic junctional nevus,MEL,diameter less than 6 mm (5.5 mm),present,stated,naked_eye,N33
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,maximum diameter of 4.5 mm,present,stated,naked_eye,N34
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,blue-white veil,absent,stated,dermoscopy,N35
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,multiple brown dots,absent,stated,dermoscopy,N36
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,pseudopods,absent,stated,dermoscopy,N37
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,radial streaming,absent,stated,dermoscopy,N38
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,scarlike depigmentation,absent,stated,dermoscopy,N39
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,peripheral black dots/globules,absent,stated,dermoscopy,N40
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,multiple (5-6) colors,absent,stated,dermoscopy,N41
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,multiple blue/gray dots,absent,stated,dermoscopy,N42
+menzies1996_featureless_melanoma,R7,R7.1,yes,case,superficial spreading melanoma,MEL,broadened network,absent,stated,dermoscopy,N43
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,multiple telangiectases,present,stated,dermoscopy,N44
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,blue-white veil,absent,stated,dermoscopy,N45
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,multiple brown dots,absent,stated,dermoscopy,N46
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,pseudopods,absent,stated,dermoscopy,N47
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,radial streaming,absent,stated,dermoscopy,N48
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,scarlike depigmentation,absent,stated,dermoscopy,N49
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,peripheral black dots/globules,absent,stated,dermoscopy,N50
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,multiple (5-6) colors,absent,stated,dermoscopy,N51
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,multiple blue/gray dots,absent,stated,dermoscopy,N52
+menzies1996_featureless_melanoma,R8,R8.1,yes,case,superficial spreading melanoma with large nodular component,MEL,broadened network,absent,stated,dermoscopy,N53
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,abundant telangiectases,present,stated,dermoscopy,N54
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,blue-white veil,absent,stated,dermoscopy,N55
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,multiple brown dots,absent,stated,dermoscopy,N56
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,pseudopods,absent,stated,dermoscopy,N57
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,radial streaming,absent,stated,dermoscopy,N58
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,scarlike depigmentation,absent,stated,dermoscopy,N59
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,peripheral black dots/globules,absent,stated,dermoscopy,N60
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,multiple (5-6) colors,absent,stated,dermoscopy,N61
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,multiple blue/gray dots,absent,stated,dermoscopy,N62
+menzies1996_featureless_melanoma,R9,R9.1,yes,case,invasive melanoma arising in a dysplastic compound nevus,MEL,broadened network,absent,stated,dermoscopy,N63
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,maximum diameter of 5.5 mm,present,stated,naked_eye,N64
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,blue-white veil,absent,stated,dermoscopy,N65
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,multiple brown dots,absent,stated,dermoscopy,N66
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,pseudopods,absent,stated,dermoscopy,N67
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,radial streaming,absent,stated,dermoscopy,N68
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,scarlike depigmentation,absent,stated,dermoscopy,N69
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,peripheral black dots/globules,absent,stated,dermoscopy,N70
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,multiple (5-6) colors,absent,stated,dermoscopy,N71
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,multiple blue/gray dots,absent,stated,dermoscopy,N72
+menzies1996_featureless_melanoma,R10,R10.1,yes,case,superficial spreading melanoma,MEL,broadened network,absent,stated,dermoscopy,N73
+menzies1996_featureless_melanoma,R11,R11.1,yes,typical_presentation,invasive melanoma,MEL,maple leaf-like areas,absent,hedged,dermoscopy,N75
+menzies1996_featureless_melanoma,R11,R11.1,yes,typical_presentation,invasive melanoma,MEL,multiple blue/gray globules,absent,hedged,dermoscopy,N76
+menzies1996_featureless_melanoma,R11,R11.2,yes,typical_presentation,invasive melanoma,MEL,maple leaf-like areas,absent,hedged,dermoscopy,N75
+menzies1996_featureless_melanoma,R11,R11.2,yes,typical_presentation,invasive melanoma,MEL,multiple blue/gray globules,absent,hedged,dermoscopy,N76
+menzies1996_featureless_melanoma,R11,R11.2,yes,typical_presentation,invasive melanoma,MEL,telangiectases,present,stated,dermoscopy,N74
+menzies1996_featureless_melanoma,R12,R12.2,yes,typical_presentation,pigmented basal cell carcinomas,BCC,maple leaf-like areas,present,stated,dermoscopy,N77
+menzies1996_featureless_melanoma,R12,R12.3,yes,typical_presentation,pigmented basal cell carcinomas,BCC,multiple blue/gray globules,present,stated,dermoscopy,N78
+menzies1996_featureless_melanoma,R12,R12.4,yes,typical_presentation,pigmented basal cell carcinomas,BCC,maple leaf-like areas,present,stated,dermoscopy,N77
+menzies1996_featureless_melanoma,R12,R12.4,yes,typical_presentation,pigmented basal cell carcinomas,BCC,multiple blue/gray globules,present,stated,dermoscopy,N78
+menzies1996_featureless_melanoma,R13,R13.1,yes,typical_presentation,common dermal nevi,NEVUS,inconspicuous telangiectases,present,hedged,dermoscopy,N79

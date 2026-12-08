@@ -1,5 +1,28 @@
 # Literature lesion database: restart, beta run
 
+## Status, 2026-12-04
+
+Nicole reviewed the first reading by hand (`annotations/feedback.md`) and found many false or unsupported records. The decisions taken with her that day, and the second reading made from them, are summarised here; the rest of this file is the record of 2026-12-01 and is unchanged apart from this section.
+
+**Decisions of 2026-12-04.** Clinic-visible features only (eye, clinical imaging, dermoscopy, examination; no histology or molecular notes; depth may stay, marked as not morphological). No description, no record. References such as "the previously mentioned features" are written out. A subtype's record carries its parent's features only where the paper says so. Differential statements give paired records. An image used as an example is not text evidence. Firmness (stated, hedged) and occurrence (required, optional, absent) are separate columns. Optional features and diagnostic rules are stored once and expanded by script. Process: a written skill, one reviewing agent per paper, and mechanical checks. The unconfirmed "cited" and "histopathology confirmed" columns of beta 1 were dropped; the study group kind was kept, for the paper's own lesions only.
+
+**What exists now.**
+
+| File | Role |
+|---|---|
+| `skill/lesion-record-annotation/SKILL.md` | The reader's instructions, version 3. Replaces `READER_INSTRUCTIONS.md`, which is kept as the record of beta 1 with a note at its top. |
+| `skill/lesion-record-annotation/REVIEWER.md` | The reviewer's checklist: find the passage, try to reject, verdict keep, fix or delete. |
+| `check_records.py` | Mechanical checks on version 3 tables (quotes found, a diagnosis and a clinic-visible note per record, no feature text that is a pointer, allowed values). `check_quotes.py` still checks the first reading. |
+| `apply_review.py` | Applies the reviewer's verdicts to the reader's tables. |
+| `build_vectors.py` | Expands optional features and rules into vectors, with a limit of 32 per record. |
+| `annotations/<paper id>/v3/` | The second reading: `reader/` (as read), `review/` (verdicts and the reviewer's questions), then `records.csv`, `notes.csv`, `vectors.csv` (final). Fried and Garbe also have `round1/`, the first attempt before the skill was revised. |
+| `annotations/review_v3.md` | **The one file for Nicole:** counts before and after, each feedback point and whether it is fixed, and the 16 items that need her eye. |
+| `text/fried2021_dermoscopy_delphi.tables.txt` | Tables of the Delphi paper re-extracted one column at a time with `pdftotext`, because the main text file mixes the two columns. |
+
+**Result.** All four papers pass the checks. Records went from 82 to 63 and notes from 454 to 329. Every feedback point is met except two in Menzies 1996 that are partly met. To run the checks: `../../.venv/bin/python check_records.py`, then `../../.venv/bin/python build_vectors.py`.
+
+**Next for Nicole.** Read `annotations/review_v3.md` and answer its 16 items; five of them are questions about the rules themselves.
+
 Written 2026-12-01 by Claude, from the conversation with Nicole that day. This file records what we agreed, what Claude proposed and Nicole has not yet confirmed, and what is still open. A new session should read this file first, then `READER_INSTRUCTIONS.md`.
 
 ## What this folder is

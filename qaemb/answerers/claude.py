@@ -167,7 +167,12 @@ class Budget:
 
     @property
     def spent(self) -> float:
-        return float(self.df.usd.sum()) if len(self.df) else 0.0
+        """Spend in the current budget period: rows dated on or after claude.budget.period_start (all rows if unset)."""
+        if not len(self.df):
+            return 0.0
+        start = self.b.get("period_start")
+        df = self.df[self.df.time.astype(str) >= str(start)] if start else self.df
+        return float(df.usd.sum())
 
     def record(self, msg, batch: bool, n_questions: int) -> None:
         if msg is None or msg.id in self.seen:

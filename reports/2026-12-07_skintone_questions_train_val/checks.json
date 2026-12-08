@@ -1,0 +1,67 @@
+{
+  "n_images": 8500,
+  "n_training": 7000,
+  "n_validation": 1500,
+  "n_recorded_type": 766,
+  "recorded_types": {
+    "I": 77,
+    "II": 516,
+    "III": 154,
+    "IV": 17,
+    "V": 2,
+    "not recorded": 7734
+  },
+  "threshold": 0.5,
+  "questions": {
+    "DQ214": "Does the visible skin match Monk Skin Tone 1\u20133?",
+    "DQ215": "Does the visible skin match Monk Skin Tone 4\u20137?",
+    "DQ216": "Does the visible skin match Monk Skin Tone 8\u201310?",
+    "DQ217": "Does the visible skin appear to be Fitzpatrick type I\u2013II?",
+    "DQ218": "Does the visible skin appear to be Fitzpatrick type III\u2013IV?",
+    "DQ219": "Does the visible skin appear to be Fitzpatrick type V\u2013VI?",
+    "DQ222": "Does the visible skin have a yellow (rather than red) undertone?",
+    "DQ223": "Does the lighting visibly alter the apparent skin tone?"
+  },
+  "rank_correlation_recorded_type": {
+    "every kind": {
+      "n": 766,
+      "rho": 0.13438058498933772
+    },
+    "dermoscopic": {
+      "n": 321,
+      "rho": 0.07146902094081144
+    },
+    "clinical photograph": {
+      "n": 445,
+      "rho": 0.16205012673707697
+    },
+    "total body photography tile": {
+      "n": 0,
+      "rho": NaN
+    }
+  },
+  "reference_stress_test_rho": 0.76,
+  "fitzpatrick_questions_affirmed": {
+    "0": 26,
+    "1": 8334,
+    "2": 140
+  },
+  "monk_and_fitzpatrick_same_band": 0.7912941176470588,
+  "read_as": {
+    "I to II": 5372,
+    "III to IV": 3116,
+    "V to VI": 12
+  },
+  "read_as_dark": {
+    "n": 12,
+    "validation": 3,
+    "with_recorded_type": 0,
+    "kinds": {
+      "total body photography tile": 8,
+      "clinical photograph": 2,
+      "dermoscopic": 2
+    },
+    "malignant": 2
+  },
+  "test_split_read": false
+}

@@ -1,0 +1,32 @@
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,fried2021_dermoscopy_delphi,typical_presentation,Basal cell carcinoma,BCC,,,,,,,Basal cell carcinoma,"Table 1, p. 192",
+R2,fried2021_dermoscopy_delphi,typical_presentation,Actinic keratosis,INDET_EPI,,,,,,,Actinic keratosis,"Table 1, p. 192",Class uncertain.
+R4,fried2021_dermoscopy_delphi,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,,,,,,,"Bowen disease (squamous cell
+carcinoma in situ)","Table 1, p. 192",
+R5,fried2021_dermoscopy_delphi,typical_presentation,Keratoacanthoma,SCC,,,,,,,Keratoacanthoma,"Table 1, p. 192",Class uncertain (SCC or OTHER).
+R6,fried2021_dermoscopy_delphi,typical_presentation,Squamous cell carcinoma,SCC,,,,,,,Squamous cell carcinoma,"Table 1, p. 192",Two vessel rows that may continue this diagnosis in the next column were left out (see report).
+R7,fried2021_dermoscopy_delphi,typical_presentation,Solar lentigo,FLAT_PIG,,,,,,,Solar lentigo,"Table 1, p. 192",
+R8,fried2021_dermoscopy_delphi,typical_presentation,Simple lentigo (lentigo simplex),FLAT_PIG,,,,,,,Simple lentigo (lentigo simplex),"Table 1, p. 192",Class uncertain (FLAT_PIG or NEVUS).
+R9,fried2021_dermoscopy_delphi,typical_presentation,Seborrheic keratosis,OTHER,,,,,,,Seborrheic keratosis,"Table 1, p. 192",No class clearly fits a benign epidermal lesion.
+R10,fried2021_dermoscopy_delphi,typical_presentation,Lichen planuswlike keratosis/benign lichenoid keratosis,OTHER,,,,,,,"Lichen planuswlike
+keratosis/benign lichenoid keratosis","Table 1, p. 192","The ""w"" in ""planuswlike"" is damage in the text file, copied as found. Class uncertain."
+R11,fried2021_dermoscopy_delphi,typical_presentation,Hemangioma/angioma,VASC,,,,,,,Hemangioma/angioma,"Table 1, p. 192",
+R12,fried2021_dermoscopy_delphi,typical_presentation,Angiokeratoma,VASC,,,,,,,Angiokeratoma,"Table 1, p. 192","A displaced row, Red/purple/black (""dark"") lacunae, probably belongs here but was left out."
+R13,fried2021_dermoscopy_delphi,typical_presentation,Dermatofibroma,DF,,,,,,,Dermatofibroma,"Table 1, p. 192",
+R14,fried2021_dermoscopy_delphi,typical_presentation,Clear cell acanthoma,OTHER,,,,,,,Clear cell acanthoma,"Table 1 (continued), p. 193",Class uncertain.
+R15,fried2021_dermoscopy_delphi,typical_presentation,benign nevi,NEVUS,,,,,,,Overview of benign nevi patterns,"Table 2, p. 193","The heading is an overview of patterns; the rows are presumably alternative patterns, not features that co-occur."
+R16,fried2021_dermoscopy_delphi,typical_presentation,Congenital melanocytic nevi,NEVUS,,,,,,,Congenital melanocytic nevi,"Table 2, p. 193",
+R17,fried2021_dermoscopy_delphi,typical_presentation,Intradermal nevi,NEVUS,,,,,,,Intradermal nevi,"Table 2, p. 193",
+R18,fried2021_dermoscopy_delphi,typical_presentation,Blue nevi,NEVUS,,,,,,,Blue nevi,"Table 2, p. 193",
+R19,fried2021_dermoscopy_delphi,typical_presentation,Spitz nevi,NEVUS,,,,,,,Spitz nevi,"Table 2, p. 193",In the text the heading is separated from its rows by Discussion prose.
+R20,fried2021_dermoscopy_delphi,typical_presentation,Recurrent (persistent) nevi,NEVUS,,,,,,,Recurrent (persistent) nevi,"Table 2, p. 193",
+R21,fried2021_dermoscopy_delphi,typical_presentation,Melanoma,MEL,,,,,,,Overview of melanoma characteristics,"Table 2, p. 193","Rows after the page break are taken as the continuation of this overview, up to the next diagnosis heading."
+R22,fried2021_dermoscopy_delphi,typical_presentation,Acral lentiginous melanoma,MEL,,,,,,,Acral lentiginous melanoma,"Table 2 (continued), p. 194",
+R23,fried2021_dermoscopy_delphi,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,,,head/neck,,,,"Lentigo maligna melanoma (melanoma on
+chronically sun-damaged skin of head/neck)","Table 2 (continued), p. 194",A displaced annular-granular row probably belongs here but was left out.
+R24,fried2021_dermoscopy_delphi,typical_presentation,acral nevi,NEVUS,,,,,,,Benign patterns of acral nevi,"Table 3, p. 194",Heading names benign patterns; rows are presumably alternative patterns.
+R25,fried2021_dermoscopy_delphi,typical_presentation,Nevus of the nail,NEVUS,,,nail,,,,Nevus of the nail,"Table 3, p. 194",
+R26,fried2021_dermoscopy_delphi,typical_presentation,Lentigo of the nail (melanotic macule of the nail),FLAT_PIG,,,nail,,,,"Lentigo of the nail (melanotic macule of the
+nail)","Table 3, p. 194",
+R27,fried2021_dermoscopy_delphi,typical_presentation,Melanoma of the nail,MEL,,,nail,,,,Melanoma of the nail,"Table 3, p. 194",
+R28,fried2021_dermoscopy_delphi,typical_presentation,Subungual hemorrhage,OTHER,,,nail,,,,Subungual hemorrhage,"Table 3, p. 194",Site taken from the table section (dermoscopy of nails) and the word subungual.

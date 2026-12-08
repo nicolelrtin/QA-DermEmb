@@ -2,6 +2,10 @@
 
 Run from this folder:  ../../.venv/bin/python check_quotes.py
 Whitespace is collapsed before comparing; nothing else is forgiven.
+
+This script checks the first reading (2026-12-01, instructions beta 1), whose tables sit
+directly in annotations/<paper id>/. The version 3 tables in annotations/<paper id>/v3/
+are checked by check_records.py.
 """
 import csv
 import re
@@ -27,6 +31,8 @@ def rows(path):
 
 for folder in sorted((HERE / "annotations").iterdir()):
     paper = folder.name
+    if not folder.is_dir():
+        continue
     if not (folder / "notes.csv").exists():
         print(f"\n{paper}\n  not read yet")
         continue

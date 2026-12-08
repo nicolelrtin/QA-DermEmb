@@ -1,5 +1,7 @@
 # Instructions for reading one paper
 
+> **Superseded on 2026-12-04.** The current instructions are the skill in `skill/lesion-record-annotation/SKILL.md` (reader) and `skill/lesion-record-annotation/REVIEWER.md` (reviewer). The text below is beta 1 of 2026-12-01, kept unchanged as the record of what the first reading was made from. Do not read new papers from it.
+
 Version: beta 1, 2026-12-01. Drafted by Claude from the discussion with Nicole; not yet reviewed against any annotations.
 
 You read **one paper** and write down what it says about how skin lesions look. You produce two tables and a short report. You do not pool, grade, rank, or rewrite the paper's words into standard terms. Someone else does that later, from your tables.

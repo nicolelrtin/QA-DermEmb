@@ -57,12 +57,33 @@ ul.prose { font-size: 16.5px; max-width: 86ch; padding-left: 22px; }
 .ga.dg [data-box="an"] { grid-area: 1 / 2 / 4 / 3; align-self: stretch; }
 .ga.dg [data-box="ten"] { grid-area: 1 / 3; } .ga.dg [data-box="imp"] { grid-area: 1 / 4; }
 .ga.dg [data-box="cl"] { grid-area: 2 / 4; min-height: 128px; margin-top: 34px; }
-.ga.dg [data-box="two"] { grid-area: 3 / 3; align-self: end; } .ga.dg [data-box="app"] { grid-area: 4 / 2; }
-.ga.dg .lg { grid-area: 4 / 3 / 5 / 5; align-self: center; display: flex; flex-direction: column; gap: 4px; font: 12px/1.3 var(--sans); color: var(--text-secondary); }
+.ga.dg [data-box="cs"] { grid-area: 3 / 4; margin-top: 10px; } .ga.dg [data-box="two"] { grid-area: 4 / 3; } .ga.dg [data-box="app"] { grid-area: 4 / 2; }
+.ga.dg .lg { grid-area: 4 / 1; align-self: center; display: flex; flex-direction: column; gap: 4px; font: 12px/1.3 var(--sans); color: var(--text-secondary); }
 .ga.dg .lg .ln { display: inline-block; width: 30px; border-top: 1.7px solid var(--text-secondary); vertical-align: middle; margin-right: 8px; }
 .ga.dg .lg .ln.light { border-top: 1.3px dashed var(--mark-muted); }
 .ga.dg svg.edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
 .ga.dg .elab { position: absolute; font: italic 11.5px/1.25 var(--sans); color: var(--text-secondary); pointer-events: none; }
+/* ---------------------------------------------------------------- case studies */
+.csindex { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 26px; font-family: var(--sans); }
+.csindex a { border: 1px solid var(--border); padding: 8px 14px; color: var(--text-primary); text-decoration: none; font-size: 14px; background: var(--surface-1); }
+.csindex a span { display: block; font-variant: all-small-caps; letter-spacing: .1em; color: var(--accent); font-size: 13px; }
+article.cs { border-top: 2px solid var(--border); padding-top: 18px; margin-top: 8px; scroll-margin-top: var(--navh, 100px); }
+.cstitle { font: 500 30px/1.15 var(--serif); margin: 0 0 12px; }
+.cstitle span { display: block; font: 600 15px var(--serif); font-variant: all-small-caps; letter-spacing: .14em; color: var(--accent); }
+.tsw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; outline: 1px solid #1a171366; }
+.compbox { border: 1px solid var(--border); background: var(--surface-1); padding: 10px 12px; overflow-x: auto; }
+.compbox h4 { font: 600 16px var(--serif); margin: 0 0 6px; } .compbox h4 .muted { font: italic 400 13px var(--serif); }
+table.comp { font-size: 11.5px; width: 100%; } table.comp td, table.comp th { padding: 2px 6px; white-space: nowrap; }
+table.comp tr.main td { font-weight: 600; font-size: 13px; } table.comp tr.grp td { background: var(--surface-2); font-weight: 600; color: var(--text-secondary); }
+td.zero { color: var(--text-muted); }
+.toneex { display: flex; flex-wrap: wrap; gap: 10px; } .toneex figure { margin: 0; width: 150px; }
+.toneex img { width: 150px; height: auto; display: block; border: 1px solid var(--border); } .toneex figcaption { font: 11.5px/1.3 var(--sans); color: var(--text-secondary); margin-top: 3px; }
+details.more { margin-top: 10px; font-family: var(--sans); } details.more summary { cursor: pointer; font-size: 13px; color: var(--accent); }
+.fig.hl { border: 2px solid var(--accent); background: var(--surface-1); padding: 14px 16px; }
+table.drv { font-size: 12.5px; width: 100%; } table.drv td, table.drv th { padding: 4px 8px; vertical-align: middle; } table.drv th small { font-weight: 400; color: var(--text-muted); }
+table.drv td:first-child { line-height: 1.3; min-width: 280px; } table.drv td.num { white-space: nowrap; }
+table.drv .k2 { font-weight: 400; color: var(--text-muted); font-size: 11px; } table.sets td { vertical-align: top; } table.sets td:first-child { min-width: 220px; }
+table.drv tr.grp td { background: var(--surface-2); font: 600 12px var(--sans); color: var(--text-secondary); padding: 4px 8px; }
 @media (max-width: 960px) {
   .ga.dg { grid-template-columns: 1fr; gap: 14px; }
   .ga.dg .pn, .ga.dg .lg, .ga.dg .stack { grid-area: auto !important; margin-top: 0 !important; }
@@ -210,6 +231,84 @@ ul.prose { font-size: 16.5px; max-width: 86ch; padding-left: 22px; }
   <ul class="checks" id="c5-checks"></ul>
 </section>
 
+<!-- VI case studies: each case study is one <article class="cs">; append further ones after the first and list them in CASES -->
+<section class="chapter" id="c6" data-long="Case Studies" data-title="Case studies" data-rn="VI" hidden>
+  <header class="chead"><div class="initial">VI</div><div><div class="kicker">Stress tests of the frozen models</div><h2>Where might the validated models behave differently?</h2>
+    <p class="aim" id="c6-aim"></p></div></header>
+  <div class="csindex" id="cs-index"></div>
+
+  <article class="cs" id="cs1">
+    <h3 class="cstitle"><span>Case study 1</span>Model performance by skin tone</h3>
+    <p class="lead" id="s1-aim"></p>
+    <div class="fig"><h3><span class="fn">Table 6.1</span>The three sets of images this case study uses</h3><div id="s1-sets"></div></div>
+    <div class="finding" id="s1-find"></div>
+    <div class="notice" id="s1-note"></div>
+
+    <h3 class="subhead"><span class="sn">i</span>Validation images with a recorded skin type</h3>
+    <div class="fig"><h3><span class="fn">Table 6.2</span>Images by recorded Fitzpatrick skin type</h3><p class="cap" id="s1-cap1"></p>
+      <div class="grid2"><div class="compbox" id="s1-comp-training"></div><div class="compbox" id="s1-comp-validation"></div></div>
+      <p class="take" id="s1-take1"></p></div>
+    <div class="fig"><h3><span class="fn">Fig. 6.3</span>The frozen models on the validation images of each recorded type</h3><p class="cap" id="s1-cap2"></p>
+      <div class="controls"><div class="control"><span>Measure</span><div class="seg" id="s1-met"></div></div>
+        <div class="control"><span>Validation images</span><div class="seg" id="s1-img"></div></div></div>
+      <div id="s1-leg2"></div>
+      <svg class="plot" id="s1-val" viewBox="0 0 980 330"></svg>
+      <p class="take" id="s1-take2"></p>
+      <details class="more"><summary>Subtype by recorded type: counts, and the share named correctly where a cell has enough images</summary>
+        <div class="cmpwrap"><table class="mx" id="s1-sub"></table></div></details></div>
+
+    <h3 class="subhead"><span class="sn">ii</span>Specificity on benign lesions of darker skin</h3>
+    <p class="lead" id="s1-stress-lead"></p>
+    <div class="notice" id="s1-stress-note"></div>
+    <div id="s1-stress-body">
+      <div class="controls"><div class="control"><span>Kind of image</span><div class="seg" id="s1-simg"></div></div></div>
+      <div class="grid2">
+        <div class="fig"><h3><span class="fn">Fig. 6.4</span>Specificity: benign lesions correctly cleared at the frozen cutoff</h3><p class="cap" id="s1-cap5"></p>
+          <svg class="plot" id="s1-far" viewBox="0 0 520 330"></svg></div>
+        <div class="fig"><h3><span class="fn">Fig. 6.5</span>P(malignant) of every extra image</h3><p class="cap" id="s1-cap6"></p>
+          <svg class="plot" id="s1-pm" viewBox="0 0 440 330"></svg></div>
+      </div>
+      <div class="fig"><h3><span class="fn">Table 6.6</span>Specificity by skin type and kind of image</h3><p class="cap" id="s1-cap6b"></p><div id="s1-spectab"></div>
+        <p class="take" id="s1-take5"></p></div>
+      <div class="fig"><h3><span class="fn">Table 6.6 a</span>A check on answering: do Sonnet's answers differ by skin type?</h3><p class="cap" id="s1-cap6c"></p>
+        <div id="s1-anstab"></div><div id="s1-ansdirect" style="margin-top:14px"></div>
+        <p class="take" id="s1-take6c"></p></div>
+
+      <h3 class="subhead"><span class="sn">iii</span>The subtype the ten-subtype model names</h3>
+      <div class="fig"><h3><span class="fn">Table 6.7</span>Subtype named first, by skin type</h3><p class="cap" id="s1-cap7"></p>
+        <div class="cmpwrap"><table class="mx" id="s1-assigned"></table></div><p class="take" id="s1-take7"></p></div>
+
+      <h3 class="subhead"><span class="sn">iv</span>Which answers drove the false alarms on darker skin</h3>
+      <p class="lead" id="s1-drv-lead"></p>
+      <div class="fig hl"><h3><span class="fn">Fig. 6.8</span>Questions that pushed benign lesions of type IV to VI towards "malignant"</h3><p class="cap" id="s1-cap8"></p>
+        <div class="controls"><div class="control"><span>Questions shown</span><div class="seg" id="s1-drv-order"></div></div></div>
+        <div id="s1-leg8"></div>
+        <div class="cmpwrap"><table class="drv" id="s1-drv"></table></div>
+        <p class="take" id="s1-take8"></p></div>
+      <div class="fig"><h3><span class="fn">Fig. 6.9</span>The same reading for two narrower questions</h3><p class="cap" id="s1-cap9"></p>
+        <div class="controls"><div class="control"><span>Contrast</span><div class="seg" id="s1-drv2-which"></div></div></div>
+        <div id="s1-leg9"></div>
+        <div class="cmpwrap"><table class="drv" id="s1-drv2"></table></div>
+        <p class="take" id="s1-take9"></p></div>
+    </div>
+
+    <h3 class="subhead"><span class="sn">v</span>A note on estimating skin tone from the image</h3>
+    <p class="lead" id="s1-tone-lead"></p>
+    <div class="grid2">
+      <div class="fig"><h3><span class="fn">Fig. 6.10</span>The estimate against the recorded type, in the one collection with all six types</h3><p class="cap" id="s1-cap10"></p>
+        <svg class="plot" id="s1-ita" viewBox="0 0 480 320"></svg></div>
+      <div class="fig"><h3><span class="fn">Table 6.11</span>Agreement with the recorded type</h3><p class="cap" id="s1-cap11"></p><div id="s1-tonetab"></div></div>
+    </div>
+    <p class="take" id="s1-take11"></p>
+    <div class="fig" id="s1-tq"><h3><span class="fn">Table 6.12</span>Sonnet's own reading of skin tone, against the recorded type</h3><p class="cap" id="s1-cap12"></p>
+      <div id="s1-tqtab"></div><p class="take" id="s1-take12"></p></div>
+
+    <h3 class="subhead"><span class="sn">vi</span>Checks that the analysis did what it should</h3>
+    <p class="lead">These are checks on the method, kept apart from the results above.</p>
+    <ul class="checks" id="s1-checks"></ul>
+  </article>
+</section>
+
 <!-- methods -->
 <section class="chapter" id="c7" data-long="Methods and Limits" data-title="Methods" data-rn="" hidden>
   <header class="chead"><div class="initial">❦</div><div><div class="kicker">Methods, limits and provenance</div><h2>How the numbers were obtained, what was fixed beforehand, and what this page does not contain</h2><p class="aim"></p></div></header>
@@ -315,7 +414,7 @@ function showTab(id) {
   CHAPTERS.forEach(s => s.hidden = s.id !== id);
   $("tabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.id === id));
   if (history.replaceState) history.replaceState(null, "", "#" + id);
-  if (!RENDERED[id]) { RENDERED[id] = true; ({c0: renderC0, c1: renderC1, ca: renderCA, c2: renderC2, c3: renderC3, c4: renderC4, c5: renderC5, c7: renderC7})[id](); }
+  if (!RENDERED[id]) { RENDERED[id] = true; ({c0: renderC0, c1: renderC1, ca: renderCA, c2: renderC2, c3: renderC3, c4: renderC4, c5: renderC5, c6: renderC6, c7: renderC7})[id](); }
 }
 
 
@@ -340,7 +439,7 @@ function renderC0() {
   $("hero-lede").innerHTML = `Each image is described by Sonnet's answers to ${NQ} yes-or-no questions. A ridge classifier fitted on the answers for ${num(NT)} training images names the correct one of ten subtypes on ${num(NI)} validation images it had not seen with a balanced accuracy of <b>${fmt(T.bacc.value)}</b> (95% interval ${fmt(T.bacc.lo)} to ${fmt(T.bacc.hi)}; macro-F1 ${fmt(T.f1.value)}; chance 0.10), and places the true subtype among its first three choices in ${pct(T.top3.value)} of them. `
     + `Grouping the questions by how alike they are answered on the training images gives <b>${MAINCUT.clusters.length} clusters</b>; ${TRSHORT.length} of them single out one subtype, are affirmed together and carry weight in the classifier, and <b>${HELD.length} of these ${TRSHORT.length}</b> meet the same thresholds on the validation images. `
     + `<span class="kw">Keywords: question-answer embedding; vision-language model; dermoscopy; interpretable classification; ten diagnostic subtypes.</span>`;
-  $("val-note").innerHTML = `<b>Validation.</b> Every score on this page is computed on the ${num(NI)} validation images of the 10,000-image ISIC set, which took no part in fitting the models, choosing a cutoff or defining the clusters; all of that was fixed on the training images and written down first (Methods). Intervals are 95% bootstrap intervals over patients. The one place where cross-validation scores on the training images appear is a table in Methods that sets them beside the validation scores. The test images have not been touched.`;
+  $("val-note").innerHTML = `<b>Validation.</b> Every score in chapters I to V is computed on the ${num(NI)} validation images of the 10,000-image ISIC set, which took no part in fitting the models, choosing a cutoff or defining the clusters; all of that was fixed on the training images and written down first (Methods). Intervals are 95% bootstrap intervals over patients. The one place where cross-validation scores on the training images appear is a table in Methods that sets them beside the validation scores. Chapter VI holds case studies computed afterwards from the same frozen models; its first also scores benign images from elsewhere in the ISIC Archive, and says where it does. The test images have not been touched.`;
   renderAbstract();
   const rr = CC.rare, q = D.cmp.find(r => /Qwen/.test(r.name)), sub = q && q.all ? "all" : "unshared";
   const lines = [["I", "c1", `<b>The answers.</b> ${pct(D.ans.yes_share)} of the ${num(D.ans.n_answers)} validation answers are "yes"; ${D.ans.under_5pct} of the ${NQ} questions are affirmed on fewer than 5% of the images.`],
@@ -348,10 +447,11 @@ function renderC0() {
     ["II", "c2", `<b>The model: ten subtypes.</b> Balanced accuracy ${fmt(T.bacc.value)} (${fmt(T.bacc.lo)} to ${fmt(T.bacc.hi)}); per-subtype sensitivity from ${fmt(Math.min(...TEN.per.map(p => p.sens)))} to ${fmt(Math.max(...TEN.per.map(p => p.sens)))}.`],
     ["III", "c3", `<b>Reference model: benign against malignant.</b> AUROC ${fmt(TWO.all.auroc.value, 3)}, against ${fmt(TWO.all.direct_auroc ? TWO.all.direct_auroc.value : null, 3)} for asking the model directly; at the cutoff fixed on the training images, sensitivity ${pct(TWO.all.sens_at_cutoff.value)} and specificity ${pct(TWO.all.spec_at_cutoff.value)}.`],
     ["IV", "c4", `<b>Importance.</b> The coefficients of the ten-subtype model, read per subtype.`],
-    ["V", "c5", `<b>Clusters.</b> ${HELD.length} of the ${TRSHORT.length} clusters shortlisted on the training images pass the same thresholds on validation, and ${rr.of_which_strong_on_validation} of ${rr.strong_on_training_with_enough_images} rarely affirmed findings keep their tie to a subtype or a common cluster.`]];
+    ["V", "c5", `<b>Clusters.</b> ${HELD.length} of the ${TRSHORT.length} clusters shortlisted on the training images pass the same thresholds on validation, and ${rr.of_which_strong_on_validation} of ${rr.strong_on_training_with_enough_images} rarely affirmed findings keep their tie to a subtype or a common cluster.`],
+    ["VI", "c6", `<b>Case studies.</b> Skin tone: ${cs1Line()}`]];
   $("summary").innerHTML = lines.map(([rn, id, t]) => `<div data-go="${id}"><span class="rn">${rn}</span><p>${t}</p></div>`).join("");
   $("summary").querySelectorAll("div").forEach(d => d.onclick = () => { showTab(d.dataset.go); scrollTo(0, 0); });
-  $("foot").innerHTML = `${esc(M.title)}. ${esc(M.version)}. Built ${M.built} by stage S20 (run ${esc(M.run_id)}). Earlier pages: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first, on 1,000 images and 500 questions</a>; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second, on the training images with cross-validation scores</a>.`;
+  $("foot").innerHTML = `${esc(M.title)}. ${esc(M.version)}. Built ${M.built} by stage S20 (run ${esc(M.run_id)}). Earlier pages: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first, on 1,000 images and 500 questions</a>; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second, on the training images with cross-validation scores</a>; <a href="${esc(M.pages.v3)}" style="color:var(--accent)">the third, the validation scores without the case studies</a>.`;
 }
 function renderAbstract() {
   const ims = D.ga, thumb = g => `data:image/jpeg;base64,${D.thumbs[g.id].b}`;
@@ -378,19 +478,20 @@ function renderAbstract() {
     + pn("imp", "c4", "", "Importance", `<div class="s">the coefficients of the ten-subtype model: which questions speak for each subtype</div>
       <div class="wq"><div class="h">question</div><div class="h">benign | malignant</div>${pick.map(([q, w]) => `<div>${esc(qText(q))}</div><div>${bar(w)}</div>`).join("")}</div>`)
     + pn("cl", "c5", "", "Clusters", stat(`${HELD.length} of ${TRSHORT.length}`, `clusters of questions that single out one subtype on the training images do so again on validation (${MAINCUT.clusters.length} clusters in all)`))
-    + pn("two", "c3", "", "Reference model: benign v. malignant", stat(`AUROC ${fmt(TWO.all.auroc.value)}`, `on validation, for a second ridge fitted on the same answers; a side reading that feeds nothing further`))
+    + pn("cs", "c6", "", "Case studies", stat(`${num(CS1.comp.validation.n_recorded)} of ${num(NI)}`, `validation images have a recorded skin type, almost none of them dark. Case study 1 tests the frozen models by skin tone`))
+    + pn("two", "c3", "", "Reference model: benign v. malignant", stat(`AUROC ${fmt(TWO.all.auroc.value)}`, `on validation, for a second ridge fitted on the same answers; its cutoff is what the case studies count false alarms with`))
     + pn("app", "ca", "", "Appendix: answering models", `<div class="s">${three.map(r => { const x = r.all || r.unshared; return `${esc(shortName(r))} <b style="font:600 16px var(--serif);color:var(--text-primary)">${fmt(x.bacc.value)}</b>`; }).join(" · ")}<br>balanced accuracy over ten subtypes on validation, same questions; a side branch that ends here</div>`)
     + `<div class="lg"><span><i class="ln"></i>the main line of the analysis and its side branches</span><span><i class="ln light"></i>what the clusters take from the answers alone</span></div>`
     + `<span class="elab" data-lab="sel">which clusters are kept and how they are named: diagnoses and the model's coefficients</span>`
     + `<span class="elab" data-lab="grp">which questions group together: the answers alone</span>`
     + `<svg class="edges" aria-hidden="true"></svg>`;
-  $("ga-cap").innerHTML = `Graphical abstract. Each box opens its chapter and shows its headline number on the validation images. Lines show what each step is computed from. The benign-against-malignant reference model is drawn from the answers because it is a second ridge fitted on them, not a reading of the ten-subtype model (that reading, and naevus against melanoma, are given inside chapter III). The answers of Qwen and SkinGPT-R1 in the appendix are used for nothing else on the page. Importance has the ten-subtype model as its only source. For the clusters, which questions group together comes from the correlations of the answers on the training images; which clusters are kept and how they are named uses the diagnoses and the model's coefficients.`;
+  $("ga-cap").innerHTML = `Graphical abstract. Each box opens its chapter and shows its headline number on the validation images. Lines show what each step is computed from. The benign-against-malignant reference model is drawn from the answers because it is a second ridge fitted on them, not a reading of the ten-subtype model (that reading, and naevus against melanoma, are given inside chapter III). The case studies are computed afterwards from the two frozen models, the ten-subtype model first and the reference model for its cutoff. The answers of Qwen and SkinGPT-R1 in the appendix are used for nothing else on the page. Importance has the ten-subtype model as its only source. For the clusters, which questions group together comes from the correlations of the answers on the training images; which clusters are kept and how they are named uses the diagnoses and the model's coefficients.`;
   $("ga").querySelectorAll(".pn[data-id]").forEach(p => { p.onclick = () => { showTab(p.dataset.id); scrollTo(0, 0); }; p.onkeydown = e => { if (e.key === "Enter") p.click(); }; });
   if (window.ResizeObserver) new ResizeObserver(drawEdges).observe($("ga"));
   requestAnimationFrame(drawEdges);
 }
 // Edges of the graphical abstract: [from, to, kind]. Drawn from the laid-out boxes, so they follow the grid.
-const EDGES = [["q", "an"], ["im", "an"], ["an", "ten"], ["ten", "imp"], ["ten", "cl"], ["an", "cl", "light"], ["an", "two"], ["an", "app"]];
+const EDGES = [["q", "an"], ["im", "an"], ["an", "ten"], ["ten", "imp"], ["ten", "cl"], ["an", "cl", "light"], ["ten", "cs"], ["two", "cs"], ["an", "two"], ["an", "app"]];
 function drawEdges() {
   const g = $("ga"), svg = g.querySelector("svg.edges"); if (!svg || !g.offsetWidth || getComputedStyle(svg).display === "none") return;
   const R = g.getBoundingClientRect(), W = R.width, H = R.height;
@@ -401,7 +502,9 @@ function drawEdges() {
   const path = {"q>an": b => `M${B("q").r},${B("q").cy} H${an.l}`, "im>an": b => `M${B("im").r},${B("im").cy} H${an.l}`,
     "an>ten": () => `M${an.r},${ten.cy} H${ten.l}`, "ten>imp": () => { const i = B("imp"), y = Math.min(ten.cy, i.b - 12); return `M${ten.r},${y} H${i.l}`; },
     "ten>cl": () => `M${xv},${ten.b} V${y1} H${cl.l}`, "an>cl": () => `M${an.r},${y2} H${cl.l}`,
-    "an>two": () => { const t = B("two"); return `M${an.r},${t.cy} H${t.l}`; }, "an>app": () => { const a = B("app"); return `M${an.cx},${an.b} V${a.t}`; }};
+    "ten>cs": () => { const c = B("cs"), y = c.t + Math.min(34, c.h * .35); return `M${xv},${ten.b} V${y} H${c.l}`; },
+    "two>cs": () => { const t = B("two"), c = B("cs"), x = c.l + c.w * .3; return `M${t.r},${t.cy} H${x} V${c.b}`; },
+    "an>two": () => { const t = B("two"), x = an.r - an.w * .18, y = (an.b + t.t) / 2; return `M${x},${an.b} V${y} H${t.cx} V${t.t}`; }, "an>app": () => { const a = B("app"); return `M${an.cx},${an.b} V${a.t}`; }};
   EDGES.forEach(([a, b, kind]) => svg.appendChild(svgEl("path", {d: path[`${a}>${b}`](), fill: "none", stroke: kind ? PAL.muted : PAL.ink2, "stroke-width": kind ? 1.3 : 1.7, "stroke-dasharray": kind ? "5 4" : "", "marker-end": `url(#${kind ? "ahl" : "ah"})`, "data-edge": `${a}>${b}`})));
   const sel = g.querySelector('[data-lab="sel"]'), grp = g.querySelector('[data-lab="grp"]'), x0 = xv + 8, wl = cl.l - x0 - 12;
   sel.style.cssText = `left:${x0}px;width:${wl}px;top:${y1 + 5}px`;
@@ -746,6 +849,272 @@ function drawC6() {
   hoverPoints(svg, pts);
 }
 
+// ------------------------------------------------------------------ VI case studies
+// A further case study: add its <article class="cs" id="csN"> to the chapter, its entry here and its render function.
+const CASES = [["cs1", "Case study 1", "Model performance by skin tone", () => renderCS1()]];
+const CS1 = D.cs1;
+// one colour per recorded skin type, light to dark; colour is the only encoding of type on this page
+const TYPECOL = ["#f0c9a0", "#dba873", "#c08552", "#9a6238", "#6e4326", "#3d2414"], TYPEINK = "#1a1713", CTRLCOL = "#e6b98a", VALCOL = "#b9c2c9";
+const typeSw = c => `<i class="tsw" style="background:${c}"></i>`;
+const S1 = {met: "top1", img: "all", simg: "all", drv: "by_difference", drv2: "vi"};
+const S1MET = {top1: ["First choice correct", "share of images whose true subtype is the ten-subtype model's first choice", "n", ""],
+  top3: ["True subtype among the first three", "share of images whose true subtype is among the ten-subtype model's first three choices", "n", ""],
+  sens: ["Sensitivity", "share of malignant images called malignant at the frozen cutoff", "n_malignant", "malignant"],
+  spec: ["Specificity", "share of benign images not called malignant at the frozen cutoff", "n_benign", "benign"],
+  auroc: ["AUROC", "AUROC of P(malignant), benign against malignant", "both", "malignant and benign"]};
+const s1fmt = (k, v) => k === "auroc" ? fmt(v, 3) : pct(v);
+const dotKey = items => `<div class="legend" style="max-height:none">` + items.map(([c, t, faint]) => `<span class="chip" style="cursor:default"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="${c}" stroke-width="1.6" stroke-dasharray="1.5 4" stroke-linecap="round" opacity="${faint ? .55 : 1}"/></svg>${t}</span>`).join("") + `</div>`;
+
+// Columns of small dots with thin interval lines. cols: [{label, sub: [lines], color, x: {value, lo, hi} or null, note, tip}]
+function groupPlot(svg, cols, o) {
+  svg.innerHTML = ""; const W = o.W, H = o.H || 330, m = {l: 50, r: 14, t: 16, b: 74}, [lo, hi] = o.range, pts = [];
+  const ax = axes(svg, W, H, m, [0, 1], [lo, hi], "", o.ylab || "", {yt: o.ticks, yf: o.yf}), cw = (W - m.l - m.r) / cols.length;
+  cols.forEach((c, i) => { const cx = m.l + (i + .5) * cw;
+    if (i) svg.appendChild(svgEl("line", {x1: m.l + i * cw, x2: m.l + i * cw, y1: m.t, y2: H - m.b + 56, stroke: PAL.grid, "stroke-width": 1}));
+    svg.appendChild(svgEl("rect", {x: cx - 16, y: H - m.b + 6, width: 32, height: 5, rx: 1, fill: c.color, stroke: TYPEINK, "stroke-width": .5}));
+    svgText(svg, cx, H - m.b + 27, c.label, {"text-anchor": "middle", style: `font-size:13px;font-weight:600;fill:${PAL.ink}`});
+    (c.sub || []).forEach((t, j) => svgText(svg, cx, H - m.b + 42 + 14 * j, t, {"text-anchor": "middle", style: `font-size:11px;fill:${PAL.ink2}`}));
+    if (!c.x || !has(c.x.value)) { svgText(svg, cx, (m.t + H - m.b) / 2, c.note || "count only", {"text-anchor": "middle", style: `font-size:11.5px;font-style:italic;fill:${PAL.ink3}`}); return; } });
+  (o.refs || []).forEach(r => { if (has(r.v)) svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: ax.Y(r.v), y2: ax.Y(r.v), stroke: PAL.ink2, opacity: r.faint ? .55 : 1, "stroke-width": 1.6, "stroke-dasharray": "1.5 4", "stroke-linecap": "round"})); });
+  cols.forEach((c, i) => { if (!c.x || !has(c.x.value)) return; const cx = m.l + (i + .5) * cw, y = ax.Y(c.x.value);
+    if (has(c.x.lo)) svg.appendChild(svgEl("line", {x1: cx, x2: cx, y1: ax.Y(Math.max(lo, c.x.lo)), y2: ax.Y(Math.min(hi, c.x.hi)), stroke: TYPEINK, "stroke-width": 1.1}));
+    svg.appendChild(svgEl("circle", {cx, cy: y, r: 4, fill: c.color, stroke: TYPEINK, "stroke-width": .9}));
+    svgText(svg, cx + 9, y + 4, o.vf(c.x.value), {style: `font-size:11.5px;font-weight:600;fill:${PAL.ink}`});
+    pts.push([cx, y, c.tip]); });
+  hoverPoints(svg, pts);
+}
+// Columns of many small dots, one per image. cols: [{label, sub, color, vals, median}]
+function stripPlot(svg, cols, o) {
+  svg.innerHTML = ""; const W = o.W, H = o.H || 330, m = {l: 50, r: o.r || 14, t: 16, b: 60}, [lo, hi] = o.range;
+  const ax = axes(svg, W, H, m, [0, 1], [lo, hi], "", o.ylab || "", {yt: o.ticks, yf: o.yf}), cw = (W - m.l - m.r) / cols.length, pts = [];
+  (o.lines || []).forEach(l => { if (!l.none) svg.appendChild(svgEl("line", {x1: m.l, x2: W - m.r, y1: ax.Y(l.v), y2: ax.Y(l.v), stroke: PAL.ink2, opacity: l.faint ? .45 : 1, "stroke-width": l.faint ? 1 : 1.4, "stroke-dasharray": l.dash || "5 4"}));
+    if (l.label) svgText(svg, W - m.r + 4, ax.Y(l.v) + (l.dy || 4), l.label, {style: `font-size:10.5px;fill:${PAL.ink2}`}); });
+  cols.forEach((c, i) => { const cx = m.l + (i + .5) * cw, half = cw / 2 - 6, step = o.step || 3.2, bins = {};
+    if (i) svg.appendChild(svgEl("line", {x1: m.l + i * cw, x2: m.l + i * cw, y1: m.t, y2: H - m.b + 44, stroke: PAL.grid, "stroke-width": 1}));
+    svg.appendChild(svgEl("rect", {x: cx - 16, y: H - m.b + 6, width: 32, height: 5, rx: 1, fill: c.color, stroke: TYPEINK, "stroke-width": .5}));
+    svgText(svg, cx, H - m.b + 27, c.label, {"text-anchor": "middle", style: `font-size:${o.fs || 13}px;font-weight:600;fill:${PAL.ink}`});
+    (c.sub || []).forEach((t, j) => svgText(svg, cx, H - m.b + 42 + 14 * j, t, {"text-anchor": "middle", style: `font-size:11px;fill:${PAL.ink2}`}));
+    if (!c.vals.length) { svgText(svg, cx, (m.t + H - m.b) / 2, "none", {"text-anchor": "middle", style: `font-size:11.5px;font-style:italic;fill:${PAL.ink3}`}); return; }
+    c.vals.forEach(v => { const y = ax.Y(Math.max(lo, Math.min(hi, v))), b = Math.round(y / step), k = bins[b] = (bins[b] || 0) + 1;
+      const off = Math.min(half, Math.ceil((k - 1) / 2) * step) * (k % 2 ? 1 : -1);
+      svg.appendChild(svgEl("circle", {cx: cx + off, cy: b * step, r: 1.7, fill: c.color, stroke: TYPEINK, "stroke-width": .35})); });
+    if (has(c.median)) { svg.appendChild(svgEl("line", {x1: cx - half, x2: cx + half, y1: ax.Y(c.median), y2: ax.Y(c.median), stroke: TYPEINK, "stroke-width": 1.6}));
+      pts.push([cx, ax.Y(c.median), c.tip]); } });
+  hoverPoints(svg, pts);
+}
+
+// one sentence on case study 1 for the overview
+function cs1Line() {
+  const a = CS1.stress.answerers.find(x => x.name === CS1.meta.answering_model && x.answered), darkV = ["IV", "V", "VI"].reduce((s, t) => s + CS1.comp.validation.counts[t], 0);
+  if (!a) return `the validation set has ${darkV} images of Fitzpatrick type IV to VI.`;
+  const g = n => a.by_group.find(c => c.group === n), D_ = g("types IV to VI together"), C_ = g(CS1.stress.groups[0]), V6 = g("type VI");
+  return `the validation set has ${darkV} images of Fitzpatrick type IV to VI, so we scored ${num(CS1.stress.n)} benign lesions from elsewhere in the ISIC Archive. Specificity is ${pct(D_.spec.all.value)} on types IV to VI, ${pct(C_.spec.all.value)} on light-skin controls and ${pct(a.val_benign.spec.all.value)} on the benign validation images; dermoscopic images of type VI stand out at ${pct(V6.spec.derm.value)}. The archive holds ${CS1.archive.dark_malignant} malignant lesions on such skin, so missed cancers cannot be tested.`;
+}
+function renderC6() {
+  $("c6-aim").innerHTML = `The chapters before this one report what the frozen models do on the validation images as a whole. A case study asks one further question of the same models: whether they behave differently on some group of images or patients. Every case study is post hoc. The models, the cutoff and the clusters are those fixed on the training images and scored on 2026-12-03; nothing is refitted, retuned or reselected, and the test images stay untouched.`;
+  $("cs-index").innerHTML = CASES.map(([id, k, t]) => `<a href="#${id}" data-cs="${id}"><span>${k}</span>${esc(t)}</a>`).join("");
+  $("cs-index").querySelectorAll("a").forEach(a => a.onclick = e => { e.preventDefault(); $(a.dataset.cs).scrollIntoView({block: "start"}); });
+  CASES.forEach(c => c[3]());
+}
+
+function renderCS1() {
+  const m = CS1.meta, T = m.types, NR = m.not_recorded, ct = CS1.comp.training, cv = CS1.comp.validation, A = CS1.archive, SS = CS1.stress, TN = CS1.tone, MIN = m.min_n;
+  const darkV = ["IV", "V", "VI"].reduce((a, t) => a + cv.counts[t], 0);
+  const son = SS.answerers.find(a => a.name === m.answering_model && a.answered);
+  const G = son ? g => son.by_group.find(c => c.group === g) : null, DARK = "types IV to VI together";
+  $("s1-aim").innerHTML = `<b>The question.</b> Does the model do as well on dark skin as on light skin? ISIC records no race, ethnicity or Monk skin tone; the one field of this kind is the Fitzpatrick skin type, from I (always burns) to VI (never burns), which the contributing clinic recorded for about one image in ten. Three sets of images are used, each for one thing.`;
+  $("s1-sets").innerHTML = `<table class="plain sets"><tr><th>Images</th><th>What is known about them</th><th>Used for</th><th>Section</th></tr>`
+    + `<tr><td><b>${num(cv.n_recorded)} validation images</b> with a recorded skin type, out of our ${num(cv.n)}</td><td>The true subtype. Types ${T.filter(t => cv.counts[t]).map(t => `${t} (${cv.counts[t]})`).join(", ")}; none of type ${T.filter(t => !cv.counts[t]).join(" or ")}</td><td>Scores of the frozen models by skin type</td><td>i</td></tr>`
+    + `<tr><td><b>${num(SS.n)} extra images</b> from the ISIC Archive, outside our 10,000-image set</td><td>Only that the lesion is benign. ${SS.groups.slice(1).map(g => `${g.replace("type ", "Type ")} ${SS.group_n[g]}`).join(", ")}, and ${SS.group_n[SS.groups[0]]} type I or II controls; ${SS.groups.reduce((a, g) => a + SS.group_patients[g], 0)} patients</td><td>Specificity on darker skin, the subtype the model names, and which answers drove the false alarms</td><td>ii to iv</td></tr>`
+    + `<tr><td><b>${num(TN.n_validated)} archive images</b> with a recorded skin type</td><td>The recorded type; no model answers them</td><td>Checking an estimate of skin tone made from the image</td><td>v</td></tr></table>`
+    + `<p class="muted" style="font:13px var(--sans);margin:6px 0 0">The ${num(ct.n)} training images appear only as counts (Table 6.2); no score is computed on them here. The test images are not used.</p>`;
+  const sp = son ? k => G(k).spec.all : null;
+  $("s1-find").innerHTML = son ? `<div class="stat">${pct(sp(DARK).value)}<small>of benign lesions on skin type IV to VI are correctly cleared (specificity), against ${pct(sp(SS.groups[0]).value)} of type I and II controls and ${pct(son.val_benign.spec.all.value)} of benign validation images</small></div>`
+    + `<div class="say">On ${num(SS.n)} benign lesions from outside our set, <b>the model clears about half whatever the skin type</b>: ${pct(sp(DARK).value)} on types IV to VI (95% interval ${pct(sp(DARK).lo)} to ${pct(sp(DARK).hi)}), ${pct(sp(SS.groups[0]).value)} on controls. <b>The kind of image matters far more than the skin type</b>: clinical photographs are cleared about ${pct(G(DARK).spec.clin.value)} of the time and dermoscopic images about ${pct(G(DARK).spec.derm.value)}, on dark and light skin alike. One group stands out, <b>type VI dermoscopic images (${pct(G("type VI").spec.derm.value)} cleared, from ${G("type VI").spec.derm.n_patients} patients)</b>. <b>Missed cancers on dark skin cannot be measured with ISIC</b>: our validation set has ${darkV} images of type IV to VI and the whole archive ${A.dark_malignant} malignant ones.</div>`
+    : `<div class="stat">${num(cv.n_recorded)} of ${num(cv.n)}<small>validation images have a recorded skin type</small></div><div class="say">Sonnet has not answered the extra images, so the specificity on darker skin is not available yet.</div>`;
+  $("s1-note").innerHTML = `<b>Post hoc.</b> The models, the cutoff (P(malignant) ≥ ${fmt(m.cutoff, 3)}) and everything else are as frozen before the validation images were scored; nothing is refitted. All answers are Claude Sonnet's. A score is printed for a group only from ${MIN} images, with a 95% interval from resampling patients; below that the count alone. Colour stands for the recorded skin type.`;
+
+  // ---- i validation images with a recorded type
+  $("s1-cap1").innerHTML = `Images of each recorded type in the two splits, with the counts by subtype and by kind of image. One column per type.`;
+  const compBox = (c, title, sub) => { const cols = T.concat([NR]), n = c.n, kinds = Object.keys(c.image_type_recorded);
+    return `<h4>${title} <span class="muted">${sub}</span></h4><table class="comp"><tr><th></th>${cols.map((t, j) => `<th class="num">${j < T.length ? typeSw(TYPECOL[j]) : ""}${j < T.length ? t : "not recorded"}</th>`).join("")}</tr>`
+      + `<tr class="main"><td>images</td>${cols.map(t => `<td class="num">${num(c.counts[t])}</td>`).join("")}</tr>`
+      + `<tr><td>share of all ${num(n)}</td>${cols.map(t => `<td class="num">${pct(c.counts[t] / n, 1)}</td>`).join("")}</tr>`
+      + `<tr class="grp"><td colspan="${cols.length + 1}">by subtype</td></tr>`
+      + SUB.map((s, k) => `<tr><td>${subDot(k)}${esc(s)}</td>${c.by_subtype[k].map(v => `<td class="num${v ? "" : " zero"}">${v ? num(v) : "·"}</td>`).join("")}</tr>`).join("")
+      + `<tr class="grp"><td colspan="${cols.length + 1}">by kind of image (images with a type)</td></tr>`
+      + kinds.map(k => `<tr><td>${esc(k.replace("clinical: ", "clinical, "))}</td>${T.map(t => { const v = (c.image_type[t] || {})[k] || 0; return `<td class="num${v ? "" : " zero"}">${v ? num(v) : "·"}</td>`; }).join("")}<td></td></tr>`).join("") + `</table>`; };
+  $("s1-comp-training").innerHTML = compBox(ct, `Training images (${num(ct.n)})`, "counts only");
+  $("s1-comp-validation").innerHTML = compBox(cv, `Validation images (${num(cv.n)})`, "scored by type in Fig. 6.3");
+  const clinShare = c => 1 - (c.image_type_recorded.dermoscopic || 0) / c.n_recorded, clinAll = c => 1 - (c.image_type_all.dermoscopic || 0) / c.n;
+  $("s1-take1").innerHTML = `A type is recorded for ${pct(cv.n_recorded / cv.n)} of the validation images, almost all of type I to III. <b>These images are not a sample of the set:</b> they come from ${Object.keys(cv.institutions_recorded).length} clinics, and ${pct(clinShare(cv))} are clinical photographs against ${pct(clinAll(cv))} of all validation images. Here skin type is mixed up with the kind of image and the clinic. The wider archive does not help: of its ${num(A.dark_n)} images of type IV to VI, ${A.dark_malignant} are malignant (${A.rows.slice(3).map(r => `${r.malignant} of type ${r.recorded_fitzpatrick_type}`).join(", ")}). <b>ISIC cannot support retraining on dark skin or an estimate of missed cancers there.</b>`;
+  seg($("s1-met"), Object.entries(S1MET).map(([k, v]) => [k, v[0]]), S1.met, v => { S1.met = v; drawS1Val(); });
+  seg($("s1-img"), [["all", `All kinds of image (${num(CS1.val.all.n_grouped)} with a type)`], ["derm", `Dermoscopic only (${num(CS1.val.derm.n_grouped)} with a type)`]], S1.img, v => { S1.img = v; drawS1Val(); });
+  $("s1-cap2").innerHTML = `One column per recorded type: the dot is the score on the validation images of that type, the thin line its 95% interval. A column with fewer than ${MIN} images for the chosen measure shows the count only. Sensitivity and specificity are those of the benign-against-malignant reference model at the frozen cutoff.`;
+  drawS1Val();
+
+  // ---- ii specificity on the extra images
+  const nd = SS.groups.reduce((a, g) => a + SS.group_derm[g], 0);
+  $("s1-stress-lead").innerHTML = `The ${num(SS.n)} extra images are benign lesions from one Memorial Sloan Kettering collection that was built by skin type. None shares an image, lesion or patient with our set. We took one image per lesion (${num(nd)} dermoscopic, ${num(SS.n - nd)} clinical close-ups) and left out the collection's pictures of normal skin. Sonnet answered them with the prompts used for our own images, and the frozen models scored the answers.`;
+  $("s1-stress-note").innerHTML = `<b>Why specificity.</b> All ${num(SS.n)} images are benign. Specificity, the share of benign lesions the model correctly clears, is therefore the only measure available: recall cannot be defined because there is no malignant lesion to find, and precision is 0 by construction because every lesion called malignant is a false alarm. The test says nothing about missed cancers. <b>Few patients.</b> ${SS.groups.map(g => `${SS.group_patients[g]} patients for ${esc(g.replace(" (controls)", ""))}`).join(", ")}, about ten lesions from each; intervals resample patients and are wide.`;
+  if (!son) { $("s1-stress-body").innerHTML = `<p class="lead">Sonnet has not answered the extra images; this part appears once it has.</p>`; }
+  else {
+    seg($("s1-simg"), [["all", "All kinds of image"], ["derm", "Dermoscopic only"], ["clin", "Clinical only"]], S1.simg, v => { S1.simg = v; drawS1Stress(); });
+    drawS1Stress();
+    const vb = son.val_benign, rows = [{group: "benign validation images (our set)", n: vb.n, clinical_share: vb.clinical_share, spec: vb.spec, col: VALCOL}].concat(son.by_group.map((c, j) => ({...c, col: [CTRLCOL, TYPECOL[3], TYPECOL[4], TYPECOL[5], null][j]})));
+    const sc = (x, strong) => has(x.value) ? `${strong ? "<b>" : ""}${pct(x.value)}${strong ? "</b>" : ""} <span class="muted">(${pct(x.lo)} to ${pct(x.hi)}) of ${x.n}</span>` : `<span class="muted">${x.n} images, count only</span>`;
+    $("s1-cap6b").innerHTML = `Share of benign lesions correctly cleared, with its 95% interval and the number of images. The false-alarm rate is 100% minus the specificity. Clinical photographs are those not taken through a dermoscope.`;
+    $("s1-spectab").innerHTML = `<table class="plain"><tr><th>Group</th><th class="num">Images (patients)</th><th class="num">Clinical photographs</th><th class="num">Specificity, all kinds</th><th class="num">Dermoscopic</th><th class="num">Clinical</th></tr>`
+      + rows.map(c => `<tr><td>${c.col ? typeSw(c.col) : ""}${esc(c.group)}</td><td class="num">${num(c.n)}${c.n_patients ? ` (${c.n_patients})` : ""}</td><td class="num">${pct(c.clinical_share)}</td><td class="num">${sc(c.spec.all)}</td><td class="num">${sc(c.spec.derm, c.group === "type VI")}</td><td class="num">${sc(c.spec.clin)}</td></tr>`).join("") + `</table>`;
+    const D_ = G(DARK), C_ = G(SS.groups[0]), d = son.dark_minus_controls, v6 = son.by_type_minus_controls["type VI"].derm, pp = v => { const r = Math.round(100 * v); return `${r > 0 ? "+" : r < 0 ? "−" : ""}${Math.abs(r)}`; }, V6 = G("type VI");
+    const cs = SS.groups.map(g => G(g).clinical_share);
+    $("s1-take5").innerHTML = `<b>About half of benign lesions are called malignant on light skin too.</b> The cutoff was fixed to catch 95% of malignant lesions, and at that cutoff the model clears ${pct(vb.spec.all.value)} of our benign validation images, ${pct(C_.spec.all.value)} of the type I and II controls and ${pct(D_.spec.all.value)} of the lesions on type IV to VI (difference from controls ${pp(d.value)} points, interval ${pp(d.lo)} to ${pp(d.hi)}). `
+      + `<b>The kind of image decides more than the skin type.</b> Clinical photographs are cleared ${pct(D_.spec.clin.value)} of the time on types IV to VI, ${pct(C_.spec.clin.value)} on controls and ${pct(vb.spec.clin.value)} in validation; dermoscopic images ${pct(D_.spec.derm.value)}, ${pct(C_.spec.derm.value)} and ${pct(vb.spec.derm.value)}. That is a general property of the model, not of dark skin. In these extra images skin type is not mixed up with the kind of image (${pct(Math.min(...cs))} to ${pct(Math.max(...cs))} clinical per group); in the validation images with a recorded type it is (${pct(clinShare(cv))} clinical against ${pct(clinAll(cv))} overall). `
+      + `<b>One signal: type VI dermoscopic images.</b> ${pct(V6.spec.derm.value)} are cleared, that is ${pct(1 - V6.spec.derm.value)} false alarms (of ${V6.spec.derm.n} images, ${V6.spec.derm.n_patients} patients), against ${pct(1 - C_.spec.derm.value)} for controls, ${pct(1 - G("type IV").spec.derm.value)} for type IV and ${pct(1 - G("type V").spec.derm.value)} for type V. The difference from controls is ${pp(v6.value)} points of specificity (${pp(v6.lo)} to ${pp(v6.hi)}); with ten patients it is a signal to follow up, not an established effect.`;
+
+    // ---- a check on answering (not a result about the model): yes rates by skin type
+    const ac = son.answer_check;
+    if (ac) {
+      const gc4 = [CTRLCOL, TYPECOL[3], TYPECOL[4], TYPECOL[5]], hd = SS.groups.map((g, j) => `<th class="num">${typeSw(gc4[j])}${esc(g.replace(" (controls)", "").replace("type ", ""))}</th>`).join("");
+      const arow = r => `<tr><td>${esc(r.text)}</td>${r.yes.map(v => `<td class="num" style="${cellStyle(seqRGB(v))}">${pct(v)}</td>`).join("")}<td class="num"><b>${pp(r.diff)}</b></td></tr>`;
+      const grp = (t, n) => `<tr class="grp"><td colspan="6" style="font:600 12px var(--sans);background:var(--surface-2);color:var(--text-secondary);padding:4px 8px">${t}</td></tr>`;
+      $("s1-cap6c").innerHTML = `This checks the answering, and is not a result about the model: since specificity barely moves with skin type, are Sonnet's answers simply the same on every skin? Share of the images of each skin type, among the ${num(SS.n)} benign extra images, on which the question is affirmed (P(yes) ≥ ${fmt(ac.threshold, 1)}, as everywhere in this chapter); the last column is types IV to VI together minus controls, in points.`;
+      $("s1-anstab").innerHTML = `<table class="plain"><tr><th>Question</th>${hd}<th class="num">IV to VI minus controls</th></tr>`
+        + grp(`The ${ac.largest.length} questions with the largest difference`) + ac.largest.map(arow).join("")
+        + grp("The other questions worded about dark skin, whatever their difference") + ac.tone.map(arow).join("") + `</table>`;
+      const dg = ac.direct.by_group, kc = c => c.n ? `${pct(c.yes)} <span class="muted">(${c.n_yes} of ${c.n})</span>` : "no images";
+      $("s1-ansdirect").innerHTML = `<table class="plain" style="min-width:0"><tr><th>"${esc(ac.direct.text)}"</th>${hd}</tr>`
+        + [["all", "all kinds of image"], ["derm", "dermoscopic"], ["clin", "clinical photographs"]].map(([k, l]) => `<tr><td>affirmed on, ${l}</td>${dg.map(g => `<td class="num">${kc(g[k])}</td>`).join("")}</tr>`).join("") + `</table>`;
+      const v6 = dg[3], yq = ac.largest[0];
+      $("s1-take6c").innerHTML = `<b>The answers do differ by skin type.</b> Of the ${ac.n_questions} questions, ${ac.n_10_points_or_more} are affirmed at rates that differ by 10 points or more between types IV to VI and controls, and ${ac.n_under_2_points} by less than 2 points. The largest shifts are in questions about the skin around the lesion ("${esc(yq.text)}": ${yq.yes.map(v => pct(v)).join(", ")} for controls and types IV, V, VI). `
+        + `<b>The weak point: the direct question on dark skin is affirmed on only ${pct(v6.all.yes)} of type VI images.</b> It is affirmed on ${pct(v6.clin.yes)} of the type VI clinical photographs but ${pct(v6.derm.yes)} of the dermoscopic images, where the field may show little surrounding skin, and never on a control. The other questions worded about dark skin ask for a specific finding as well and are almost never affirmed. Sonnet's answers therefore carry information about skin type, but they do not reliably say that the skin is dark.`;
+    }
+
+    // ---- iii assigned subtype
+    $("s1-cap7").innerHTML = `Share of each group's images to which the ten-subtype model gives each subtype as its first choice. The extra images carry no diagnosis beyond "benign", so a table of true against predicted subtype cannot be made; this is what can be shown instead.`;
+    const gcol = [CTRLCOL, TYPECOL[3], TYPECOL[4], TYPECOL[5]], four = SS.groups.map(g => G(g));
+    $("s1-assigned").innerHTML = `<tr><th style="text-align:left">Skin type</th>${SUB.map((s, k) => `<th class="sub"><i style="background:${SUBCOL[k]}"></i>${esc(s)}</th>`).join("")}</tr>`
+      + four.map((c, j) => `<tr><td class="rl" style="cursor:default">${typeSw(gcol[j])}${esc(c.group)} <small>${c.n} images</small></td>${c.assigned.map(v => `<td class="cell num" style="text-align:center;${cellStyle(seqRGB(v / c.n))}">${pct(v / c.n)}</td>`).join("")}</tr>`).join("");
+    const top2 = c => c.assigned.map((v, k) => [v / c.n, k]).sort((x, y) => y[0] - x[0]).slice(0, 2).map(([v, k]) => `${esc(SUB[k])} (${pct(v)})`).join(" and ");
+    const kI = SUB.indexOf("inflammatory or infectious"), kF = SUB.indexOf("flat melanotic pigmentation"), kM = SUB.indexOf("indeterminate melanocytic"), sh = (c, k) => pct(c.assigned[k] / c.n);
+    $("s1-take7").innerHTML = `<b>The model's commonest name for these benign lesions is "indeterminate melanocytic"</b>: ${sh(D_, kM)} on types IV to VI and ${sh(C_, kM)} on controls. A malignant subtype is named for ${pct(D_.assigned_malignant)} and ${pct(C_.assigned_malignant)}. The names shift with skin type: "flat melanotic pigmentation" falls from ${sh(C_, kF)} on controls to ${sh(G("type V"), kF)} on type V, and "inflammatory or infectious" rises from ${sh(C_, kI)} to ${sh(G("type V"), kI)} on type V and ${sh(V6, kI)} on type VI. Most frequent on controls: ${top2(C_)}; on type VI: ${top2(V6)}.`;
+
+    // ---- iv drivers
+    const dr = son.drivers;
+    $("s1-drv-lead").innerHTML = `Of the ${dr.n_false_alarms + dr.n_cleared} benign lesions on type IV to VI, the reference model called ${dr.n_false_alarms} malignant and correctly cleared ${dr.n_cleared}. We compare these two groups with each other, not with other skin types. For every question, its contribution to the model's decision on one image is the frozen coefficient times the answer score, standardised as in the frozen model: positive is evidence for malignant, negative evidence against. Sonnet's answer score runs from −1 (a confident no) to +1 (a confident yes).`;
+    seg($("s1-drv-order"), [["by_difference", "Largest difference between false alarms and cleared"], ["by_contribution", "Strongest evidence for malignant among the false alarms"], ["against", "Strongest evidence against malignant among the false alarms"]], S1.drv, v => { S1.drv = v; drawS1Drivers(); });
+    $("s1-cap8").innerHTML = `Each row is one question. The two bars are its mean contribution in the false alarms and in the correctly cleared images: to the right, evidence for malignant; to the left, evidence against. Beside them, how often the question is affirmed and the mean answer score in each group, and the difference in contribution with its 95% interval over patients. The bars are single pieces of evidence and are not meant to be added up.`;
+    drawS1Drivers();
+    const low = dr.listed_rarely_affirmed, t0 = dr.by_difference, yesq = t0.filter(r => Math.max(r.yes_a, r.yes_b) >= .05 && r.yes_a > r.yes_b);
+    $("s1-take8").innerHTML = `<b>Two kinds of answer separate the false alarms from the cleared lesions.</b> First, findings Sonnet reports more often on the false alarms: ${yesq.slice(0, 3).map(r => `"${esc(r.text)}" (${pct(r.yes_a)} against ${pct(r.yes_b)})`).join("; ")}. Second, and for ${low} of the ${t0.length} questions listed, <b>questions that are almost never affirmed in either group but are denied less firmly on the false alarms</b>, for example "${esc(t0.filter(r => Math.max(r.yes_a, r.yes_b) < .05)[0].text)}" (mean answer score ${fmt(t0.filter(r => Math.max(r.yes_a, r.yes_b) < .05)[0].score_a)} against ${fmt(t0.filter(r => Math.max(r.yes_a, r.yes_b) < .05)[0].score_b)}). A firm "no" to a sign of malignancy counts against malignancy; a hesitant "no" counts against it less, and the score ends higher. Whether that hesitation reflects something in the image cannot be checked here: the lesions carry no finer diagnosis and no annotation of features.`;
+    const t10 = son.drivers10[0], dv = son.drivers_vi;
+    S1.drv2 = "vi";
+    seg($("s1-drv2-which"), [["vi", `Type VI against types IV and V, dermoscopic images (${dv.n_a} against ${dv.n_b}): what raises P(malignant)`]].concat(t10 ? [["ten", `Ten-subtype model: the ${t10.n_assigned} images named "${t10.subtype}" against the other ${t10.n_other}`]] : []), S1.drv2, v => { S1.drv2 = v; drawS1Drivers2(); });
+    $("s1-cap9").innerHTML = `Read as Fig. 6.8. The first contrast asks what makes the reference model's score higher on type VI dermoscopic images, the one group that stands out, than on types IV and V. The second asks what pushed the ten-subtype model towards the subtype it most often names for these benign lesions; contributions are then towards that subtype.`;
+    drawS1Drivers2();
+    const rough = dv.rows.find(r => /rough/.test(r.text));
+    $("s1-take9").innerHTML = `<b>On type VI the questions about the skin itself carry the difference.</b> ${rough ? `"${esc(rough.text)}" is affirmed on ${pct(rough.yes_a)} of type VI dermoscopic images against ${pct(rough.yes_b)} on types IV and V. ` : ""}Several of the others are questions written about dark skin that Sonnet never affirms but denies less firmly on type VI. The answers about the surrounding skin shift with skin type across all extra images as well (Table 6.6 a).${t10 ? ` For the ten-subtype model, the ${t10.n_assigned} images named "${esc(t10.subtype)}" are pushed there mostly by questions that are rarely affirmed (${t10.rows.filter(r => Math.max(r.yes_a, r.yes_b) < .05).length} of the ${t10.rows.length} listed), again through a less firm "no".` : ""}`;
+  }
+
+  // ---- v tone estimate
+  const p = TN.params, row = (s, k) => TN.validation.find(r => r.source.startsWith(s) && r.kind === k) || {}, d = TN.decision;
+  $("s1-tone-lead").innerHTML = `<b>What it was for.</b> ${pct(1 - cv.n_recorded / cv.n)} of our images have no recorded skin type. Following Nicole's suggestion to sample the skin away from the lesion, we tried to estimate a tone from the image, so that all images could be grouped. <b>Method.</b> From a band along the border of the image we remove what is not skin: the black rim of the dermoscope, glare and ink marks (by brightness and colour thresholds) and thin dark hair (by a standard filter that picks out narrow dark lines). We sample ${num(p.n_sample)} of the remaining pixels, drop outliers, and from their median lightness and yellowness compute the individual typology angle (ITA), a standard colour measure in which a higher angle means lighter skin. <b>Result.</b> In the one collection that spans all six types, the estimate separates types IV, V and VI from the light types but cannot put types I, II and III in order. Our own images are almost only types I to III, so a correlation there says little, and <b>the estimate is not used</b>.`;
+  const r = row("skin-type collection, lesions", "dermoscopic");
+  $("s1-cap10").innerHTML = `Dermoscopic lesion images of the collection built by skin type. Each dot is one image (up to ${p.n_points_shown} per type); the bar is the median. Higher is lighter. Angles above 90° come from a bluish cast, a sign that the light is not calibrated.`;
+  if (r.per_type) stripPlot($("s1-ita"), r.per_type.map((q, j) => ({label: q.type, color: TYPECOL[j], vals: q.pts, median: q.median, sub: [`n ${num(q.n)}`], tip: `<b>Type ${q.type}</b>: median ITA ${has(q.median) ? fmt(q.median, 0) + "°" : "n/a"} over ${num(q.n)} images`})),
+    {W: 480, H: 320, range: [-100, 140], ticks: [-90, -45, 0, 45, 90, 135], yf: v => v + "°", ylab: "ITA (higher is lighter)", step: 2.6});
+  $("s1-cap11").innerHTML = `Rank correlation between the recorded type and darkness by the estimate: 1 is perfect order, 0 none.`;
+  const tr = (label, s) => `<tr><td>${label}</td><td>${(row(s, "dermoscopic").types_present || []).join(", ")}</td><td class="num"><b>${fmt(row(s, "dermoscopic").rho)}</b></td><td class="num"><b>${fmt(row(s, "clinical").rho)}</b></td><td class="num">${pct(row(s, "dermoscopic").not_estimable_share)}</td></tr>`;
+  $("s1-tonetab").innerHTML = `<table class="plain" style="min-width:0;width:100%"><tr><th>Labelled images</th><th>Types present</th><th class="num">Dermoscopic</th><th class="num">Clinical</th><th class="num">Not estimable (dermoscopic)</th></tr>`
+    + tr("The collection built by skin type, lesion images", "skin-type collection, lesions") + tr("The same collection, normal skin", "skin-type collection, normal") + tr("Other archive images", "other") + tr("Our set's own labelled images", "10,000") + `</table>`;
+  $("s1-take11").innerHTML = `We had set a rule beforehand: use the estimate only if the correlation reaches ${fmt(d.threshold, 1)} on dermoscopic and on clinical images. After a first look showed that the agreement came from one collection, we added the condition that it must also hold within our own set. That second condition was added after seeing data, and we say so. It is not met (${fmt(row("10,000", "dermoscopic").rho)} and ${fmt(row("10,000", "clinical").rho)}).`;
+
+  // ---- Sonnet's own reading of skin tone, against the recorded type (questions that feed no model)
+  const tqd = SS.tone_questions;
+  if (tqd) {
+    const gc4 = [CTRLCOL, TYPECOL[3], TYPECOL[4], TYPECOL[5]], hd = SS.groups.map((g, j) => `<th class="num">${typeSw(gc4[j])}${esc(g.replace(" (controls)", "").replace("type ", ""))}</th>`).join("");
+    const kc = c => c.n ? `${pct(c.yes)} <span class="muted">of ${c.n}</span>` : "no images", grp = t => `<tr class="grp"><td colspan="5" style="font:600 12px var(--sans);background:var(--surface-2);color:var(--text-secondary);padding:4px 8px">${t}</td></tr>`;
+    const nl = tqd.not_light, dk = tqd.dark, rg = v => `${pct(Math.min(...v))} to ${pct(Math.max(...v))}`;
+    $("s1-cap12").innerHTML = `We also asked Sonnet eight questions about skin tone on the ${num(tqd.n)} extra images, in one prompt per image. No model uses these answers. Share of the images of each recorded type on which each is affirmed (P(yes) ≥ ${fmt(tqd.threshold, 1)}); the recorded types in these images are ${tqd.types_recorded.join(", ")}, with no type III.`;
+    $("s1-tqtab").innerHTML = `<table class="plain"><tr><th>Recorded type</th>${hd}</tr>` + grp("Affirmed on, all kinds of image")
+      + tqd.rows.map(r => `<tr><td>${esc(r.text)}</td>${r.yes.map(v => `<td class="num" style="${cellStyle(seqRGB(v))}">${pct(v)}</td>`).join("")}</tr>`).join("")
+      + grp("Read as darker than type I or II (P(yes) to \"Fitzpatrick type I–II\" below 0.5)")
+      + `<tr><td>dermoscopic images</td>${nl.map(g => `<td class="num">${kc(g.derm)}</td>`).join("")}</tr><tr><td>clinical photographs</td>${nl.map(g => `<td class="num">${kc(g.clin)}</td>`).join("")}</tr>`
+      + grp("\"Fitzpatrick type V–VI\" affirmed")
+      + `<tr><td>dermoscopic images</td>${dk.map(g => `<td class="num">${kc(g.derm)}</td>`).join("")}</tr><tr><td>clinical photographs</td>${dk.map(g => `<td class="num">${kc(g.clin)}</td>`).join("")}</tr></table>`;
+    const F = id => tqd.rows.find(r => r.id === id).yes, mskD = row("skin-type collection, lesions", "dermoscopic").rho;
+    $("s1-take12").innerHTML = `<b>Sonnet's reading orders the recorded types well and separates light from darker skin, on dermoscopic images too.</b> The rank correlation between the recorded type and P(type V–VI) minus P(type I–II) is ${fmt(tqd.rho.all)} (${fmt(tqd.rho.derm)} on dermoscopic images, ${fmt(tqd.rho.clin)} on clinical photographs); the estimate from the border of the image reached ${fmt(mskD)} on dermoscopic lesion images of this same collection and nothing elsewhere. Controls are read as darker than type I or II on ${pct(nl[0].derm.yes)} of dermoscopic and ${pct(nl[0].clin.yes)} of clinical images, type V on ${pct(nl[2].derm.yes)} and ${pct(nl[2].clin.yes)}, type VI on ${pct(nl[3].derm.yes)} and ${pct(nl[3].clin.yes)}. `
+      + `<b>But it compresses the dark end.</b> Types V and VI are mostly read as "III–IV" (${pct(F("DQ218")[2])} and ${pct(F("DQ218")[3])}) and seldom as "V–VI" (${pct(F("DQ219")[2])} and ${pct(F("DQ219")[3])}), more so under the dermoscope: on recorded type VI, "V–VI" is affirmed on ${pct(dk[3].clin.yes)} of the ${dk[3].clin.n} clinical photographs and ${pct(dk[3].derm.yes)} of the ${dk[3].derm.n} dermoscopic images. `
+      + `<b>Caveats.</b> This is checked on one collection only, with ${Math.min(...SS.groups.map(g => SS.group_patients[g]))} to ${Math.max(...SS.groups.map(g => SS.group_patients[g]))} patients per group and no recorded type III, and the questions feed no model. Asking them on our own training and validation images has not been done.`;
+  } else { $("s1-tq").style.display = "none"; }
+
+  // ---- vi checks
+  const ch = CS1.checks, a = ch.validation_scores_agree_with_S19, si = ch.stress_images, tf = ch.tone_thumbnail_against_full_file;
+  $("s1-checks").innerHTML = `<li><b>Same scores as the validation chapters</b>Recomputed here, sensitivity (${pct(a.sensitivity_here, 1)}) and specificity (${pct(a.specificity_here, 1)}) on all validation images equal those of chapter III.</li>`
+    + `<li><b>No test image</b>The stage reads the training and validation images only and stops if a test image reaches it.</li>`
+    + `<li><b>Extra images are outside our set</b>Of the ${num(si.n)}, ${si.in_the_10000_set_by_image} share an image, ${si.by_lesion} a lesion and ${si.by_patient} a patient with it; all are labelled benign; one image per lesion; ${si.patients} patients.</li>`
+    + (son ? `<li><b>Same questions</b>Sonnet's answers to the extra images hold the same questions in the same order as the training answers, for all ${num(son.n)} images, with ${son.missing_values} missing values.</li>`
+      + `<li><b>Contributions reproduce the model</b>The intercept plus an image's contributions gives back the model's own P(malignant) for every image (largest gap ${son.drivers.contributions_reproduce_the_score_max_gap.toExponential(0)}). We use this only as a check and never show the sum.</li>` : "")
+    + `<li><b>Tone estimate: thumbnail against full file</b>The estimate was checked on 256-pixel thumbnails; on ${num(tf.images)} of our images the thumbnail and the full file agree (rank correlation ${fmt(tf.rank_correlation, 3)}).</li>`
+    + `<li><b>Fixed seeds</b>The selection of extra images, the pixel sample and the resampling use fixed seeds.</li>`;
+}
+
+function drawS1Val() {
+  const m = CS1.meta, T = m.types, V = CS1.val[S1.img], k = S1.met, info = S1MET[k], MIN = m.min_n;
+  const cnt = g => k === "sens" ? `${g.n_malignant} malignant` : k === "spec" ? `${g.n_benign} benign` : k === "auroc" ? `${g.n_malignant} malignant, ${g.n_benign} benign` : null;
+  const cols = V.groups.map((g, j) => ({label: `Type ${g.group}`, color: TYPECOL[j], x: g[k], note: g.n ? "count only" : "no images",
+    sub: [`${num(g.n)} image${g.n === 1 ? "" : "s"}${V.n_grouped ? ` (${pct(g.n / V.n_grouped)})` : ""}`].concat(cnt(g) && g.n ? [cnt(g)] : []),
+    tip: g[k] ? `<b>Type ${g.group}</b>: ${k === "auroc" ? "AUROC" : info[0].toLowerCase()} ${s1fmt(k, g[k].value)}<br><span class="k">95% interval</span> ${s1fmt(k, g[k].lo)} to ${s1fmt(k, g[k].hi)}<br>${num(g.n)} images from ${num(g.n_patients)} patients` : ""}));
+  const auroc = k === "auroc";
+  groupPlot($("s1-val"), cols, {W: 980, range: auroc ? [.5, 1] : [0, 1], ticks: auroc ? [.5, .6, .7, .8, .9, 1] : [0, .25, .5, .75, 1], yf: v => auroc ? fmt(v, 1) : pct(v), vf: v => s1fmt(k, v), ylab: info[0],
+    refs: [{v: V.ref_all[k]}, {v: V.ref_grouped[k], faint: true}]});
+  const what = S1.img === "all" ? "validation images" : "dermoscopic validation images";
+  $("s1-leg2").innerHTML = dotKey([[PAL.ink2, `all ${num(V.n)} ${what}: <b>${s1fmt(k, V.ref_all[k])}</b>`], [PAL.ink2, `the ${num(V.n_grouped)} of them with a recorded type: <b>${s1fmt(k, V.ref_grouped[k])}</b>`, true]]);
+  const scored = V.groups.filter(g => g[k]), out = scored.filter(g => V.ref_all[k] < g[k].lo || V.ref_all[k] > g[k].hi);
+  $("s1-take2").innerHTML = `${info[0]} is the ${info[1]}. ` + (scored.length ? `It can be given for type${scored.length > 1 ? "s" : ""} ${scored.map(g => g.group).join(", ")} (at least ${MIN} ${info[3] ? info[3] + " " : ""}images each): ${scored.map(g => `type ${g.group} ${s1fmt(k, g[k].value)} (${s1fmt(k, g[k].lo)} to ${s1fmt(k, g[k].hi)})`).join("; ")}. Over all ${num(V.n)} ${what} it is ${s1fmt(k, V.ref_all[k])}, which lies ${out.length ? `outside the interval of type${out.length > 1 ? "s" : ""} ${out.map(g => g.group).join(", ")}` : `inside ${scored.length > 1 ? "each of these intervals" : "this interval"}`}. ` : `No type has at least ${MIN} ${info[3] ? info[3] + " " : ""}images among the ${what}, so no score is given. `)
+    + `${out.length ? "Before reading that as an effect of skin type, note that the images with a recorded type come from a few clinics and are more often clinical photographs than the rest (the second dotted line is their score taken together). " : ""}Types IV, V and VI have ${V.groups.slice(3).map(g => g.n).join(", ")} images: the validation set cannot say how the model does on dark skin.`;
+  $("s1-sub").innerHTML = `<tr><th style="text-align:left">Subtype</th>${T.map((t, j) => `<th class="sub"><i style="background:${TYPECOL[j]};outline:1px solid ${TYPEINK}44"></i>Type ${t}</th>`).join("")}</tr>`
+    + SUB.map((s, kk) => `<tr><td class="rl" style="cursor:default">${subDot(kk)}${esc(s)}</td>${V.groups.map(g => { const c = g.per_subtype[kk]; return `<td class="cell num${c.n ? "" : " zero"}" style="text-align:center">${c.n ? num(c.n) : "·"}${has(c.sens) ? ` <b title="share named correctly">· ${pct(c.sens)}</b>` : ""}</td>`; }).join("")}</tr>`).join("");
+}
+function drawS1Stress() {
+  const SS = CS1.stress, a = SS.answerers.find(x => x.answered), k = S1.simg, vb = a.val_benign;
+  const GC = [CTRLCOL, TYPECOL[3], TYPECOL[4], TYPECOL[5]], short = g => g.replace(" (controls)", "").replace("type", "Type");
+  const groups = SS.groups.map(g => a.by_group.find(c => c.group === g)), kind = {all: "", derm: "dermoscopic ", clin: "clinical "}[k];
+  $("s1-cap5").innerHTML = `Share of benign ${kind}lesions whose P(malignant) stays below the frozen cutoff (${fmt(a.cutoff, 3)}); the thin line is the 95% interval over patients. The first column and the dotted line are the benign ${kind}validation images of our own set (skin type mostly not recorded); the second column is the light-skin controls.`;
+  const cols = [{label: "Validation", color: VALCOL, x: vb.spec[k], sub: [`${num(vb.spec[k].n)} images`, "our set"], tip: `<b>Benign ${kind}validation images</b>: specificity ${pct(vb.spec[k].value)}<br><span class="k">95% interval</span> ${pct(vb.spec[k].lo)} to ${pct(vb.spec[k].hi)}`}]
+    .concat(groups.map((c, j) => ({label: short(c.group), color: GC[j], x: c.spec[k], note: c.spec[k].n ? "count only" : "no images", sub: [`${c.spec[k].n} images`, `${c.spec[k].n_patients} patients`],
+      tip: has(c.spec[k].value) ? `<b>${esc(c.group)}</b>: specificity ${pct(c.spec[k].value)} (false alarms ${pct(1 - c.spec[k].value)})<br><span class="k">95% interval</span> ${pct(c.spec[k].lo)} to ${pct(c.spec[k].hi)}<br>${c.spec[k].n} ${kind}images from ${c.spec[k].n_patients} patients` : ""})));
+  groupPlot($("s1-far"), cols, {W: 520, range: [0, 1], ticks: [0, .25, .5, .75, 1], yf: v => pct(v), vf: v => pct(v), ylab: "specificity", refs: [{v: vb.spec[k].value}]});
+  $("s1-cap6").innerHTML = `Each dot is one benign ${kind}extra image; the short bar is the group's median and the dashed line the cutoff. Dots below the line are correctly cleared, dots above it are false alarms.`;
+  const med = v => { if (!v.length) return null; const s = [...v].sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+  stripPlot($("s1-pm"), groups.map((c, j) => { const vals = c.p.filter((_, i) => k === "all" || (k === "derm") === c.derm[i]), md = med(vals);
+    return {label: short(c.group), color: GC[j], vals, median: md, sub: [`median ${has(md) ? fmt(md) : "n/a"}`], tip: `<b>${esc(c.group)}</b>: median P(malignant) ${has(md) ? fmt(md) : "n/a"} over ${vals.length} images`}; }),
+    {W: 440, range: [0, 1], ticks: [0, .25, .5, .75, 1], yf: v => fmt(v), ylab: "P(malignant)", lines: [{v: a.cutoff}]});
+}
+// Evidence for and against: one row per question, two bars from a common zero (never a running total).
+const DRVCOL = {a: "#9b2c22", b: "#7a8b99"};
+function driverTable(tab, rows, la, lb, right, left) {
+  const mx = Math.max(...rows.flatMap(r => [Math.abs(r.mean_a), Math.abs(r.mean_b)]), 1e-9), W = 220, z = W / 2, sc = v => v / mx * (z - 6);
+  const bar = (v, c, y) => `<rect x="${v >= 0 ? z : z + sc(v)}" y="${y}" width="${Math.max(Math.abs(sc(v)), 1)}" height="7" rx="1.5" fill="${c}"><title>${v > 0 ? "+" : ""}${fmt(v, 3)}</title></rect>`;
+  const sgn = v => `${v > 0 ? "+" : "−"}${fmt(Math.abs(v), 2)}`;
+  tab.innerHTML = `<tr><th style="text-align:left">Question</th><th class="num">Affirmed on<br><span class="k2">${la} · ${lb}</span></th><th class="num">Mean answer score<br><span class="k2">${la} · ${lb}</span></th><th style="text-align:center">Mean contribution<br><span class="k2">left: ${left} · right: ${right}</span></th><th class="num">Difference<br><span class="k2">95% interval</span></th></tr>`
+    + rows.map(r => `<tr><td class="q">${esc(r.text)}${Math.max(r.yes_a, r.yes_b) < .05 ? ` <span class="always" title="affirmed on fewer than 5% of the images in both groups: the difference lies in how firmly it is denied">rarely affirmed</span>` : ""}</td>`
+      + `<td class="num">${pct(r.yes_a)} · ${pct(r.yes_b)}</td><td class="num">${sgn(r.score_a)} · ${sgn(r.score_b)}</td>`
+      + `<td style="text-align:center"><svg width="${W}" height="22" role="img" aria-label="mean contribution ${fmt(r.mean_a, 3)} and ${fmt(r.mean_b, 3)}"><line x1="${z}" x2="${z}" y1="0" y2="22" stroke="${PAL.ink3}"/>${bar(r.mean_a, DRVCOL.a, 2)}${bar(r.mean_b, DRVCOL.b, 12)}</svg></td>`
+      + `<td class="num"><b>${sgn(r.diff)}</b> <span class="muted">(${sgn(r.lo)} to ${sgn(r.hi)})</span></td></tr>`).join("");
+}
+function drawS1Drivers() {
+  const a = CS1.stress.answerers.find(x => x.answered), dr = a.drivers;
+  $("s1-leg8").innerHTML = chips([[DRVCOL.a, `false alarms: ${dr.n_false_alarms} benign lesions on type IV to VI called malignant (${dr.patients_false_alarms} patients)`], [DRVCOL.b, `correctly cleared: ${dr.n_cleared} (${dr.patients_cleared} patients)`]]);
+  driverTable($("s1-drv"), dr[S1.drv], "false alarms", "cleared", "for malignant", "against");
+}
+function drawS1Drivers2() {
+  const a = CS1.stress.answerers.find(x => x.answered);
+  if (S1.drv2 === "vi") driverTable($("s1-drv2"), a.drivers_vi.rows, "type VI", "types IV and V", "for malignant", "against");
+  else { const t = a.drivers10[0]; driverTable($("s1-drv2"), t.rows, "named so", "other images", `for ${t.subtype}`, "against"); }
+  $("s1-leg9").innerHTML = chips([[DRVCOL.a, S1.drv2 === "vi" ? "type VI, dermoscopic (upper bar)" : "images given this subtype (upper bar)"], [DRVCOL.b, S1.drv2 === "vi" ? "types IV and V, dermoscopic (lower bar)" : "the other images of types IV to VI (lower bar)"]]);
+}
+
 // ------------------------------------------------------------------ methods
 function renderC7() {
   const h = M.hashes, r = CM.ridge, F = D.frozen, c = D.checks, sh = c.shuffled_validation_labels, t = F.shortlist.thresholds;
@@ -758,9 +1127,10 @@ function renderC7() {
     + P(`<b>Clusters.</b> Spearman's ρ between questions across the training images on the stated P(yes); complete linkage on 1 − |ρ|; cuts at |ρ| = ${CM.r_grid.join(", ")}, the main one at ${CM.r_main}. A cluster's score is the mean of its members' P(yes), standardised with the training means and standard deviations, with reversed members sign-aligned. A cluster is named after the subtype with the highest one-versus-rest AUROC on the training images. On the validation images: the one-versus-rest AUROC by the rank-sum statistic; a member counts as affirmed where P(yes) ≥ 0.5; overlap is, for every member affirmed on at least ${CM.yes_floor_images} validation images and every other member, the share of the first member's "yes" images on which the second agrees, averaged over these ordered pairs; the agreement above chance is this overlap minus the value expected of unrelated questions with the same yes rates. A cluster is affirmed on an image when more than half of its members are answered in its direction.`)
     + P(`<b>Uncertainty.</b> ${num(M.n_boot)} bootstrap resamples of the validation images, drawn patient by patient (${num(M.n_patient_groups)} patients, or lesions where no patient is recorded); intervals are the 2.5th to 97.5th percentiles. Differences between answering models use the same resamples.`)
     + P(`<b>Small counts.</b> An AUROC is not given for a subtype with fewer than ${MINN} validation images, nor a share whose denominator is below ${MINN}; such cells read "too few". The smallest subtype has ${Math.min(...M.sub_n)} validation images.`)
+    + P(`<b>Case studies.</b> Chapter VI is computed after the validation scores, from the stored predictions of the frozen models; nothing is refitted. Groups are scored where the count behind a score is at least ${CS1.meta.min_n}, with ${num(CS1.meta.n_boot)} bootstrap resamples by patient. The extra benign images of case study 1 come from the public ISIC Archive, were selected by recorded skin type, benign label and collection before any model saw them, and are answered by Sonnet with the prompts of the training images. A question's contribution to a decision is its frozen coefficient times its standardised answer score; contributions are compared between groups of images and never summed into a running total.`)
     + `<h3 class="subhead"><span class="sn">i</span>What was fixed on the training images before validation was scored</h3>`
     + P(`${esc(M.decision)} The scoring stage wrote the following specification before it read any validation label (${esc(F.written)}).`)
-    + `<ul class="prose"><li><b>Final models.</b> ${F.final_models.length} ridge models, all written between ${F.final_models.map(m => m.file_written).sort()[0].slice(0, 10)} and ${F.final_models.map(m => m.file_written).sort().pop().slice(0, 10)} and identified by the hash of their files: for each of ${D.cmp.length} sets of answers, benign against malignant and ten subtypes, on all ${NQ} questions and on the 27 and 60 a lasso keeps first.</li>`
+    + `<ul class="prose"><li><b>Final models.</b> ${F.final_models.length} ridge models, all written between ${F.final_models.map(m => m.file_written).sort()[0].slice(0, 10)} and ${F.final_models.map(m => m.file_written).sort().pop().slice(0, 10)} and identified by the hash of their files: for each of ${D.cmp.length} sets of answers, benign against malignant and ten subtypes on all ${NQ} questions; and, for every set but ${[...new Set(F.final_models.map(m => m["answering model"]))].filter(n => !F.final_models.some(m => m["answering model"] === n && m.set !== "all")).map(esc).join(" and ") || "none"}'s, the same two on the 27 and on the 60 questions a lasso keeps first.</li>`
     + `<li><b>Cutoffs.</b> P(malignant) ≥ ${fmt(TWO.cutoff, 3)} for the ridge on Sonnet's Directional Score, the mean over the five repeats of the training cross-validation of the value at which 95% of malignant images were called malignant; ${has(TWO.direct_cutoff) ? fmt(TWO.direct_cutoff, 2) : "n/a"} for the direct question.</li>`
     + `<li><b>Clusters.</b> ${F.clusters.clusters_at_main_cut} clusters and ${F.clusters.single_questions_at_main_cut} single questions at the main cut, with members, directions and names.</li>`
     + `<li><b>Shortlist.</b> AUROC for the named subtype at least ${fmt(.5 + t.auroc_dist)}; two members each affirmed on at least ${pct(t.yes)} of images; agreement above chance at least ${fmt(t.excess)}; summed ridge weight at least ${fmt(t.ridge, 1)}. Clusters ${F.shortlist.clusters_on_training_shortlist.join(", ")} on the training images. The threshold on agreement above chance was set at ${fmt(t.excess)} on the training images, where it keeps the clusters whose members agree a quarter more often than chance and falls in a gap of the observed values.</li>`
@@ -790,7 +1160,7 @@ function renderC7() {
     + `<li><b>The two worked cases</b> and the consensus ranking of questions over six model families. Chapter IV reads the ten-subtype ridge alone.</li>`
     + `<li><b>The supplement on naevus against melanoma</b>: one figure read from the ten-subtype model is kept in chapter III.</li>`
     + `<li><b>Dimensions of the answers, wording of the questions, and the correlation heat-map</b>: not recomputed.</li></ul>`
-    + `<p>Earlier pages are kept unchanged: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first page</a>, on 1,000 images and 500 questions; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second</a>, on the training images of this set with cross-validation scores and the earlier cluster definitions. <a href="${esc(M.pages.literature)}" style="color:var(--accent)">The subtypes in the literature</a> is a companion page.</p>`
+    + `<p>Earlier pages are kept unchanged: <a href="${esc(M.pages.v1)}" style="color:var(--accent)">the first page</a>, on 1,000 images and 500 questions; <a href="${esc(M.pages.v2)}" style="color:var(--accent)">the second</a>, on the training images of this set with cross-validation scores and the earlier cluster definitions; <a href="${esc(M.pages.v3)}" style="color:var(--accent)">the third</a>, the validation scores as first reported, without chapter VI. <a href="${esc(M.pages.literature)}" style="color:var(--accent)">The subtypes in the literature</a> is a companion page.</p>`
     + `<h3 class="subhead"><span class="sn">vi</span>Provenance</h3>`
     + `<dl class="kv big"><dt>Built</dt><dd>${M.built}, run ${esc(M.run_id)}</dd><dt>Experiments</dt><dd>${Object.values(M.experiments).map(esc).join(", ")} (training); validation images from the manifests ${M.parts.map(p => `<code>${esc(p.manifest)}</code> (${esc(p.name)})`).join(" and ")}</dd>`
     + Object.entries(h).map(([k, v]) => `<dt>${esc(k)}</dt><dd><code>${esc(v)}</code></dd>`).join("")

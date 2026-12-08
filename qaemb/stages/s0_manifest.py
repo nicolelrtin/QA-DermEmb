@@ -8,7 +8,7 @@ import pandas as pd
 from PIL import Image
 from sklearn.model_selection import StratifiedGroupKFold
 
-from ..config import ROOT, file_hash, stable_hash
+from ..config import ROOT, file_hash, rel, stable_hash
 
 UPSTREAM: list[str] = []
 
@@ -110,7 +110,7 @@ def run(cfg, out, inputs, ctx) -> dict:
     sizes = [Image.open(p).size for p in df.path]
     df["orig_w"], df["orig_h"] = [s[0] for s in sizes], [s[1] for s in sizes]
     df["file_sha256"] = [file_hash(p) for p in df.path]
-    df["path"] = [str((ROOT / p).relative_to(ROOT)) for p in df.path]
+    df["path"] = [rel(ROOT / p) for p in df.path]
     df.to_parquet(out / "manifest.parquet", index=False)
 
     counts = df.groupby(["split", "label"]).size()

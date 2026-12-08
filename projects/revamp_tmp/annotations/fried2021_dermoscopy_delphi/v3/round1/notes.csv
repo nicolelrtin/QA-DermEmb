@@ -1,0 +1,145 @@
+note_id,record_id,feature_as_written,occurrence,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,Leaflike structures,required,stated,,,,dermoscopy,direct,consensus,,,Leaflike structures,,"Table 1, p. 192",Round percentages not recoverable from the text layout.
+N2,R1,Blue-gray ovoid nests,required,stated,,,,dermoscopy,direct,consensus,,1.00,Blue-gray ovoid nests,,"Table 1, p. 192",
+N3,R1,Multiple blue-gray dots and globules (buckshot scatter),required,stated,,,,dermoscopy,direct,consensus,,0.96,"Multiple blue-gray dots
+and globules (buckshot scatter)",,"Table 1, p. 192",
+N4,R1,Spoke-wheellike structures/concentric structures,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Spoke-wheellike structures/concentric
+structures",,"Table 1, p. 192",
+N5,R1,Ulceration/erosion,required,stated,,,,dermoscopy,direct,consensus,,0.96,Ulceration/erosion,,"Table 1, p. 192",
+N6,R1,White shiny blotches and strands,required,stated,,,,dermoscopy,direct,consensus,,0.89,White shiny blotches and strands,,"Table 1, p. 192",
+N7,R1,Arborizing blood vessels,required,stated,,,,dermoscopy,direct,consensus,,,Arborizing blood vessels,,"Table 1, p. 192",Round 2 percentage not recoverable from the text layout.
+N8,R2,Rosette sign,required,stated,,,,dermoscopy,direct,consensus,,,Rosette sign,,"Table 1, p. 192",Percentages scrambled in the text.
+N9,R2,Surface scale,required,stated,,,,dermoscopy,direct,consensus,,,Surface scale,,"Table 1, p. 192",Percentages scrambled in the text.
+N10,R2,"Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles])",required,stated,,,,dermoscopy,direct,consensus,,,"Strawberry pattern
+(pink-red pseudonetwork +/–
+fine, wavy vessels [straight or coiled]
+surrounding hair follicles +/–
+white circles with
+central yellow clod
+[targetoid hair follicles])",,"Table 1, p. 192",One row naming a pattern with optional components (+/-); kept as one note. Percentages scrambled.
+N15,R4,Peripheral brown/gray dots arranged linearly (pigmented SCCIS),optional,hedged,,,,dermoscopy,direct,consensus,,0.92,"Peripheral brown/gray dots
+arranged linearly (pigmented SCCIS)",,"Table 1, p. 192",Row is limited to the pigmented form by its bracket; marked optional for the diagnosis as a whole.
+N17,R5,Central keratin mass,required,stated,,,,dermoscopy,direct,consensus,,1.00,Central keratin mass,,"Table 1, p. 192",
+N18,R5,"Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Hairpin (looped) or serpentine
+(linear-irregular) blood vessels,
+usually at the periphery, with
+white-yellow halo",,"Table 1, p. 192",
+N19,R6,Yellow keratin mass/scale-crust,required,stated,,,,dermoscopy,direct,consensus,,1.00,Yellow keratin mass/scale-crust,,"Table 1, p. 192",
+N20,R6,Ulceration/blood spots/hemorrhage,required,stated,,,,dermoscopy,direct,consensus,,0.81,Ulceration/blood spots/hemorrhage,,"Table 1, p. 192",
+N21,R6,White circles (“keratin pearls”),required,stated,,,,dermoscopy,direct,consensus,,0.96,White circles (“keratin pearls”),,"Table 1, p. 192",
+N22,R6,Rosette sign,required,stated,,,,dermoscopy,direct,consensus,,0.92,Rosette sign,,"Table 1, p. 192",
+N23,R7,Moth-eaten (sharply demarcated) borders,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Moth-eaten (sharply demarcated)
+borders",,"Table 1, p. 192",
+N24,R7,Homogenous light brown pigmentation,required,stated,,,,dermoscopy,direct,consensus,,,"Homogenous light brown
+pigmentation",,"Table 1, p. 192",Four numbers follow the label in the text; not assigned.
+N25,R7,Networklike structures,required,stated,,,,dermoscopy,direct,consensus,,0.85,Networklike structures,,"Table 1, p. 192",
+N26,R7,Fingerprintlike structures (parallel lines),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Fingerprintlike structures
+(parallel lines)",,"Table 1, p. 192",
+N27,R8,Symmetric with uniform pigment network,required,stated,,,,dermoscopy,direct,consensus,,,"Symmetric with uniform
+pigment network",,"Table 1, p. 192",Percentages scrambled in the text.
+N28,R9,Milialike cysts,required,stated,,,,dermoscopy,direct,consensus,,,Milialike cysts,,"Table 1, p. 192",Only one number follows the label in the text.
+N29,R9,Comedolike openings,required,stated,,,,dermoscopy,direct,consensus,,1.00,Comedolike openings,,"Table 1, p. 192",
+N30,R9,Moth-eaten (sharply demarcated) borders,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Moth-eaten (sharply demarcated)
+borders",,"Table 1, p. 192",
+N31,R9,“Fissures and ridges”/gyri and sulci/cerebriform pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,"“Fissures and ridges”/gyri and
+sulci/cerebriform pattern",,"Table 1, p. 192",
+N32,R9,Fat-fingers,required,stated,,,,dermoscopy,direct,consensus,,1.00,Fat-fingers,,"Table 1, p. 192",
+N33,R9,Fingerprintlike structures,required,stated,,,,dermoscopy,direct,consensus,,0.96,Fingerprintlike structures,,"Table 1, p. 192",
+N34,R9,"Hairpin (looped) vessels, usually with whitish halo",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Hairpin (looped) vessels,
+usually with whitish halo",,"Table 1, p. 192",
+N35,R10,Coarse gray granularity,required,stated,,,,dermoscopy,direct,consensus,,,Coarse gray granularity,,"Table 1, p. 192",Numbers around the label are scrambled.
+N36,R10,Peppering (evenly spaced gray dots),required,stated,,,,dermoscopy,direct,consensus,,0.96,Peppering (evenly spaced gray dots),,"Table 1, p. 192",
+N37,R11,"Red, blue-red, or maroon lacunae/lagoons with white septae",required,stated,,,,dermoscopy,direct,consensus,,,"Red, blue-red, or maroon
+lacunae/lagoons with white septae",,"Table 1, p. 192",Only one number follows the label.
+N39,R12,Hemorrhagic crust,required,stated,,,,dermoscopy,direct,consensus,,0.85,Hemorrhagic crust,,"Table 1, p. 192",
+N40,R13,Central scarlike white patch with delicate surrounding networklike structures,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Central scarlike white
+patch with delicate surrounding
+networklike
+structures",,"Table 1, p. 192",
+N41,R13,Ringlike globules,required,stated,,,,dermoscopy,direct,consensus,,0.89,Ringlike globules,,"Table 1, p. 192",
+N42,R13,Central shiny white lines (crystalline structures),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Central shiny white
+lines (crystalline structures)",,"Table 1, p. 192",
+N43,R14,String of pearls (serpiginous) blood vessel pattern,required,stated,,,,dermoscopy,direct,consensus,,,"String of pearls
+(serpiginous) blood vessel pattern",,"Table 1 (continued), p. 193",Column headers are interleaved with the numbers; not assigned.
+N44,R15,Diffuse reticular network,required,stated,,,,dermoscopy,direct,consensus,,1.00,Diffuse reticular network,,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N45,R15,Patchy reticular network,required,stated,,,,dermoscopy,direct,consensus,,,Patchy reticular network,,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so. Numbers run together in the text.
+N46,R15,Peripheral reticular network with central hyperpigmentation,required,stated,,,,dermoscopy,direct,consensus,,,"Peripheral reticular network with central
+hyperpigmentation",,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so. Numbers scrambled.
+N47,R15,Peripheral reticular network with central globules,required,stated,,,,dermoscopy,direct,consensus,,,"Peripheral reticular network with central
+globules",,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so. Numbers scrambled.
+N48,R15,Peripheral reticular network with central hypopigmentation,required,stated,,,,dermoscopy,direct,consensus,,,"Peripheral reticular network with central
+hypopigmentation",,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so. Numbers scrambled.
+N49,R15,"Homogenous (tan, brown, blue, or pink)",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Homogenous (tan, brown, blue, or pink)",,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N50,R15,Central network with evenly distributed peripheral globules,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Central network with evenly distributed
+peripheral globules",,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N51,R15,Globular pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,Globular pattern,,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N52,R15,Two-component pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,Two-component pattern,,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N53,R15,Symmetric multicomponent pattern,required,stated,,,,dermoscopy,direct,consensus,,0.89,Symmetric multicomponent pattern,,"Table 2, p. 193",Listed as one of several patterns; marked required only because the consensus-list rule says so.
+N54,R16,Cobblestone pattern/globular pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,Cobblestone pattern/globular pattern,,"Table 2, p. 193",
+N55,R16,Reticular network,required,stated,,,,dermoscopy,direct,consensus,,1.00,Reticular network,,"Table 2, p. 193",
+N56,R16,Diffuse background pigmentation,required,stated,,,,dermoscopy,direct,consensus,,0.96,Diffuse background pigmentation,,"Table 2, p. 193",
+N57,R16,Hypertrichosis,required,stated,,,,dermoscopy,direct,consensus,,0.92,Hypertrichosis,,"Table 2, p. 193",
+N58,R16,Perifollicular hyper/hypopigmentation,required,stated,,,,dermoscopy,direct,consensus,,1.00,Perifollicular hyper/hypopigmentation,,"Table 2, p. 193",
+N59,R17,Comma-shaped (curved) blood vessels,required,stated,,,,dermoscopy,direct,consensus,,1.00,Comma-shaped (curved) blood vessels,,"Table 2, p. 193",
+N60,R17,Homogenous (structureless) brown/tan pigmentation,required,stated,,,,dermoscopy,direct,consensus,,0.96,"Homogenous (structureless) brown/tan
+pigmentation",,"Table 2, p. 193",
+N61,R18,Homogenous blue pigmentation,required,stated,,,,dermoscopy,direct,consensus,,,Homogenous blue pigmentation,,"Table 2, p. 193",Numbers scrambled.
+N62,R19,Vascular pattern (pink homogenous with dotted vessels),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Vascular pattern (pink homogenous with
+dotted vessels)",,"Table 2, p. 193",
+N63,R19,Starburst pattern (with tiered globules/streaks) (radial streaming),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Starburst pattern (with tiered
+globules/streaks) (radial streaming)",,"Table 2, p. 193",
+N64,R19,Negative network (reticular depigmentation),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Negative network (reticular
+depigmentation)",,"Table 2, p. 193",
+N65,R19,White shiny lines (crystalline structures),required,stated,,,,dermoscopy,direct,consensus,,0.96,White shiny lines (crystalline structures),,"Table 2, p. 193",
+N66,R20,"Pigment within the scar, not extending beyond",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Pigment within the scar, not extending
+beyond",,"Table 2, p. 193",
+N67,R21,Atypical pigment network,required,stated,,,,dermoscopy,direct,consensus,,1.00,Atypical pigment network,,"Table 2, p. 193",
+N68,R21,"Blue structures (blue-white veil, blue-gray structures)",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Blue structures (blue-white veil, blue-gray
+structures)",,"Table 2, p. 193",
+N69,R21,White shiny lines (crystalline structures),required,stated,,,,dermoscopy,direct,consensus,,1.00,White shiny lines (crystalline structures),,"Table 2, p. 193",
+N70,R21,Negative network,required,stated,,,,dermoscopy,direct,consensus,,,Negative network,,"Table 2, p. 193",Continued table; numbers scrambled.
+N71,R21,Irregular dots/globules,required,stated,,,,dermoscopy,direct,consensus,,,Irregular dots/globules,,"Table 2, p. 193",Continued table; numbers scrambled.
+N72,R21,Regression structures (white scarlike area and/or peppering),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Regression structures (white scarlike area
+and/or peppering)",,"Table 2, p. 193",Continued table.
+N75,R21,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Atypical vascular pattern, polymorphous
+vessels (2+ types of blood vessels, eg, linear
+irregular and dotted vessels)",,"Table 2, p. 193",Continued table.
+N76,R21,Atypical blotch,required,stated,,,,dermoscopy,direct,consensus,,1.00,Atypical blotch,,"Table 2, p. 193",Continued table.
+N77,R22,Parallel ridge pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,Parallel ridge pattern,,"Table 2 (continued), p. 194",
+N78,R22,Irregular diffuse pigmentation,required,stated,,,,dermoscopy,direct,consensus,,1.00,Irregular diffuse pigmentation,,"Table 2 (continued), p. 194",
+N79,R22,Multicomponent pattern,required,stated,,,,dermoscopy,direct,consensus,,1.00,Multicomponent pattern,,"Table 2 (continued), p. 194",
+N80,R22,Atypical fibrillar pattern,required,stated,,,,dermoscopy,direct,consensus,,0.96,Atypical fibrillar pattern,,"Table 2 (continued), p. 194",
+N81,R23,Asymmetric pigmentation around follicular openings,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Asymmetric pigmentation around follicular
+openings",,"Table 2 (continued), p. 194",
+N82,R23,Rhomboidal structures (angulated lines),required,stated,,,,dermoscopy,direct,consensus,,,Rhomboidal structures (angulated lines),,"Table 2 (continued), p. 194",Five numbers follow the label; not assigned.
+N83,R23,Circle within a circle (isobar),required,stated,,,,dermoscopy,direct,consensus,,,Circle within a circle (isobar),,"Table 2 (continued), p. 194",No numbers adjacent.
+N84,R23,Dark blotches with or without obliterated hair follicles,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Dark blotches with or without obliterated
+hair follicles",,"Table 2 (continued), p. 194",
+N85,R24,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",required,stated,,,,dermoscopy,direct,consensus,,,"Parallel furrow pattern (with pattern
+variations including single line, double line,
+single dotted line, double dotted line)",,"Table 3, p. 194",Numbers not adjacent to the label.
+N87,R24,Fibrillar pattern (soles only),required,stated,,,,dermoscopy,direct,consensus,,1.00,Fibrillar pattern (soles only),,"Table 3, p. 194",Limited to soles by the row itself.
+N89,R24,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),optional,hedged,,,,dermoscopy,direct,consensus,,1.00,"Peas in a pod pattern (parallel
+furrow + globules on ridges) (congenital
+nevi)",,"Table 3, p. 194",Row limits the pattern to congenital nevi; marked optional for acral nevi as a whole.
+N91,R25,"Uniform band thickness, color, and spacing with parallel band configuration",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Uniform band thickness, color, and spacing
+with parallel band configuration",,"Table 3, p. 194",
+N92,R26,Multiple thin homogenous gray lines (or single gray band) +/– gray background,required,stated,,,,dermoscopy,direct,consensus,,,"Multiple thin homogenous gray lines (or
+single gray band) +/– gray background",,"Table 3, p. 194",Numbers scrambled.
+N93,R27,Triangular shape of pigment band (band diameter wider at proximal end),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Triangular shape of pigment band (band
+diameter wider at proximal end)",,"Table 3, p. 194",
+N94,R27,Pigmentation of periungual skin (micro-Hutchinson’s sign),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Pigmentation of periungual skin
+(micro-Hutchinson’s sign)",,"Table 3, p. 194",
+N95,R27,Brown to black dots/globules associated with longitudinal lines,required,stated,,,,dermoscopy,direct,consensus,,,"Brown to black dots/globules associated
+with longitudinal lines",,"Table 3, p. 194",Numbers scrambled.
+N96,R27,"Longitudinal brown/black lines with irregular spacing, width, coloration, or parallelism",required,stated,,,,dermoscopy,direct,consensus,,1.00,"Longitudinal brown/black lines with
+irregular spacing, width, coloration, or
+parallelism",,"Table 3, p. 194",
+N97,R27,Band width >3mm or >2/3 of nail plate width,required,stated,,,,dermoscopy,direct,consensus,,0.88,"Band width >3mm or >2/3 of nail plate
+width",,"Table 3, p. 194",
+N98,R28,Well-circumscribed red-black dots or blotches,required,stated,,,,dermoscopy,direct,consensus,,1.00,"Well-circumscribed red-black dots or
+blotches",,"Table 3, p. 194",
+N99,R28,Distal streaks of red-brown coloration (“filamentous” distal end),required,stated,,,,dermoscopy,direct,consensus,,1.00,"Distal streaks of red-brown coloration
+(“filamentous” distal end)",,"Table 3, p. 194",
+N100,R28,Homogenous red/purple/black coloration without melanin granules,required,stated,,,,dermoscopy,direct,consensus,,0.96,"Homogenous red/purple/black coloration
+without melanin granules",,"Table 3, p. 194",

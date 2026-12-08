@@ -87,6 +87,7 @@ claude:                          # used when answerer.backend = anthropic
   max_attempts: 5                # resend incomplete requests; the stage fails if any is still incomplete
   budget:                        # API spend on this Console key, from the usage of every billed response (qaemb/answerers/claude.py)
     ledger: outputs/qaemb/claude_spend.csv   # one row per response; shared by all runs
+    period_start: "2026-12-01"   # the limits below count spend from this date; earlier rows stay in the ledger as history ($483.67 by 2026-11-30; reset by Nicole 2026-12-04)
     checkpoint_usd: 400          # stop before any submission projected to pass this, until approved_usd covers it
     limit_usd: 500               # never submit past this (also set as the spend limit in the Console)
     approved_usd: 0              # pass claude.budget.approved_usd=<amount> on the command line to continue past the checkpoint
@@ -273,10 +274,52 @@ trainpage:                       # S18: the page on the training images of the 1
   thumb_px: 132                  # side of the example thumbnails embedded in the page
   n_jobs: 16
 
-valpage:                         # S20: the page with the validation scores (qaemb/stages/s20_valpage.py); copied to project_narrative/index_v3_isic10k_val.html and index.html
+skintone:                        # S21: case study 1, model performance by skin tone (qaemb/stages/s21_skintone.py); post hoc on the frozen models
+  min_n: 10                      # a score is printed for a group only with at least this many images (for sensitivity: malignant images, and so on)
+  n_boot: 1000                   # bootstrap resamples by patient
+  metadata_test_guard: true      # the stage stops if an image of the test split reaches it
+  stress:                        # benign images of recorded type IV to VI and type I/II controls (data config D5_isic_fitz_stress; python -m qaemb.isic_fitzpatrick)
+    manifest: 957d2abd39a0
+    root: data/isic_fitzpatrick
+    answerers:                   # each answering model's embed of the stress images; null = not answered yet. Names as in valscore.answerers
+      - {name: "Claude Sonnet 5.5", source: dir, embed: f6fe107e6938}
+      # the two local models also answered the 397 images (Qwen2.5-VL-7B embed 7f42a191bcfc, SkinGPT-R1 embed ffb3e335577e);
+      # by Nicole's review of 2026-12-04 the case study reports Sonnet only
+    answer_check:                # sanity check on answering: yes rates by skin type (a "yes" is P(yes) >= 0.5, as elsewhere in the stage)
+      n_largest: 10              # questions listed for the largest absolute difference between types IV to VI and controls
+      tone_pattern: "dark skin|skin in the image dark|undertone"   # questions worded about skin tone or dark skin are always listed
+      direct_question: "Is the skin in the image dark"             # split by dermoscopic and clinical images
+    tone_questions:              # Sonnet's answers to the eight skin tone questions (Q4_skintone8) on the same 397 images; compared with the
+      embed: aeed8770690d        # recorded type only, used by no model. null = not answered
+      light: "DQ217"             # Fitzpatrick type I-II
+      dark: "DQ219"              # Fitzpatrick type V-VI
+    n_questions_listed: 12       # questions listed among those that drove the false alarms on types IV to VI
+  ita:                           # the tone estimate from the image (qaemb/models/skintone.py)
+    long_edge: 256               # every image is shrunk to this before anything is measured
+    band_frac: 0.18              # width of the border band, as a share of the short edge
+    dark_L: 12                   # L* below this is vignette or frame
+    dark_grow: 3                 # pixels by which the dark mask is grown (the soft edge of the vignette)
+    white_L: 96
+    glare_v: 0.95                # with glare_s: bright and unsaturated = specular highlight
+    glare_s: 0.10
+    ink_hue: [70, 330]           # hues (degrees) outside red to yellow ...
+    ink_s: 0.35                  # ... and this saturated count as ink or ruler
+    hair_kernel: 7               # black-hat window (pixels at long_edge)
+    hair_L: 8                    # black-hat response in L* above which a pixel is hair
+    n_sample: 4000
+    mad_k: 2.5                   # outliers: further than this many scaled MADs from the median on L* or b*
+    min_usable: 0.30             # not estimable if less of the band than this is usable ...
+    min_pixels: 300              # ... or fewer usable pixels than this ...
+    max_spread: 12               # ... or the L* of the sample is this uneven (scaled MAD)
+    apply_min_rho: 0.5           # the estimate is applied to the unlabelled images only if its rank correlation with the recorded type reaches this on dermoscopic and on clinical images, both over all labelled images and within the 10,000-image set's own labelled images (the second condition was added after a first look showed the agreement to come from one collection)
+    n_examples: 8
+    n_points_shown: 150          # ITA values drawn per recorded type in the page's figure (a random sample, fixed seed)
+    n_jobs: 16
+
+valpage:                         # S20: the page with the validation scores and the case studies (qaemb/stages/s20_valpage.py); copied to project_narrative/index_v4_isic10k_val_cases.html and index.html
   title: "Questions as a Representation: validation"
-  version: "Third page (ISIC 10,000-image set, scored on the validation split)"
-  pages: {v1: index_v1_beta1000.html, v2: index_v2_isic10k_train.html, literature: literature.html}
+  version: "Fourth page (ISIC 10,000-image set, scored on the validation split, with case studies)"
+  pages: {v1: index_v1_beta1000.html, v2: index_v2_isic10k_train.html, v3: index_v3_isic10k_val.html, literature: literature.html}
   thumb_px: 132
   n_jobs: 16
 
@@ -372,3 +415,26 @@ litprofiles:                     # S16: literature-derived features per subtype,
   min_papers: 2                  # keep features reported in at least this many papers (the agent's reported_2plus_papers)
   short_min_supporting: 4        # short list: at least this many supporting papers ...
   short_min_strong: 2            # ... and at least this many with a strong (strength-1) link to the subtype
+
+ddi:                             # S22: the frozen models of a local answering model on Stanford's Diverse Dermatology Images (qaemb/stages/s22_ddi.py); data config D6_ddi
+  release_dir: reports/2026-12-07_ddi_blind/results   # the only place inside the repository the stage writes to: aggregate tables, one folder per answering model
+  frozen_root: outputs/qaemb     # where the frozen models (S10) live
+  frozen_spec: outputs/qaemb/valscore/a1b8317b3190/frozen_spec.json   # the cutoffs fixed on the training images (S19)
+  validation_predictions: outputs/qaemb/valscore/a1b8317b3190/predictions.parquet   # for the reference rows: the same frozen model on our validation images
+  validation_manifest: data/isic_10class_10000/manifest.csv
+  mapping: inputs/ddi/disease_to_subtype.csv   # disease name to one of the ten subtypes, first matching pattern wins; provisional until the dermatologist has read it
+  answerers:                     # by answerer.id: the name and score as in valscore.answerers, and the S10 output with its frozen final models
+    qwen2.5-vl-7b: {name: "Qwen2.5-VL-7B", source: orig, ridge: c5245eb1e07a}
+    skingpt-r1: {name: "SkinGPT-R1", source: orig, ridge: 6b4c40df7d09}
+  tone_groups: {"12": "I to II", "34": "III to IV", "56": "V to VI"}   # the set's skin_tone codes
+  min_n: 10                      # a score is written for a group only with at least this many images (for sensitivity: malignant images, and so on)
+  min_count: 5                   # counts below this are written as "<5" in everything released into the repository
+  n_boot: 1000                   # bootstrap resamples of the images (the set's metadata has no patient identifier)
+
+toneread:                        # S23: Sonnet's reading of skin tone on the training and validation images (qaemb/stages/s23_toneread.py); enters no model
+  embeds:                        # embeds of Q4_skintone8 (reports/2026-12-07_skintone_questions_train_val/run.sh)
+    training: ["06e65294bc6c"]
+    validation: ["be51ac0c87c3", "f63aa77d0ba1"]   # no patient in the training split; patient also has training images
+  fitzpatrick: [DQ217, DQ218, DQ219]   # type I-II, III-IV, V-VI, in this order
+  monk: [DQ214, DQ215, DQ216]          # Monk Skin Tone 1-3, 4-7, 8-10
+  stress_rho: 0.76               # for reference: the same rank correlation on the 397 stress-test images (S21, FINDINGS 41)

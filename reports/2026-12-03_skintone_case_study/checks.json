@@ -1,0 +1,30 @@
+{
+  "validation_scores_agree_with_S19": {
+    "sensitivity_here": 0.9544117647058824,
+    "sensitivity_S19": 0.9544,
+    "specificity_here": 0.5502846299810247,
+    "specificity_S19": 0.5503,
+    "first_choice_accuracy_here": 0.5433333333333333,
+    "accuracy_S19": 0.5433,
+    "first_three_here": 0.8393333333333334,
+    "first_three_S19": 0.8393
+  },
+  "stress_images": {
+    "n": 397,
+    "in_the_10000_set_by_image": 0,
+    "by_lesion": 0,
+    "by_patient": 0,
+    "all_benign": true,
+    "one_image_per_lesion": true,
+    "patients": 57
+  },
+  "tone_thumbnails": {
+    "labelled_archive_images_outside_test": 12187,
+    "thumbnails_on_disk": 12187
+  },
+  "tone_thumbnail_against_full_file": {
+    "images": 529,
+    "rank_correlation": 0.9987464616561881,
+    "median_absolute_difference_degrees": 0.368701406423785
+  }
+}

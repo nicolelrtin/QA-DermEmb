@@ -1,0 +1,8 @@
+cluster,central_question,named_after,affirmed_types_IV_to_VI,affirmed_controls,affirmed_type I or II (controls),affirmed_type IV,affirmed_type V,affirmed_type VI
+4,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",malignant melanocytic,0.04377104377104377,0.03,0.03,0.06,0.041237113402061855,0.03
+10,"Does the image contain visible demographic cues (e.g., age-related skin changes) that a model could exploit?",indeterminate epidermal,0.22895622895622897,0.44,0.44,0.42,0.12371134020618557,0.14
+13,"Is citrine (yellowish, thickened) skin visible?",malignant epidermal,0.006734006734006734,0.02,0.02,0.02,0.0,0.0
+14,Is prominent hyperkeratosis present?,malignant epidermal,0.006734006734006734,0.0,0.0,0.02,0.0,0.0
+22,"Are well-demarcated, scaly erythematous plaques present?",malignant epidermal,0.0,0.0,0.0,0.0,0.0,0.0
+27,Does the lesion look like a vascular neoplasm (uniform red to purple colour)?,benign vascular,0.04040404040404041,0.09,0.09,0.07,0.041237113402061855,0.01
+30,Does the lesion have a scalloped border?,malignant melanocytic,0.04040404040404041,0.04,0.04,0.09,0.010309278350515464,0.02

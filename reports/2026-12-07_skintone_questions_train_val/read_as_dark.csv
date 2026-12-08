@@ -1,0 +1,13 @@
+image_id,split,kind,recorded,subtype,benign_or_malignant,DQ214,DQ215,DQ216,DQ217,DQ218,DQ219,DQ222,DQ223
+ISIC_1459374,training,total body photography tile,not recorded,indeterminate epidermal,indeterminate,0.03,0.72,0.25,0.03,0.45,0.5,0.2,0.55
+ISIC_1859149,training,clinical photograph,not recorded,benign fibro-histiocytic,benign,0.02,0.82,0.17,0.02,0.35,0.63,0.3,0.2
+ISIC_2281577,training,clinical photograph,not recorded,inflammatory or infectious,benign,0.01,0.75,0.25,0.01,0.35,0.62,0.3,0.25
+ISIC_3602145,training,dermoscopic,not recorded,inflammatory or infectious,benign,0.03,0.6,0.37,0.03,0.4,0.57,0.3,0.6
+ISIC_3929736,training,total body photography tile,not recorded,malignant epidermal,malignant,0.02,0.45,0.55,0.02,0.2,0.78,0.3,0.45
+ISIC_4783380,training,total body photography tile,not recorded,indeterminate epidermal,indeterminate,0.02,0.55,0.43,0.02,0.3,0.68,0.4,0.3
+ISIC_6246414,training,total body photography tile,not recorded,malignant epidermal,malignant,0.02,0.7,0.28,0.02,0.45,0.52,0.25,0.4
+ISIC_8297496,training,total body photography tile,not recorded,indeterminate epidermal,indeterminate,0.03,0.6,0.37,0.03,0.4,0.57,0.2,0.5
+ISIC_9796445,training,total body photography tile,not recorded,indeterminate epidermal,indeterminate,0.02,0.55,0.45,0.02,0.3,0.68,0.4,0.4
+ISIC_0005056,validation,dermoscopic,not recorded,benign melanocytic,benign,0.03,0.6,0.37,0.03,0.4,0.57,0.15,0.75
+ISIC_0914926,validation,total body photography tile,not recorded,benign fibro-histiocytic,benign,0.02,0.45,0.55,0.02,0.25,0.72,0.25,0.5
+ISIC_9477378,validation,total body photography tile,not recorded,indeterminate melanocytic,indeterminate,0.02,0.55,0.45,0.02,0.25,0.72,0.3,0.3

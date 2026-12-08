@@ -1,0 +1,22 @@
+paper_id,record_id,vector_id,expanded,record_kind,diagnosis_as_written,class,feature_as_written,value,firmness,how_seen,note_id
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,non-tender,present,stated,examination,N1
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,7 mm,present,stated,naked_eye,N2
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,erythematous pink,present,stated,naked_eye,N3
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,papule,present,stated,naked_eye,N4
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,overlying a subcutaneous nodule,present,stated,examination,N7
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,subcutaneous nodule skin colored,present,stated,naked_eye,N8
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,subcutaneous nodule poorly demarcated,present,stated,examination,N9
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,"ill-defined, faint, light-brown, patchy peripheral pigment network",present,stated,dermoscopy,N11
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,central amorphous pink background,present,stated,dermoscopy,N12
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,non-specific vascular pattern,present,stated,dermoscopy,N13
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,not noted 6 months prior,present,stated,history,N16
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,epidermal changes,absent,stated,naked_eye,N6
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,"central white, scar-like patch",absent,stated,dermoscopy,N14
+mahmood2026_perineuriomatous_nevus,R1,R1.1,yes,case,perineuriomatous melanocytic nevus,NEVUS,"""dimple sign""",absent,stated,examination,N15
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,longstanding,present,hedged,history,N17
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,non-tender,present,hedged,examination,N18
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,papulonodular,present,hedged,naked_eye,N19
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,dome-shaped,present,hedged,naked_eye,N20
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,solitary,present,hedged,naked_eye,N22
+mahmood2026_perineuriomatous_nevus,R2,R2.1,yes,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,median size 7.5 mm (range 5–12 mm),present,stated,naked_eye,N23
+mahmood2026_perineuriomatous_nevus,R3,R3.2,yes,typical_presentation,dermatofibroma,DF,peripheral pigment network at the edge,present,hedged,dermoscopy,N24

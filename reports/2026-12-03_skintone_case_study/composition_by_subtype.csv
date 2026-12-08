@@ -1,0 +1,21 @@
+split,subtype,I,II,III,IV,V,VI,not recorded
+training,benign fibro-histiocytic,4,23,7,3,0,0,629
+training,benign melanocytic,0,15,4,1,0,0,1036
+training,benign vascular,2,17,5,0,0,0,405
+training,flat melanotic pigmentation,0,25,13,1,0,0,170
+training,inflammatory or infectious,0,0,1,0,0,0,104
+training,indeterminate epidermal,13,99,53,5,1,0,884
+training,indeterminate melanocytic,2,10,6,1,0,0,295
+training,malignant adnexal follicular,21,79,17,2,0,0,937
+training,malignant epidermal,9,91,16,1,1,0,937
+training,malignant melanocytic,9,49,10,0,0,0,987
+validation,benign fibro-histiocytic,3,4,1,0,0,0,134
+validation,benign melanocytic,0,3,2,0,0,0,222
+validation,benign vascular,0,9,0,0,0,0,83
+validation,flat melanotic pigmentation,0,6,0,0,0,0,38
+validation,inflammatory or infectious,0,0,0,0,0,0,22
+validation,indeterminate epidermal,4,26,8,1,0,0,187
+validation,indeterminate melanocytic,2,2,2,0,0,0,61
+validation,malignant adnexal follicular,3,22,4,1,0,0,197
+validation,malignant epidermal,3,23,4,0,0,0,196
+validation,malignant melanocytic,2,13,1,1,0,0,210

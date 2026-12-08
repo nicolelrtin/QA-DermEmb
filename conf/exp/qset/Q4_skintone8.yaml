@@ -1,0 +1,12 @@
+# The eight questions of the topic "Skin tone measurement (Fitzpatrick, Monk, ITA)" from the 500-question bank
+# (added 2026-12-04): Monk Skin Tone 1-3, 4-7, 8-10 (DQ214 to DQ216), Fitzpatrick type I-II, III-IV, V-VI (DQ217 to
+# DQ219), yellow undertone (DQ222, also among the 120) and lighting altering the apparent tone (DQ223). One topic, so
+# one prompt per image in topic mode. Used to check Sonnet's reading of skin tone against the recorded Fitzpatrick
+# type on the 397 stress-test images (D5_isic_fitz_stress). Not used by any model. No control question.
+questions:
+  csv: "inputs/questions/2026-11-11/DermQs_Source-1015FT_Prompt-C_N-500+control_Negated.csv"
+  annotations: "inputs/questions/2026-11-11/DermQs_Source-1015FT_Prompt-C_N-500+control_annotations.csv"
+  complements: false
+  scope: null
+  selected_from: null
+  ids: [DQ214, DQ215, DQ216, DQ217, DQ218, DQ219, DQ222, DQ223]

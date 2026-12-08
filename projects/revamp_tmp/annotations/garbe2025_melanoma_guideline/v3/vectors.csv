@@ -1,0 +1,471 @@
+paper_id,record_id,vector_id,expanded,record_kind,diagnosis_as_written,class,feature_as_written,value,firmness,how_seen,note_id
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.1,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.2,yes,typical_presentation,melanoma,MEL,Ulceration,present,hedged,naked_eye,N6
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.3,yes,typical_presentation,melanoma,MEL,nodular component,present,hedged,naked_eye,N7
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.4,yes,typical_presentation,melanoma,MEL,hypo- or amelanotic,present,hedged,naked_eye,N10
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,Ulceration,present,hedged,naked_eye,N6
+garbe2025_melanoma_guideline,R1,R1.5,yes,typical_presentation,melanoma,MEL,nodular component,present,hedged,naked_eye,N7
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,Ulceration,present,hedged,naked_eye,N6
+garbe2025_melanoma_guideline,R1,R1.6,yes,typical_presentation,melanoma,MEL,hypo- or amelanotic,present,hedged,naked_eye,N10
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,nodular component,present,hedged,naked_eye,N7
+garbe2025_melanoma_guideline,R1,R1.7,yes,typical_presentation,melanoma,MEL,hypo- or amelanotic,present,hedged,naked_eye,N10
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,heavily pigmented,present,hedged,naked_eye,N1
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,Asymmetry of the lesion,present,hedged,naked_eye,N2
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,irregular Borders,present,hedged,naked_eye,N3
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,variability in Colors,present,hedged,naked_eye,N4
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,Diameter larger than 5 mm,present,hedged,naked_eye,N5
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,growing,present,hedged,history,N8
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,changing shape and/or colors,present,hedged,history,N9
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,asymmetry of structures,present,stated,dermoscopy,N11
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,multiple colors,present,stated,dermoscopy,N12
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N13
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N14
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N15
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N16
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N17
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,regression structures,present,stated,dermoscopy,N18
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,Ulceration,present,hedged,naked_eye,N6
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,nodular component,present,hedged,naked_eye,N7
+garbe2025_melanoma_guideline,R1,R1.8,yes,typical_presentation,melanoma,MEL,hypo- or amelanotic,present,hedged,naked_eye,N10
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N21
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N22
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N23
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N24
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N25
+garbe2025_melanoma_guideline,R2,R2.1,yes,typical_presentation,invasive melanoma,MEL,regression structures,present,stated,dermoscopy,N26
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N21
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N22
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N23
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N24
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N25
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,regression structures,present,stated,dermoscopy,N26
+garbe2025_melanoma_guideline,R2,R2.2,yes,typical_presentation,invasive melanoma,MEL,blue-white veil,present,stated,dermoscopy,N19
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N21
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N22
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N23
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N24
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N25
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,regression structures,present,stated,dermoscopy,N26
+garbe2025_melanoma_guideline,R2,R2.3,yes,typical_presentation,invasive melanoma,MEL,polymorphic vessels,present,stated,dermoscopy,N20
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,atypical pigment network,present,stated,dermoscopy,N21
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,irregular brown-black dots/globules/clods,present,stated,dermoscopy,N22
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,irregular streaks (lines),present,stated,dermoscopy,N23
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,irregular blotch/hyperpigmented areas,present,stated,dermoscopy,N24
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N25
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,regression structures,present,stated,dermoscopy,N26
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,blue-white veil,present,stated,dermoscopy,N19
+garbe2025_melanoma_guideline,R2,R2.4,yes,typical_presentation,invasive melanoma,MEL,polymorphic vessels,present,stated,dermoscopy,N20
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,polymorphic vascular pattern,present,stated,dermoscopy,N27
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,white shiny streaks/lines,present,stated,dermoscopy,N28
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,no or little pigment,present,stated,naked_eye,N35
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,atypical pigment network,absent,hedged,dermoscopy,N29
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,irregular brown-black dots/globules/clods,absent,hedged,dermoscopy,N30
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,irregular streaks (lines),absent,hedged,dermoscopy,N31
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,irregular blotch/hyperpigmented areas,absent,hedged,dermoscopy,N32
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,regression structures,absent,hedged,dermoscopy,N33
+garbe2025_melanoma_guideline,R3,R3.1,yes,typical_presentation,Amelanotic melanoma,MEL,blue-white veil,absent,hedged,dermoscopy,N34
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,parallel ridge pattern,present,stated,dermoscopy,N36
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,irregular diffuse pigmentation,present,stated,dermoscopy,N37
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,atypical pigment network,optional,hedged,dermoscopy,N38
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,irregular brown-black dots/globules/clods,optional,hedged,dermoscopy,N39
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,irregular streaks (lines),optional,hedged,dermoscopy,N40
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,irregular blotch/hyperpigmented areas,optional,hedged,dermoscopy,N41
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,white shiny streaks/lines,optional,hedged,dermoscopy,N42
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,regression structures,optional,hedged,dermoscopy,N43
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,blue-white veil,optional,hedged,dermoscopy,N44
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,polymorphic vessels,optional,hedged,dermoscopy,N45
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,irregular pigmentation (initial intraepidermal phase),optional,stated,naked_eye,N46
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,poorly circumscribed pigmentation (initial intraepidermal phase),optional,stated,naked_eye,N47
+garbe2025_melanoma_guideline,R4,R4.all,no,typical_presentation,acral melanoma (ALM),MEL,nodular component (later),optional,stated,naked_eye,N48
+garbe2025_melanoma_guideline,R5,R5.2,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.3,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.4,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.5,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.6,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.7,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.7,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.8,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.8,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.9,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.9,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.10,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.10,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.11,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.11,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.12,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.12,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.13,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.13,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.14,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.14,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.15,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.15,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.16,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.16,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.17,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.17,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.17,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.18,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.18,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.18,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.19,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.19,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.19,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.20,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.20,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.20,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.21,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.21,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.21,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.22,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.22,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.22,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.23,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.23,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.23,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.24,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.24,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.24,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.25,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.25,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.25,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.26,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.26,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.26,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.27,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.27,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.27,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.27,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.28,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.28,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.28,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.28,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.29,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.29,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.29,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.29,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.30,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.30,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.30,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.30,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.31,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.31,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.31,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.31,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R5,R5.32,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,annular-granular pattern (sequential pattern of the progression model),present,stated,dermoscopy,N49
+garbe2025_melanoma_guideline,R5,R5.32,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,asymmetrically pigmented follicular openings (sequential pattern of the progression model),present,stated,dermoscopy,N50
+garbe2025_melanoma_guideline,R5,R5.32,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,rhomboidal structures (sequential pattern of the progression model),present,stated,dermoscopy,N51
+garbe2025_melanoma_guideline,R5,R5.32,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,increased vascular network,present,stated,dermoscopy,N52
+garbe2025_melanoma_guideline,R5,R5.32,yes,typical_presentation,lentigo maligna melanoma (LMM),MEL,red rhomboidal structures,present,stated,dermoscopy,N53
+garbe2025_melanoma_guideline,R6,R6.1,yes,typical_presentation,Subungual melanoma,MEL,pigmented nail band,present,stated,naked_eye,N54
+garbe2025_melanoma_guideline,R6,R6.1,yes,typical_presentation,Subungual melanoma,MEL,irregular lines in terms of thickness and color,present,stated,dermoscopy,N55
+garbe2025_melanoma_guideline,R6,R6.1,yes,typical_presentation,Subungual melanoma,MEL,expansion of the pigmentation on the periungual skin (Hutchinson and micro-Hutchinson sign),present,stated,dermoscopy,N56
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,multiple colors,present,stated,dermoscopy,N57
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,brown,optional,stated,dermoscopy,N58
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,black,optional,stated,dermoscopy,N59
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,blue,optional,stated,dermoscopy,N60
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,red,optional,stated,dermoscopy,N61
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,white,optional,stated,dermoscopy,N62
+garbe2025_melanoma_guideline,R7,R7.all,no,typical_presentation,Mucosal melanoma,MEL,gray,optional,stated,dermoscopy,N63
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.1,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.2,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.3,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.4,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.5,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.6,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.7,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.8,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.9,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.10,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.11,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.12,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.13,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.14,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.15,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,primarily nodular,present,stated,naked_eye,N64
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,exophytic,present,stated,naked_eye,N65
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,Asymmetry of the lesion,absent,hedged,naked_eye,N70
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,irregular Borders,absent,hedged,naked_eye,N71
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,variability in Colors,absent,hedged,naked_eye,N72
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,Diameter larger than 5 mm,absent,hedged,naked_eye,N73
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,brown-black,present,stated,naked_eye,N66
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,red-pink (in amelanotic tumors),present,stated,naked_eye,N67
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,eroded,present,stated,naked_eye,N68
+garbe2025_melanoma_guideline,R8,R8.16,yes,typical_presentation,Nodular melanoma (NM),MEL,bleeding,present,stated,naked_eye,N69
+garbe2025_melanoma_guideline,R9,R9.1,yes,diagnostic_rule,Nodular melanoma (NM),MEL,Elevated,present,stated,naked_eye,N74
+garbe2025_melanoma_guideline,R9,R9.1,yes,diagnostic_rule,Nodular melanoma (NM),MEL,Firm,present,stated,examination,N75
+garbe2025_melanoma_guideline,R9,R9.1,yes,diagnostic_rule,Nodular melanoma (NM),MEL,Growing,present,stated,history,N76
+garbe2025_melanoma_guideline,R10,R10.2,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.3,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.4,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.5,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.6,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.6,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.7,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.7,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.8,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.8,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.9,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.9,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.10,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.10,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.11,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.11,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.12,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.12,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.12,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.13,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.13,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.13,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.14,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.14,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.14,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.15,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.15,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.15,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R10,R10.16,yes,typical_presentation,SSM,MEL,macular lesion (first),present,stated,naked_eye,N77
+garbe2025_melanoma_guideline,R10,R10.16,yes,typical_presentation,SSM,MEL,plaque (slowly evolves into),present,stated,naked_eye,N78
+garbe2025_melanoma_guideline,R10,R10.16,yes,typical_presentation,SSM,MEL,multiple colors,present,stated,naked_eye,N79
+garbe2025_melanoma_guideline,R10,R10.16,yes,typical_presentation,SSM,MEL,pale areas of regression,present,stated,naked_eye,N80
+garbe2025_melanoma_guideline,R11,R11.1,yes,case,Lentigo maligna melanoma,MEL,brown,present,stated,clinical_imaging,N81
+garbe2025_melanoma_guideline,R11,R11.1,yes,case,Lentigo maligna melanoma,MEL,flat,present,stated,clinical_imaging,N82
+garbe2025_melanoma_guideline,R11,R11.1,yes,case,Lentigo maligna melanoma,MEL,pigmented lesion,present,stated,clinical_imaging,N83
+garbe2025_melanoma_guideline,R11,R11.1,yes,case,Lentigo maligna melanoma,MEL,brown pseudo network,present,stated,dermoscopy,N84
+garbe2025_melanoma_guideline,R11,R11.1,yes,case,Lentigo maligna melanoma,MEL,irregular pigmentation of the follicular openings,present,stated,dermoscopy,N85
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,5 mm in diameter,present,stated,clinical_imaging,N86
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,asymmetry of colors (brown and pink),present,stated,clinical_imaging,N87
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,asymmetry in colors,present,stated,dermoscopy,N88
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,asymmetry in structures,present,stated,dermoscopy,N89
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,multicomponent pattern,present,stated,dermoscopy,N90
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,atypical globules,present,stated,dermoscopy,N91
+garbe2025_melanoma_guideline,R12,R12.1,yes,case,Superficial spreading melanoma,MEL,pigment network,present,stated,dermoscopy,N92
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,nodular aspect,present,stated,clinical_imaging,N93
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,bluish and pink coloration,present,stated,clinical_imaging,N94
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,5 mm in diameter,present,stated,clinical_imaging,N95
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,asymmetry in colors,present,stated,dermoscopy,N96
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,asymmetry in structures,present,stated,dermoscopy,N97
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,blue and pinkish coloration,present,stated,dermoscopy,N98
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,globules,present,stated,dermoscopy,N99
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,polymorphous vessels,present,stated,dermoscopy,N100
+garbe2025_melanoma_guideline,R13,R13.1,yes,case,Nodular melanoma,MEL,White lines,present,stated,dermoscopy,N101
+garbe2025_melanoma_guideline,R14,R14.1,yes,case,Acral lentiginous melanoma in situ,MEL,asymmetrical,present,stated,clinical_imaging,N102
+garbe2025_melanoma_guideline,R14,R14.1,yes,case,Acral lentiginous melanoma in situ,MEL,"black, grey, and brown pigmentation",present,stated,clinical_imaging,N103
+garbe2025_melanoma_guideline,R14,R14.1,yes,case,Acral lentiginous melanoma in situ,MEL,characteristic pattern ridge pattern,present,stated,dermoscopy,N104
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,dark brown melanonychia,present,stated,clinical_imaging,N105
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,triangular shape,present,stated,clinical_imaging,N106
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,irregular bands of brown pigmentation,present,stated,dermoscopy,N107
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,globules,present,stated,dermoscopy,N108
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,dots,present,stated,dermoscopy,N109
+garbe2025_melanoma_guideline,R15,R15.1,yes,case,Acral lentiginous melanoma of the nail,MEL,extension of the lesion with globules beyond the melanonychia in the nail plate,present,stated,dermoscopy,N110
+garbe2025_melanoma_guideline,R16,R16.1,yes,case,Mucosal melanoma,MEL,amelanotic nodule,present,stated,dermoscopy,N111
+garbe2025_melanoma_guideline,R16,R16.1,yes,case,Mucosal melanoma,MEL,"red, pink, and whitish color",present,stated,dermoscopy,N112
+garbe2025_melanoma_guideline,R16,R16.1,yes,case,Mucosal melanoma,MEL,multiple polymorphous atypical vessels,present,stated,dermoscopy,N113
+garbe2025_melanoma_guideline,R16,R16.1,yes,case,Mucosal melanoma,MEL,brown homogeneous area at the periphery of the nodule,present,stated,dermoscopy,N114
+garbe2025_melanoma_guideline,R16,R16.1,yes,case,Mucosal melanoma,MEL,macular pigmented area,present,stated,clinical_imaging,N115

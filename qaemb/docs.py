@@ -105,7 +105,7 @@ def write_run_report(meta: dict, status: dict, run_dir: Path) -> Path:
             L += ["## Classifiers", "", f"Full stage output: [{meta['stage_dirs']['classify']}]({_rel(d, run_dir)}) "
                   f"([summary.md]({_rel(summ, run_dir)}))", "", body.replace("\n## ", "\n### "), ""]
 
-    for s in ("qclusters", "dxclusters", "trainpage", "valscore", "valpage"):       # these stages write their own readable summary
+    for s in ("qclusters", "dxclusters", "trainpage", "valscore", "skintone", "valpage", "toneread"):       # these stages write their own readable summary
         if s in meta["stages"] and status.get(s) != "cached":
             d = ROOT / meta["stage_dirs"][s]
             summ = d / "summary.md"

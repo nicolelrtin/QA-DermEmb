@@ -1,0 +1,6 @@
+recorded_type,group,benign_images_of_the_collection,of_which_normal_skin,of_which_lesion_images_without_finer_diagnosis,set_aside_as_in_the_laboratory_set,lesions_available,patients_available,selected,patients_selected
+IV,type IV,829,390,412,3,102,12,100,12
+V,type V,813,441,372,0,97,11,97,11
+VI,type VI,750,371,379,0,100,10,100,10
+I,type I or II (controls),820,407,389,0,102,11,50,11
+II,type I or II (controls),1235,479,496,83,104,14,50,13
