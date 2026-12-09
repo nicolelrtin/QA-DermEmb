@@ -4,7 +4,7 @@ Written 2026-12-09 by Claude, from `AGENT_HANDOFF.md` and its two specifications
 
 **The question.** Do the five beta papers now hold correct v5 tables, produced by a pipeline that can run in bulk without sending routine questions to you?
 
-**Short answer.** **Yes, with one step still open.** All five papers pass `check_records.py --version v5` with **0 problems and 0 warnings**, and `build_vectors.py --version v5` runs cleanly. The reviewers escalated **no rows**, so `annotations/REVIEW_EXCEPTIONS.md` is empty (v4 had sent 40 questions in three files). **Not done: the blind run on an unseen frequency-table paper** (Phase 4), because no such PDF is on this machine and the download was refused; see the end.
+**Short answer.** **Yes.** All five papers pass `check_records.py --version v5` with **0 problems and 0 warnings**, and `build_vectors.py --version v5` runs cleanly. The reviewers escalated **no rows**, so `annotations/REVIEW_EXCEPTIONS.md` is empty (v4 had sent 40 questions in three files). **The blind run on an unseen frequency-table paper (Lallas 2018, added 2026-12-09) also passed**, with no rule changed and no escalation; see the end.
 
 ## What changed
 
@@ -40,7 +40,26 @@ Written 2026-12-09 by Claude, from `AGENT_HANDOFF.md` and its two specifications
 - **Mahmood, five additions withdrawn under rule 2.** These were the patient's "two pigmented papules, consistent with nevi" (the version 4 skill's own example of a lesion mentioned but not described) and one cited author's single patient. The reviewer's file is kept as `additions_before_adjudication.csv`, and rule 2 of the skill now says this explicitly.
 - **Garbe ABCDE rule accepted.** The ABCD features also stay on the melanoma presentation. The paper never says what "E" stands for, so the rule has four counted features, and its `reader_comment` says so.
 
+## Blind validation (Phase 4), 2026-12-09
+
+**Paper.** Lallas et al., "Accuracy of Dermoscopic Criteria for the Diagnosis of Melanoma In Situ", *JAMA Dermatol* 2018 (`lallas2018_melanoma_in_situ_criteria`). Its Table 2 counts 27 dermoscopic criteria in each of 8 diagnosis groups (325 melanomas in situ, 312 excised naevi, and six more groups).
+
+**How it was run.** A fresh reader saw only SKILL.md, the extracted text and the PDF. A second fresh reviewer then applied REVIEWER.md without seeing the reader's report. Nothing in the skill or the scripts was changed between the reading and the final check.
+
+**Result.**
+- **The reader wrote 13 records and 247 notes**: 8 study groups (one per column of Table 2, 216 counted notes), 4 typical presentations and 1 case. Its tables passed the mechanical check on the first full run.
+- **The reviewer kept 257 of 260 rows, fixed 3, deleted none, escalated none, and added 6 notes.** The final tables hold 13 records and 253 notes, with **0 problems and 0 warnings**.
+- **A script compared every k and n with Table 2, and all 216 match.** Counts of 0 are absent and partial counts are optional.
+- **Mutually exclusive categories were grouped by the reader without prompting**: global pattern, regression type and regression amount.
+
+**What the run showed about the skill.**
+- **Statistical "indicators" of a diagnosis** (odds ratios with no threshold) were recorded as optional and stated: optional because the paper presents them as extra criteria, stated because they are counted. No rule says this outright.
+- **A table heading that contradicts the text** was settled by the self-contradiction default, recorded in a comment and not escalated.
+- **Percentages for subgroups whose size is not given** (melanomas on sun-damaged against other skin) cannot be held: a study group needs its number of lesions. Both agents named this as the one real gap.
+- **The extractor's layout view split this paper's full-width table at the page's middle.** The grid view was correct and was used; the layout split needs a tighter test before bulk work.
+- **This paper's records stand for about 7.6 million full vectors**, because each study group carries about 20 independent optional features with counts. In expansion these counts should act as probabilities rather than as free combinations. That belongs to the downstream project, but it should be decided before bulk work.
+
 ## Still open
 
-1. **Blind validation (Phase 4).** No unseen paper could be fetched here: no paper PDFs are on this machine beyond the five, and both download routes (a direct download and the web-fetch tool) were refused by the permission system. The candidate I chose is Lallas et al., "Accuracy of Dermoscopic Criteria for the Diagnosis of Melanoma In Situ", *JAMA Dermatol* 2018 (open access, PMC5876885), which has a table of criteria by diagnosis with counts. **To run it:** put its PDF in `papers/` under a paper id (for example `lallas2018_melanoma_in_situ_criteria.pdf`), then ask for the blind run.
+1. **Before a bulk run:** decide how subgroup percentages without a lesion count are kept (a new column, or left out as now); and fix the extractor's layout split for full-width tables.
 2. **How far to trust this.** The reviewers kept 478 of 516 rows. Most of v4's errors had already been corrected by the locked fixes before review, so a high keep rate is expected, but only your spot check can tell a sound review from a lenient one. The places most worth a look: the Garbe ABCDE rule, the four new Menzies records, and the class map's `assigned` rows.

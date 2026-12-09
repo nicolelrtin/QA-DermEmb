@@ -2,12 +2,12 @@
 
 ## Status, 2026-12-09: version 5
 
-The plan of `AGENT_HANDOFF.md` (specifications in `handoff/`) is carried out except the blind run. The summary is **`annotations/review_v5.md`**; the single file of rows for Nicole to approve is `annotations/REVIEW_EXCEPTIONS.md` (empty this time).
+The plan of `AGENT_HANDOFF.md` (specifications in `handoff/`) is carried out, including a blind run on an unseen paper. The summary is **`annotations/review_v5.md`**; the single file of rows for Nicole to approve is `annotations/REVIEW_EXCEPTIONS.md` (empty this time).
 
 - **Tables:** `annotations/<paper id>/v5/` for all five papers; `pusiol2016_meltump_case_series` is renamed `pusiol2015_meltump_case_series` (published 2015). `v5/process/` holds the reader tables (v4 with the locked corrections, logged in `changes.csv`) and the reviewer's verdicts, additions and report.
 - **Run, in order:** `extract_text.py` (PDF to `text/`), then the reader and reviewer of `skill/lesion-record-annotation/`, then `apply_review.py`, `check_records.py`, `build_vectors.py`; tests with `../../.venv/bin/python -m pytest tests -q`. `classes.py "<diagnosis>"` gives a diagnosis's class from `class_map.csv`.
 - **Deferred:** expanding vectors into combinations belongs to the formalized downstream project; `expand_vectors.py` is in `archive/`.
-- **Open:** a blind v5 run on an unseen paper with a frequency table; it needs the PDF placed in `papers/` (see `annotations/review_v5.md`).
+- **Blind run:** `lallas2018_melanoma_in_situ_criteria`, a frequency study read and reviewed with no change to the skill; it passes all checks with no escalation (see `annotations/review_v5.md`).
 
 The sections below are the record of earlier dates.
 
