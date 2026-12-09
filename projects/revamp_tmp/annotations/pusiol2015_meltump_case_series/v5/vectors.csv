@@ -1,0 +1,92 @@
+paper_id,record_id,record_kind,diagnosis_as_written,class,rule_min_count,n_combinations,feature_as_written,value,alternative_group,firmness,k,n,percent,how_seen,note_id
+pusiol2015_meltump_case_series,R1,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,8,median diameter 9.25 mm (range: 6 to 15 mm),present,,stated,,,,naked_eye,N1
+pusiol2015_meltump_case_series,R1,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,8,Asymmetric,optional,,stated,4,8,,naked_eye,N2
+pusiol2015_meltump_case_series,R1,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,8,irregular Borders,optional,,stated,3,8,,naked_eye,N3
+pusiol2015_meltump_case_series,R1,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,8,uneven Color,optional,,stated,6,8,,naked_eye,N4
+pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,32,atypical vascular pattern,optional,,stated,2,5,,dermoscopy,N6
+pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,32,atypical pigment network,optional,,stated,3,5,,dermoscopy,N7
+pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,32,gray-blue areas,optional,,stated,1,5,,dermoscopy,N8
+pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,32,irregular diffuse pigmentation (blotches),optional,,stated,1,5,,dermoscopy,N9
+pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,32,regression pattern,optional,,stated,1,5,,dermoscopy,N10
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pink,present,,stated,,,,clinical_imaging,N11
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,papulo-nodular lesion,present,,stated,,,,clinical_imaging,N12
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,smooth surface,present,,stated,,,,clinical_imaging,N13
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,focal pigmented areas on the top,present,,stated,,,,clinical_imaging,N14
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,blurred margins,present,,stated,,,,clinical_imaging,N15
+pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 12x10 mm,present,,stated,,,,naked_eye,N16
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pigmented,present,,stated,,,,clinical_imaging,N17
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,oval,present,,stated,,,,clinical_imaging,N18
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,asymmetric,present,,stated,,,,clinical_imaging,N19
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sharp borders,present,,stated,,,,clinical_imaging,N20
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pink raised eccentric area,present,,stated,,,,clinical_imaging,N21
+pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 15x8 mm,present,,stated,,,,naked_eye,N22
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,asymmetric,present,,stated,,,,clinical_imaging,N23
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pigmented,present,,stated,,,,clinical_imaging,N24
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,flat light brown component,present,,stated,,,,clinical_imaging,N25
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,raised blue-grayish area with smooth surface,present,,stated,,,,clinical_imaging,N26
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,blurred margins,present,,stated,,,,clinical_imaging,N27
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,regular reticular pattern in the flat area,present,,stated,,,,dermoscopy,N28
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,bluish homogeneous pattern in the raised area,present,,stated,,,,dermoscopy,N29
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,focal bluish globules at the inferior pole,present,,stated,,,,dermoscopy,N30
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular vessels at the superior pole,present,,stated,,,,dermoscopy,N31
+pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 6x5 mm,present,,stated,,,,naked_eye,N87
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,polypoid,present,,stated,,,,clinical_imaging,N32
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,reddish,present,,stated,,,,clinical_imaging,N33
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,smooth surface,present,,stated,,,,clinical_imaging,N34
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sharp borders,present,,stated,,,,clinical_imaging,N35
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 8x5 mm,present,,stated,,,,naked_eye,N36
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,evident pigmentation,absent,,stated,,,,dermoscopy,N88
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular glomerular vessels throughout the lesion,present,,stated,,,,dermoscopy,N89
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular linear vessels throughout the lesion,present,,stated,,,,dermoscopy,N503
+pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular hairpin vessels throughout the lesion,present,,stated,,,,dermoscopy,N504
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,slightly raised,present,,stated,,,,clinical_imaging,N39
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pigmented,present,,stated,,,,clinical_imaging,N40
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,color variegation,present,,stated,,,,clinical_imaging,N41
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sharp borders,present,,stated,,,,clinical_imaging,N42
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,multicomponent global pattern,present,,stated,,,,dermoscopy,N43
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,peripheral globules,present,,stated,,,,dermoscopy,N44
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,focal irregular striae,present,,stated,,,,dermoscopy,N45
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular hyperpigmented structureless areas in the center of the lesion,present,,stated,,,,dermoscopy,N46
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,blue-black blotch in close proximity of the striae,present,,stated,,,,dermoscopy,N47
+pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 9x6 mm,present,,stated,,,,naked_eye,N90
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,asymmetric,present,,stated,,,,clinical_imaging,N48
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,hypercromic,present,,stated,,,,clinical_imaging,N49
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,flat,present,,stated,,,,clinical_imaging,N50
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular borders,present,,stated,,,,clinical_imaging,N51
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,multicomponent global pattern,present,,stated,,,,dermoscopy,N52
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular pigmented striae on about three-quarters of the lesion,present,,stated,,,,dermoscopy,N53
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular pseudopodia in the remaining part,present,,stated,,,,dermoscopy,N54
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,whitish-blue irregular areas in the middle,present,,stated,,,,dermoscopy,N55
+pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 6x4 mm,present,,stated,,,,naked_eye,N91
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,pigmented,present,,stated,,,,clinical_imaging,N56
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,slightly raised,present,,stated,,,,clinical_imaging,N57
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,oval,present,,stated,,,,clinical_imaging,N58
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,color variegation,present,,stated,,,,clinical_imaging,N59
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,blurred irregular borders,present,,stated,,,,clinical_imaging,N60
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,multicomponent global pattern,present,,stated,,,,dermoscopy,N61
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,irregular hyperpigmented structureless areas in the lower part,present,,stated,,,,dermoscopy,N62
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,focal regression in the upper half,present,,stated,,,,dermoscopy,N63
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,follicular structures reminiscent of comedo-like openings and milia-like cysts in the middle,present,,stated,,,,dermoscopy,N64
+pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 6x4 mm,present,,stated,,,,naked_eye,N92
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,raised,present,,stated,,,,clinical_imaging,N65
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,nodular,present,,stated,,,,clinical_imaging,N66
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,polypoid,present,,stated,,,,clinical_imaging,N67
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,grayish,present,,stated,,,,clinical_imaging,N68
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,smooth surface,present,,stated,,,,clinical_imaging,N69
+pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,sized 12x10 mm,present,,stated,,,,naked_eye,N70
+pusiol2015_meltump_case_series,R11,typical_presentation,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,quite bulky,present,,hedged,,,,naked_eye,N71
+pusiol2015_meltump_case_series,R11,typical_presentation,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,1,exophytic,present,,hedged,,,,naked_eye,N72
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,"irregular pigment network (uneven thickness of the lines, presence of broad lines at the periphery of the lesion)",present,,stated,,,,dermoscopy,N74
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,black dots irregularly distributed within the lesion,present,,hedged,,,,dermoscopy,N75
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,irregular lines at the lesion’s periphery that are not clearly combined with the pigment network (streaks),present,,stated,,,,dermoscopy,N76
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,blue-whitish veil,present,,stated,,,,dermoscopy,N77
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,atypical vascular pattern,present,,stated,,,,dermoscopy,N78
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,regression structures,present,,stated,,,,dermoscopy,N79
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,atypical pigment network,optional,,stated,,,,dermoscopy,N80
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,gray-blue areas,optional,,stated,,,,dermoscopy,N81
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,radial streaming (streaks),optional,,stated,,,,dermoscopy,N83
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,irregular diffuse pigmentation (blotches),optional,,stated,,,,dermoscopy,N84
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,irregular dots,optional,,stated,,,,dermoscopy,N85
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,regression pattern,optional,,stated,,,,dermoscopy,N86
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,brown dots irregularly distributed within the lesion,present,,hedged,,,,dermoscopy,N501
+pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,128,irregular globules,optional,,stated,,,,dermoscopy,N502

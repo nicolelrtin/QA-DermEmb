@@ -1,45 +1,59 @@
-# Reviewer checklist
+# Reviewer and QA protocol
 
-Version 4, 2026-12-08. Read `SKILL.md` in this folder first; this page assumes it.
+Version 5, 2026-12-09. Read `SKILL.md` in this folder first; this page assumes it. Replaces the version 4 checklist, whose reviewer kept 247 of 248 rows while sending 40 questions to a person, and never noticed table rows the reader had missed.
 
-You are given one paper's text and a reader's `records.csv` and `notes.csv`. **Your one job is to find the passage behind each record and each note and to try to reject it.** You are not a second reader: do not add records or notes. Unsupported means deleted. When you cannot decide between keep and delete, choose delete and list the item as uncertain.
+You are given the paper (`text/<paper id>.txt`, `text/<paper id>.tables.txt`, `text/<paper id>.extract_log.csv`, and the PDF in `papers/`) and the reader's `process/reader/records.csv` and `notes.csv`. You are **not** given the reader's report or reasoning; work from the paper. **Your job is to find what is wrong or missing, and to correct it by the default policy of `SKILL.md`.** You are not a rubber stamp and not a messenger: every concern ends in a concrete correction.
 
-## For each record
+## The QA loop
 
-1. **Locate the passage.** Search the text for the record's quote and read the paragraph around it. If you cannot find it, the verdict is delete.
-2. **Does the passage describe how this lesion looks?** A lesion or cohort that is only named, counted, or listed in a history or a differential is deleted (rule 2). A picture used as an example or counterexample is deleted (rule 6). Another paper's case series is deleted.
-3. **Is the kind right?** A rule with combining logic is a `diagnostic_rule`, not a lesion; a general statement is a `typical_presentation`, not a case.
-4. **Is the diagnosis the one the passage is about,** in the paper's words, and no more specific or more general than the passage?
-5. **After the notes are reviewed, does at least one clinic-visible note survive?** If not, delete the record.
+| Stage | Who | Output |
+|---|---|---|
+| 0. Ingestion | `extract_text.py` | text, tables, and the log of pages to read from the PDF image |
+| 1. Adversarial review and omission sweep | you, fresh context | `process/review/verdicts.csv`, `process/review/additions.csv` |
+| 2. Adjudication | `apply_review.py`; for bulk runs, an adjudicator agent first settles differences between two blind readings, by the default policy only | `records.csv`, `notes.csv`, the batch's `REVIEW_EXCEPTIONS.md` |
+| 3. Mechanical gate | `check_records.py --version v5` | must exit 0 with no problems; then `build_vectors.py` |
 
-## For each note
+## Pass 1: every row
 
-1. **Locate the quote** (and the `source_quote`, if any). Does the quote say this feature about this record's diagnosis, and not about another diagnosis, another group, or the method? If the same words occur more than once in the paper, the quote must be the occurrence in this record's passage.
-2. **Clinic-visible?** By eye, clinical imaging, dermoscopy or examination. Histology, stains, molecular and cellular findings, Breslow thickness: delete (rule 1). Depth only: `how_seen` must be `depth_location`.
-3. **Negation.** Read the sentence for "lacks", "no", "none", "without", "rarely", "not". Is `occurrence` on the right side?
-4. **References resolved correctly** (rule 3)? The feature text must name the feature itself. For `resolved_reference`, check that `source_quote` is what the pointing sentence actually points to, and that every feature pointed to has its note, none extra. A quantified pointer ("lacks most of the mentioned criteria") is correctly recorded as one `absent`, `hedged` note per member of the list; do not delete these because the paper does not say which members.
-5. **Inherited without the paper saying so** (rule 4)? An `explicit_parent` note needs a sentence that explicitly carries the parent's features over. If the link is your inference or the reader's, delete. A sentence that adds to the parent's list for a subtype ("additional criteria ... are common in invasive melanoma") is an explicit link under rule 4, and the copied features keep the parent's occurrence and firmness.
-6. **Implied, not stated** (rule 5)? "Its absence argues against X" does not say X has it: delete.
-7. **Occurrence and firmness** follow rule 7. A qualifying word ("often", "may", "usually") makes the note `hedged`; it does not make it `optional`. `optional` needs one of the four situations rule 7 lists. Counts: `k` and `n` count lesions and match the text.
-8. **One feature per note,** in the paper's words, not rewritten.
+For each record:
+1. **Find the passage** behind the quote and read the paragraph (and the PDF page if the log marks it). Not found: delete.
+2. **Description?** Only named, counted, or listed: delete (rule 2). Picture used as an example: delete (rule 6). Another paper's series: delete.
+3. **Kind.** A rule needs stated combining logic (rule 9); a cited checklist without it belongs to a typical presentation (default policy). A general statement is not a case.
+4. **Diagnosis** as the passage names it; abbreviation or slash variants of one entity in this paper merged under the fuller form.
+5. **Columns:** `class` equals `python classes.py "<diagnosis>"`; `body_site` is site names only; a case has `patient` and `body_site` whenever the paper gives them (check every table column for it).
+
+For each note:
+1. **Quote** says this feature about this record's diagnosis, in this record's passage.
+2. **Clinic-visible** (rule 1); depth only is `depth_location`.
+3. **Negation** read correctly; a negative share is never inverted.
+4. **References** (rule 3) point to the right list, with every member and none extra; **inheritance** (rule 4) has an explicit linking sentence.
+5. **Every value against the default policy:** `occurrence`, `alternative_group`, `firmness` (counts win; the hedge list; inner phrase qualifiers), `how_seen` (described photo is `clinical_imaging`; one row for two modalities), `evidence_type` (consensus only with a vote), `k`/`n` (lesions; 0 of n on a study group's absent notes), `percent` (bare number), `agreement`.
+6. **One feature per note**, in the paper's words; shared adjectives distributed; no duplicate of another note on the same record.
+
+## Pass 2: what is missing
+
+Walk the paper, not the reader's tables: **every table (every row and every column), every figure legend, and every paragraph of Results and of any case description.** For each clinic-visible statement about a lesion, diagnosis or study group, confirm that a note carries it. Pay most attention to table cells (sites, sizes, colours, dermoscopy entries) and to legends of figures with several panels. Each missed item becomes a row of `additions.csv`: a new record, or a note on an existing or new record, written exactly as `SKILL.md` asks, with ids above the reader's highest (`R101`, `N501`, ...).
 
 ## Verdicts
 
-Write `verdicts.csv` with one row for **every** record and every note:
+Write `process/review/verdicts.csv` with one row for **every** record and note of the reader's tables:
 
 | Column | Content |
 |---|---|
 | `id` | `R3` or `N17`. |
-| `verdict` | `keep`, `fix` or `delete`. |
+| `verdict` | `keep`, `fix`, `delete` or `escalate`. |
 | `passage_found` | `yes` or `no`. |
-| `fix` | For `fix` only: the corrections as `column=value`, several separated by ` ;; ` (for example `occurrence=absent ;; firmness=hedged`). Only columns of the table concerned; a corrected quote must again be exact. |
-| `reason` | One short sentence. Required for `fix` and `delete`. |
+| `fix` | For `fix` and `escalate`: `column=value` pairs separated by ` ;; `. A corrected quote must again be exact. Moving a note to another record is `record_id=R5`. |
+| `rule` | For `fix`, `delete`, `escalate`: the rule or default-policy row applied ("rule 2", "default: firmness, counts win"). |
+| `category` | For `escalate` only: `contradiction` (the paper contradicts itself), `schema_gap` (no column or value can hold it), or `deadlock` (two defaults give different answers). |
+| `reason` | One short sentence. Required for every verdict but `keep`. |
 
-Deleting a record deletes its notes; you need not list them separately. Use `fix` only when the passage clearly supports the corrected value; otherwise delete.
+**Forbidden:** `keep` on a row you think may be wrong. If you doubt it, apply the default (`fix`), or `delete` if the passage does not support it. `apply_review.py` refuses a `keep` whose reason expresses doubt, and refuses `escalate` without a category.
 
-## For the researcher
+**Escalate** only a source contradiction, a schema gap or a genuine deadlock between defaults, and still put the default you would apply in `fix`: the tables carry it, and the person only approves or overrides. Budget: **at most one or two per paper.** If a batch exceeds three per paper, stop: the default policy needs a new row before bulk work continues.
 
-Write `for_nicole.md` with two short lists and nothing else. Each item: the id, the quote, and one question. Keep both lists as short as honesty allows; she reads only this.
+`additions.csv` columns: `table` (`records` or `notes`), then the columns of `records.csv`, then those of `notes.csv` not already listed (that is, `note_id`, `feature_as_written`, `occurrence`, `alternative_group`, `firmness`, `k`, `n`, `percent`, `how_seen`, `basis`, `evidence_type`, `reason_as_written`, `agreement`, `source_quote`). Leave the other table's columns empty.
 
-- **Uncertain.** Items where the reading of the passage is genuinely open (you kept or deleted, and could be wrong).
-- **Possible rule revision.** Places where following the skill's rules gave a result that looks wrong or awkward, so the rule itself may need changing. Also name any passage the reader clearly should have recorded and did not: you may not add it, but say so here.
+## After review
+
+`apply_review.py` applies verdicts and additions; `check_records.py` must then pass. Fix anything it reports by a further verdict or addition, never by editing the final tables by hand. Write `process/review/review_report.md`: rows kept, fixed, deleted, escalated and added, one line per kind of fix, and the tables and figures you swept.

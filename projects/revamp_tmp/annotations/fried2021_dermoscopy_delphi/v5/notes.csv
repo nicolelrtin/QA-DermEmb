@@ -1,0 +1,182 @@
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,Leaflike structures,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Leaflike structures                       96            100,,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N2,R1,Blue-gray ovoid nests,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Blue-gray ovoid nests                     100           100,,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N3,R1,Multiple blue-gray dots and globules (buckshot scatter),present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Multiple blue-gray dots                   88            96
+   and globules (buckshot scatter)",,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N4,R1,Spoke-wheellike structures/concentric structures,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Spoke-wheellike structures/concentric     92            100
+   structures",,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N5,R1,Ulceration/erosion,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Ulceration/erosion                        88            96,,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N6,R1,White shiny blotches and strands,present,,stated,,,,dermoscopy,direct,consensus,,0.89,White shiny blotches and strands          85            89,,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N7,R1,Arborizing blood vessels,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Arborizing blood vessels                  100           100,,"Table 1, journal page 192, under the row 'Basal cell carcinoma'",
+N113,R1,Short fine telangiectasias (superficial BCC),optional,,stated,,,,dermoscopy,direct,consensus,,0.88,"Short fine telangiectasias                62            88
+   (superficial BCC)a",,"Table 1, journal page 192, under the row 'Basal cell carcinoma'","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides. Optional because the row limits the feature to a subtype."
+N8,R2,Rosette sign,present,,stated,,,,dermoscopy,direct,consensus,,0.89,Rosette sign                              77            89,,"Table 1, journal page 192, under the row 'Actinic keratosis'",
+N9,R2,Surface scale,present,,stated,,,,dermoscopy,direct,consensus,,0.85,Surface scale                             73            85,,"Table 1, journal page 192, under the row 'Actinic keratosis'",
+N10,R2,"Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles])",present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Strawberry pattern                        85            96
+   (pink-red pseudonetwork +/–
+   fine, wavy vessels [straight or coiled]
+   surrounding hair follicles +/–
+   white circles with
+   central yellow clod
+   [targetoid hair follicles])c",,"Table 1, journal page 192, under the row 'Actinic keratosis'",The label joins three components with +/–; kept as one feature because the panel voted on it as one.
+N11,R3,Gray dots,present,,stated,,,,dermoscopy,direct,consensus,,0.89,Gray dots                                 81            89,,"Table 1, journal page 192, under the row 'Pigmented actinic keratosis'",
+N12,R3,Annular-granular pattern (gray dots around follicular openings),present,,stated,,,,dermoscopy,direct,consensus,,0.92,"Annular-granular pattern                  71            92
+   (gray dots around follicular openings)",,"Table 1, journal page 192, under the row 'Pigmented actinic keratosis'",
+N13,R3,Rosette sign,present,,stated,,,,dermoscopy,direct,consensus,,0.92,Rosette sign                              85            92,,"Table 1, journal page 192, under the row 'Pigmented actinic keratosis'",
+N114,R3,Surface scale,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Surface scalea                            89            100,,"Table 1, journal page 192, under the row 'Pigmented actinic keratosis'","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides."
+N14,R4,Surface scale,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Surface scale                             81            100,,"Table 1, journal page 192, under the row 'Bowen disease (squamous cell carcinoma in situ)'",
+N15,R4,Peripheral brown/gray dots arranged linearly (pigmented SCCIS),optional,,stated,,,,dermoscopy,direct,consensus,,0.92,"Peripheral brown/gray dots                77            92
+   arranged linearly (pigmented SCCIS)",,"Table 1, journal page 192, under the row 'Bowen disease (squamous cell carcinoma in situ)'",
+N16,R4,Glomerular (coiled)/dotted blood vessels,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Glomerular (coiled)/dotted                96            100
+   blood vesselsd",,"Table 1, journal page 192, under the row 'Bowen disease (squamous cell carcinoma in situ)'",
+N17,R5,Central keratin mass,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Central keratin mass                      92            100,,"Table 1, journal page 192, under the row 'Keratoacanthoma'",
+N18,R5,"Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Hairpin (looped) or serpentine            96            100
+   (linear-irregular) blood vessels,
+   usually at the periphery, with
+   white-yellow haloe",,"Table 1, journal page 192, under the row 'Keratoacanthoma'","'usually' qualifies where the vessels lie, not whether they are present: present, stated (default: a qualifier inside the feature phrase)."
+N19,R6,Yellow keratin mass/scale-crust,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Yellow keratin mass/scale-crust           85            100,,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",
+N20,R6,Ulceration/blood spots/hemorrhage,present,,stated,,,,dermoscopy,direct,consensus,,0.81,Ulceration/blood spots/hemorrhagef        77            81,,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",
+N21,R6,White circles (“keratin pearls”),present,,stated,,,,dermoscopy,direct,consensus,,0.96,White circles (“keratin pearls”)          85            96,,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",
+N22,R6,Rosette sign,present,,stated,,,,dermoscopy,direct,consensus,,0.92,Rosette sign                              81            92,,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",
+N23,R6,Glomerular (coiled) blood vessels,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Glomerular (coiled) blood vessels             88            100,,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",Row stands at the top of the continued table with no diagnosis heading above it; assigned to squamous cell carcinoma by reading order.
+N24,R6,"Hairpin vessels, usually with whitish halo",present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Hairpin vessels, usually with whitish halo   92            96",,"Table 1, journal page 192, under the row 'Squamous cell carcinoma'",Row stands at the top of the continued table with no diagnosis heading above it; assigned to squamous cell carcinoma by reading order. The word usually qualifies the halo.
+N25,R7,Moth-eaten (sharply demarcated) borders,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Moth-eaten (sharply demarcated)              100           100
+   borders",,"Table 1, journal page 192, under the row 'Solar lentigo'",
+N26,R7,Homogenous light brown pigmentation,present,,stated,,,,dermoscopy,direct,consensus,,0.92,"Homogenous light brown                       92            92
+   pigmentation",,"Table 1, journal page 192, under the row 'Solar lentigo'",
+N27,R7,Networklike structures,present,,stated,,,,dermoscopy,direct,consensus,,0.85,Networklike structures                       77            85,,"Table 1, journal page 192, under the row 'Solar lentigo'",
+N28,R7,Fingerprintlike structures (parallel lines),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Fingerprintlike structures                   96            100
+   (parallel lines)g",,"Table 1, journal page 192, under the row 'Solar lentigo'",
+N29,R8,Symmetric with uniform pigment network,present,,stated,,,,dermoscopy,direct,consensus,,0.85,"Symmetric with uniform                       88            85
+   pigment network",,"Table 1, journal page 192, under the row 'Simple lentigo (lentigo simplex)'",
+N30,R9,Milialike cysts,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Milialike cysts                              100           100,,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N31,R9,Comedolike openings,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Comedolike openings                          100           100,,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N32,R9,Moth-eaten (sharply demarcated) borders,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Moth-eaten (sharply                          85            100
+   demarcated) borders",,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N33,R9,“Fissures and ridges”/gyri and sulci/cerebriform pattern,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"“Fissures and ridges”/gyri and               96            100
+   sulci/cerebriform pattern",,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N34,R9,Fat-fingers,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Fat-fingers                                  92            100,,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N35,R9,Fingerprintlike structures,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Fingerprintlike structures                   85            96,,"Table 1, journal page 192, under the row 'Seborrheic keratosis'",
+N36,R9,"Hairpin (looped) vessels, usually with whitish halo",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Hairpin (looped) vessels,                    96            100
+   usually with whitish halo",,"Table 1, journal page 192, under the row 'Seborrheic keratosis'","The word usually qualifies the halo, not the presence of the vessels."
+N37,R10,Coarse gray granularity,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Coarse gray granularity                      92            96,,"Table 1, journal page 192, under the row 'Lichen planuswlike keratosis/benign lichenoid keratosis'",
+N38,R10,Peppering (evenly spaced gray dots),present,,stated,,,,dermoscopy,direct,consensus,,0.96,Peppering (evenly spaced gray dots)          92            96,,"Table 1, journal page 192, under the row 'Lichen planuswlike keratosis/benign lichenoid keratosis'",
+N115,R10,"Sharp, cut off borders (scalloped/moth-eaten)",present,,stated,,,,dermoscopy,direct,consensus,,0.84,"Sharp, cut off borders                       73            84
+   (scalloped/moth-eaten)a",,"Table 1, journal page 192, under the row 'Lichen planuswlike keratosis/benign lichenoid keratosis'","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides."
+N39,R11,"Red, blue-red, or maroon lacunae/lagoons with white septae",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Red, blue-red, or maroon                     100           100
+   lacunae/lagoons with white septae",,"Table 1, journal page 192, under the row 'Hemangioma/angioma'",
+N40,R11,Blue-black coloring (when thrombosed),optional,,stated,,,,dermoscopy,direct,consensus,,1.00,"Blue-black coloring                          100           100
+   (when thrombosed)",,"Table 1, journal page 192, under the row 'Hemangioma/angioma'",
+N41,R12,Red/purple/black (“dark”) lacunae,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Red/purple/black (“dark”) lacunae            100           100,,"Table 1, journal page 192, under the row 'Angiokeratoma'",
+N42,R12,Hemorrhagic crust,present,,stated,,,,dermoscopy,direct,consensus,,0.85,Hemorrhagic crust                            88            85,,"Table 1, journal page 192, under the row 'Angiokeratoma'",
+N43,R13,Central scarlike white patch with delicate surrounding networklike structures,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Central scarlike white                       100           100
+   patch with delicate surrounding
+   networklike
+   structures",,"Table 1, journal page 192, under the row 'Dermatofibroma'",
+N44,R13,Ringlike globules,present,,stated,,,,dermoscopy,direct,consensus,,0.89,Ringlike globules                            81            89,,"Table 1, journal page 192, under the row 'Dermatofibroma'",
+N45,R13,Central shiny white lines (crystalline structures),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Central shiny white                          96            100
+   lines (crystalline structures)",,"Table 1, journal page 192, under the row 'Dermatofibroma'",
+N46,R14,String of pearls (serpiginous) blood vessel pattern,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"String of pearls                                100              100
+      (serpiginous) blood vessel pattern",,"Table 1 (continued), journal page 193, under the row 'Clear cell acanthoma'",
+N47,R15,Pale yellow lobules around a central follicular opening,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Pale yellow lobules                             100              100
+      around a central follicular opening",,"Table 1 (continued), journal page 193, under the row 'Sebaceous hyperplasia'",
+N48,R15,Crown vessels,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Crown vessels                                   100              100,,"Table 1 (continued), journal page 193, under the row 'Sebaceous hyperplasia'",
+N49,R16,Diffuse reticular network,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Diffuse reticular network                     100           100,,"Table 2, journal page 193, under the row 'benign nevi'",
+N50,R16,Patchy reticular network,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Patchy reticular network                      100           100,,"Table 2, journal page 193, under the row 'benign nevi'",
+N51,R16,Peripheral reticular network with central hypopigmentation,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Peripheral reticular network with central     100           100
+   hypopigmentation",,"Table 2, journal page 193, under the row 'benign nevi'",
+N52,R16,Peripheral reticular network with central hyperpigmentation,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Peripheral reticular network with central     100           100
+   hyperpigmentation",,"Table 2, journal page 193, under the row 'benign nevi'",
+N53,R16,Peripheral reticular network with central globules,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Peripheral reticular network with central     100           100
+   globules",,"Table 2, journal page 193, under the row 'benign nevi'",
+N54,R16,"Homogenous (tan, brown, blue, or pink)",optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Homogenous (tan, brown, blue, or pink)        96            100",,"Table 2, journal page 193, under the row 'benign nevi'",
+N55,R16,Central network with evenly distributed peripheral globules,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Central network with evenly distributed       100           100
+   peripheral globules",,"Table 2, journal page 193, under the row 'benign nevi'",
+N56,R16,Globular pattern,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Globular pattern                              100           100,,"Table 2, journal page 193, under the row 'benign nevi'",
+N57,R16,Two-component pattern,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Two-component pattern                         92            100,,"Table 2, journal page 193, under the row 'benign nevi'",
+N58,R16,Symmetric multicomponent pattern,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,0.89,Symmetric multicomponent pattern              85            89,,"Table 2, journal page 193, under the row 'benign nevi'",
+N59,R17,Cobblestone pattern/globular pattern,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Cobblestone pattern/globular pattern          100           100,,"Table 2, journal page 193, under the row 'Congenital melanocytic nevi'",
+N60,R17,Reticular network,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Reticular network                             100           100,,"Table 2, journal page 193, under the row 'Congenital melanocytic nevi'",
+N61,R17,Diffuse background pigmentation,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Diffuse background pigmentation               92            96,,"Table 2, journal page 193, under the row 'Congenital melanocytic nevi'",
+N62,R17,Hypertrichosis,present,,stated,,,,dermoscopy,direct,consensus,,0.92,Hypertrichosis                                81            92,,"Table 2, journal page 193, under the row 'Congenital melanocytic nevi'",
+N63,R17,Perifollicular hyper/hypopigmentation,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Perifollicular hyper/hypopigmentation         88            100,,"Table 2, journal page 193, under the row 'Congenital melanocytic nevi'",
+N64,R18,Comma-shaped (curved) blood vessels,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Comma-shaped (curved) blood vessels           100           100,,"Table 2, journal page 193, under the row 'Intradermal nevi'",
+N65,R18,Homogenous (structureless) brown/tan pigmentation,present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Homogenous (structureless) brown/tan          85            96
+   pigmentationb,c",,"Table 2, journal page 193, under the row 'Intradermal nevi'",
+N66,R19,Homogenous blue pigmentation,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Homogenous blue pigmentation                  100           100,,"Table 2, journal page 193, under the row 'Blue nevi'",
+N67,R20,Vascular pattern (pink homogenous with dotted vessels),optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Vascular pattern (pink homogenous with        96            100
+   dotted vessels)",,"Table 2, journal page 193, under the row 'Spitz nevi'",
+N68,R20,Starburst pattern (with tiered globules/streaks) (radial streaming),optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Starburst pattern (with tiered                100           100
+   globules/streaks) (radial streaming)",,"Table 2, journal page 193, under the row 'Spitz nevi'",
+N69,R20,Negative network (reticular depigmentation),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Negative network (reticular                   88            100
+   depigmentation)",,"Table 2, journal page 193, under the row 'Spitz nevi'",
+N70,R20,White shiny lines (crystalline structures),present,,stated,,,,dermoscopy,direct,consensus,,0.96,White shiny lines (crystalline structures)    81            96,,"Table 2, journal page 193, under the row 'Spitz nevi'",
+N71,R21,"Pigment within the scar, not extending beyond",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Pigment within the scar, not extending        92            100
+   beyond",,"Table 2, journal page 193, under the row 'Recurrent (persistent) nevi'",
+N72,R22,Atypical pigment network,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Atypical pigment network                      100           100,,"Table 2, journal page 193, under the row 'Melanoma'",
+N73,R22,"Blue structures (blue-white veil, blue-gray structures)",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Blue structures (blue-white veil, blue-gray   96            100
+   structures)d",,"Table 2, journal page 193, under the row 'Melanoma'",
+N74,R22,White shiny lines (crystalline structures),present,,stated,,,,dermoscopy,direct,consensus,,1.00,White shiny lines (crystalline structures)    100           100,,"Table 2, journal page 193, under the row 'Melanoma'",The same row with the same percentages also stands under amelanotic/hypomelanotic melanoma; this is the one under the melanoma overview.
+N75,R22,Negative network,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Negative network                                 100             100,,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N76,R22,Irregular dots/globules,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Irregular dots/globules                          100             100,,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N77,R22,"Irregular streaks (radial streaming, pseudopods)",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Irregular streaks (radial streaming,             100             100
+      pseudopods)",,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N78,R22,Regression structures (white scarlike area and/or peppering),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Regression structures (white scarlike area       96              100
+      and/or peppering)e",,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N79,R22,Peripheral brown structureless area,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Peripheral brown structureless area              88              96,,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N80,R22,Angulated lines (extrafacial),optional,,stated,,,,dermoscopy,direct,consensus,,1.00,Angulated lines (extrafacial)                    85              100,,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N81,R22,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Atypical vascular pattern, polymorphous          100             100
+      vessels (2+ types of blood vessels, eg, linear
+      irregular and dotted vessels)f",,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N82,R22,Atypical blotch,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Atypical blotch                                  96              100,,"Table 2 (continued), journal page 194, under the row 'Melanoma'",
+N83,R23,Parallel ridge pattern,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Parallel ridge pattern                           100             100,,"Table 2 (continued), journal page 194, under the row 'Acral lentiginous melanoma'",
+N84,R23,Irregular diffuse pigmentation,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Irregular diffuse pigmentationg                  96              100,,"Table 2 (continued), journal page 194, under the row 'Acral lentiginous melanoma'",
+N85,R23,Multicomponent pattern,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Multicomponent patterng                          88              100,,"Table 2 (continued), journal page 194, under the row 'Acral lentiginous melanoma'",
+N86,R23,Atypical fibrillar pattern,present,,stated,,,,dermoscopy,direct,consensus,,0.96,Atypical fibrillar pattern                         88              96,,"Table 2 (continued), journal page 194, under the row 'Acral lentiginous melanoma'","This row is printed without indentation, like a diagnosis, but carries two rounds of votes like a feature; read as the fourth feature of acral lentiginous melanoma."
+N87,R24,Annular-granular pattern (gray dots around follicular openings),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Annular-granular pattern (gray dots around       100             100
+      follicular openings)",,"Table 2 (continued), journal page 194, under the row 'Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck)'",
+N88,R24,Asymmetric pigmentation around follicular openings,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Asymmetric pigmentation around follicular        100             100
+      openings",,"Table 2 (continued), journal page 194, under the row 'Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck)'",
+N89,R24,Rhomboidal structures (angulated lines),present,,stated,,,,dermoscopy,direct,consensus,,1.00,Rhomboidal structures (angulated lines)h         96              100,,"Table 2 (continued), journal page 194, under the row 'Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck)'",
+N90,R24,Circle within a circle (isobar),present,,stated,,,,dermoscopy,direct,consensus,,0.92,Circle within a circle (isobar)i                 85              92,,"Table 2 (continued), journal page 194, under the row 'Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck)'",
+N91,R24,Dark blotches with or without obliterated hair follicles,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Dark blotches with or without obliterated        100             100
+      hair follicles",,"Table 2 (continued), journal page 194, under the row 'Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck)'",
+N92,R25,Scarlike depigmentation,present,,stated,,,,dermoscopy,direct,consensus,,0.89,Scarlike depigmentation                          73              89,,"Table 2 (continued), journal page 194, under the row 'Amelanotic/hypomelanotic melanoma'",
+N93,R25,Milky red areas,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Milky red areas                                  100             100,,"Table 2 (continued), journal page 194, under the row 'Amelanotic/hypomelanotic melanoma'",
+N94,R25,White shiny lines (crystalline structures),present,,stated,,,,dermoscopy,direct,consensus,,1.00,White shiny lines (crystalline structures) 100 100,,"Table 2 (continued), journal page 194, under the row 'Amelanotic/hypomelanotic melanoma'","The same row with the same shares also stands under the melanoma overview (N74); the location names this occurrence, under amelanotic/hypomelanotic melanoma."
+N95,R25,"Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Atypical vascular pattern, polymorphous          100             100
+      vessels (2+ types of blood vessels, eg, linear
+      irregular and dotted vessels)j",,"Table 2 (continued), journal page 194, under the row 'Amelanotic/hypomelanotic melanoma'",
+N96,R26,"Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)",optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Parallel furrow pattern (with pattern            100            100
+      variations including single line, double line,
+      single dotted line, double dotted line)a",,"Table 3, journal page 194, under the row 'acral nevi'",
+N97,R26,Latticelike pattern,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Latticelike pattern                              100            100,,"Table 3, journal page 194, under the row 'acral nevi'",
+N98,R26,Fibrillar pattern (soles only),optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Fibrillar pattern (soles only)                   100            100,,"Table 3, journal page 194, under the row 'acral nevi'",
+N99,R26,Homogenous pattern,optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,Homogenous pattern                               88             100,,"Table 3, journal page 194, under the row 'acral nevi'",
+N100,R26,Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi),optional,global_pattern,stated,,,,dermoscopy,direct,consensus,,1.00,"Peas in a pod pattern (parallel                  96             100
+      furrow + globules on ridges) (congenital
+      nevi)",,"Table 3, journal page 194, under the row 'acral nevi'",
+N101,R27,Homogenous brown background coloration,present,,stated,,,,dermoscopy,direct,consensus,,1.00,Homogenous brown background coloration           92             100,,"Table 3, journal page 194, under the row 'Nevus of the nail'",
+N102,R27,"Uniform band thickness, color, and spacing with parallel band configuration",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Uniform band thickness, color, and spacing       96             100
+      with parallel band configuration",,"Table 3, journal page 194, under the row 'Nevus of the nail'",
+N103,R28,Multiple thin homogenous gray lines (or single gray band) +/– gray background,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Multiple thin homogenous gray lines (or          88             100
+      single gray band) +/– gray backgroundc",,"Table 3, journal page 194, under the row 'Lentigo of the nail (melanotic macule of the nail)'",The gray background is marked +/– inside the label; kept as one feature as voted.
+N104,R29,Triangular shape of pigment band (band diameter wider at proximal end),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Triangular shape of pigment band (band           96             100
+      diameter wider at proximal end)",,"Table 3, journal page 194, under the row 'Melanoma of the nail'",
+N105,R29,Pigmentation of periungual skin (micro-Hutchinson’s sign),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Pigmentation of periungual skin                  100            100
+      (micro-Hutchinson’s sign)",,"Table 3, journal page 194, under the row 'Melanoma of the nail'",
+N106,R29,Brown to black dots/globules associated with longitudinal lines,present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Brown to black dots/globules associated          92             96
+      with longitudinal lines",,"Table 3, journal page 194, under the row 'Melanoma of the nail'",
+N107,R29,"Longitudinal brown/black lines with irregular spacing, width, coloration, or parallelism",present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Longitudinal brown/black lines with 100 100 irregular spacing, width, coloration, or parallelism",,"Table 3, journal page 194, under the row 'Melanoma of the nail'",
+N108,R29,Band width >3mm or >2/3 of nail plate width,present,,stated,,,,dermoscopy,direct,consensus,,0.88,"Band width >3mm or >2/3 of nail plate            69             88
+      widthb",,"Table 3, journal page 194, under the row 'Melanoma of the nail'","Round 1 was 69%, round 2 88%; the row is marked only as suggested by a panelist, not as failing consensus, so it is kept."
+N109,R30,Well-circumscribed red-black dots or blotches,present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Well-circumscribed red-black dots or             100            100
+      blotches",,"Table 3, journal page 194, under the row 'Subungual hemorrhage'",
+N110,R30,Distal streaks of red-brown coloration (“filamentous” distal end),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Distal streaks of red-brown coloration           96             100
+      (“filamentous” distal end)",,"Table 3, journal page 194, under the row 'Subungual hemorrhage'",
+N111,R30,Homogenous red/purple/black coloration without melanin granules,present,,stated,,,,dermoscopy,direct,consensus,,0.96,"Homogenous red/purple/black coloration           88             96
+      without melanin granules",,"Table 3, journal page 194, under the row 'Subungual hemorrhage'",
+N112,R31,Delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines),present,,stated,,,,dermoscopy,direct,consensus,,1.00,"Delta-wing jet with contrail sign (small dark    100            100
+      brown triangular structure located at the
+      end of whitish structureless curved/wavy
+      lines)",,"Table 3, journal page 194, under the row 'Scabies'",

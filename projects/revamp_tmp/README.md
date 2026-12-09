@@ -1,11 +1,22 @@
 # Literature lesion database: restart, beta run
 
+## Status, 2026-12-09: version 5
+
+The plan of `AGENT_HANDOFF.md` (specifications in `handoff/`) is carried out except the blind run. The summary is **`annotations/review_v5.md`**; the single file of rows for Nicole to approve is `annotations/REVIEW_EXCEPTIONS.md` (empty this time).
+
+- **Tables:** `annotations/<paper id>/v5/` for all five papers; `pusiol2016_meltump_case_series` is renamed `pusiol2015_meltump_case_series` (published 2015). `v5/process/` holds the reader tables (v4 with the locked corrections, logged in `changes.csv`) and the reviewer's verdicts, additions and report.
+- **Run, in order:** `extract_text.py` (PDF to `text/`), then the reader and reviewer of `skill/lesion-record-annotation/`, then `apply_review.py`, `check_records.py`, `build_vectors.py`; tests with `../../.venv/bin/python -m pytest tests -q`. `classes.py "<diagnosis>"` gives a diagnosis's class from `class_map.csv`.
+- **Deferred:** expanding vectors into combinations belongs to the formalized downstream project; `expand_vectors.py` is in `archive/`.
+- **Open:** a blind v5 run on an unseen paper with a frequency table; it needs the PDF placed in `papers/` (see `annotations/review_v5.md`).
+
+The sections below are the record of earlier dates.
+
 ## Status, 2026-12-08
 
-Nicole answered the 16 items of `archive/2026-12-04_review_skill_v3.md`. Her rulings are now in the skill (version 4) and in a corrected set of tables, `annotations/<paper id>/v4/`. **No paper was re-read:** version 4 is version 3 with a listed set of corrections (`archive/apply_rulings_2026-12-08.py`). All four papers pass the checks. The summary and the one question still open are in `annotations/2026-12-08_review_skill_v4.md`.
+Nicole answered the 16 items of `archive/2026-12-04_review_skill_v3.md`. Her rulings are now in the skill (version 4) and in a corrected set of tables, `annotations/<paper id>/v4/`. **No paper was re-read:** version 4 is version 3 with a listed set of corrections (`archive/apply_rulings_2026-12-08.py`). All four papers pass the checks. The summary and the one question still open are in `annotations/review_v4.md`.
 
 **Rulings of 2026-12-08.**
-- **Any qualifying word is one category, hedged, and never makes a feature optional.** "Often have maple leaf-like areas" is present and hedged. Optional is kept for what the paper itself presents as may-or-may-not: an extra criterion, one of several alternatives, a feature limited to a subtype, site or stage, or a partial count of lesions. (The last three are Claude's reading of "optional is diagnostic"; see `2026-12-08_review_skill_v4.md`.)
+- **Any qualifying word is one category, hedged, and never makes a feature optional.** "Often have maple leaf-like areas" is present and hedged. Optional is kept for what the paper itself presents as may-or-may-not: an extra criterion, one of several alternatives, a feature limited to a subtype, site or stage, or a partial count of lesions. (The last three are Claude's reading of "optional is diagnostic"; see `annotations/review_v4.md`.)
 - **The occurrence value "required" is renamed "present".**
 - **"Lacks most of the mentioned criteria"** gives absent and hedged on every member of the list, and the list begins with the passage's opening sentence.
 - **Consensus features are present.** The panel's share stays in its own `agreement` column, and the share decides whether a feature reached consensus, not a footnote that contradicts it.

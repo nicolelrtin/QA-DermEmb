@@ -1,0 +1,107 @@
+id,change,column,old,new,why
+R1,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R2,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R3,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R4,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R5,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R6,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R7,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R8,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R9,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R10,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R12,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R13,set,paper_id,pusiol2016_meltump_case_series,pusiol2015_meltump_case_series,paper id
+R3,set,reader_comment,Age and sex from Table 1 by column order (the table is scrambled in the text file). Site is the first entry of the SITE column.,"Age, sex and site from Table 1, case 1.",Table 1 now intact
+R4,set,reader_comment,"Age and sex from Table 1 by column order (the table is scrambled in the text file). Site left empty: ""Trunk"" is printed inside this cell but the SITE column order would give ""Back"".","Age, sex and site from Table 1, case 3.",Table 1 now intact
+R5,set,reader_comment,"Age and sex from Table 1 by column order (the table is scrambled in the text file). Site left empty: ""Right elbow"" or ""Back"" cannot be told apart in the scrambled table. ""bluegrayish"" in the legend lost its hyphen at a line end; the feature text restores it as in Table 1.","Age, sex and site from Table 1, case 4.",Table 1 now intact
+R6,set,reader_comment,"Age and sex from Table 1 by column order (the table is scrambled in the text file). Site is printed interleaved with this case's cell. Placed under the dermoscopy group because its DERMOSCOPY cell is filled (the fifth dermoscopy case, without an image).","Age, sex and site from Table 1, case 7.",Table 1 now intact
+R7,set,reader_comment,"Age and sex from Table 1 by column order (the table is scrambled in the text file). Site (""Left shoul- der"") is printed interleaved with this case's cell. Table 1 gives 9x6 mm but the cell is too broken to quote.","Age, sex and site from Table 1, case 12.",Table 1 now intact
+R8,set,reader_comment,"Age and sex from Table 1 by column order (the table is scrambled in the text file). The legend says ""hypercromic"", Table 1 appears to say ""hypochromic"" for the same lesion; the legend is followed. Table 1 gives 6x4 mm but the cell is too broken to quote.","Age, sex and site from Table 1, case 13.",Table 1 now intact
+R9,set,reader_comment,Age and sex from Table 1 by column order (the table is scrambled in the text file). Table 1 gives 6x4 mm but the cell is too broken to quote.,"Age, sex and site from Table 1, case 14.",Table 1 now intact
+R10,set,reader_comment,Age and sex from Table 1 by column order (the table is scrambled in the text file). ,"Age, sex and site from Table 1, case 6.",Table 1 now intact
+R4,set,body_site,,Trunk,"V4_AUDIT_AND_FIXES.md 1.A (Table 1, case 3)"
+R5,set,body_site,,Back,"V4_AUDIT_AND_FIXES.md 1.A (Table 1, case 4)"
+N87,add note,,,sized 6x5 mm,V4_AUDIT_AND_FIXES.md 1.A (size dropped by the old extraction)
+N90,add note,,,sized 9x6 mm,V4_AUDIT_AND_FIXES.md 1.A (size dropped by the old extraction)
+N91,add note,,,sized 6x4 mm,V4_AUDIT_AND_FIXES.md 1.A (size dropped by the old extraction)
+N92,add note,,,sized 6x4 mm,V4_AUDIT_AND_FIXES.md 1.A (size dropped by the old extraction)
+N88,add note,,,evident pigmentation,V4_AUDIT_AND_FIXES.md 1.A (case 7 dermoscopy restored)
+N89,add note,,,"vascular pattern with irregular vessels (glomerular, linear and hairpin) throughout the lesion",V4_AUDIT_AND_FIXES.md 1.A (case 7 dermoscopy restored)
+N49,add note,,,hypercromic,"V4_AUDIT_AND_FIXES.md 3, decision 2"
+N11,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N12,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N13,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N14,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N15,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N16,set,reader_comment,"Size is from the CLINICAL FEATURES cell of the scrambled Table 1; the cell is matched to this case by its wording, which repeats the figure legend.",From the CLINICAL FEATURES cell of Table 1.,Table 1 now intact
+N17,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N18,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N19,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N20,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N21,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N22,set,reader_comment,"Size is from the CLINICAL FEATURES cell of the scrambled Table 1; the cell is matched to this case by its wording, which repeats the figure legend.",From the CLINICAL FEATURES cell of Table 1.,Table 1 now intact
+N23,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N24,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N25,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N26,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N27,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N32,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N33,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N34,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N35,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N36,set,reader_comment,"Size is from the CLINICAL FEATURES cell of the scrambled Table 1; the cell is matched to this case by its wording, which repeats the figure legend. The quote is short because other cells are interleaved line by line.",From the CLINICAL FEATURES cell of Table 1.,Table 1 now intact
+N39,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N40,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N41,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N42,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N48,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N50,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N51,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N56,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N57,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N58,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N59,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N60,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N65,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N66,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N67,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N68,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N69,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+N70,set,reader_comment,"Size is from the CLINICAL FEATURES cell of the scrambled Table 1; the cell is matched to this case by its wording, which repeats the figure legend.",From the CLINICAL FEATURES cell of Table 1.,Table 1 now intact
+N49,set,how_seen,naked_eye,clinical_imaging,V4_AUDIT_AND_FIXES.md 1.A (figure legend describing a photograph)
+R11,add record,,,melanocytic tumor of uncertain malignant potential (MELTUMP),"V4_AUDIT_AND_FIXES.md 3, decision 1"
+N71,add note,,,quite bulky,"V4_AUDIT_AND_FIXES.md 3, decision 1"
+N72,add note,,,exophytic,"V4_AUDIT_AND_FIXES.md 3, decision 1"
+N73,add note,,,dermal,"V4_AUDIT_AND_FIXES.md 3, decision 1"
+N80,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N80,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N80,set,evidence_type,consensus,observational,default: consensus only for voted items
+N80,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N81,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N81,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N81,set,evidence_type,consensus,observational,default: consensus only for voted items
+N81,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N82,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N82,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N82,set,evidence_type,consensus,observational,default: consensus only for voted items
+N82,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N83,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N83,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N83,set,evidence_type,consensus,observational,default: consensus only for voted items
+N83,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N84,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N84,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N84,set,evidence_type,consensus,observational,default: consensus only for voted items
+N84,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N85,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N85,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N85,set,evidence_type,consensus,observational,default: consensus only for voted items
+N85,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N86,set,record_id,R13,R12,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N86,set,occurrence,present,optional,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N86,set,evidence_type,consensus,observational,default: consensus only for voted items
+N86,set,reader_comment,"The paper names the checklist and its features without saying how they combine, so each is marked present (rule 9).",From cited Argenziano 7-point checklist; scoring/threshold not stated in paper.,"V4_AUDIT_AND_FIXES.md 3, decision 4"
+N82,delete note,,,,"duplicate of N78 (atypical vascular pattern, already present in R12)"
+N78,set,reader_comment,,Also an item of the cited 7-point checklist.,merged duplicate N82
+R13,delete record,,,,"V4_AUDIT_AND_FIXES.md 3, decision 4: checklist without combining logic, now in R12"
+N77,set,reader_comment,"Unsure of evidence_type: the paper gives a histological correlate of the veil, not strictly a process arising from melanoma.",,default: a histological correlate of a clinic-visible feature is mechanistic

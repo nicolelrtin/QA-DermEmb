@@ -1,0 +1,36 @@
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,fried2021_dermoscopy_delphi,typical_presentation,Basal cell carcinoma,BCC,,,,,,,Basal cell carcinoma                         96,"Table 1, journal page 192",
+R2,fried2021_dermoscopy_delphi,typical_presentation,Actinic keratosis,INDET_EPI,,,,,,,Actinic keratosis                            85,"Table 1, journal page 192",
+R3,fried2021_dermoscopy_delphi,typical_presentation,Pigmented actinic keratosis,INDET_EPI,,,,,,,Pigmented actinic keratosis                  85,"Table 1, journal page 192",
+R4,fried2021_dermoscopy_delphi,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,,,,,,,"Bowen disease (squamous cell                 89
+carcinoma in situ)","Table 1, journal page 192",
+R5,fried2021_dermoscopy_delphi,typical_presentation,Keratoacanthoma,SCC,,,,,,,Keratoacanthoma                              85,"Table 1, journal page 192",
+R6,fried2021_dermoscopy_delphi,typical_presentation,Squamous cell carcinoma,SCC,,,,,,,Squamous cell carcinoma                      96,"Table 1, journal page 192",The last two notes come from the unlabelled rows that open the continued table in the right column; read as the continuation of this diagnosis.
+R7,fried2021_dermoscopy_delphi,typical_presentation,Solar lentigo,OTHER,,,,,,,Solar lentigo                                   96,"Table 1, journal page 192",
+R8,fried2021_dermoscopy_delphi,typical_presentation,Simple lentigo (lentigo simplex),NEVUS,,,,,,,Simple lentigo (lentigo simplex) 85%,"Table 1, journal page 192",
+R9,fried2021_dermoscopy_delphi,typical_presentation,Seborrheic keratosis,OTHER,,,,,,,Seborrheic keratosis                            96,"Table 1, journal page 192",
+R10,fried2021_dermoscopy_delphi,typical_presentation,Lichen planuswlike keratosis/benign lichenoid keratosis,OTHER,,,,,,,"Lichen planuswlike
+keratosis/benign lichenoid keratosis 89%","Table 1, journal page 192",'planuswlike' is a publisher typo printed in the JAMA table (checked in the PDF); copied as printed.
+R11,fried2021_dermoscopy_delphi,typical_presentation,Hemangioma/angioma,VASC,,,,,,,Hemangioma/angioma 96%,"Table 1, journal page 192",
+R12,fried2021_dermoscopy_delphi,typical_presentation,Angiokeratoma,VASC,,,,,,,Angiokeratoma                                   96,"Table 1, journal page 192",
+R13,fried2021_dermoscopy_delphi,typical_presentation,Dermatofibroma,DF,,,,,,,Dermatofibroma                                  96,"Table 1, journal page 192",
+R14,fried2021_dermoscopy_delphi,typical_presentation,Clear cell acanthoma,OTHER,,,,,,,Clear cell acanthoma                              78,"Table 1 (continued), journal page 193",
+R15,fried2021_dermoscopy_delphi,typical_presentation,Sebaceous hyperplasia,OTHER,,,,,,,Sebaceous hyperplasia 93%,"Table 1 (continued), journal page 193",
+R16,fried2021_dermoscopy_delphi,typical_presentation,benign nevi,NEVUS,,,,,,,Overview of benign nevi patterns                 96,"Table 2, journal page 193","Heading is 'Overview of benign nevi patterns'; the rows are alternative patterns, so each is optional."
+R17,fried2021_dermoscopy_delphi,typical_presentation,Congenital melanocytic nevi,NEVUS,,,,,,,Congenital melanocytic nevi                      96,"Table 2, journal page 193",
+R18,fried2021_dermoscopy_delphi,typical_presentation,Intradermal nevi,NEVUS,,,,,,,Intradermal nevi                                 96,"Table 2, journal page 193",
+R19,fried2021_dermoscopy_delphi,typical_presentation,Blue nevi,NEVUS,,,,,,,Blue nevi                                        96,"Table 2, journal page 193",
+R20,fried2021_dermoscopy_delphi,typical_presentation,Spitz nevi,NEVUS,,,,,,,Spitz nevi                                       93,"Table 2, journal page 193",Vascular pattern and starburst pattern are alternative global patterns (alternative_group global_pattern); negative network and white shiny lines are independent features.
+R21,fried2021_dermoscopy_delphi,typical_presentation,Recurrent (persistent) nevi,NEVUS,,,,,,,Recurrent (persistent) nevi                      93,"Table 2, journal page 193",
+R22,fried2021_dermoscopy_delphi,typical_presentation,Melanoma,MEL,,,,,,,Overview of melanoma characteristics             96,"Table 2, journal page 193",Diagnosis taken from the block heading 'Melanoma'; the quoted row is 'Overview of melanoma characteristics'.
+R23,fried2021_dermoscopy_delphi,typical_presentation,Acral lentiginous melanoma,MEL,,,,,,,Acral lentiginous melanoma                         96,"Table 2 (continued), journal page 194",
+R24,fried2021_dermoscopy_delphi,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,,,chronically sun-damaged skin of head/neck,,,,"Lentigo maligna melanoma (melanoma on              96
+    chronically sun-damaged skin of head/neck)","Table 2 (continued), journal page 194",
+R25,fried2021_dermoscopy_delphi,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,,,,,,,Amelanotic/hypomelanotic melanomab 88,"Table 2 (continued), journal page 194",
+R26,fried2021_dermoscopy_delphi,typical_presentation,acral nevi,NEVUS,,,acral,,,,Benign patterns of acral nevi                      96,"Table 3, journal page 194","Heading is 'Benign patterns of acral nevi'; the rows are alternative patterns, so each is optional."
+R27,fried2021_dermoscopy_delphi,typical_presentation,Nevus of the nail,NEVUS,,,nail,,,,Nevus of the nail                                  96,"Table 3, journal page 194",
+R28,fried2021_dermoscopy_delphi,typical_presentation,Lentigo of the nail (melanotic macule of the nail),FLAT_PIG,,,nail,,,,"Lentigo of the nail (melanotic macule of the       96
+    nail)","Table 3, journal page 194",
+R29,fried2021_dermoscopy_delphi,typical_presentation,Melanoma of the nail,MEL,,,nail,,,,Melanoma of the nail                               96,"Table 3, journal page 194",
+R30,fried2021_dermoscopy_delphi,typical_presentation,Subungual hemorrhage,OTHER,,,nail,,,,Subungual hemorrhage                               96,"Table 3, journal page 194",Body site taken from the block heading 'Dermoscopy of nails'.
+R31,fried2021_dermoscopy_delphi,typical_presentation,Scabies,INFLAM,,,,,,,Scabiesb                                           85,"Table 3, journal page 194",

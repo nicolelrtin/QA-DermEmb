@@ -1,0 +1,122 @@
+diagnosis,class,label_10c,source,isic_diagnosis
+nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,Nevus
+melanocytic nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,Nevus
+lentigo simplex,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,Lentigo simplex
+simple lentigo,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,Lentigo simplex
+blue nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,Blue nevus
+atypical nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Atypical, Dysplastic, or Clark"
+dysplastic nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Atypical, Dysplastic, or Clark"
+clark nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Atypical, Dysplastic, or Clark"
+congenital nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Congenital"
+congenital melanocytic nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,"Nevus, Congenital"
+halo nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Halo"
+lentiginous nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Lentiginous"
+compound nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, NOS, Compound"
+dermal nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, NOS, Dermal"
+intradermal nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,"Nevus, NOS, Dermal"
+junctional nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, NOS, Junctional"
+reed nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Reed"
+pigmented spindle cell nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,"Nevus, Reed"
+spitz nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Spitz"
+combined nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Combined"
+recurrent nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Recurrent or persistent"
+persistent nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,isic_metadata,"Nevus, Recurrent or persistent"
+acral nevus,NEVUS,BENIGN MELANOCYTIC PROLIFERATIONS,assigned,Nevus
+dermatofibroma,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,Dermatofibroma
+cellular dermatofibroma,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,"Dermatofibroma, Cellular"
+angiofibroma,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,Angiofibroma
+facial angiofibroma,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,"Angiofibroma, Facial"
+fibrous papule,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,assigned,"Angiofibroma, Facial"
+fibroepithelial polyp,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,Fibroepithelial polyp
+acrochordon,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,assigned,Fibroepithelial polyp
+skin tag,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,assigned,Fibroepithelial polyp
+juvenile xanthogranuloma,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,Juvenile xanthogranuloma
+scar,DF,BENIGN SOFT TISSUE PROLIFERATIONS - FIBRO-HISTIOCYTIC,isic_metadata,Scar
+hemangioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,Hemangioma
+angioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,assigned,Hemangioma
+cherry hemangioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,"Hemangioma, Cherry"
+cherry angioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,assigned,"Hemangioma, Cherry"
+hobnail hemangioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,"Hemangioma, Hobnail"
+angiokeratoma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,Angiokeratoma
+lymphangioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,Lymphangioma
+pyogenic granuloma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,Pyogenic granuloma
+lobular capillary hemangioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,assigned,Pyogenic granuloma
+vascular spider,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,isic_metadata,Vascular spider
+spider angioma,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,assigned,Vascular spider
+spider nevus,VASC,BENIGN SOFT TISSUE PROLIFERATIONS - VASCULAR,assigned,Vascular spider
+lentigo,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,isic_metadata,Lentigo NOS
+cafe au lait macule,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,isic_metadata,Cafe au lait macule or patch
+cafe au lait patch,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,isic_metadata,Cafe au lait macule or patch
+ink spot lentigo,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,isic_metadata,Ink-spot lentigo
+mucosal melanotic macule,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,isic_metadata,Mucosal melanotic macule
+melanotic macule,FLAT_PIG,FLAT MELANOTIC PIGMENTATIONS - NOT MELANOCYTIC NEVUS,assigned,Mucosal melanotic macule
+actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,Solar or actinic keratosis
+solar keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,Solar or actinic keratosis
+acantholytic actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,"Actinic keratosis, Acantholytic"
+bowenoid actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,"Actinic keratosis, Bowenoid"
+hypertrophic actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,"Actinic keratosis, Hypertrophic"
+lichenoid actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,isic_metadata,"Actinic keratosis, Lichenoid"
+pigmented actinic keratosis,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,assigned,Solar or actinic keratosis
+ak,INDET_EPI,INDETERMINATE EPIDERMAL PROLIFERATIONS,assigned,Solar or actinic keratosis
+atypical spitz tumor,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,isic_metadata,Atypical Spitz tumor
+atypical intraepithelial melanocytic proliferation,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,isic_metadata,Atypical intraepithelial melanocytic proliferation
+aimp,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical intraepithelial melanocytic proliferation
+atypical melanocytic neoplasm,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,isic_metadata,Atypical melanocytic neoplasm
+atypical melanocytic proliferation,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical melanocytic neoplasm
+atypical proliferative nodules in congenital melanocytic nevus,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,isic_metadata,Atypical proliferative nodules in congenital melanocytic nevus
+melanocytic tumor of uncertain malignant potential,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical melanocytic neoplasm
+meltump,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical melanocytic neoplasm
+superficial atypical melanocytic proliferation of uncertain significance,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical intraepithelial melanocytic proliferation
+sampus,INDET_MEL,INDETERMINATE MELANOCYTIC PROLIFERATIONS,assigned,Atypical intraepithelial melanocytic proliferation
+verruca,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,isic_metadata,Verruca
+wart,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,Verruca
+molluscum,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,isic_metadata,Molluscum
+molluscum contagiosum,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,Molluscum
+scabies,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,
+psoriasis,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,
+lichen planus,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,
+dermatitis,INFLAM,INFLAMMATORY OR INFECTIOUS DISEASES,assigned,
+basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,Basal cell carcinoma
+bcc,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,assigned,Basal cell carcinoma
+baso squamous carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,Baso-squamous carcinoma
+basosquamous carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,assigned,Baso-squamous carcinoma
+infiltrating basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,"Basal cell carcinoma, Infiltrating"
+nodular basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,"Basal cell carcinoma, Nodular"
+morpheaform basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,"Basal cell carcinoma, Sclerosing or morpheaform"
+sclerosing basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,"Basal cell carcinoma, Sclerosing or morpheaform"
+superficial basal cell carcinoma,BCC,MALIGNANT ADNEXAL EPITHELIAL PROLIFERATIONS - FOLLICULAR,isic_metadata,"Basal cell carcinoma, Superficial"
+squamous cell carcinoma,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,"Squamous cell carcinoma, NOS"
+scc,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,assigned,"Squamous cell carcinoma, NOS"
+invasive squamous cell carcinoma,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,"Squamous cell carcinoma, Invasive"
+squamous cell carcinoma in situ,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,Squamous cell carcinoma in situ
+sccis,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,assigned,Squamous cell carcinoma in situ
+bowen disease,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,"Squamous cell carcinoma in situ, Bowens disease"
+bowens disease,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,"Squamous cell carcinoma in situ, Bowens disease"
+intraepidermal carcinoma,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,assigned,Squamous cell carcinoma in situ
+keratoacanthoma,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,isic_metadata,Keratoacanthoma
+ka,SCC,MALIGNANT EPIDERMAL PROLIFERATIONS,assigned,Keratoacanthoma
+melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma, NOS"
+invasive melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,Melanoma Invasive
+melanoma in situ,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,Melanoma in situ
+mis,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,Melanoma in situ
+melanoma metastasis,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,Melanoma metastasis
+acral lentiginous melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma Invasive, Acral or Acral-lentiginous"
+alm,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,"Melanoma Invasive, Acral or Acral-lentiginous"
+nodular melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma Invasive, Nodular"
+nm,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,"Melanoma Invasive, Nodular"
+lentigo maligna melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma Invasive, On chronically sun-exposed skin or lentigo maligna melanoma"
+lmm,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,"Melanoma Invasive, On chronically sun-exposed skin or lentigo maligna melanoma"
+lentigo maligna,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma in situ, Lentigo maligna type"
+lm,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,"Melanoma in situ, Lentigo maligna type"
+superficial spreading melanoma,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,isic_metadata,"Melanoma Invasive, Superficial spreading"
+ssm,MEL,MALIGNANT MELANOCYTIC PROLIFERATIONS,assigned,"Melanoma Invasive, Superficial spreading"
+seborrheic keratosis,OTHER,OTHER (not one of the ten classes),isic_metadata,Benign epidermal proliferations: Seborrheic keratosis
+sk,OTHER,OTHER (not one of the ten classes),assigned,Seborrheic keratosis
+solar lentigo,OTHER,OTHER (not one of the ten classes),isic_metadata,Benign epidermal proliferations: Solar lentigo
+lichen planus like keratosis,OTHER,OTHER (not one of the ten classes),isic_metadata,Benign epidermal proliferations: Lichen planus like keratosis
+benign lichenoid keratosis,OTHER,OTHER (not one of the ten classes),assigned,Lichen planus like keratosis
+lplk,OTHER,OTHER (not one of the ten classes),assigned,Lichen planus like keratosis
+clear cell acanthoma,OTHER,OTHER (not one of the ten classes),isic_metadata,Benign epidermal proliferations: Clear cell acanthoma
+sebaceous hyperplasia,OTHER,OTHER (not one of the ten classes),assigned,
+subungual hemorrhage,OTHER,OTHER (not one of the ten classes),assigned,
+hemorrhage,OTHER,OTHER (not one of the ten classes),assigned,

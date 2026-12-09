@@ -1,12 +1,13 @@
-"""Where each paper's annotation tables live: annotations/<paper id>/v4/.
+"""Where each paper's annotation tables live: annotations/<paper id>/v5/.
 
 In that folder: records.csv, notes.csv, vectors.csv (the tables to review), and process/
-(reader/ as first read, review/ with the reviewer's verdicts). Older sets are in archive/.
+(reader/ as first read, review/ with the reviewer's verdicts and additions). Older sets are in
+annotations/<paper id>/v4/ and archive/.
 """
 from pathlib import Path
 
 HERE = Path(__file__).parent
-VERSION = "v4"
+VERSION = "v5"
 
 
 def papers(only=()):

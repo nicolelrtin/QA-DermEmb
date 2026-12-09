@@ -1,0 +1,18 @@
+id,change,column,old,new,why
+N85,set,percent,50%,50,V4_AUDIT_AND_FIXES.md 1.C (bare number)
+N85,set,firmness,hedged,stated,V4_AUDIT_AND_FIXES.md 1.C (default: counts win)
+N85,set,reader_comment,A percentage of lesions (optional) in a sentence that also says 'can be seen' (hedged).,"A percentage of lesions: optional, and stated although the sentence says 'can be seen'.",default: counts win
+N1,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N2,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N3,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N4,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N5,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N6,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N7,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N8,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N9,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N10,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N11,set,evidence_type,consensus,observational,V4_AUDIT_AND_FIXES.md 1.C (the authors' own data-derived model)
+N1,set,reader_comment,evidence_type: unsure between consensus (a named rule) and observational (the authors' own model built from training-set frequencies).,,evidence_type settled by the default policy
+N16,set,k,,0,V4_AUDIT_AND_FIXES.md 1.C
+N16,set,n,,6,V4_AUDIT_AND_FIXES.md 1.C

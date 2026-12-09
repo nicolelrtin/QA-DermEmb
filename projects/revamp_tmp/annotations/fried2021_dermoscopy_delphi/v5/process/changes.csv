@@ -1,0 +1,32 @@
+id,change,column,old,new,why
+R2,set,reader_comment,Class uncertain between INDET_EPI and OTHER.,,class now from class_map.csv
+R3,set,reader_comment,Class uncertain between INDET_EPI and OTHER.,,class now from class_map.csv
+R4,set,reader_comment,Class uncertain between SCC and INDET_EPI.,,class now from class_map.csv
+R5,set,reader_comment,Class uncertain between SCC and OTHER.,,class now from class_map.csv
+R7,set,class,FLAT_PIG,OTHER,class_map.csv (exact)
+R8,set,class,FLAT_PIG,NEVUS,class_map.csv (contains 'lentigo simplex')
+R8,set,reader_comment,Class uncertain between FLAT_PIG and NEVUS.,,class now from class_map.csv
+R20,set,reader_comment,"The rows read like alternative patterns, but the heading does not call them patterns, so they are marked required as the consensus-list instruction says. Class uncertain between NEVUS and INDET_MEL.","The rows read like alternative patterns, but the heading does not call them patterns, so they are marked required as the consensus-list instruction says.",class now from class_map.csv
+N49,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N50,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N51,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N52,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N53,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N54,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N55,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N56,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N57,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N58,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N96,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N97,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N98,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N99,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N100,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N67,set,occurrence,present,optional,V4_AUDIT_AND_FIXES.md 1.D
+N67,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+N68,set,occurrence,present,optional,V4_AUDIT_AND_FIXES.md 1.D
+N68,set,alternative_group,,global_pattern,V4_AUDIT_AND_FIXES.md 1.D
+R20,set,reader_comment,"The rows read like alternative patterns, but the heading does not call them patterns, so they are marked required as the consensus-list instruction says.",Vascular pattern and starburst pattern are alternative global patterns (alternative_group global_pattern); negative network and white shiny lines are independent features.,V4_AUDIT_AND_FIXES.md 1.D
+N18,set,reader_comment,"The word usually qualifies where the vessels lie, not whether they are present; kept as required, stated.","'usually' qualifies where the vessels lie, not whether they are present: present, stated (default: a qualifier inside the feature phrase).",V4_AUDIT_AND_FIXES.md 1.D (stale wording)
+R10,set,reader_comment,The text file prints 'planuswlike' (extraction damage for a hyphen or dash); copied as it stands.,'planuswlike' is a publisher typo printed in the JAMA table (checked in the PDF); copied as printed.,V4_AUDIT_AND_FIXES.md 1.D
+R25,set,quote,Amelanotic/hypomelanotic melanoma                  88,Amelanotic/hypomelanotic melanomab 88,new extraction: footnote mark 'b' sits on the row label

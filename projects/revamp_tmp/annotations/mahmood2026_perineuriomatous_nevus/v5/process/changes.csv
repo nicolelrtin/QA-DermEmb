@@ -1,0 +1,3 @@
+id,change,column,old,new,why
+R2,set,body_site,"More commonly on sites with intermittent sunlight exposure (cases reported on arm, trunk, and head & neck)",,V4_AUDIT_AND_FIXES.md 1.E (site names only)
+R2,set,reader_comment,"Table 1 summarises the literature and this case together; the site text is a frequency statement, not a single site.","Table 1 summarises the literature and this case together; the site text is a frequency statement, not a single site. Table 1 gives the site as: 'More commonly on sites with intermittent sunlight exposure (cases reported on arm, trunk, and head & neck)'.",V4_AUDIT_AND_FIXES.md 1.E

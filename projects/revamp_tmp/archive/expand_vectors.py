@@ -1,4 +1,7 @@
-"""Generate full feature vectors from the compact vector tables, all of them or a sample.
+"""ARCHIVED 2026-12-09 (skill v5): expansion is deferred to the formalized downstream project.
+Kept as a reference only; reads the v4 layout and ignores alternative_group.
+
+Generate full feature vectors from the compact vector tables, all of them or a sample.
 
 Run from this folder:
     ../../.venv/bin/python expand_vectors.py                       # sample, 20 draws per record
@@ -52,12 +55,15 @@ OUT_COLS = ["paper_id", "record_id", "vector_id", "weight", "record_kind", "diag
             "feature_as_written", "value", "firmness", "how_seen", "note_id"]
 
 
+MAX_REDRAWS = 1000  # a record whose features can never satisfy the draw is skipped, not looped on
+
+
 def chance(row):
     """Chance that this feature is present in a lesion of the record."""
     if row["k"] and row["n"] and float(row["n"]) > 0:
         return float(row["k"]) / float(row["n"])
     if row["percent"]:
-        return float(row["percent"]) / 100
+        return float(row["percent"].strip().rstrip("%")) / 100
     if row["value"] == "present":
         return 1.0 if row["firmness"] == "stated" else P_HEDGED_PRESENT
     if row["value"] == "absent":
@@ -81,12 +87,15 @@ def sample(rows, draws, rng):
     counted = {r["note_id"] for r in rows if r["value"] == "counted"}
     seen = Counter()
     for _ in range(draws):
-        while True:
+        for _attempt in range(MAX_REDRAWS):
             present = frozenset(r["note_id"] for r in rows if rng.random() < chance(r))
             if len(present & counted) >= min(kmin, len(counted)) and vector(rows, present):
                 break                                   # a draw with no feature at all is drawn again
+        else:
+            continue                                    # no acceptable draw; skip rather than loop forever
         seen[present] += 1
-    return [(present, count / draws) for present, count in seen.most_common()]
+    total = sum(seen.values()) or 1
+    return [(present, count / total) for present, count in seen.most_common()]
 
 
 def full(rows):
