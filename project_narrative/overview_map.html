@@ -1,0 +1,1372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions as a Representation — Project Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --surface-0: #f4f1e9;
+  --surface-1: #fbfaf6;
+  --surface-2: #ebe6da;
+  --border: #d6cfbf;
+  --grid: #e7e1d4;
+  --text-primary: #1a1713;
+  --text-secondary: #4d4840;
+  --text-muted: #7a7366;
+  --accent: #9b2c22;
+  --accent-soft: #f2e1da;
+  --gold: #94762c;
+  --mark-muted: #c8c1b2;
+  --serif: "EB Garamond", "Garamond", Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--surface-0); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--surface-0);
+  color: var(--text-primary);
+  font: 17px/1.55 var(--serif);
+  font-variant-numeric: lining-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 18px 72px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color .15s, opacity .15s;
+}
+a:hover { border-bottom-color: var(--accent); opacity: .85; }
+
+/* Masthead — mirrors project_narrative/index.html */
+.mast {
+  padding: 28px 0 14px;
+  text-align: center;
+}
+.mast .meta {
+  font-variant: all-small-caps;
+  letter-spacing: .14em;
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+.mast h1 {
+  font-weight: 600;
+  font-size: clamp(32px, 4.4vw, 48px);
+  line-height: 1.06;
+  margin: 8px 0 6px;
+  letter-spacing: -.005em;
+}
+.mast .sub {
+  font-style: italic;
+  font-size: clamp(16.5px, 1.8vw, 19.5px);
+  color: var(--text-secondary);
+  margin: 0 auto;
+  max-width: 68ch;
+}
+.rule {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--gold);
+  margin: 14px auto 0;
+  max-width: 480px;
+}
+.rule::before, .rule::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--gold);
+  opacity: .7;
+}
+
+/* Sticky Editorial Nav Bar */
+nav.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--surface-0);
+  border-top: 1px solid var(--text-primary);
+  border-bottom: 1px solid var(--text-primary);
+  box-shadow: 0 3px 0 -2px var(--surface-0), 0 4px 0 -2px var(--text-primary);
+  margin-bottom: 22px;
+}
+nav.tabs .row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  padding: 2px 0;
+}
+nav.tabs a, nav.tabs span.here {
+  font: 15.5px var(--serif);
+  padding: 8px 8px 7px;
+  color: var(--text-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+nav.tabs a:hover { color: var(--text-primary); border-bottom-color: var(--border); opacity: 1; }
+nav.tabs span.here {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+nav.tabs .sep { color: var(--mark-muted); font-size: 13px; user-select: none; }
+
+/* Section Kickers */
+.sec-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+}
+.kicker {
+  font-variant: all-small-caps;
+  letter-spacing: .14em;
+  font-size: 14.5px;
+  color: var(--gold);
+}
+.hint {
+  font-style: italic;
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+
+/* LEVEL 1: Visual Dependency Diagram (.ga.dg) */
+.ga {
+  position: relative;
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  padding: 20px 20px 18px;
+}
+.ga::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--grid);
+  pointer-events: none;
+}
+.ga.dg {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.05fr) minmax(0, 1.12fr) minmax(0, 1.12fr);
+  gap: 22px 38px;
+  align-items: start;
+}
+.ga.dg .pn {
+  position: relative;
+  z-index: 1;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  padding: 10px 12px 11px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color .15s, border-color .15s, box-shadow .15s, opacity .15s;
+}
+.ga.dg .pn:hover {
+  border-color: var(--accent);
+  background: var(--surface-0);
+}
+.ga.dg .pn.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.ga.dg .pn.dash {
+  border-style: dashed;
+  border-color: var(--mark-muted);
+}
+.ga.dg .pn.dash.active, .ga.dg .pn.dash:hover {
+  border-color: var(--accent);
+}
+.ga.dg .pn.dimmed {
+  opacity: .35;
+}
+.ga.dg .pn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ga.dg .stack {
+  grid-area: 1 / 1 / 4 / 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.ga.dg [data-box="lit"]  { grid-area: 4 / 1; }
+.ga.dg [data-box="an"]   { grid-area: 1 / 2 / 4 / 3; align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; }
+.ga.dg [data-box="app"]  { grid-area: 4 / 2; }
+.ga.dg [data-box="ten"]  { grid-area: 1 / 3 / 3 / 4; }
+.ga.dg [data-box="two"]  { grid-area: 3 / 3; }
+.ga.dg [data-box="test"] { grid-area: 4 / 3; }
+.ga.dg [data-box="imp"]  { grid-area: 1 / 4; }
+.ga.dg [data-box="cl"]   { grid-area: 2 / 4; }
+.ga.dg [data-box="cs"]   { grid-area: 3 / 4 / 5 / 5; align-self: stretch; }
+
+.pn .k {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font: 600 13px var(--serif);
+  font-variant: all-small-caps;
+  letter-spacing: .1em;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+.pn .k .cnt {
+  font: 500 11px var(--sans);
+  letter-spacing: 0;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  padding: 0 6px;
+  border-radius: 99px;
+}
+.pn.active .k .cnt {
+  background: var(--accent);
+  color: var(--surface-1);
+}
+.pn .title {
+  font: 600 16.5px/1.2 var(--serif);
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+.pn .stat {
+  font: 600 22px/1.1 var(--serif);
+  color: var(--text-primary);
+  font-variant-numeric: lining-nums tabular-nums;
+  margin: 4px 0 3px;
+}
+.pn .stat small {
+  font: 400 13px var(--serif);
+  color: var(--text-secondary);
+  margin-left: 4px;
+}
+.pn .s {
+  font: 12.5px/1.38 var(--sans);
+  color: var(--text-secondary);
+}
+
+.ga.dg svg.edges {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 0;
+}
+
+.dg-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 10px;
+  font: 12px/1.4 var(--sans);
+  color: var(--text-muted);
+}
+.dg-legend .items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.dg-legend .ln {
+  display: inline-block;
+  width: 24px;
+  border-top: 1.7px solid var(--text-secondary);
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.dg-legend .ln.light {
+  border-top: 1.4px dashed var(--mark-muted);
+}
+
+@media (max-width: 920px) {
+  .ga.dg {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 14px;
+  }
+  .ga.dg .pn, .ga.dg .stack { grid-area: auto !important; }
+  .ga.dg svg.edges { display: none; }
+}
+@media (max-width: 600px) {
+  .ga.dg { grid-template-columns: 1fr; }
+}
+
+/* Topic Pills (Plain-English Meeting Lookup — no search input) */
+.topic-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 22px 0 20px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--sans);
+}
+.topic-label {
+  font: 600 11.5px var(--sans);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+.tpill {
+  font: 12.5px var(--sans);
+  color: var(--text-secondary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+.tpill:hover {
+  background: var(--surface-2);
+  color: var(--text-primary);
+  border-color: var(--text-secondary);
+}
+.tpill.active {
+  background: var(--text-primary);
+  color: var(--surface-1);
+  border-color: var(--text-primary);
+}
+.tpill .tc {
+  opacity: .65;
+  margin-left: 4px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* LEVEL 2: Selected Panel Header & Compact Scannable Rows */
+.l2-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+}
+.l2-head h2 {
+  font: 600 26px/1.15 var(--serif);
+  margin: 0;
+  color: var(--text-primary);
+}
+.l2-sub {
+  font: italic 16px/1.4 var(--serif);
+  color: var(--text-secondary);
+  margin: 3px 0 0;
+}
+.l2-actions {
+  display: flex;
+  gap: 6px;
+  font-family: var(--sans);
+}
+.mini-btn {
+  font: 12px var(--sans);
+  color: var(--text-secondary);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+.mini-btn:hover { background: var(--surface-2); color: var(--text-primary); }
+.mini-btn.active { background: var(--accent); color: var(--surface-1); border-color: var(--accent); }
+
+.group-hdr {
+  font: 600 11.5px var(--sans);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--gold);
+  margin: 18px 0 4px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.group-hdr:first-child { margin-top: 4px; }
+
+.rows {
+  border-top: 1px solid var(--text-primary);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-1);
+}
+
+.row-item {
+  border-bottom: 1px solid var(--grid);
+}
+.row-item:last-child { border-bottom: none; }
+
+.row-btn {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 14px minmax(170px, 230px) minmax(0, 1fr) auto;
+  gap: 6px 14px;
+  align-items: baseline;
+  transition: background-color .15s;
+}
+.row-btn:hover { background: var(--surface-2); }
+.row-item.open > .row-btn { background: var(--surface-0); }
+
+.chev {
+  font: 11px var(--sans);
+  color: var(--accent);
+  transition: transform .15s;
+  display: inline-block;
+}
+.row-item.open .chev { transform: rotate(90deg); }
+
+.r-topic {
+  font: 600 16px/1.3 var(--serif);
+  color: var(--text-primary);
+}
+.r-result {
+  font: 14px/1.4 var(--sans);
+  color: var(--text-secondary);
+}
+.r-result b {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.badges {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+.badge {
+  font: 600 10.5px var(--sans);
+  letter-spacing: .03em;
+  padding: 2px 7px;
+  border-radius: 2px;
+  background: var(--surface-2);
+  color: var(--text-secondary);
+}
+.badge.val {
+  background: var(--text-primary);
+  color: var(--surface-1);
+}
+.badge.gap {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid #d9b4ac;
+}
+.badge.ext {
+  background: #ede7d5;
+  color: #6b541d;
+}
+
+@media (max-width: 780px) {
+  .row-btn {
+    grid-template-columns: 14px 1fr auto;
+    gap: 3px 10px;
+  }
+  .r-result { grid-column: 2 / 4; }
+  .badges { grid-row: 1; grid-column: 3; }
+}
+
+/* LEVEL 3: Ultra-Terse Bullet Drawer */
+.drawer {
+  display: none;
+  padding: 10px 18px 14px 36px;
+  background: var(--surface-0);
+  border-top: 1px solid var(--grid);
+  border-left: 3px solid var(--accent);
+}
+.row-item.open .drawer { display: block; }
+
+.l3-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font: 14px/1.48 var(--sans);
+  color: var(--text-primary);
+}
+.l3-list li {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 10px;
+}
+.l3-list .lbl {
+  font: 600 11px/1.7 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--text-muted);
+}
+.l3-list .caveat { color: var(--accent); }
+
+@media (max-width: 600px) {
+  .l3-list li { grid-template-columns: 1fr; gap: 1px; }
+  .drawer { padding: 10px 12px 14px 16px; }
+}
+
+/* Compact Comparison Tables (only where comparing models/groups) */
+.tbl-wrap {
+  margin: 10px 0 8px;
+  overflow-x: auto;
+}
+table.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  font: 12.5px var(--sans);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+}
+table.cmp th, table.cmp td {
+  text-align: left;
+  padding: 5px 9px;
+  border-bottom: 1px solid var(--grid);
+  font-variant-numeric: tabular-nums;
+}
+table.cmp th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--surface-2);
+  font-size: 11.5px;
+}
+table.cmp tr:last-child td { border-bottom: none; }
+
+.l3-links {
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px solid var(--border);
+  font: 12.5px var(--sans);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--text-muted);
+}
+
+footer {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font: 14px/1.5 var(--serif);
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="mast">
+    <div class="meta">QA-DermEmb &middot; Architecture &amp; Experiment Map &middot; Dec 2026</div>
+    <h1>Questions as a Representation</h1>
+    <p class="sub">Interactive overview of the final pipeline, how each component connects, and every experimental check across Beta 1k and ISIC 10k</p>
+    <div class="rule">❦</div>
+  </header>
+
+  <nav class="tabs" aria-label="Project pages">
+    <div class="row">
+      <span class="here">Project Map</span>
+      <span class="sep">&middot;</span>
+      <a href="index.html">Validation Narrative (v4)</a>
+      <a href="index_v1_beta1000.html">Beta 1k Narrative (v1)</a>
+      <a href="literature.html">Literature Profiles</a>
+      <span class="sep">&middot;</span>
+      <a href="../PROJECT.md">PROJECT.md</a>
+      <a href="../FINDINGS.md">FINDINGS.md</a>
+      <a href="../reports/README.md">Reports</a>
+    </div>
+  </nav>
+
+  <!-- LEVEL 1: VISUAL DEPENDENCY DIAGRAM -->
+  <section aria-label="Pipeline dependency diagram">
+    <div class="sec-bar">
+      <span class="kicker">Level 1 &middot; Pipeline Dependency Map</span>
+      <span class="hint">Click any box to inspect its decisions and checks below</span>
+    </div>
+
+    <div class="ga dg" id="ga" role="group" aria-label="Project architecture diagram">
+      <div class="stack">
+        <button class="pn dash" data-box="q">
+          <div class="k"><span>Questions</span><span class="cnt" data-cnt="q"></span></div>
+          <div class="stat">120 <small>of 500 Qs</small></div>
+          <div class="s">Lasso-selected on Beta 1k; 34 topics + 1 isolated control Q</div>
+        </button>
+
+        <button class="pn" data-box="im">
+          <div class="k"><span>Images</span><span class="cnt" data-cnt="im"></span></div>
+          <div class="stat">7,000 + 1,500</div>
+          <div class="s">ISIC 10k train &amp; val, 10 subtypes (81% dermoscopy, 19% clinical)</div>
+        </button>
+      </div>
+
+      <button class="pn dash" data-box="lit">
+        <div class="k"><span>Literature</span><span class="cnt" data-cnt="lit"></span></div>
+        <div class="title">Clinical grounding (v5.1)</div>
+        <div class="s">6 papers &rarr; 93 records &middot; 196 aligned features across 3 matrices; graduating to <code>DermLitEmb</code></div>
+      </button>
+
+      <button class="pn" data-box="an">
+        <div>
+          <div class="k"><span>I &middot; Answers</span><span class="cnt" data-cnt="an"></span></div>
+          <div class="title">Claude Sonnet 5.5</div>
+          <div class="s">One prompt per topic (3.6 MP, 96% cache hit, $0.032/img). States P(yes) + confidence &rarr; Directional Score.</div>
+        </div>
+        <div>
+          <div class="stat">98% <small>self-agree</small></div>
+          <div class="s">Direct "malignant?" Q kept isolated (val AUROC 0.831)</div>
+        </div>
+      </button>
+
+      <button class="pn" data-box="app">
+        <div class="k"><span>I a &middot; Answerers</span><span class="cnt" data-cnt="app"></span></div>
+        <div class="s"><b>Sonnet 0.548</b> &middot; Qwen 0.511 &middot; SkinGPT-R1 0.458 (10-subtype val bal acc)</div>
+      </button>
+
+      <button class="pn" data-box="ten">
+        <div class="k"><span>II &middot; Primary Model</span><span class="cnt" data-cnt="ten"></span></div>
+        <div class="title">Ten-Subtype Ridge</div>
+        <div class="stat">0.548 <small>bal acc</small></div>
+        <div class="s">Top-3: <b>83.9%</b> &middot; Summed 2-class AUROC: <b>0.887</b> &middot; Naevus–melanoma: <b>0.926</b></div>
+      </button>
+
+      <button class="pn" data-box="two">
+        <div class="k"><span>III &middot; Reference &amp; Baselines</span><span class="cnt" data-cnt="two"></span></div>
+        <div class="stat">0.879 <small>AUROC</small></div>
+        <div class="s">2-class Ridge (95.4% sens / 55.0% spec @ 0.219); 10k vision baselines open</div>
+      </button>
+
+      <button class="pn dash" data-box="test">
+        <div class="k"><span>Held-Out Test</span><span class="cnt" data-cnt="test"></span></div>
+        <div class="stat">1,500 <small>untouched</small></div>
+        <div class="s">0 runs; ~$47.50 to score once after final freeze</div>
+      </button>
+
+      <button class="pn" data-box="imp">
+        <div class="k"><span>IV &middot; Importance</span><span class="cnt" data-cnt="imp"></span></div>
+        <div class="title">Feature drivers</div>
+        <div class="s">Per-subtype weights; graded "no" &amp; surrounding-skin ablations</div>
+      </button>
+
+      <button class="pn" data-box="cl">
+        <div class="k"><span>V &middot; Clusters</span><span class="cnt" data-cnt="cl"></span></div>
+        <div class="stat">6 of 7 <small>held on val</small></div>
+        <div class="s">33 answer clusters &rarr; 7 diagnostic shortlist + 47 rare signs</div>
+      </button>
+
+      <button class="pn" data-box="cs">
+        <div class="k"><span>VI &middot; Case Studies</span><span class="cnt" data-cnt="cs"></span></div>
+        <div class="title">Stress tests &amp; equity</div>
+        <div class="s">ISIC dark-skin gap (0 malig type VI) &middot; MSK 397 benign spec (51% vs 54%) &middot; Blind Stanford DDI setup ready &middot; Naevus vs melanoma check</div>
+      </button>
+
+      <svg class="edges" aria-hidden="true"></svg>
+    </div>
+
+    <div class="dg-legend">
+      <div class="items">
+        <span><i class="ln"></i>Main analysis flow &amp; side branches</span>
+        <span><i class="ln light"></i>Answer-only clustering / planned or pending links</span>
+      </div>
+      <span>Dashed boxes = input, active branch, or untouched test</span>
+    </div>
+  </section>
+
+  <!-- PLAIN-ENGLISH TOPIC PILLS (NO SEARCH) -->
+  <div class="topic-bar" id="topicBar" role="region" aria-label="Quick topic filters">
+    <span class="topic-label">Topics:</span>
+  </div>
+
+  <!-- LEVEL 2 & 3: COMPACT ROWS & TERSE BULLETS -->
+  <section aria-live="polite">
+    <div class="l2-head">
+      <div>
+        <div class="kicker" id="l2Kicker"></div>
+        <h2 id="l2Title"></h2>
+        <p class="l2-sub" id="l2Sub"></p>
+      </div>
+      <div class="l2-actions">
+        <button class="mini-btn" id="allBoxesBtn">Show all boxes</button>
+        <button class="mini-btn" id="expandBtn">Expand all</button>
+        <button class="mini-btn" id="collapseBtn">Collapse</button>
+      </div>
+    </div>
+
+    <div id="rowsHost"></div>
+  </section>
+
+  <footer>
+    <span>QA-DermEmb &middot; AbbasiLab, UCSF &middot; Figure-light project map (companion to <a href="index.html">index.html</a>)</span>
+    <span><a href="../WRAPUP_AUDIT.md">Conference Wrap-Up Audit</a> &middot; <a href="../AGENT_NEXT_STEPS.md">Worker-Agent Next Steps</a></span>
+  </footer>
+</main>
+
+<script>
+const BOXES = {
+  q:    { title: "Questions (500 → 120)", sub: "How the clinical question set was trimmed, checked for stability, and scoped." },
+  im:   { title: "Images & Data Splits", sub: "ISIC 10k scaling, patient/lesion leakage guards, modality mix, and tabled alternatives." },
+  an:   { title: "I · Answering & Scoring (Sonnet 5.5)", sub: "Prompt grouping, confidence-based scoring, image caching, budget, and control-question isolation." },
+  app:  { title: "I a · Answering Models Comparison", sub: "Claude Sonnet 5.5 vs Opus 5.5 vs local Qwen2.5-VL-7B and SkinGPT-R1." },
+  ten:  { title: "II · Ten-Subtype Ridge (Primary Model)", sub: "Classifier family selection, flat vs cascade, validation scores, and error anatomy." },
+  two:  { title: "III · Reference Model & Vision Baselines", sub: "Benign vs malignant cutoff calibration, SkinGPT-R1 embeddings, and open 10k baselines." },
+  imp:  { title: "IV · Feature Importance & Reliability", sub: "Topic correlation, low yes-rates ('doubtful no'), and surrounding-skin context." },
+  cl:   { title: "V · Question Clusters & Rare Signs", sub: "Diagnostic shortlist replication (6 of 7) and rarely affirmed dermoscopic criteria." },
+  cs:   { title: "VI · Case Studies & Stress Tests", sub: "Skin-tone equity on ISIC & MSK 397, tone proxies, Blind Stanford DDI, and naevus vs melanoma." },
+  lit:  { title: "Literature Grounding Branch (v5.1 → DermLitEmb)", sub: "6-paper canonical vector database (93 records, 196 aligned features), Qwen harness, and case-study plan." },
+  test: { title: "Held-Out Test Split & Wrap-Up", sub: "Untouched 1,500-image test split and remaining conference blockers." }
+};
+
+const TOPICS = [
+  { id: "all",       label: "By Diagram Box" },
+  { id: "splits",    label: "Data & splits" },
+  { id: "modality",  label: "Photo vs dermoscopy" },
+  { id: "questions", label: "Question selection" },
+  { id: "models",    label: "Model comparisons" },
+  { id: "features",  label: "Feature reliability" },
+  { id: "darkskin",  label: "Dark skin & clinical checks" },
+  { id: "cost",      label: "Cost & prompts" },
+  { id: "gaps",      label: "Open gaps" }
+];
+
+const ITEMS = [
+  // ---- QUESTIONS (q) ----
+  {
+    id: "q-trim", box: "q", topics: ["questions", "cost"],
+    topic: "Trimming 500 → 120 questions",
+    result: "Joint Lasso (120 Qs) matched all 446 clinical Qs on Beta 1k (<b>0.838 vs 0.839</b>) and cut API cost 75%.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Selected 120 questions via 10-subtype Lasso on Beta 1k (Q3_lasso120_10c); cluster medoids and univariate F-test tied random.",
+    numbers: "On 10k val (10-subtype bal acc): 120 Qs = 0.548, 60 Qs = 0.517, 27 Qs = 0.479.",
+    caveat: "Correlated questions substitute across folds (57/120 picked in ≥20/25 Beta folds), so this is one of several equivalent subsets.",
+    table: {
+      headers: ["Beta 1k Subset Method (2-Class AUROC)", "K = 27", "K = 60", "K = 120"],
+      rows: [
+        ["Joint Lasso → Ridge", "0.822", "0.832", "0.838 (all 446: 0.839)"],
+        ["Cluster medoids / F-test", "0.774 / 0.770", "0.792 / 0.789", "—"],
+        ["Random questions (5 draws)", "0.773", "0.795", "0.807"]
+      ]
+    },
+    links: [["S10 Trimmed Sets", "../reports/2026-11-15_ridge_final/README.md"], ["10k Val §4", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+  {
+    id: "q-control", box: "q", topics: ["questions", "models"],
+    topic: "Direct malignancy control question",
+    result: "'Is this a malignant lesion?' runs in an isolated prompt and is never a model feature (val AUROC <b>0.831 vs 0.879</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Kept DQC01 in its own single-question prompt solely as a zero-shot VLM benchmark.",
+    numbers: "Sonnet direct AUROC: 0.831 on 10k val (0.786 on Beta 1k). Local VLMs direct: Qwen 0.540, SkinGPT-R1 0.607 (near chance on 10k train).",
+    caveat: "Sonnet's direct P(yes) uses coarse discrete values, producing jagged threshold curves vs Ridge's smooth scores.",
+    links: [["API Pilot", "../reports/2026-11-11_api_pilot/README.md"], ["10k Val §4", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+
+  // ---- IMAGES (im) ----
+  {
+    id: "im-scale", box: "im", topics: ["splits"],
+    topic: "Beta 1k → ISIC 10k dataset scaling",
+    result: "Scaled from 1,000 balanced dev images to <b>7,000 train / 1,500 val / 1,500 untouched test</b> (10 subtypes).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Everything (models, cutoff, clusters) is fixed on 7k train; Beta 1k is archived as the development set.",
+    numbers: "Train counts range from 105 (inflammatory/infectious) to 1,056 per subtype; val inflammatory has n = 22 (sens CI 0.28–0.71).",
+    caveat: "Beta 1k sits inside the 7k training split, making 7k CV slightly optimistic for the 120-Q selection—so val/test are the unbiased readouts.",
+    links: [["10k Train Report", "../reports/2026-11-22_isic10k_train/README.md"], ["PROJECT.md", "../PROJECT.md"]]
+  },
+  {
+    id: "im-leak", box: "im", topics: ["splits"],
+    topic: "Patient, lesion & duplicate-image splits",
+    result: "0 lesions cross splits; removing the 396 shared-patient val images barely moves scores (<b>0.536 vs 0.548</b>; AUROC <b>0.879</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "All CV folds group by ISIC patient_id + perceptual hash duplicates (≤12 bits); shared-patient val/test images are tracked separately (D4 vs D4b).",
+    numbers: "33 near-duplicate pairs merged in 10k train; 200× shuffled-label sanity check on val gave chance (0.099 bal acc / 0.499 AUROC).",
+    caveat: "ISIC lacks patient_id on ~50% of images, so unrecorded same-patient lesions cannot be caught.",
+    links: [["S10 Leakage Controls", "../reports/2026-11-15_ridge_final/README.md"], ["10k Val §3–4", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+  {
+    id: "im-mod", box: "im", topics: ["modality", "gaps"],
+    topic: "Clinical photos vs dermoscopic images",
+    result: "19% of 10k images are non-dermoscopic, and clinical photos have half the specificity (~30% vs ~60%) — <b>not yet split on 10k val</b>.",
+    badge: "Gap on 10k", badgeCls: "gap",
+    decision: "Checked dermoscopy-only on Beta 1k (AUROC 0.824 vs 0.839; kept +0.04 over direct Sonnet), but not yet broken out in S19.",
+    numbers: "10k train+val mix: 6,903 dermoscopic (81%), 1,367 clinical (16%), 230 TBP tiles (3%). Val benign spec: 56% dermoscopic vs 32% clinical.",
+    caveat: "Must-fix for conference: report dermoscopic-only and clinical-only validation metrics + dermoscopy-only training ablation.",
+    links: [["S9 Metadata Audit", "../reports/2026-11-15_answer_structure/README.md"], ["Skin-Tone Modality Table", "../reports/2026-12-03_skintone_case_study/README.md"]]
+  },
+  {
+    id: "im-tabled", box: "im", topics: ["splits"],
+    topic: "MILK10k & patch-level grids (tabled)",
+    result: "MILK10k was superseded by ISIC 10k on Nov 22; 2×2/4×4/8×8 patch grids and relevance maps were tabled Nov 12.",
+    badge: "Tabled", badgeCls: "",
+    decision: "Focused rotation on whole-image classification, answering reliability, and stress tests first.",
+    numbers: "Patch code (G2–G8, S5 MIL) exists in repo but ran on 10 smoke images only.",
+    caveat: "Because patches were tabled, the contrast with Grad-CAM ('what vs where') is global, not spatially localized.",
+    links: [["PROJECT.md (Tabled)", "../PROJECT.md"]]
+  },
+
+  // ---- ANSWERS (an) ----
+  {
+    id: "an-mode", box: "an", topics: ["cost", "features"],
+    topic: "Topic prompts vs single-Q or all-in-one",
+    result: "Topic prompts keep <b>95.4%</b> Beta verdict agreement at <b>$0.032/img</b> (half of stateless); all-in-one collapsed independence.",
+    badge: "Pilot n=50", badgeCls: "ext",
+    decision: "Use one prompt per topic (34 prompts/img) for Sonnet; local models must run one question per prompt because Qwen drifts to 'No' in lists.",
+    numbers: "All-in-one halved yes-rate (6.9%) and spiked cross-topic correlation (0.41 vs 0.17). Stateless (n=20) halved within-topic excess correlation (0.30 → 0.16) at 2× cost ($0.054).",
+    caveat: "~Half of within-topic correlation in Sonnet answers is a shared-prompt effect (measured on n = 20).",
+    links: [["Pilot G Formats", "../reports/2026-11-22_pilotG_answer_formats/README.md"], ["Qwen Drift Smoke Test", "../reports/2026-10-27_smoke10/README.md"]]
+  },
+  {
+    id: "an-score", box: "an", topics: ["cost", "features"],
+    topic: "Dropping negations & Directional Score",
+    result: "Stated confidence reproduced Q + not-Q scores (<b>ρ = 0.96</b>) at half the cost; Directional edges raw P(yes) slightly on 10k (<b>0.548 vs 0.541</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Dropped negated pairs Nov 5; kept Directional Score = (2·P(yes) − 1) × confidence. Coherence Score (r = 0.98) added nothing.",
+    numbers: "Confidence correlated with 4-replicate stability (ρ = −0.72 to −0.79). On 10k val, P(yes) alone is −0.007 bal acc (CI −0.028 to +0.013).",
+    caveat: "Cross-image calibration of stated confidence is untested, and the 10-image Sonnet negation check (Plan C, ~$2.40) is unrun.",
+    links: [["Claude PoC Letter", "../reports/2026-10-30_claude_poc/letter.md"], ["10k Val §5", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+  {
+    id: "an-cost", box: "an", topics: ["cost", "modality"],
+    topic: "Image resolution, caching & API spend",
+    result: "Shrink-only up to 3.6 MP + 1-hour Batch caching (<b>96% hit rate</b>) answered all 8,500 train+val images for <b>$271.54</b>.",
+    badge: "10k Train+Val", badgeCls: "",
+    decision: "Send full detail up to Sonnet's 3.6 MP / 2,576 px cap; warm-up batch caches each image for prompts 2–34.",
+    numbers: "0 failed/resent requests across 8,500 images. Pre-Dec 1 spend: $483.67; post-Dec 1 reset spend: $52.11 / $500.",
+    caveat: "Local models receive 0.4 MP images (not 3.6 MP), a mild resolution asymmetry in the answerer comparison.",
+    links: [["10k Cost & Cache Audit", "../reports/2026-11-22_isic10k_train/README.md"]]
+  },
+
+  // ---- ANSWERING MODELS (app) ----
+  {
+    id: "app-cmp", box: "app", topics: ["models", "features"],
+    topic: "Sonnet vs Opus vs Qwen vs SkinGPT-R1",
+    result: "Claude contradicted itself on <b>3–5%</b> of pairs (vs 47–92% local) and leads 10k val: <b>Sonnet 0.548 > Qwen 0.511 > SkinGPT-R1 0.458</b>.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Chose Sonnet 5.5 over Opus (94% agreement at 60% cost, n=1) and over local VLMs. General Qwen beats derm-tuned SkinGPT-R1.",
+    numbers: "On 1,104 patient-disjoint val images, Qwen's gap shrinks to −0.021 (CI includes 0). Local 120-Q answers reach 0.848 / 0.836 AUROC despite near-chance direct answers.",
+    caveat: "50-image Opus check (~$22) is unrun; SkinGPT-R1's extra drop on the 396 shared-patient images (0.485 → 0.458) is unexplained.",
+    table: {
+      headers: ["Answering Pipeline (10k Val, n=1,500)", "10-Class Bal Acc", "2-Class AUROC", "Q/not-Q Contradiction"],
+      rows: [
+        ["Claude Sonnet 5.5 (topic, 3.6 MP)", "0.548 (0.511–0.581)", "0.879 (0.859–0.899)", "3–5% (Claude PoC)"],
+        ["Qwen2.5-VL-7B (stateless, 0.4 MP)", "0.511 (0.474–0.543)", "0.848 (0.826–0.870)", "78–92%"],
+        ["SkinGPT-R1 (stateless, 0.4 MP)", "0.458 (0.425–0.489)", "0.836 (0.812–0.859)", "47–61%"]
+      ]
+    },
+    links: [["10k Val §5", "../reports/2026-12-03_isic10k_validation/README.md"], ["Validation Page Appendix", "index.html"]]
+  },
+
+  // ---- TEN-SUBTYPE MODEL (ten) ----
+  {
+    id: "ten-val", box: "ten", topics: ["models", "splits"],
+    topic: "Frozen validation headline scores",
+    result: "10-subtype bal acc <b>0.548</b> (top-3 <b>83.9%</b>), summed malignancy AUROC <b>0.887</b>, naevus–melanoma <b>0.926</b>.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Models, cutoff, and cluster rules were locked in frozen_spec.md on training before scoring val once (outperforming 7k CV of 0.524).",
+    numbers: "Macro-F1: 0.501 (CI 0.472–0.527). Per-subtype sensitivity: 0.42 (indeterminate melanocytic) to 0.85 (benign vascular); OVR AUROC 0.845–0.979.",
+    caveat: "Three scratch debugging runs printed val numbers during S19 coding with zero post-hoc changes (disclosed in report). Target >0.90 AUROC is a hope, not a hard gate.",
+    table: {
+      headers: ["Sonnet Directional Metric", "7k Train CV", "1,500 Val (95% CI)", "1,104 Disjoint"],
+      rows: [
+        ["10-Subtype Bal Acc / Top-3", "0.524 / 84.0%", "0.548 (0.511–0.581) / 83.9%", "0.536 / 85.5%"],
+        ["2-Class AUROC (10-Class Sum / Ref)", "— / 0.873", "0.887 / 0.879", "0.882 / 0.879"],
+        ["Sens / Spec @ Frozen Cutoff (0.219)", "95% / 52.4%", "95.4% / 55.0%", "95.8% / 51.3%"],
+        ["Naevus vs Melanoma (10-Class)", "0.915", "0.926 (0.900–0.947)", "0.918"]
+      ]
+    },
+    links: [["10k Val Report", "../reports/2026-12-03_isic10k_validation/README.md"], ["Validation Page Ch. II", "index.html"]]
+  },
+  {
+    id: "ten-family", box: "ten", topics: ["models", "gaps"],
+    topic: "Why Ridge over MLP, RF, GBDT, Lasso?",
+    result: "On patient-grouped Beta 1k CV, Ridge led 2-class (<b>0.840</b>) and tied MLP on 10 subtypes (<b>0.479</b>) — <b>not yet re-run on 10k</b>.",
+    badge: "Beta 1k", badgeCls: "ext",
+    decision: "Picked Ridge for readable weights and top accuracy; validated S6 on synthetic null/planted data first. Tuned λ via 3-fold inner log loss (broad optimum λ = 20–100).",
+    numbers: "Beta 1k 10-class bal acc: Ridge 0.479, MLP 0.479, Elastic Net 0.471, Lasso 0.461, RF 0.456, GBDT 0.453. On 10k train, Lasso was 0.519 vs Ridge 0.524.",
+    caveat: "Must-fix on 10k: check MLP & GBDT at n = 7,000 to verify linear Ridge isn't leaving accuracy on the table.",
+    links: [["S6 Patient-Grouped Families", "../reports/2026-11-20_s6_patient_groups/README.md"], ["S8 Ridge Tuning", "../reports/2026-11-14_ridge_tuning/README.md"]]
+  },
+  {
+    id: "ten-flat", box: "ten", topics: ["models"],
+    topic: "Flat 10-class vs 2-stage cascade & 2-class",
+    result: "Flat 10-class beat the cascade (<b>0.48 vs 0.41–0.45</b>) and beats the dedicated 2-class model on malignancy (<b>0.887 vs 0.879</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Locked: unify the paper on the single 10-subtype Ridge model (0.887 summed AUROC) and retire the separate 2-class Reference Ridge.",
+    numbers: "Cascade Stage 1 misrouted ~43% of images on Beta 1k (bal acc 0.55–0.59).",
+    caveat: "Next: freeze the 95%-sensitivity cutoff specifically for the 10-subtype summed malignancy score on 7k training CV.",
+    links: [["Beta Classifiers", "../reports/2026-11-11_classifier_sonnet1000/README.md"], ["10k Val §4", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+  {
+    id: "ten-err", box: "ten", topics: ["models", "gaps"],
+    topic: "Error anatomy & OVR AUROC vs bal acc",
+    result: "Mean OVR AUROC is <b>0.896</b> vs <b>0.548</b> bal acc because look-alike classes compete (threshold tuning adds ≤2 pts).",
+    badge: "Needs 10k Port", badgeCls: "gap",
+    decision: "Dec 7 ad-hoc check confirmed it's class competition, not miscalibration; S11 lineage breakdown needs porting from Beta 1k to 10k val.",
+    numbers: "On Beta 1k, 69% of subtype errors stayed in the right lineage (melanocytic vs non-melanocytic), but only 25% stayed in the right malignancy group.",
+    caveat: "Must-fix: formalize the Dec 7 check and 10k validation lineage/malignancy confusion breakdown in a short report.",
+    links: [["Beta Error Anatomy (S11)", "../reports/2026-11-16_naevus_melanoma_subtypes/README.md"], ["PROJECT.md (Open Qs)", "../PROJECT.md"]]
+  },
+
+  // ---- REFERENCE & BASELINES (two) ----
+  {
+    id: "two-cut", box: "two", topics: ["cost", "models"],
+    topic: "Non-hindsight 95%-sensitivity cutoff",
+    result: "Fixing cutoff from training CV (<b>P ≥ 0.219</b>) avoided ~4 pts of hindsight inflation and hit <b>95.4% sens / 55.0% spec</b> on val.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Always select operating cutoff from training out-of-fold predictions and apply unchanged to held-out data.",
+    numbers: "Beta 1k S14 showed 41% honest spec vs 45% hindsight; trade-off curve is smooth across P = 0.15–0.30.",
+    caveat: "Currently calibrated on the 2-class reference model; replicate on the unified 10-subtype summed score.",
+    links: [["S14 Cutoffs Report", "../reports/2026-11-16_cutoffs/README.md"], ["10k Val §2", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+  {
+    id: "two-vis", box: "two", topics: ["models", "gaps"],
+    topic: "Vision baselines (PanDerm, SkinGPT, Qwen)",
+    result: "QA-Emb beat SkinGPT-R1 embeddings on Beta 1k (<b>0.843 vs 0.803–0.824</b>) — <b>zero vision baselines run on ISIC 10k yet</b>.",
+    badge: "Blocker on 10k", badgeCls: "gap",
+    decision: "Must-fix: run PanDerm/DermLIP vision probe + DermLIP 120-Q Concept Bottleneck (Plan E(c)) + Qwen/SkinGPT image embeddings on ISIC 10k ($0 API, local GPU).",
+    numbers: "Beta 1k 10-class models: QA-Emb 0.843 AUROC / 49% spec vs Vision Enc 0.824 / 39% vs Layer 28 0.803 / 38% (tied 10-class ~0.48).",
+    caveat: "SkinGPT-R1 zero-shot skipped reasoning due to a 1 tok/s bug (0.636 AUROC, 47% order agreement)—time-box fix to 1–2 hrs or drop row. Align solar lentigo taxonomy (OTHER vs FLAT_PIG) before candidate readouts.",
+    table: {
+      headers: ["Beta 1k 10-Subtype Benchmark", "2-Class AUROC", "Spec @ 95% Sens", "10-Class Bal Acc"],
+      rows: [
+        ["QA-Emb (Sonnet 446 Qs, Ridge)", "0.843", "49%", "0.48"],
+        ["SkinGPT-R1 Vision Enc (Layer 0)", "0.824", "39%", "0.48"],
+        ["SkinGPT-R1 Layer 28 (Main)", "0.803", "38%", "0.47"],
+        ["SkinGPT-R1 Zero-Shot (No Reasoning)", "0.636", "20%", "0.24"]
+      ]
+    },
+    links: [["S13 SkinGPT Benchmark", "../reports/2026-11-16_skingpt_benchmark/README.md"], ["WRAPUP_AUDIT.md", "../WRAPUP_AUDIT.md"]]
+  },
+
+  // ---- IMPORTANCE (imp) ----
+  {
+    id: "imp-doubt", box: "imp", topics: ["features", "gaps"],
+    topic: "Low yes-rates & graded 'no' signal",
+    result: "<b>309 of 446</b> Beta Qs (and half of top dark-skin false-alarm drivers) are affirmed <5% — classifiers exploit hesitant 'no's.",
+    badge: "Ablation Open", badgeCls: "gap",
+    decision: "Must-fix: run binary P(yes) ≥ 0.5 vs positive-only vs full Directional Score Ridge on 10k to separate detected features from continuous doubt.",
+    numbers: "No single question beats direct Sonnet (best alone: rough skin, AUROC 0.72). Revised 7-pt checklist drove MSK false alarms (+0.22) despite 1% vs 0% yes-rate.",
+    caveat: "Key interpretability risk: high weight does not automatically mean 'Sonnet saw the feature present.'",
+    links: [["S7 Question Importance", "../reports/2026-11-11_question_importance/README.md"], ["Skin-Tone Drivers", "../reports/2026-12-03_skintone_case_study/README.md"]]
+  },
+  {
+    id: "imp-context", box: "imp", topics: ["features", "gaps"],
+    topic: "Surrounding skin vs lesion-only cues",
+    result: "Sun damage, rough skin, and age cues carry top weights (and answers cluster by clinic, AMI 0.09); <b>lesion-only ablation unrun</b>.",
+    badge: "Ablation Open", badgeCls: "gap",
+    decision: "Must-fix: tag the 120 questions as lesion-intrinsic vs surrounding-skin/context and compare lesion-only Ridge on 10k val.",
+    numbers: "Cluster 10 ('visible demographic / age-related cues') has the highest summed Ridge weight (3.28) of any shortlisted cluster.",
+    caveat: "Sun damage is clinically relevant for AK/SCC, so separating valid risk context from clinic shortcuts matters for framing.",
+    links: [["S7 Importance", "../reports/2026-11-11_question_importance/README.md"], ["S9 Answer Structure", "../reports/2026-11-15_answer_structure/README.md"]]
+  },
+  {
+    id: "imp-dims", box: "imp", topics: ["features"],
+    topic: "Answer dimensionality & topic grouping",
+    result: "Same-topic Qs correlate at <b>r = 0.55</b> vs 0.10 across topics; <b>27 PCA components</b> beat shuffled noise (60 PCs = 90% variance).",
+    badge: "Beta 1k", badgeCls: "ext",
+    decision: "Wording similarity explains little (ρ = 0.13–0.17); Pilot G showed ~50% of within-topic correlation is shared prompting and ~50% real co-occurrence.",
+    numbers: "Special-sites topic (63 Qs) correlated at 0.75 internally yet carried only 2–6% of classifier importance.",
+    caveat: "Not re-run on 10k; transparently report the 50/50 prompt-sharing split from Pilot G.",
+    links: [["S9 Answer Structure", "../reports/2026-11-15_answer_structure/README.md"]]
+  },
+
+  // ---- CLUSTERS (cl) ----
+  {
+    id: "cl-short", box: "cl", topics: ["features", "questions"],
+    topic: "33 clusters → 7 diagnostic shortlist",
+    result: "<b>6 of 7</b> training-shortlisted clusters passed identical thresholds on validation (mean AUROC shift <b>−0.003</b>, rank r = 0.88).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Complete linkage on 1 − |ρ| (cut 0.6), named by most-present subtype, filtered by AUROC ≥ 0.65, ≥2% yes, agreement above chance ≥ 0.25, weight ≥ 1.5.",
+    numbers: "29/33 clusters kept their top subtype; 0 direction flips. Cluster 30 (scalloped border) missed 0.25 by 0.01 (0.24); Cluster 24 (dotted vessels) crossed at 0.27.",
+    caveat: "Re-clustering val from scratch gave ARI = 0.66 vs 0.86 for equal-sized train subsamples (cluster boundaries shift more than subtype links).",
+    table: {
+      headers: ["Shortlisted Cluster", "Named Subtype", "Train / Val AUROC", "Val Pass"],
+      rows: [
+        ["C27 · Vascular neoplasm", "Benign vascular", "0.926 / 0.951", "Yes"],
+        ["C14 · Prominent hyperkeratosis", "Malignant epidermal", "0.814 / 0.797", "Yes"],
+        ["C22 · Scaly erythematous plaques", "Malignant epidermal", "0.814 / 0.809", "Yes"],
+        ["C04 · Asymmetry / irregular / colours", "Malignant melanocytic", "0.810 / 0.806", "Yes"],
+        ["C30 · Scalloped / notched border", "Malignant melanocytic", "0.762 / 0.752", "No (0.24)"],
+        ["C13 · Citrine thickened skin", "Malignant epidermal", "0.750 / 0.730", "Yes"],
+        ["C10 · Demographic / age cues", "Indeterminate epidermal", "0.742 / 0.722", "Yes"]
+      ]
+    },
+    links: [["10k Val §1 & §6", "../reports/2026-12-03_isic10k_validation/README.md"], ["Validation Page Ch. V", "index.html"]]
+  },
+  {
+    id: "cl-rare", box: "cl", topics: ["features", "questions"],
+    topic: "Rarely affirmed dermoscopic signs (<5%)",
+    result: "47 rare findings tracked separately (30 train imgs to 5%); <b>16 of 18</b> testable strong subtype/cluster ties replicated on val.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Kept a dedicated rare-findings table so high-specificity dermoscopic criteria (regression, angulated lines, vascular neoplasm) aren't hidden by prevalence cuts.",
+    numbers: "30/47 had ≥20 affirmed validation images; vascular neoplasm = 84% benign vascular on its 330 'yes' training images.",
+    caveat: "Ultra-rare tail (<30 train images) remains too sparse to validate.",
+    links: [["10k Val §6 Rare", "../reports/2026-12-03_isic10k_validation/README.md"]]
+  },
+
+  // ---- CASE STUDIES (cs) ----
+  {
+    id: "cs-isic", box: "cs", topics: ["darkskin"],
+    topic: "ISIC dark-skin coverage limit",
+    result: "Val has <b>0 Fitzpatrick V–VI</b> images (3 type IV), and the entire ISIC Archive has only <b>37 malignancies</b> on IV–VI (0 on type VI).",
+    badge: "10k + Archive", badgeCls: "val",
+    decision: "Reported explicitly as a dataset limitation; ISIC cannot measure missed cancers (sensitivity) on dark skin.",
+    numbers: "Only 150/1,500 val images carry Fitzpatrick metadata (57% clinical photos from 4 clinics → lower 44% acc is modality/clinic, not skin type).",
+    caveat: "Requires external Stanford DDI for sensitivity on dark skin.",
+    links: [["Skin-Tone Case Study", "../reports/2026-12-03_skintone_case_study/README.md"], ["Validation Page Ch. VI", "index.html"]]
+  },
+  {
+    id: "cs-msk", box: "cs", topics: ["darkskin", "modality"],
+    topic: "Dark-skin false alarms (MSK 397 benigns)",
+    result: "Overall specificity matched controls (<b>51% IV–VI vs 54% controls</b>); modality dominated (~30% clinical vs ~60% derm), with a <b>Type VI derm lead (41%)</b>.",
+    badge: "MSK 397", badgeCls: "ext",
+    decision: "Answered 397 external disjoint benign lesions with Sonnet ($15.89) and scored with frozen models.",
+    numbers: "10-subtype model named 46% of IV–VI benigns 'indeterminate melanocytic' (vs 32% controls). Direct 'dark skin?' Q affirmed on only 24% of type VI (16% dermoscopy).",
+    caveat: "Type VI dermoscopic drop (−20 pts vs controls, CI −37 to 0) rests on only 10 patients (83 images): a lead, not a proven disparity.",
+    table: {
+      headers: ["Benign Group", "Images (Pts)", "All Spec", "Dermoscopic", "Clinical"],
+      rows: [
+        ["Val Benigns (ISIC 10k)", "527", "55%", "56%", "32%"],
+        ["Controls (Type I–II)", "100 (24)", "54%", "61%", "29%"],
+        ["Type IV / Type V", "100 / 97", "53% / 60%", "62% / 68%", "31% / 32%"],
+        ["Type VI", "100 (10)", "40%", "41% (n=83)", "35%"]
+      ]
+    },
+    links: [["Skin-Tone Case Study", "../reports/2026-12-03_skintone_case_study/README.md"]]
+  },
+  {
+    id: "cs-proxy", box: "cs", topics: ["darkskin", "modality"],
+    topic: "Failed skin-tone proxies (ITA & Q4_skintone8)",
+    result: "Both border ITA (<b>ρ = 0.07–0.09</b>) and 8 Sonnet tone Qs on 8.5k images (<b>ρ = 0.13</b>, $33.69) tracked image modality, not Fitzpatrick.",
+    badge: "Rejected", badgeCls: "",
+    decision: "Rejected both proxies—never used to stratify model scores.",
+    numbers: "Q4_skintone8 read 73% of dermoscopic images, 24% of clinical photos, and 2% of TBP tiles as type I–II (only 12/8,500 read as V–VI).",
+    caveat: "Useful Methods note: automated ITA/VLM skin-tone imputation breaks under mixed dermoscopy/clinical lighting.",
+    links: [["S23 8.5k Tone Reading", "../reports/2026-12-07_skintone_questions_train_val/README.md"]]
+  },
+  {
+    id: "cs-ddi", box: "cs", topics: ["darkskin", "gaps"],
+    topic: "Blind Stanford DDI setup (S22)",
+    result: "Local-only blind pipeline built & stand-in-tested for <b>656 biopsy-confirmed clinical photos</b> across I–VI; awaiting local GPU run.",
+    badge: "Ready to Run", badgeCls: "gap",
+    decision: "Runs Qwen + SkinGPT-R1 locally with raw data isolated outside repo (`/home/ntin/restricted/ddi/`) to honor DDI's RUA.",
+    numbers: "DDI has 49 / 74 / 48 malignancies in I–II / III–IV / V–VI (~35 min/model on local GPU).",
+    caveat: "Sonnet excluded unless Stanford grants API permission; all DDI photos are clinical (interpret relative tone gaps, not absolute levels). Disease map needs derm review.",
+    links: [["S22 DDI Blind Setup", "../reports/2026-12-07_ddi_blind/README.md"]]
+  },
+  {
+    id: "cs-nm", box: "cs", topics: ["darkskin", "models"],
+    topic: "Naevus vs melanoma (dermatologist check)",
+    result: "10-subtype model hits <b>0.926 AUROC</b> on 10k val (0.910 on Beta 1k, clearing 58% of naevi at 95% sens); excised naevi are harder (<b>0.81</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Read from the 10-subtype model (no separate pair model needed); kept as secondary row / supplement.",
+    numbers: "Beta 1k: in situ = invasive (0.92 each); atypical melanocytic scored cleanly in between (median 0.48 vs 0.15 naevus / 0.87 melanoma).",
+    caveat: "85/100 Beta naevi were unexcised ('easy' naevi); excised-vs-unexcised breakdown not yet repeated on 10k.",
+    links: [["S11 Naevus–Melanoma", "../reports/2026-11-16_naevus_melanoma_subtypes/README.md"]]
+  },
+
+  // ---- LITERATURE (lit) ----
+  {
+    id: "lit-status", box: "lit", topics: ["questions", "gaps"],
+    topic: "Literature database (v5.1) & case-study branch",
+    result: "6-paper v5.1 vector DB complete (<b>93 records, 1,302 study-group lesions, 196 aligned features</b>); ready to graduate <code>revamp_tmp</code> &rarr; <code>projects/DermLitEmb/</code>.",
+    badge: "v5.1 Ready", badgeCls: "val",
+    decision: "Dropped Claude Science (`canonical_profiles.csv` retired); built 3 column-aligned matrices (13 study groups, 22 cases, 58 priors) + local Qwen harness (`qwen_harness/`) for scaling.",
+    numbers: "712 verbatim notes (100% mapped across 198 ontology concepts). Heavy melanocytic skew: MEL 45, NEVUS 15, INDET_MEL 11 vs 1–4 records in the other 7 subtypes.",
+    caveat: "Run melanocytic positive-control case study now (keeping priors & Lallas Table 3 ORs separate from empirical study-group counts), while benchmarking Qwen to scale underrepresented subtypes.",
+    links: [["Subproject Handoff", "../projects/revamp_tmp/SUBPROJECT_HANDOFF.md"], ["Database Summary", "../projects/revamp_tmp/database/DATABASE_SUMMARY.md"], ["S16 Profiles Report", "../reports/2026-11-25_literature_profiles/README.md"]]
+  },
+
+  // ---- HELD-OUT TEST (test) ----
+  {
+    id: "test-lock", box: "test", topics: ["splits", "gaps", "cost"],
+    topic: "Untouched 1,500-image held-out test split",
+    result: "<b>0 runs</b> across all models; ~$47.50 for Sonnet (well within post-Dec 1 budget of $52 / $500).",
+    badge: "Untouched", badgeCls: "gap",
+    decision: "Score once, last—only after 10k vision baselines, modality split, interpretability ablations, and unified 10-subtype cutoff lock.",
+    numbers: "1,500 images total (1,122 strictly patient-disjoint + 378 shared-patient tracked separately).",
+    caveat: "Final unseen dataset for conference submission alongside local Blind DDI.",
+    links: [["Conference Audit", "../WRAPUP_AUDIT.md"], ["Agent Next Steps", "../AGENT_NEXT_STEPS.md"]]
+  }
+];
+
+const EDGES = [
+  ["q", "an", "solid"],
+  ["im", "an", "solid"],
+  ["lit", "q", "light"],
+  ["an", "ten", "solid"],
+  ["an", "two", "solid"],
+  ["an", "app", "solid"],
+  ["ten", "imp", "solid"],
+  ["ten", "cl", "solid"],
+  ["an", "cl", "light"],
+  ["ten", "cs", "solid"],
+  ["two", "cs", "solid"],
+  ["ten", "test", "light"]
+];
+
+// State
+let activeBox = "ten";
+let activeTopic = "all";
+let showAllBoxes = false;
+const openRows = new Set();
+
+const ga = document.getElementById("ga");
+const topicBar = document.getElementById("topicBar");
+const rowsHost = document.getElementById("rowsHost");
+const l2Kicker = document.getElementById("l2Kicker");
+const l2Title = document.getElementById("l2Title");
+const l2Sub = document.getElementById("l2Sub");
+const allBoxesBtn = document.getElementById("allBoxesBtn");
+
+function svgEl(tag, attrs = {}) {
+  const e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return e;
+}
+
+function drawEdges() {
+  const svg = ga.querySelector("svg.edges");
+  if (!svg || !ga.offsetWidth || getComputedStyle(svg).display === "none") return;
+  const R = ga.getBoundingClientRect();
+  const W = R.width, H = R.height;
+  const B = k => {
+    const r = ga.querySelector(`[data-box="${k}"]`).getBoundingClientRect();
+    return {
+      l: r.left - R.left, r: r.right - R.left,
+      t: r.top - R.top, b: r.bottom - R.top,
+      cx: (r.left + r.right) / 2 - R.left,
+      cy: (r.top + r.bottom) / 2 - R.top,
+      w: r.width, h: r.height
+    };
+  };
+
+  const ink2 = "#4d4840", muted = "#b5ad9c";
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.setAttribute("width", W);
+  svg.setAttribute("height", H);
+  svg.innerHTML = `<defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="${ink2}" stroke-width="1.6"/>
+    </marker>
+    <marker id="ahl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="${muted}" stroke-width="1.6"/>
+    </marker>
+  </defs>`;
+
+  const q = B("q"), im = B("im"), lit = B("lit"), an = B("an"), app = B("app");
+  const ten = B("ten"), two = B("two"), test = B("test"), imp = B("imp"), cl = B("cl"), cs = B("cs");
+  const mid34 = (ten.r + imp.l) / 2;
+  const mid23 = (an.r + ten.l) / 2;
+
+  const paths = {
+    "q>an":     `M${q.r},${q.cy} H${an.l}`,
+    "im>an":    `M${im.r},${im.cy} H${an.l}`,
+    "lit>q":    `M${lit.l + 14},${lit.t} V${im.b + 8} H${lit.l - 10} V${q.cy} H${q.l}`,
+    "an>ten":   `M${an.r},${ten.cy} H${ten.l}`,
+    "an>two":   `M${an.r},${two.cy} H${two.l}`,
+    "an>app":   `M${an.cx},${an.b} V${app.t}`,
+    "ten>imp":  `M${ten.r},${imp.cy} H${imp.l}`,
+    "ten>cl":   `M${ten.r},${cl.cy - 10} H${cl.l}`,
+    "an>cl":    `M${an.r},${ten.b + 11} H${mid23} H${mid34} V${cl.cy + 14} H${cl.l}`,
+    "ten>cs":   `M${ten.r},${ten.b - 10} H${mid34} V${cs.t + 28} H${cs.l}`,
+    "two>cs":   `M${two.r},${two.cy} H${cs.l}`,
+    "ten>test": `M${ten.l + 14},${ten.b} V${two.t - 8} H${ten.l - 16} V${test.cy} H${test.l}`
+  };
+
+  EDGES.forEach(([a, b, kind]) => {
+    const d = paths[`${a}>${b}`];
+    if (!d) return;
+    const isLight = kind === "light";
+    svg.appendChild(svgEl("path", {
+      d,
+      fill: "none",
+      stroke: isLight ? muted : ink2,
+      "stroke-width": isLight ? 1.3 : 1.6,
+      "stroke-dasharray": isLight ? "4 4" : "",
+      "marker-end": `url(#${isLight ? "ahl" : "ah"})`
+    }));
+  });
+}
+
+function renderTopicPills() {
+  topicBar.innerHTML = `<span class="topic-label">Meeting Topics:</span>`;
+  TOPICS.forEach(t => {
+    const count = t.id === "all" ? ITEMS.length : ITEMS.filter(x => x.topics.includes(t.id)).length;
+    const btn = document.createElement("button");
+    btn.className = `tpill${activeTopic === t.id ? " active" : ""}`;
+    btn.innerHTML = t.id === "all" ? t.label : `${t.label}<span class="tc">${count}</span>`;
+    btn.addEventListener("click", () => {
+      activeTopic = t.id;
+      if (t.id !== "all") showAllBoxes = false;
+      render();
+    });
+    topicBar.appendChild(btn);
+  });
+}
+
+function updateDiagram() {
+  const filtering = activeTopic !== "all";
+  ga.querySelectorAll(".pn[data-box]").forEach(btn => {
+    const b = btn.dataset.box;
+    const boxItems = ITEMS.filter(x => x.box === b);
+    const matched = filtering ? boxItems.filter(x => x.topics.includes(activeTopic)) : boxItems;
+    const isAct = !filtering && !showAllBoxes && activeBox === b;
+    btn.classList.toggle("active", isAct);
+    btn.classList.toggle("dimmed", filtering && matched.length === 0);
+    btn.setAttribute("aria-pressed", String(isAct));
+    const cnt = btn.querySelector(`[data-cnt="${b}"]`);
+    if (cnt) cnt.textContent = filtering ? `${matched.length}/${boxItems.length}` : `${boxItems.length}`;
+  });
+  allBoxesBtn.classList.toggle("active", showAllBoxes && !filtering);
+  allBoxesBtn.textContent = showAllBoxes ? "Single box view" : "Show all boxes";
+}
+
+function rowHTML(item) {
+  const isOpen = openRows.has(item.id);
+  let tbl = "";
+  if (item.table) {
+    const ths = item.table.headers.map(h => `<th>${h}</th>`).join("");
+    const trs = item.table.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("");
+    tbl = `<div class="tbl-wrap"><table class="cmp"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`;
+  }
+  const links = (item.links || []).map(([lbl, href]) => `<a href="${href}" target="_blank" rel="noopener">${lbl} &nearr;</a>`).join("");
+
+  return `
+    <div class="row-item${isOpen ? " open" : ""}" data-id="${item.id}">
+      <button class="row-btn" aria-expanded="${isOpen}">
+        <span class="chev" aria-hidden="true">&#9656;</span>
+        <span class="r-topic">${item.topic}</span>
+        <span class="r-result">${item.result}</span>
+        <span class="badges"><span class="badge ${item.badgeCls}">${item.badge}</span></span>
+      </button>
+      <div class="drawer">
+        <ul class="l3-list">
+          <li><span class="lbl">Decision</span><span>${item.decision}</span></li>
+          <li><span class="lbl">Key numbers</span><span>${item.numbers}</span></li>
+          <li><span class="lbl">10k / Caveat</span><span class="${item.badgeCls === 'gap' ? 'caveat' : ''}">${item.caveat}</span></li>
+        </ul>
+        ${tbl}
+        <div class="l3-links"><span>Sources:</span>${links}</div>
+      </div>
+    </div>
+  `;
+}
+
+function renderRows() {
+  const filtering = activeTopic !== "all";
+  const multi = filtering || showAllBoxes;
+  let items;
+
+  if (filtering) {
+    const tObj = TOPICS.find(x => x.id === activeTopic);
+    items = ITEMS.filter(x => x.topics.includes(activeTopic));
+    l2Kicker.textContent = `Level 2 & 3 · Topic Filter (${items.length} checks across pipeline)`;
+    l2Title.textContent = tObj.label;
+    l2Sub.textContent = "Matching checks across all diagram boxes. Click any row for concise bullets and report links.";
+  } else if (showAllBoxes) {
+    items = ITEMS;
+    l2Kicker.textContent = `Level 2 & 3 · Complete Project (${items.length} checks)`;
+    l2Title.textContent = "All Pipeline Components";
+    l2Sub.textContent = "Every major experimental check grouped by diagram box.";
+  } else {
+    const bObj = BOXES[activeBox];
+    items = ITEMS.filter(x => x.box === activeBox);
+    l2Kicker.textContent = `Level 2 & 3 · Selected Component (${items.length} ${items.length === 1 ? "check" : "checks"})`;
+    l2Title.textContent = bObj.title;
+    l2Sub.textContent = bObj.sub;
+  }
+
+  if (multi) {
+    let html = "";
+    Object.keys(BOXES).forEach(bk => {
+      const sub = items.filter(x => x.box === bk);
+      if (!sub.length) return;
+      html += `<div class="group-hdr">${BOXES[bk].title}</div><div class="rows">${sub.map(rowHTML).join("")}</div>`;
+    });
+    rowsHost.innerHTML = html;
+  } else {
+    rowsHost.innerHTML = `<div class="rows">${items.map(rowHTML).join("")}</div>`;
+  }
+
+  rowsHost.querySelectorAll(".row-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const el = btn.closest(".row-item");
+      const id = el.dataset.id;
+      if (openRows.has(id)) {
+        openRows.delete(id);
+        el.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+      } else {
+        openRows.add(id);
+        el.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+}
+
+function render() {
+  renderTopicPills();
+  updateDiagram();
+  renderRows();
+  requestAnimationFrame(drawEdges);
+}
+
+// Diagram clicks
+ga.querySelectorAll(".pn[data-box]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    activeBox = btn.dataset.box;
+    activeTopic = "all";
+    showAllBoxes = false;
+    render();
+    l2Title.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+});
+
+allBoxesBtn.addEventListener("click", () => {
+  activeTopic = "all";
+  showAllBoxes = !showAllBoxes;
+  render();
+});
+
+document.getElementById("expandBtn").addEventListener("click", () => {
+  rowsHost.querySelectorAll(".row-item").forEach(el => {
+    openRows.add(el.dataset.id);
+    el.classList.add("open");
+    el.querySelector(".row-btn").setAttribute("aria-expanded", "true");
+  });
+});
+
+document.getElementById("collapseBtn").addEventListener("click", () => {
+  rowsHost.querySelectorAll(".row-item").forEach(el => {
+    openRows.delete(el.dataset.id);
+    el.classList.remove("open");
+    el.querySelector(".row-btn").setAttribute("aria-expanded", "false");
+  });
+});
+
+if (window.ResizeObserver) new ResizeObserver(drawEdges).observe(ga);
+window.addEventListener("resize", drawEdges);
+render();
+</script>
+</body>
+</html>
