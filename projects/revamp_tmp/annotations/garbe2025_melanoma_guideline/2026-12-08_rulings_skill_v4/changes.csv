@@ -1,0 +1,18 @@
+id,column,was,now,reason
+all,occurrence,required,present,renamed in 70 notes
+N19,firmness,stated,hedged,"extra criterion, so optional stays; ""common"" is a hedge"
+N20,firmness,stated,hedged,"extra criterion, so optional stays; ""common"" is a hedge"
+N68,occurrence,optional,present,"""often eroded or bleeding"": description with a qualifier"
+N68,firmness,stated,hedged,"""often eroded or bleeding"": description with a qualifier"
+N69,occurrence,optional,present,"""often eroded or bleeding"": description with a qualifier"
+N69,firmness,stated,hedged,"""often eroded or bleeding"": description with a qualifier"
+N79,occurrence,optional,present,"""often with multiple colors and pale areas of regression"""
+N79,firmness,stated,hedged,"""often with multiple colors and pale areas of regression"""
+N80,occurrence,optional,present,"""often with multiple colors and pale areas of regression"""
+N80,firmness,stated,hedged,"""often with multiple colors and pale areas of regression"""
+N116,added,,"R2: asymmetry of structures (present, stated)",Added 2026-12-08: the opening sentence of the passage belongs to the list that is carried over.
+N117,added,,"R2: multiple colors (present, stated)",Added 2026-12-08: the opening sentence of the passage belongs to the list that is carried over.
+N118,added,,"R3: asymmetry of structures (absent, hedged)","""lacks most of"" the mentioned criteria; added 2026-12-08 on Nicole's ruling (review item 2)."
+N119,added,,"R3: multiple colors (absent, hedged)","""lacks most of"" the mentioned criteria; added 2026-12-08 on Nicole's ruling (review item 2)."
+N120,added,,"R4: asymmetry of structures (optional, hedged)",Added 2026-12-08 for consistency with review item 2; not ruled on by Nicole for this record.
+N121,added,,"R4: multiple colors (optional, hedged)",Added 2026-12-08 for consistency with review item 2; not ruled on by Nicole for this record.

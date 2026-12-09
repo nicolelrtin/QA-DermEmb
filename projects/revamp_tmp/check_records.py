@@ -1,7 +1,8 @@
-"""Mechanical checks for version 3 annotations (skill/lesion-record-annotation).
+"""Mechanical checks for annotations made with the skill (skill/lesion-record-annotation).
 
 Run from this folder:
-    ../../.venv/bin/python check_records.py                 # final tables, annotations/<paper>/v3/
+    ../../.venv/bin/python check_records.py                 # final tables of each paper's latest dated folder
+    ../../.venv/bin/python check_records.py --version 2026-12-04_reading_skill_v3   # an earlier set
     ../../.venv/bin/python check_records.py --stage reader  # the reader's tables before review
 
 Checks, per paper:
@@ -23,8 +24,9 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from versions import current, papers
+
 HERE = Path(__file__).parent
-VERSION = "v3"
 
 RECORD_COLS = ["record_id", "paper_id", "record_kind", "diagnosis_as_written", "class", "n_lesions",
                "part_of", "body_site", "patient", "rule_name", "rule_min_count", "quote", "location",
@@ -34,7 +36,7 @@ NOTE_COLS = ["note_id", "record_id", "feature_as_written", "occurrence", "firmne
              "source_quote", "location", "reader_comment"]
 KINDS = {"case", "study_group", "typical_presentation", "diagnostic_rule"}
 CLASSES = {"NEVUS", "DF", "VASC", "FLAT_PIG", "INDET_EPI", "INDET_MEL", "INFLAM", "BCC", "SCC", "MEL", "OTHER"}
-OCCURRENCE = {"required", "optional", "absent"}
+OCCURRENCE = {"present", "optional", "absent"}
 FIRMNESS = {"stated", "hedged"}
 HOW_SEEN = {"naked_eye", "clinical_imaging", "dermoscopy", "examination", "history", "depth_location"}
 CLINIC_VISIBLE = {"naked_eye", "clinical_imaging", "dermoscopy", "examination"}
@@ -161,7 +163,7 @@ def check_paper(folder, paper):
                 problems.append(f"note {nid}: k '{r['k']}' of n '{r['n']}'")
             else:
                 k, n = int(r["k"]), int(r["n"])
-                want = "absent" if k == 0 else "required" if k == n else "optional"
+                want = "absent" if k == 0 else "present" if k == n else "optional"
                 if r["occurrence"] != want:
                     problems.append(f"note {nid}: {k} of {n} should be '{want}', not '{r['occurrence']}'")
         if r["agreement"]:
@@ -178,14 +180,17 @@ def check_paper(folder, paper):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--stage", default="", help="subfolder of v3 to check, e.g. reader (default: the final tables)")
+    ap.add_argument("--stage", default="", help="subfolder to check, e.g. reader (default: the final tables)")
+    ap.add_argument("--version", default="", help="dated folder to check (default: each paper's latest)")
     ap.add_argument("papers", nargs="*", help="paper ids (default: all)")
     args = ap.parse_args()
     bad = 0
-    for folder in sorted((HERE / "annotations").iterdir()):
-        if not folder.is_dir() or (args.papers and folder.name not in args.papers):
+    for folder in papers(args.papers):
+        base = current(folder, args.version)
+        if base is None:
+            print(f"\n{folder.name}\n  no dated folder")
             continue
-        target = folder / VERSION / args.stage if args.stage else folder / VERSION
+        target = base / args.stage if args.stage else base
         print(f"\n{folder.name}  ({target.relative_to(HERE)})")
         if not (target / "notes.csv").exists():
             print("  not read yet")

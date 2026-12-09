@@ -1,18 +1,21 @@
-"""Apply a reviewer's verdicts to a reader's tables (version 3).
+"""Apply a reviewer's verdicts to a reader's tables.
 
-Run from this folder:  ../../.venv/bin/python apply_review.py [paper ids]
+Run from this folder:  ../../.venv/bin/python apply_review.py [--version <dated folder>] [paper ids]
 
-Reads   annotations/<paper>/v3/reader/records.csv, notes.csv
-        annotations/<paper>/v3/review/verdicts.csv   (see skill/lesion-record-annotation/REVIEWER.md)
-Writes  annotations/<paper>/v3/records.csv, notes.csv
+Works in each paper's latest dated folder, annotations/<paper>/<date>_<description>/ (see versions.py):
+Reads   reader/records.csv, notes.csv
+        review/verdicts.csv   (see skill/lesion-record-annotation/REVIEWER.md)
+Writes  records.csv, notes.csv
 
 keep leaves a row as it is; fix changes the named columns; delete removes the row.
 Deleting a record removes its notes. A record left with no clinic-visible note is removed.
 A row with no verdict is removed too (unsupported means deleted) and is reported.
 """
+import argparse
 import csv
-import sys
 from pathlib import Path
+
+from versions import current, papers
 
 HERE = Path(__file__).parent
 CLINIC_VISIBLE = {"naked_eye", "clinical_imaging", "dermoscopy", "examination"}
@@ -57,11 +60,13 @@ def apply(table, key, cols, verdicts, log):
     return out
 
 
-for folder in sorted((HERE / "annotations").iterdir()):
-    if not folder.is_dir() or (sys.argv[1:] and folder.name not in sys.argv[1:]):
-        continue
-    v3 = folder / "v3"
-    if not (v3 / "review" / "verdicts.csv").exists():
+ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+ap.add_argument("--version", default="", help="dated folder to work in (default: each paper's latest)")
+ap.add_argument("papers", nargs="*")
+args = ap.parse_args()
+for folder in papers(args.papers):
+    v3 = current(folder, args.version)
+    if v3 is None or not (v3 / "review" / "verdicts.csv").exists():
         continue
     _, vrows = read(v3 / "review" / "verdicts.csv")
     verdicts = {v["id"].strip(): v for v in vrows}

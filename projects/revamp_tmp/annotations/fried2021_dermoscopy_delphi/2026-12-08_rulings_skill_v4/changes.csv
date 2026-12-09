@@ -1,0 +1,5 @@
+id,column,was,now,reason
+all,occurrence,required,present,renamed in 94 notes
+N113,added,,"R1: Short fine telangiectasias (superficial BCC) (optional, share 0.88)","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides. Optional because the row limits the feature to a subtype."
+N114,added,,"R3: Surface scale (present, share 1.00)","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides."
+N115,added,,"R10: Sharp, cut off borders (scalloped/moth-eaten) (present, share 0.84)","Added 2026-12-08: the table's footnote says the row did not reach consensus, but its final share is above the paper's threshold of 70%; Nicole ruled that the share decides."

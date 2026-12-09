@@ -3,9 +3,8 @@
 Run from this folder:  ../../.venv/bin/python check_quotes.py
 Whitespace is collapsed before comparing; nothing else is forgiven.
 
-This script checks the first reading (2026-12-01, instructions beta 1), whose tables sit
-directly in annotations/<paper id>/. The version 3 tables in annotations/<paper id>/v3/
-are checked by check_records.py.
+This script checks the first reading only (instructions beta 1), whose tables are in
+annotations/<paper id>/2026-12-01_reading_beta1/. Later readings are checked by check_records.py.
 """
 import csv
 import re
@@ -13,6 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).parent
+FIRST = "2026-12-01_reading_beta1"
 RECORD_KINDS = {"case", "study_group", "typical_presentation"}
 VALUES = {"present", "absent", "k_of_n"}
 FIRMNESS = {"plain", "hedged"}
@@ -29,9 +29,9 @@ def rows(path):
         return list(csv.DictReader(f))
 
 
-for folder in sorted((HERE / "annotations").iterdir()):
-    paper = folder.name
-    if not folder.is_dir():
+for paper_folder in sorted((HERE / "annotations").iterdir()):
+    paper, folder = paper_folder.name, paper_folder / FIRST
+    if not paper_folder.is_dir():
         continue
     if not (folder / "notes.csv").exists():
         print(f"\n{paper}\n  not read yet")

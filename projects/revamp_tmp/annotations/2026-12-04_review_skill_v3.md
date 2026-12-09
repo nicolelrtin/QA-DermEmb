@@ -1,10 +1,10 @@
 # Version 3 re-reading: what to look at
 
-Written 2026-12-04 by Claude, after Nicole's hand review of the same day (`feedback.md`).
+Written 2026-12-04 by Claude, after Nicole's hand review of the same day (`2026-12-04_feedback_on_beta1.md`).
 
 **The question.** Do the new written instructions (`skill/lesion-record-annotation/SKILL.md`), a second reviewing agent (`REVIEWER.md`) and the mechanical checks remove the false and unsupported records Nicole found, on the same four papers?
 
-**What was run.** Each paper was read afresh by one reader agent that saw only the skill and the paper's text, then checked by one reviewer agent whose job was to find the passage behind each record and reject what it could not support. The results are in `annotations/<paper>/v3/` (`records.csv`, `notes.csv`, `vectors.csv`), beside the untouched tables of 2026-12-01. Ids below are the new version 3 ids unless they say "old".
+**What was run.** Each paper was read afresh by one reader agent that saw only the skill and the paper's text, then checked by one reviewer agent whose job was to find the passage behind each record and reject what it could not support. The results are in `annotations/<paper>/2026-12-04_reading_skill_v3/` (`records.csv`, `notes.csv`, `vectors.csv`), beside the untouched tables of 2026-12-01. Ids below are the new version 3 ids unless they say "old".
 
 **Short answer.** **Every specific correction in the feedback is now met or partly met; two are only partly met (both in Menzies 1996), and two of the Garbe 2025 corrections were met only on a second round**, after the skill was made to name the wording in question. All four papers pass the mechanical checks with no problems. You do not need to re-read the notes: the items that need your eye are listed at the end, 16 in all.
 
@@ -97,4 +97,4 @@ The 31 records hold the 112 consensus features; the 26 rejected features of the 
 15. **Menzies R11, N75 and N76.** The sentence in item 1 says "melanoma"; the notes sit under "invasive melanoma" with the telangiectases note. One record or two?
 16. **Fried R6, N23 and N24; R23, N86.** "Glomerular (coiled) blood vessels" and "Hairpin vessels, usually with whitish halo" open the continued Table 1 with no heading and were placed under squamous cell carcinoma; "Atypical fibrillar pattern" is printed like a heading and was placed under acral lentiginous melanoma. A glance at the printed table settles both.
 
-The reviewers' fuller lists, with smaller points left out here, are in `annotations/<paper>/v3/review/for_nicole.md`.
+The reviewers' fuller lists, with smaller points left out here, are in `annotations/<paper>/2026-12-04_reading_skill_v3/review/for_nicole.md`.

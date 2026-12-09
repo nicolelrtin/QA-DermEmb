@@ -1,0 +1,9 @@
+id,column,was,now,reason
+all,occurrence,required,present,renamed in 13 notes
+N77,occurrence,optional,present,"""often have maple leaf-like areas"" (review item 1)"
+N77,firmness,stated,hedged,"""often have maple leaf-like areas"" (review item 1)"
+N78,occurrence,optional,present,"""often have ... multiple blue/gray globules"" (review item 1)"
+N78,firmness,stated,hedged,"""often have ... multiple blue/gray globules"" (review item 1)"
+N75,record_id,R11,R14,"the sentence says ""melanoma"", not ""invasive melanoma"""
+N76,record_id,R11,R14,"the sentence says ""melanoma"", not ""invasive melanoma"""
+R14,added,,typical presentation: melanoma,holds N75 and N76

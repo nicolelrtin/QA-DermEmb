@@ -1,6 +1,6 @@
 # Reviewer checklist
 
-Version 3, 2026-12-04. Read `SKILL.md` in this folder first; this page assumes it.
+Version 4, 2026-12-08. Read `SKILL.md` in this folder first; this page assumes it.
 
 You are given one paper's text and a reader's `records.csv` and `notes.csv`. **Your one job is to find the passage behind each record and each note and to try to reject it.** You are not a second reader: do not add records or notes. Unsupported means deleted. When you cannot decide between keep and delete, choose delete and list the item as uncertain.
 
@@ -20,7 +20,7 @@ You are given one paper's text and a reader's `records.csv` and `notes.csv`. **Y
 4. **References resolved correctly** (rule 3)? The feature text must name the feature itself. For `resolved_reference`, check that `source_quote` is what the pointing sentence actually points to, and that every feature pointed to has its note, none extra. A quantified pointer ("lacks most of the mentioned criteria") is correctly recorded as one `absent`, `hedged` note per member of the list; do not delete these because the paper does not say which members.
 5. **Inherited without the paper saying so** (rule 4)? An `explicit_parent` note needs a sentence that explicitly carries the parent's features over. If the link is your inference or the reader's, delete. A sentence that adds to the parent's list for a subtype ("additional criteria ... are common in invasive melanoma") is an explicit link under rule 4, and the copied features keep the parent's occurrence and firmness.
 6. **Implied, not stated** (rule 5)? "Its absence argues against X" does not say X has it: delete.
-7. **Occurrence and firmness** follow the wording table of rule 7. Counts: `k` and `n` count lesions and match the text.
+7. **Occurrence and firmness** follow rule 7. A qualifying word ("often", "may", "usually") makes the note `hedged`; it does not make it `optional`. `optional` needs one of the four situations rule 7 lists. Counts: `k` and `n` count lesions and match the text.
 8. **One feature per note,** in the paper's words, not rewritten.
 
 ## Verdicts

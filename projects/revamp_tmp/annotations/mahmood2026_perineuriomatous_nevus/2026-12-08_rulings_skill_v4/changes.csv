@@ -1,0 +1,3 @@
+id,column,was,now,reason
+all,occurrence,required,present,renamed in 19 notes
+N24,occurrence,optional,present,"""can be seen at the edge of a dermatofibroma"""
