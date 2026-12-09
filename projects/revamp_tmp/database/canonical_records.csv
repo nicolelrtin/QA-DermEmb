@@ -1,0 +1,94 @@
+global_record_id,paper_id,record_id,record_kind,diagnosis_as_written,class,n_lesions,part_of_global,body_site,patient,rule_name,rule_min_count,location
+fried2021_dermoscopy_delphi::R1,fried2021_dermoscopy_delphi,R1,typical_presentation,Basal cell carcinoma,BCC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R10,fried2021_dermoscopy_delphi,R10,typical_presentation,Lichen planuswlike keratosis/benign lichenoid keratosis,OTHER,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R11,fried2021_dermoscopy_delphi,R11,typical_presentation,Hemangioma/angioma,VASC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R12,fried2021_dermoscopy_delphi,R12,typical_presentation,Angiokeratoma,VASC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R13,fried2021_dermoscopy_delphi,R13,typical_presentation,Dermatofibroma,DF,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R14,fried2021_dermoscopy_delphi,R14,typical_presentation,Clear cell acanthoma,OTHER,,,,,,,"Table 1 (continued), journal page 193"
+fried2021_dermoscopy_delphi::R15,fried2021_dermoscopy_delphi,R15,typical_presentation,Sebaceous hyperplasia,OTHER,,,,,,,"Table 1 (continued), journal page 193"
+fried2021_dermoscopy_delphi::R16,fried2021_dermoscopy_delphi,R16,typical_presentation,benign nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R17,fried2021_dermoscopy_delphi,R17,typical_presentation,Congenital melanocytic nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R18,fried2021_dermoscopy_delphi,R18,typical_presentation,Intradermal nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R19,fried2021_dermoscopy_delphi,R19,typical_presentation,Blue nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R2,fried2021_dermoscopy_delphi,R2,typical_presentation,Actinic keratosis,INDET_EPI,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R20,fried2021_dermoscopy_delphi,R20,typical_presentation,Spitz nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R21,fried2021_dermoscopy_delphi,R21,typical_presentation,Recurrent (persistent) nevi,NEVUS,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R22,fried2021_dermoscopy_delphi,R22,typical_presentation,Melanoma,MEL,,,,,,,"Table 2, journal page 193"
+fried2021_dermoscopy_delphi::R23,fried2021_dermoscopy_delphi,R23,typical_presentation,Acral lentiginous melanoma,MEL,,,,,,,"Table 2 (continued), journal page 194"
+fried2021_dermoscopy_delphi::R24,fried2021_dermoscopy_delphi,R24,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,,,head/neck,,,,"Table 2 (continued), journal page 194"
+fried2021_dermoscopy_delphi::R25,fried2021_dermoscopy_delphi,R25,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,,,,,,,"Table 2 (continued), journal page 194"
+fried2021_dermoscopy_delphi::R26,fried2021_dermoscopy_delphi,R26,typical_presentation,acral nevi,NEVUS,,,acral,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R27,fried2021_dermoscopy_delphi,R27,typical_presentation,Nevus of the nail,NEVUS,,,nail,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R28,fried2021_dermoscopy_delphi,R28,typical_presentation,Lentigo of the nail (melanotic macule of the nail),FLAT_PIG,,,nail,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R29,fried2021_dermoscopy_delphi,R29,typical_presentation,Melanoma of the nail,MEL,,,nail,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R3,fried2021_dermoscopy_delphi,R3,typical_presentation,Pigmented actinic keratosis,INDET_EPI,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R30,fried2021_dermoscopy_delphi,R30,typical_presentation,Subungual hemorrhage,OTHER,,,nail,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R31,fried2021_dermoscopy_delphi,R31,typical_presentation,Scabies,INFLAM,,,,,,,"Table 3, journal page 194"
+fried2021_dermoscopy_delphi::R4,fried2021_dermoscopy_delphi,R4,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R5,fried2021_dermoscopy_delphi,R5,typical_presentation,Keratoacanthoma,SCC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R6,fried2021_dermoscopy_delphi,R6,typical_presentation,Squamous cell carcinoma,SCC,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R7,fried2021_dermoscopy_delphi,R7,typical_presentation,Solar lentigo,OTHER,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R8,fried2021_dermoscopy_delphi,R8,typical_presentation,Simple lentigo (lentigo simplex),NEVUS,,,,,,,"Table 1, journal page 192"
+fried2021_dermoscopy_delphi::R9,fried2021_dermoscopy_delphi,R9,typical_presentation,Seborrheic keratosis,OTHER,,,,,,,"Table 1, journal page 192"
+garbe2025_melanoma_guideline::R1,garbe2025_melanoma_guideline,R1,typical_presentation,melanoma,MEL,,,,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R10,garbe2025_melanoma_guideline,R10,typical_presentation,Nodular melanoma (NM),MEL,,,,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R101,garbe2025_melanoma_guideline,R101,diagnostic_rule,melanoma,MEL,,,,,ABCDE criteria,1,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R12,garbe2025_melanoma_guideline,R12,case,Lentigo maligna melanoma,MEL,1,,on the face,,,,Fig. 2A
+garbe2025_melanoma_guideline::R13,garbe2025_melanoma_guideline,R13,case,Superficial spreading melanoma,MEL,1,,on the dorsum,,,,Fig. 2B
+garbe2025_melanoma_guideline::R14,garbe2025_melanoma_guideline,R14,case,Nodular melanoma,MEL,1,,on the upper anterior trunk,,,,Fig. 2C
+garbe2025_melanoma_guideline::R15,garbe2025_melanoma_guideline,R15,case,Acral lentiginous melanoma in situ,MEL,1,,of the sole,,,,Fig. 3A
+garbe2025_melanoma_guideline::R16,garbe2025_melanoma_guideline,R16,case,Acral lentiginous melanoma of the nail,MEL,1,,nail,,,,Fig. 3B
+garbe2025_melanoma_guideline::R17,garbe2025_melanoma_guideline,R17,case,Mucosal melanoma,MEL,1,,in the genitalia,,,,Fig. 3C
+garbe2025_melanoma_guideline::R2,garbe2025_melanoma_guideline,R2,typical_presentation,invasive melanoma,MEL,,,,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R4,garbe2025_melanoma_guideline,R4,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,,,"ear, nose, and face",,,,"p. 10, section 7.3 Subtypes of melanoma"
+garbe2025_melanoma_guideline::R5,garbe2025_melanoma_guideline,R5,typical_presentation,acral melanoma (ALM),MEL,,,palmoplantar (volar) or subungual,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R6,garbe2025_melanoma_guideline,R6,typical_presentation,lentigo maligna melanoma (LMM),MEL,,,sun-damaged body-areas; face,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R7,garbe2025_melanoma_guideline,R7,typical_presentation,Subungual melanoma,MEL,,,,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R8,garbe2025_melanoma_guideline,R8,typical_presentation,Mucosal melanoma,MEL,,,,,,,"p. 7, section 7.1 Clinical and dermatoscopic diagnosis"
+garbe2025_melanoma_guideline::R9,garbe2025_melanoma_guideline,R9,typical_presentation,superficial spreading melanoma (SSM),MEL,,,,,,,"p. 10, section 7.3 Subtypes of melanoma"
+lallas2018_melanoma_in_situ_criteria::R1,lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,325,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R10,lallas2018_melanoma_in_situ_criteria,R10,typical_presentation,invasive melanoma,MEL,,,,,,,"p. 4, Results (MIS vs Invasive Melanoma)"
+lallas2018_melanoma_in_situ_criteria::R11,lallas2018_melanoma_in_situ_criteria,R11,typical_presentation,melanoma,MEL,,,,,,,"p. 4, Results (Univariate and Multivariable Analyses)"
+lallas2018_melanoma_in_situ_criteria::R12,lallas2018_melanoma_in_situ_criteria,R12,typical_presentation,melanomas with a lentiginous growth pattern,MEL,,,sun-damaged skin,,,,"p. 5, Discussion"
+lallas2018_melanoma_in_situ_criteria::R13,lallas2018_melanoma_in_situ_criteria,R13,case,melanoma,MEL,1,,,,,,"p. 5, Figure 2D"
+lallas2018_melanoma_in_situ_criteria::R2,lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,312,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R3,lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,262,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R4,lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,67,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R5,lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,91,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R6,lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,26,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R7,lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,100,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R8,lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,102,,,,,,"p. 3, Table 2"
+lallas2018_melanoma_in_situ_criteria::R9,lallas2018_melanoma_in_situ_criteria,R9,typical_presentation,melanoma in situ,MEL,,,,,,,"p. 6, Conclusions"
+mahmood2026_perineuriomatous_nevus::R1,mahmood2026_perineuriomatous_nevus,R1,case,perineuriomatous melanocytic nevus,NEVUS,1,,extensor surface of the right mid-forearm,73-year-old man,,,"page 2, section 2.1 Clinical Examination"
+mahmood2026_perineuriomatous_nevus::R2,mahmood2026_perineuriomatous_nevus,R2,typical_presentation,perineuriomatous melanocytic nevus,NEVUS,,,,,,,"page 8, Table 1"
+mahmood2026_perineuriomatous_nevus::R3,mahmood2026_perineuriomatous_nevus,R3,typical_presentation,dermatofibroma,DF,,,,,,,"page 7, section 3.4 Differential Diagnosis"
+menzies1996_featureless_melanoma::R1,menzies1996_featureless_melanoma,R1,diagnostic_rule,invasive melanoma,MEL,,,,,Method of Diagnosis of Invasive Melanoma,1,Table 2
+menzies1996_featureless_melanoma::R10,menzies1996_featureless_melanoma,R10,case,superficial spreading melanoma,MEL,1,menzies1996_featureless_melanoma::R4,,,,,"Figure 2, right"
+menzies1996_featureless_melanoma::R101,menzies1996_featureless_melanoma,R101,typical_presentation,primary melanomas,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R102,menzies1996_featureless_melanoma,R102,typical_presentation,locally recurrent cutaneous melanoma,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R103,menzies1996_featureless_melanoma,R103,typical_presentation,hypomelanotic nodular melanomas,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R104,menzies1996_featureless_melanoma,R104,typical_presentation,superficial spreading melanoma,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R11,menzies1996_featureless_melanoma,R11,typical_presentation,pigmented basal cell carcinomas,BCC,,,,,,,Comment
+menzies1996_featureless_melanoma::R12,menzies1996_featureless_melanoma,R12,typical_presentation,melanoma,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R13,menzies1996_featureless_melanoma,R13,typical_presentation,invasive melanomas,MEL,,,,,,,Comment
+menzies1996_featureless_melanoma::R14,menzies1996_featureless_melanoma,R14,typical_presentation,common dermal nevi,NEVUS,,,,,,,Comment
+menzies1996_featureless_melanoma::R2,menzies1996_featureless_melanoma,R2,study_group,featureless melanomas,MEL,9,,,,,,Results
+menzies1996_featureless_melanoma::R3,menzies1996_featureless_melanoma,R3,study_group,pigmented featureless melanomas,MEL,6,menzies1996_featureless_melanoma::R2,,,,,Results
+menzies1996_featureless_melanoma::R4,menzies1996_featureless_melanoma,R4,study_group,hypomelanotic featureless melanomas,MEL,3,menzies1996_featureless_melanoma::R2,,,,,Results
+menzies1996_featureless_melanoma::R5,menzies1996_featureless_melanoma,R5,case,early invasive superficial spreading melanoma arising in a dysplastic compound nevus,MEL,1,menzies1996_featureless_melanoma::R3,,,,,"Figure 1, left"
+menzies1996_featureless_melanoma::R6,menzies1996_featureless_melanoma,R6,case,early invasive melanoma arising from a dysplastic junctional nevus,MEL,1,menzies1996_featureless_melanoma::R3,,,,,"Figure 1, center"
+menzies1996_featureless_melanoma::R7,menzies1996_featureless_melanoma,R7,case,superficial spreading melanoma,MEL,1,menzies1996_featureless_melanoma::R3,,,,,"Figure 1, right"
+menzies1996_featureless_melanoma::R8,menzies1996_featureless_melanoma,R8,case,superficial spreading melanoma with large nodular component,MEL,1,menzies1996_featureless_melanoma::R4,,,,,"Figure 2, left"
+menzies1996_featureless_melanoma::R9,menzies1996_featureless_melanoma,R9,case,invasive melanoma arising in a dysplastic compound nevus,MEL,1,menzies1996_featureless_melanoma::R4,,,,,"Figure 2, center"
+pusiol2015_meltump_case_series::R1,pusiol2015_meltump_case_series,R1,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,8,,,,,,p.187 Results
+pusiol2015_meltump_case_series::R10,pusiol2015_meltump_case_series,R10,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R1,left scalp,M 14,,,p.188 Figure 8 legend [case 6]
+pusiol2015_meltump_case_series::R11,pusiol2015_meltump_case_series,R11,typical_presentation,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,,,,,,,p.188 Discussion
+pusiol2015_meltump_case_series::R12,pusiol2015_meltump_case_series,R12,typical_presentation,melanoma,MEL,,,,,,,p.193 Discussion
+pusiol2015_meltump_case_series::R2,pusiol2015_meltump_case_series,R2,study_group,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,5,pusiol2015_meltump_case_series::R1,,,,,p.187 Results
+pusiol2015_meltump_case_series::R3,pusiol2015_meltump_case_series,R3,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R1,Left side,M 19,,,p.186 Figure 1 legend [case 1]
+pusiol2015_meltump_case_series::R4,pusiol2015_meltump_case_series,R4,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R1,Trunk,M 54,,,p.186 Figure 2 legend [case 3]
+pusiol2015_meltump_case_series::R5,pusiol2015_meltump_case_series,R5,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R2,Back,M 68,,,p.186 Figure 3 legend [case 4]
+pusiol2015_meltump_case_series::R6,pusiol2015_meltump_case_series,R6,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R2,Right side,F 17,,,p.187 Figure 4 legend [case 7]
+pusiol2015_meltump_case_series::R7,pusiol2015_meltump_case_series,R7,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R2,Left shoulder,F 21,,,p.187 Figure 5 legend [case 12]
+pusiol2015_meltump_case_series::R8,pusiol2015_meltump_case_series,R8,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R2,Left thigh,M 38,,,p.187 Figure 6 legend [case 13]
+pusiol2015_meltump_case_series::R9,pusiol2015_meltump_case_series,R9,case,melanocytic tumor of uncertain malignant potential (MELTUMP),INDET_MEL,1,pusiol2015_meltump_case_series::R2,Right shoulder,F 49,,,p.188 Figure 7 legend [case 14]

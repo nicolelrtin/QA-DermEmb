@@ -1,0 +1,1959 @@
+{
+  "schema_version": "1.0",
+  "generated_date": "2026-12-09",
+  "description": "Canonical dermatology feature synonym registry bridging verbatim extracted literature features (notes.csv) to standardized readable concepts.",
+  "categories": [
+    "global_pattern",
+    "pigment_network",
+    "dots_globules_clods",
+    "streaks_lines",
+    "blotches_pigmentation",
+    "regression",
+    "vascular",
+    "keratin_follicular",
+    "color",
+    "border_shape_symmetry",
+    "size_elevation_surface",
+    "nail_special_site",
+    "palpation_exam",
+    "history_evolution",
+    "depth_location",
+    "other"
+  ],
+  "concepts": {
+    "reticular_global_pattern": {
+      "display_name": "Reticular global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Predominant honeycombed grid-like pigment network across the lesion.",
+      "raw_features": [
+        "reticular global dermoscopic pattern",
+        "Reticular network",
+        "Diffuse reticular network"
+      ]
+    },
+    "patchy_reticular_pattern": {
+      "display_name": "Patchy reticular pattern",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Discontinuous or focal patches of pigment network.",
+      "raw_features": [
+        "Patchy reticular network"
+      ]
+    },
+    "peripheral_network_central_globules": {
+      "display_name": "Peripheral reticular network with central globules",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Peripheral pigment network surrounding centrally clustered globules.",
+      "raw_features": [
+        "Peripheral reticular network with central globules"
+      ]
+    },
+    "peripheral_network_central_hyperpigmentation": {
+      "display_name": "Peripheral reticular network with central hyperpigmentation",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Peripheral pigment network with darker central structureless pigmentation.",
+      "raw_features": [
+        "Peripheral reticular network with central hyperpigmentation"
+      ]
+    },
+    "peripheral_network_central_hypopigmentation": {
+      "display_name": "Peripheral reticular network with central hypopigmentation",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Peripheral pigment network surrounding a paler central area.",
+      "raw_features": [
+        "Peripheral reticular network with central hypopigmentation"
+      ]
+    },
+    "central_network_peripheral_globules": {
+      "display_name": "Central network with peripheral globules",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Central pigment network surrounded by a rim of peripheral globules.",
+      "raw_features": [
+        "Central network with evenly distributed peripheral globules"
+      ]
+    },
+    "symmetric_uniform_network": {
+      "display_name": "Symmetric uniform pigment network",
+      "category": "global_pattern",
+      "parent_concept": "reticular_global_pattern",
+      "clinical_gloss": "Evenly distributed, symmetric pigment network typical of benign nevi.",
+      "raw_features": [
+        "Symmetric with uniform pigment network"
+      ]
+    },
+    "globular_global_pattern": {
+      "display_name": "Globular global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Predominant pattern of aggregated round or oval globules/clods.",
+      "raw_features": [
+        "globular global dermoscopic pattern",
+        "Globular pattern"
+      ]
+    },
+    "cobblestone_globular_pattern": {
+      "display_name": "Cobblestone / globular pattern",
+      "category": "global_pattern",
+      "parent_concept": "globular_global_pattern",
+      "clinical_gloss": "Large polygonal closely packed globules resembling cobblestones.",
+      "raw_features": [
+        "Cobblestone pattern/globular pattern"
+      ]
+    },
+    "homogeneous_global_pattern": {
+      "display_name": "Homogeneous global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Diffuse structureless pigmentation without network or prominent globules.",
+      "raw_features": [
+        "homogeneous global dermoscopic pattern",
+        "Homogenous pattern"
+      ]
+    },
+    "starburst_global_pattern": {
+      "display_name": "Starburst global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Radial streaks or tiered peripheral globules arranged symmetrically like a starburst.",
+      "raw_features": [
+        "starburst global dermoscopic pattern",
+        "Starburst pattern (with tiered globules/streaks) (radial streaming)"
+      ]
+    },
+    "multicomponent_global_pattern": {
+      "display_name": "Multicomponent global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Combination of three or more distinct dermoscopic structural patterns.",
+      "raw_features": [
+        "multicomponent global dermoscopic pattern",
+        "multicomponent global pattern",
+        "Multicomponent pattern",
+        "multicomponent pattern"
+      ]
+    },
+    "symmetric_multicomponent_pattern": {
+      "display_name": "Symmetric multicomponent pattern",
+      "category": "global_pattern",
+      "parent_concept": "multicomponent_global_pattern",
+      "clinical_gloss": "Multiple structural patterns arranged symmetrically within the lesion.",
+      "raw_features": [
+        "Symmetric multicomponent pattern"
+      ]
+    },
+    "two_component_pattern": {
+      "display_name": "Two-component pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Two distinct structural components arranged across the lesion.",
+      "raw_features": [
+        "Two-component pattern"
+      ]
+    },
+    "nonspecific_global_pattern": {
+      "display_name": "Nonspecific global pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Featureless or ambiguous global pattern lacking specific structural criteria.",
+      "raw_features": [
+        "nonspecific global dermoscopic pattern"
+      ]
+    },
+    "vascular_global_pattern": {
+      "display_name": "Vascular global pattern (pink homogeneous)",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Predominantly vascular global pattern with pink homogeneous background and dotted vessels.",
+      "raw_features": [
+        "Vascular pattern (pink homogenous with dotted vessels)"
+      ]
+    },
+    "parallel_furrow_pattern": {
+      "display_name": "Parallel furrow pattern",
+      "category": "global_pattern",
+      "parent_concept": "acral_pattern",
+      "clinical_gloss": "Benign acral pigmentation aligned along the skin surface furrows.",
+      "raw_features": [
+        "Parallel furrow pattern (with pattern variations including single line, double line, single dotted line, double dotted line)"
+      ]
+    },
+    "latticelike_pattern": {
+      "display_name": "Lattice-like acral pattern",
+      "category": "global_pattern",
+      "parent_concept": "acral_pattern",
+      "clinical_gloss": "Parallel furrow pigment lines bridged by perpendicular lines across ridges.",
+      "raw_features": [
+        "Latticelike pattern"
+      ]
+    },
+    "fibrillar_pattern": {
+      "display_name": "Fibrillar pattern (acral)",
+      "category": "global_pattern",
+      "parent_concept": "acral_pattern",
+      "clinical_gloss": "Dense fine parallel filamentous pigment lines crossing dermatoglyphics on weight-bearing soles.",
+      "raw_features": [
+        "Fibrillar pattern (soles only)"
+      ]
+    },
+    "atypical_fibrillar_pattern": {
+      "display_name": "Atypical fibrillar pattern",
+      "category": "global_pattern",
+      "parent_concept": "fibrillar_pattern",
+      "clinical_gloss": "Irregularly distributed, uneven fibrillar streaks characteristic of acral melanoma.",
+      "raw_features": [
+        "Atypical fibrillar pattern"
+      ]
+    },
+    "parallel_ridge_pattern": {
+      "display_name": "Parallel ridge pattern",
+      "category": "global_pattern",
+      "parent_concept": "acral_pattern",
+      "clinical_gloss": "Broad band-like pigmentation on the surface ridges of acral skin.",
+      "raw_features": [
+        "Parallel ridge pattern",
+        "parallel ridge pattern",
+        "characteristic pattern ridge pattern"
+      ]
+    },
+    "peas_in_a_pod_pattern": {
+      "display_name": "Peas-in-a-pod acral pattern",
+      "category": "global_pattern",
+      "parent_concept": "acral_pattern",
+      "clinical_gloss": "Parallel furrow pattern accompanied by globules aligned along the ridges.",
+      "raw_features": [
+        "Peas in a pod pattern (parallel furrow + globules on ridges) (congenital nevi)"
+      ]
+    },
+    "acral_pattern": {
+      "display_name": "Acral dermoscopic pattern",
+      "category": "global_pattern",
+      "parent_concept": null,
+      "clinical_gloss": "Parent grouping for volar ridge, furrow, lattice, and fibrillar acral patterns.",
+      "raw_features": []
+    },
+    "homogeneous_brown_tan_area": {
+      "display_name": "Homogeneous brown/tan area",
+      "category": "global_pattern",
+      "parent_concept": "homogeneous_global_pattern",
+      "clinical_gloss": "Structureless uniform light-to-medium brown background or regional pigmentation.",
+      "raw_features": [
+        "Homogenous (structureless) brown/tan pigmentation",
+        "Homogenous brown background coloration",
+        "Homogenous light brown pigmentation",
+        "brown homogeneous area at the periphery of the nodule"
+      ]
+    },
+    "homogeneous_tan_brown_blue_pink": {
+      "display_name": "Homogeneous tan/brown/blue/pink area",
+      "category": "global_pattern",
+      "parent_concept": "homogeneous_global_pattern",
+      "clinical_gloss": "Structureless acral or nevus pigmentation in tan, brown, blue, or pink hues.",
+      "raw_features": [
+        "Homogenous (tan, brown, blue, or pink)"
+      ]
+    },
+    "homogeneous_blue_area": {
+      "display_name": "Homogeneous blue pigmentation",
+      "category": "global_pattern",
+      "parent_concept": "homogeneous_global_pattern",
+      "clinical_gloss": "Diffuse structureless steel-blue pigmentation.",
+      "raw_features": [
+        "Homogenous blue pigmentation",
+        "bluish homogeneous pattern in the raised area"
+      ]
+    },
+    "homogeneous_dark_red_purple_black_area": {
+      "display_name": "Homogeneous red/purple/black area",
+      "category": "global_pattern",
+      "parent_concept": "homogeneous_global_pattern",
+      "clinical_gloss": "Uniform dark red, purple, or black structureless zone lacking melanin granules.",
+      "raw_features": [
+        "Homogenous red/purple/black coloration without melanin granules"
+      ]
+    },
+    "pigment_network": {
+      "display_name": "Pigment network",
+      "category": "pigment_network",
+      "parent_concept": null,
+      "clinical_gloss": "Presence of a visible reticular pigment network.",
+      "raw_features": [
+        "pigmented network",
+        "pigment network visible"
+      ]
+    },
+    "networklike_structures": {
+      "display_name": "Network-like structures",
+      "category": "pigment_network",
+      "parent_concept": "pigment_network",
+      "clinical_gloss": "Delicate peripheral or patchy net-like lines resembling a pigment network.",
+      "raw_features": [
+        "Networklike structures"
+      ]
+    },
+    "regular_reticular_flat_area": {
+      "display_name": "Regular reticular network (flat component)",
+      "category": "pigment_network",
+      "parent_concept": "pigment_network",
+      "clinical_gloss": "Uniform benign-appearing pigment network confined to a flat lesion area.",
+      "raw_features": [
+        "regular reticular pattern in the flat area"
+      ]
+    },
+    "peripheral_pigment_network": {
+      "display_name": "Peripheral pigment network",
+      "category": "pigment_network",
+      "parent_concept": "pigment_network",
+      "clinical_gloss": "Delicate or faint pigment network located at the lesion periphery.",
+      "raw_features": [
+        "peripheral pigment network at the edge",
+        "ill-defined, faint, light-brown, patchy peripheral pigment network"
+      ]
+    },
+    "asymmetric_peripheral_pigment_network": {
+      "display_name": "Asymmetric peripheral pigment network",
+      "category": "pigment_network",
+      "parent_concept": "peripheral_pigment_network",
+      "clinical_gloss": "Peripheral pigment network sharper along one edge and faded along another.",
+      "raw_features": [
+        "pigment network more defined along the superior edge and less defined inferiorly"
+      ]
+    },
+    "atypical_pigment_network": {
+      "display_name": "Atypical / irregular pigment network",
+      "category": "pigment_network",
+      "parent_concept": "pigment_network",
+      "clinical_gloss": "Black, brown, or gray network with irregular holes and thickened or uneven lines.",
+      "raw_features": [
+        "atypical network",
+        "Atypical pigment network",
+        "atypical pigment network",
+        "irregular pigment network (uneven thickness of the lines, presence of broad lines at the periphery of the lesion)"
+      ]
+    },
+    "broadened_pigment_network": {
+      "display_name": "Broadened pigment network",
+      "category": "pigment_network",
+      "parent_concept": "atypical_pigment_network",
+      "clinical_gloss": "Pigment network with widened or thickened pigmented grid lines.",
+      "raw_features": [
+        "broadened network"
+      ]
+    },
+    "negative_pigment_network": {
+      "display_name": "Negative pigment network",
+      "category": "pigment_network",
+      "parent_concept": "pigment_network",
+      "clinical_gloss": "Reticular hypopigmented or white serpiginous lines surrounding darker globule-like spaces.",
+      "raw_features": [
+        "Negative network",
+        "Negative network (reticular depigmentation)"
+      ]
+    },
+    "brown_pseudonetwork": {
+      "display_name": "Brown pseudonetwork (facial)",
+      "category": "pigment_network",
+      "parent_concept": null,
+      "clinical_gloss": "Structureless facial pigmentation interrupted by unpigmented follicular/adnexal openings.",
+      "raw_features": [
+        "brown pseudo network"
+      ]
+    },
+    "dots": {
+      "display_name": "Dots",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Small round pinpoint pigmented structures (<0.1 mm).",
+      "raw_features": [
+        "dots"
+      ]
+    },
+    "globules": {
+      "display_name": "Globules",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Larger well-demarcated round-to-oval pigmented structures (>0.1 mm).",
+      "raw_features": [
+        "globules"
+      ]
+    },
+    "irregular_dots": {
+      "display_name": "Irregular dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "dots",
+      "clinical_gloss": "Dots uneven in size, shape, or distribution.",
+      "raw_features": [
+        "irregular dots"
+      ]
+    },
+    "black_dots_irregular": {
+      "display_name": "Irregular black dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "irregular_dots",
+      "clinical_gloss": "Black pinpoint dots irregularly scattered across the lesion.",
+      "raw_features": [
+        "black dots irregularly distributed within the lesion"
+      ]
+    },
+    "brown_dots_irregular": {
+      "display_name": "Irregular brown dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "irregular_dots",
+      "clinical_gloss": "Brown dots irregularly distributed within the lesion.",
+      "raw_features": [
+        "brown dots irregularly distributed within the lesion"
+      ]
+    },
+    "multiple_brown_dots": {
+      "display_name": "Multiple brown dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "dots",
+      "clinical_gloss": "Clusters or numerous small brown dots.",
+      "raw_features": [
+        "multiple brown dots"
+      ]
+    },
+    "gray_dots": {
+      "display_name": "Gray dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "dots",
+      "clinical_gloss": "Distinct gray pinpoint dots.",
+      "raw_features": [
+        "Gray dots"
+      ]
+    },
+    "peppering_gray_dots": {
+      "display_name": "Peppering (fine gray dots)",
+      "category": "dots_globules_clods",
+      "parent_concept": "gray_dots",
+      "clinical_gloss": "Evenly spaced fine gray dots reflecting superficial dermal melanophages.",
+      "raw_features": [
+        "Peppering (evenly spaced gray dots)"
+      ]
+    },
+    "coarse_gray_granularity": {
+      "display_name": "Coarse gray granularity",
+      "category": "dots_globules_clods",
+      "parent_concept": "gray_dots",
+      "clinical_gloss": "Coarse blue-gray or brown-gray granular dots typical of regressing keratosis.",
+      "raw_features": [
+        "Coarse gray granularity"
+      ]
+    },
+    "multiple_blue_gray_dots": {
+      "display_name": "Multiple blue-gray dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "gray_dots",
+      "clinical_gloss": "Clustered or scattered blue-gray dots (often seen in early regression).",
+      "raw_features": [
+        "multiple blue/gray dots",
+        "multiple blue/gray dots in the early stage of regression"
+      ]
+    },
+    "multiple_blue_gray_dots_globules_buckshot": {
+      "display_name": "Multiple blue-gray dots and globules (buckshot scatter)",
+      "category": "dots_globules_clods",
+      "parent_concept": "multiple_blue_gray_dots",
+      "clinical_gloss": "Scattered peppering of blue-gray dots and globules characteristic of basal cell carcinoma.",
+      "raw_features": [
+        "Multiple blue-gray dots and globules (buckshot scatter)"
+      ]
+    },
+    "irregular_globules": {
+      "display_name": "Irregular / atypical globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "globules",
+      "clinical_gloss": "Globules varying in size, color, or shape.",
+      "raw_features": [
+        "irregular globules",
+        "atypical globules"
+      ]
+    },
+    "irregular_dots_or_globules": {
+      "display_name": "Irregular dots or globules",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Irregularly sized, shaped, or distributed dots and/or globules.",
+      "raw_features": [
+        "irregular dots or globules",
+        "Irregular dots/globules"
+      ]
+    },
+    "irregular_brown_black_dots_globules_clods": {
+      "display_name": "Irregular brown-black dots, globules, or clods",
+      "category": "dots_globules_clods",
+      "parent_concept": "irregular_dots_or_globules",
+      "clinical_gloss": "Irregular dark brown or black dots, globules, and clods.",
+      "raw_features": [
+        "irregular brown-black dots/globules/clods"
+      ]
+    },
+    "multiple_blue_gray_globules": {
+      "display_name": "Multiple blue-gray globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "globules",
+      "clinical_gloss": "Numerous well-circumscribed blue-gray globules.",
+      "raw_features": [
+        "multiple blue/gray globules"
+      ]
+    },
+    "focal_bluish_globules": {
+      "display_name": "Focal bluish globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "multiple_blue_gray_globules",
+      "clinical_gloss": "Localized cluster of blue-gray globules in one pole of the lesion.",
+      "raw_features": [
+        "focal bluish globules at the inferior pole"
+      ]
+    },
+    "peripheral_globules": {
+      "display_name": "Peripheral globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "globules",
+      "clinical_gloss": "Globules situated along the outer border of the lesion.",
+      "raw_features": [
+        "peripheral globules"
+      ]
+    },
+    "peripheral_black_dots_globules": {
+      "display_name": "Peripheral black dots or globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "peripheral_globules",
+      "clinical_gloss": "Black dots or globules arranged at the periphery.",
+      "raw_features": [
+        "peripheral black dots/globules"
+      ]
+    },
+    "peripheral_linear_brown_gray_dots": {
+      "display_name": "Peripheral linear brown-gray dots",
+      "category": "dots_globules_clods",
+      "parent_concept": "peripheral_globules",
+      "clinical_gloss": "Brown or gray dots aligned linearly near the periphery (pigmented Bowen disease).",
+      "raw_features": [
+        "Peripheral brown/gray dots arranged linearly (pigmented SCCIS)"
+      ]
+    },
+    "ringlike_globules": {
+      "display_name": "Ringlike globules",
+      "category": "dots_globules_clods",
+      "parent_concept": "globules",
+      "clinical_gloss": "Globular clods forming ring-like contours.",
+      "raw_features": [
+        "Ringlike globules"
+      ]
+    },
+    "red_black_dots_or_blotches": {
+      "display_name": "Well-circumscribed red-black dots or blotches",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Sharp dark red-black thrombosed vascular dots or clods.",
+      "raw_features": [
+        "Well-circumscribed red-black dots or blotches"
+      ]
+    },
+    "blue_gray_ovoid_nests": {
+      "display_name": "Large blue-gray ovoid nests",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Well-circumscribed ovoid blue-gray structures typical of basal cell carcinoma.",
+      "raw_features": [
+        "Blue-gray ovoid nests"
+      ]
+    },
+    "spokewheel_concentric_structures": {
+      "display_name": "Spoke-wheel / concentric structures",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Radial finger-like projections meeting at a darker central hub or concentric clod.",
+      "raw_features": [
+        "Spoke-wheellike structures/concentric structures"
+      ]
+    },
+    "maple_leaf_like_areas": {
+      "display_name": "Maple leaf-like structures",
+      "category": "dots_globules_clods",
+      "parent_concept": null,
+      "clinical_gloss": "Bulbous peripheral brown/gray-blue extensions resembling maple leaves.",
+      "raw_features": [
+        "Leaflike structures",
+        "maple leaf-like areas"
+      ]
+    },
+    "irregular_streaks": {
+      "display_name": "Irregular streaks (radial streaming / pseudopods)",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Asymmetric or focally distributed linear extensions or bulbous projections at the periphery.",
+      "raw_features": [
+        "irregular streaks",
+        "irregular streaks (lines)",
+        "Irregular streaks (radial streaming, pseudopods)",
+        "irregular lines at the lesion’s periphery that are not clearly combined with the pigment network (streaks)"
+      ]
+    },
+    "focal_irregular_striae": {
+      "display_name": "Focal irregular striae",
+      "category": "streaks_lines",
+      "parent_concept": "irregular_streaks",
+      "clinical_gloss": "Localized or partial-circumference irregular pigmented striae.",
+      "raw_features": [
+        "focal irregular striae",
+        "irregular pigmented striae on about three-quarters of the lesion"
+      ]
+    },
+    "radial_streaming": {
+      "display_name": "Radial streaming",
+      "category": "streaks_lines",
+      "parent_concept": "irregular_streaks",
+      "clinical_gloss": "Radial finger-like parallel linear extensions at the lesion edge.",
+      "raw_features": [
+        "radial streaming",
+        "radial streaming (streaks)"
+      ]
+    },
+    "pseudopods": {
+      "display_name": "Pseudopods",
+      "category": "streaks_lines",
+      "parent_concept": "irregular_streaks",
+      "clinical_gloss": "Bulbous finger-like projections at the perimeter.",
+      "raw_features": [
+        "pseudopods",
+        "irregular pseudopodia in the remaining part"
+      ]
+    },
+    "true_pseudopods_from_network": {
+      "display_name": "True pseudopods arising from a network",
+      "category": "streaks_lines",
+      "parent_concept": "pseudopods",
+      "clinical_gloss": "Bulbous projections clearly continuous with a peripheral pigment network.",
+      "raw_features": [
+        "true pseudopods arising from a network"
+      ]
+    },
+    "white_shiny_lines": {
+      "display_name": "Shiny white lines / streaks",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Bright white short linear orthogonal streaks visible under polarized dermoscopy.",
+      "raw_features": [
+        "white shiny lines",
+        "White shiny lines (crystalline structures)",
+        "white shiny streaks/lines"
+      ]
+    },
+    "central_shiny_white_lines": {
+      "display_name": "Central shiny white lines",
+      "category": "streaks_lines",
+      "parent_concept": "white_shiny_lines",
+      "clinical_gloss": "Crystalline bright white lines concentrated centrally.",
+      "raw_features": [
+        "Central shiny white lines (crystalline structures)"
+      ]
+    },
+    "white_lines_unspecified": {
+      "display_name": "White lines",
+      "category": "streaks_lines",
+      "parent_concept": "white_shiny_lines",
+      "clinical_gloss": "Linear white markings described on dermoscopy.",
+      "raw_features": [
+        "White lines"
+      ]
+    },
+    "white_shiny_blotches_strands": {
+      "display_name": "Shiny white blotches and strands",
+      "category": "streaks_lines",
+      "parent_concept": "white_shiny_lines",
+      "clinical_gloss": "Bright white clods and thick non-orthogonal strands seen under polarized light.",
+      "raw_features": [
+        "White shiny blotches and strands"
+      ]
+    },
+    "angulated_lines": {
+      "display_name": "Angulated lines (polygons)",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Straight pigmented lines meeting at angles to form geometric/polygonal shapes.",
+      "raw_features": [
+        "angulated lines"
+      ]
+    },
+    "angulated_lines_extrafacial": {
+      "display_name": "Angulated lines (extrafacial)",
+      "category": "streaks_lines",
+      "parent_concept": "angulated_lines",
+      "clinical_gloss": "Polygonal angulated pigmented lines occurring outside the face.",
+      "raw_features": [
+        "Angulated lines (extrafacial)"
+      ]
+    },
+    "rhomboidal_structures": {
+      "display_name": "Rhomboidal structures",
+      "category": "streaks_lines",
+      "parent_concept": "angulated_lines",
+      "clinical_gloss": "Gray-brown angulated lines forming rhomboids around facial hair follicles.",
+      "raw_features": [
+        "Rhomboidal structures (angulated lines)",
+        "rhomboidal structures (one of four sequential patterns, LMM on the face)"
+      ]
+    },
+    "red_rhomboidal_structures": {
+      "display_name": "Red rhomboidal structures",
+      "category": "streaks_lines",
+      "parent_concept": "rhomboidal_structures",
+      "clinical_gloss": "Vascular red rhomboidal structures around follicles in facial melanoma.",
+      "raw_features": [
+        "red rhomboidal structures"
+      ]
+    },
+    "prominent_skin_markings": {
+      "display_name": "Prominent skin markings",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Linear intersecting hypopigmented skin furrows brighter than the overall lesion pigment.",
+      "raw_features": [
+        "prominent skin markings",
+        "prominent skin markings: linear intersecting furrows, lighter than the lesion's overall pigmentation"
+      ]
+    },
+    "prominent_skin_markings_extremities": {
+      "display_name": "Prominent skin markings (extremities)",
+      "category": "streaks_lines",
+      "parent_concept": "prominent_skin_markings",
+      "clinical_gloss": "Light intersecting skin furrows seen mainly on extremity melanomas.",
+      "raw_features": [
+        "prominent skin markings on the extremities: linear intersecting furrows, lighter than the lesion's overall pigmentation"
+      ]
+    },
+    "fingerprint_like_structures": {
+      "display_name": "Fingerprint-like structures",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Fine parallel curved brown lines resembling fingerprints.",
+      "raw_features": [
+        "fingerprinting",
+        "Fingerprintlike structures",
+        "Fingerprintlike structures (parallel lines)"
+      ]
+    },
+    "annular_granular_pattern": {
+      "display_name": "Annular-granular pattern",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Gray dots and granules arranged in rings around facial follicular openings.",
+      "raw_features": [
+        "Annular-granular pattern (gray dots around follicular openings)",
+        "annular-granular pattern (one of four sequential patterns, LMM on the face)"
+      ]
+    },
+    "asymmetric_follicular_pigmentation": {
+      "display_name": "Asymmetric pigmented follicular openings",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Crescentic or uneven brown-gray pigmentation rimming hair follicle openings.",
+      "raw_features": [
+        "Asymmetric pigmentation around follicular openings",
+        "asymmetrically pigmented follicular openings (one of four sequential patterns, LMM on the face)",
+        "irregular pigmentation of the follicular openings"
+      ]
+    },
+    "circle_within_a_circle": {
+      "display_name": "Circle within a circle (isobar)",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Double concentric pigmented rings around a hair follicle opening.",
+      "raw_features": [
+        "Circle within a circle (isobar)"
+      ]
+    },
+    "perifollicular_hyper_hypopigmentation": {
+      "display_name": "Perifollicular hyper/hypopigmentation",
+      "category": "streaks_lines",
+      "parent_concept": null,
+      "clinical_gloss": "Altered darker or paler pigment halos surrounding follicular ostia.",
+      "raw_features": [
+        "Perifollicular hyper/hypopigmentation"
+      ]
+    },
+    "pigmentation_present": {
+      "display_name": "Pigmentation present (lesion pigmented)",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Presence of clinically or dermoscopically visible melanin pigmentation.",
+      "raw_features": [
+        "pigmented",
+        "pigmented lesion",
+        "dermoscopic pigmentation",
+        "evident pigmentation",
+        "hypercromic"
+      ]
+    },
+    "hypomelanotic_or_amelanotic": {
+      "display_name": "Hypomelanotic / minimal pigment",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Little or markedly reduced visible melanin pigmentation.",
+      "raw_features": [
+        "hypomelanotic",
+        "no or little pigment",
+        "only small areas of pigment"
+      ]
+    },
+    "true_amelanotic": {
+      "display_name": "True amelanotic (no pigment)",
+      "category": "blotches_pigmentation",
+      "parent_concept": "hypomelanotic_or_amelanotic",
+      "clinical_gloss": "Complete absence of melanin pigmentation macroscopically or on dermoscopy.",
+      "raw_features": [
+        "amelanotic",
+        "true amelanotic"
+      ]
+    },
+    "heavily_pigmented": {
+      "display_name": "Heavily pigmented",
+      "category": "blotches_pigmentation",
+      "parent_concept": "pigmentation_present",
+      "clinical_gloss": "Intense or dense overall pigmentation.",
+      "raw_features": [
+        "heavily pigmented"
+      ]
+    },
+    "irregular_blotch": {
+      "display_name": "Irregular blotch / hyperpigmented zone",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Off-center or irregularly shaped dark structureless pigment blotch obscuring underlying structures.",
+      "raw_features": [
+        "irregular blotch",
+        "Atypical blotch",
+        "irregular blotches",
+        "irregular blotch/hyperpigmented areas"
+      ]
+    },
+    "irregular_diffuse_pigmentation": {
+      "display_name": "Irregular diffuse pigmentation (blotches)",
+      "category": "blotches_pigmentation",
+      "parent_concept": "irregular_blotch",
+      "clinical_gloss": "Broad, poorly demarcated structureless dark pigmentation across a lesion.",
+      "raw_features": [
+        "Irregular diffuse pigmentation",
+        "irregular diffuse pigmentation",
+        "irregular diffuse pigmentation (blotches)",
+        "irregular pigmentation (initial intraepidermal phase)"
+      ]
+    },
+    "irregular_hyperpigmented_areas": {
+      "display_name": "Irregular hyperpigmented areas",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Small multiple bizarrely outlined dark brown/black central areas (smaller than a blotch).",
+      "raw_features": [
+        "irregular hyperpigmented areas",
+        "irregular hyperpigmented areas: dark brown or black small areas in the central parts of the lesion",
+        "irregular hyperpigmented structureless areas in the center of the lesion",
+        "irregular hyperpigmented structureless areas in the lower part"
+      ]
+    },
+    "dark_blotches_obliterated_follicles": {
+      "display_name": "Dark blotches obscuring hair follicles",
+      "category": "blotches_pigmentation",
+      "parent_concept": "irregular_blotch",
+      "clinical_gloss": "Rhomboidal or homogeneous dark areas partially or completely obliterating facial ostia.",
+      "raw_features": [
+        "Dark blotches with or without obliterated hair follicles"
+      ]
+    },
+    "diffuse_background_pigmentation": {
+      "display_name": "Diffuse background pigmentation",
+      "category": "blotches_pigmentation",
+      "parent_concept": "pigmentation_present",
+      "clinical_gloss": "Even diffuse background melanin pigmentation across the lesion (e.g., congenital nevus).",
+      "raw_features": [
+        "Diffuse background pigmentation"
+      ]
+    },
+    "focal_pigmented_areas_top": {
+      "display_name": "Focal pigmented areas",
+      "category": "blotches_pigmentation",
+      "parent_concept": "pigmentation_present",
+      "clinical_gloss": "Small localized zones of pigmentation within an otherwise paler lesion.",
+      "raw_features": [
+        "focal pigmented areas on the top"
+      ]
+    },
+    "peripheral_brown_structureless_area": {
+      "display_name": "Peripheral brown structureless area",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Structureless brown rim or crescent at the edge of the lesion.",
+      "raw_features": [
+        "Peripheral brown structureless area"
+      ]
+    },
+    "blue_black_blotch_near_striae": {
+      "display_name": "Blue-black blotch adjacent to striae",
+      "category": "blotches_pigmentation",
+      "parent_concept": "irregular_blotch",
+      "clinical_gloss": "Eccentric blue-black structureless zone sitting close to peripheral striae.",
+      "raw_features": [
+        "blue-black blotch in close proximity of the striae"
+      ]
+    },
+    "whitish_blue_irregular_central_areas": {
+      "display_name": "Central whitish-blue irregular areas",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Patchy irregular blue-white zones situated in the central lesion.",
+      "raw_features": [
+        "whitish-blue irregular areas in the middle"
+      ]
+    },
+    "blue_white_veil": {
+      "display_name": "Blue-white veil",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Confluent structureless blue pigmentation overlaid by a whitish ground-glass haze.",
+      "raw_features": [
+        "blue-white veil",
+        "blue-whitish veil"
+      ]
+    },
+    "blue_structures": {
+      "display_name": "Blue structures",
+      "category": "blotches_pigmentation",
+      "parent_concept": "blue_white_veil",
+      "clinical_gloss": "Blue-white veil or blue-gray structureless elements.",
+      "raw_features": [
+        "Blue structures (blue-white veil, blue-gray structures)"
+      ]
+    },
+    "gray_blue_areas": {
+      "display_name": "Gray-blue areas",
+      "category": "blotches_pigmentation",
+      "parent_concept": "blue_white_veil",
+      "clinical_gloss": "Focal structureless blue-gray pigmentation.",
+      "raw_features": [
+        "gray-blue areas"
+      ]
+    },
+    "pigment_within_scar": {
+      "display_name": "Pigment confined within scar border",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Re-pigmentation restricted inside a surgical scar without crossing into normal skin.",
+      "raw_features": [
+        "Pigment within the scar, not extending beyond"
+      ]
+    },
+    "central_amorphous_pink_background": {
+      "display_name": "Central amorphous pink background",
+      "category": "blotches_pigmentation",
+      "parent_concept": null,
+      "clinical_gloss": "Structureless pink central zone lacking pigment network or vessels.",
+      "raw_features": [
+        "central amorphous pink background"
+      ]
+    },
+    "regression_structures": {
+      "display_name": "Regression structures (any)",
+      "category": "regression",
+      "parent_concept": null,
+      "clinical_gloss": "White scarlike depigmentation and/or blue-gray peppering indicating regression.",
+      "raw_features": [
+        "regression",
+        "regression (any type)",
+        "regression pattern",
+        "regression structures",
+        "Regression structures (white scarlike area and/or peppering)"
+      ]
+    },
+    "focal_regression": {
+      "display_name": "Focal regression",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression confined to a limited region of the lesion.",
+      "raw_features": [
+        "focal regression in the upper half"
+      ]
+    },
+    "pale_areas_regression": {
+      "display_name": "Pale regression areas (macroscopic)",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Macroscopically visible whitish-pale areas of spontaneous regression.",
+      "raw_features": [
+        "pale areas of regression"
+      ]
+    },
+    "regression_blue_gray_only": {
+      "display_name": "Regression: blue-gray type only",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression consisting exclusively of blue-gray granules/peppering.",
+      "raw_features": [
+        "regression of blue-gray type only"
+      ]
+    },
+    "regression_white_only": {
+      "display_name": "Regression: white scarlike type only",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression consisting exclusively of white scarlike areas.",
+      "raw_features": [
+        "regression of white type only"
+      ]
+    },
+    "regression_both_types": {
+      "display_name": "Regression: both blue-gray and white types",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Simultaneous presence of blue-gray peppering and white scarlike regression.",
+      "raw_features": [
+        "regression of both types, blue-gray and white"
+      ]
+    },
+    "extensive_regression_both_types": {
+      "display_name": "Extensive regression (both blue-gray and white)",
+      "category": "regression",
+      "parent_concept": "regression_both_types",
+      "clinical_gloss": "Widespread combined blue-gray and white regression.",
+      "raw_features": [
+        "extensive regression of both types (blue-gray and white)"
+      ]
+    },
+    "regression_lt_10pct": {
+      "display_name": "Regression <10% of surface",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression covering less than 10% of the lesion surface area.",
+      "raw_features": [
+        "regression over less than 10% of the lesion's surface"
+      ]
+    },
+    "regression_10_to_50pct": {
+      "display_name": "Regression 10-50% of surface",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression covering between 10% and 50% of the lesion surface area.",
+      "raw_features": [
+        "regression over 10% to 50% of the lesion's surface"
+      ]
+    },
+    "regression_gt_50pct": {
+      "display_name": "Extensive regression (>50% of surface)",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Regression covering more than half of the lesion surface area.",
+      "raw_features": [
+        "regression over more than 50% of the lesion's surface",
+        "extensive regression, over more than 50% of the lesion's surface"
+      ]
+    },
+    "scarlike_depigmentation": {
+      "display_name": "White scar-like depigmentation",
+      "category": "regression",
+      "parent_concept": "regression_structures",
+      "clinical_gloss": "Porcelain-white irregularly shaped depigmented zone resembling a scar.",
+      "raw_features": [
+        "Scarlike depigmentation",
+        "scarlike depigmentation",
+        "scarlike depigmentation in the late stage of regression"
+      ]
+    },
+    "central_white_scarlike_patch": {
+      "display_name": "Central white scar-like patch",
+      "category": "regression",
+      "parent_concept": "scarlike_depigmentation",
+      "clinical_gloss": "Central bright white scar-like zone typical of dermatofibroma.",
+      "raw_features": [
+        "central white, scar-like patch"
+      ]
+    },
+    "central_scarlike_patch_with_network": {
+      "display_name": "Central white scar-like patch with delicate peripheral network",
+      "category": "regression",
+      "parent_concept": "central_white_scarlike_patch",
+      "clinical_gloss": "Combined central white patch surrounded by a delicate brown pigment network.",
+      "raw_features": [
+        "Central scarlike white patch with delicate surrounding networklike structures"
+      ]
+    },
+    "atypical_polymorphous_vessels": {
+      "display_name": "Atypical / polymorphous vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Multiple morphologically distinct atypical vessel types (e.g., linear irregular plus dotted).",
+      "raw_features": [
+        "atypical vascular pattern",
+        "atypical vessels",
+        "Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels, eg, linear irregular and dotted vessels)",
+        "polymorphic vascular pattern",
+        "polymorphic vessels",
+        "polymorphous vessels",
+        "multiple polymorphous atypical vessels",
+        "irregular vessels at the superior pole"
+      ]
+    },
+    "nonspecific_vascular_pattern": {
+      "display_name": "Nonspecific vascular pattern",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Vessels present without a diagnostic morphological arrangement.",
+      "raw_features": [
+        "non-specific vascular pattern"
+      ]
+    },
+    "increased_vascular_network": {
+      "display_name": "Increased vascular network",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Prominent superficial vascular plexus developing around tumor.",
+      "raw_features": [
+        "increased vascular network"
+      ]
+    },
+    "arborizing_vessels": {
+      "display_name": "Arborizing blood vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Large bright-red sharply focused branching vessels resembling tree branches.",
+      "raw_features": [
+        "Arborizing blood vessels"
+      ]
+    },
+    "short_fine_telangiectasias": {
+      "display_name": "Short fine telangiectasias",
+      "category": "vascular",
+      "parent_concept": "arborizing_vessels",
+      "clinical_gloss": "Short, thin, focused red linear vessels with few branches (superficial BCC).",
+      "raw_features": [
+        "Short fine telangiectasias (superficial BCC)"
+      ]
+    },
+    "telangiectases": {
+      "display_name": "Telangiectases",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Dilated visible superficial capillary vessels.",
+      "raw_features": [
+        "telangiectases",
+        "multiple telangiectases"
+      ]
+    },
+    "abundant_telangiectases": {
+      "display_name": "Abundant telangiectases",
+      "category": "vascular",
+      "parent_concept": "telangiectases",
+      "clinical_gloss": "Dense or prominent telangiectatic vessels throughout the lesion.",
+      "raw_features": [
+        "abundant telangiectases"
+      ]
+    },
+    "inconspicuous_telangiectases": {
+      "display_name": "Inconspicuous telangiectases",
+      "category": "vascular",
+      "parent_concept": "telangiectases",
+      "clinical_gloss": "Subtle, faint, or sparse telangiectases.",
+      "raw_features": [
+        "inconspicuous telangiectases"
+      ]
+    },
+    "comma_vessels": {
+      "display_name": "Comma-shaped (curved) vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Thick slightly curved vascular structures typical of intradermal nevi.",
+      "raw_features": [
+        "Comma-shaped (curved) blood vessels"
+      ]
+    },
+    "crown_vessels": {
+      "display_name": "Crown vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Slightly arborizing radial vessels surrounding central yellow sebaceous lobules.",
+      "raw_features": [
+        "Crown vessels"
+      ]
+    },
+    "glomerular_vessels": {
+      "display_name": "Glomerular (coiled) vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Tightly coiled capillary loops resembling renal glomeruli.",
+      "raw_features": [
+        "Glomerular (coiled) blood vessels",
+        "Glomerular (coiled)/dotted blood vessels",
+        "irregular glomerular vessels throughout the lesion"
+      ]
+    },
+    "hairpin_vessels": {
+      "display_name": "Hairpin (looped) vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "U-shaped looped capillary vessels, often surrounded by a whitish keratin halo.",
+      "raw_features": [
+        "Hairpin (looped) vessels, usually with whitish halo",
+        "Hairpin vessels, usually with whitish halo",
+        "irregular hairpin vessels throughout the lesion"
+      ]
+    },
+    "hairpin_or_serpentine_halo_vessels": {
+      "display_name": "Hairpin or serpentine vessels with white-yellow halo",
+      "category": "vascular",
+      "parent_concept": "hairpin_vessels",
+      "clinical_gloss": "Looped or linear-irregular peripheral vessels ringed by a pale keratinizing halo.",
+      "raw_features": [
+        "Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo"
+      ]
+    },
+    "linear_irregular_vessels": {
+      "display_name": "Irregular linear vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Irregularly winding or straight linear vessels of variable caliber.",
+      "raw_features": [
+        "irregular linear vessels throughout the lesion"
+      ]
+    },
+    "string_of_pearls_vessels": {
+      "display_name": "String of pearls (serpiginous dotted) vessels",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Dotted/glomerular vessels aligned along serpiginous linear arrays.",
+      "raw_features": [
+        "String of pearls (serpiginous) blood vessel pattern"
+      ]
+    },
+    "strawberry_pattern": {
+      "display_name": "Strawberry pattern",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Facial erythema interrupted by prominent white/yellow follicular openings and wavy vessels.",
+      "raw_features": [
+        "Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles])"
+      ]
+    },
+    "milky_red_areas": {
+      "display_name": "Milky-red areas",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Vascular blurred white-to-pink areas indicating neo-angiogenesis.",
+      "raw_features": [
+        "Milky red areas"
+      ]
+    },
+    "red_blue_maroon_lacunae": {
+      "display_name": "Red / blue-red / maroon lacunae with white septae",
+      "category": "vascular",
+      "parent_concept": null,
+      "clinical_gloss": "Well-demarcated vascular saccules separated by fibrous white septae.",
+      "raw_features": [
+        "Red, blue-red, or maroon lacunae/lagoons with white septae"
+      ]
+    },
+    "dark_lacunae": {
+      "display_name": "Dark (red/purple/black) lacunae",
+      "category": "vascular",
+      "parent_concept": "red_blue_maroon_lacunae",
+      "clinical_gloss": "Dark violaceous-to-black thrombosed vascular lacunae typical of angiokeratoma.",
+      "raw_features": [
+        "Red/purple/black (“dark”) lacunae"
+      ]
+    },
+    "blue_black_thrombosed_color": {
+      "display_name": "Blue-black coloring (when thrombosed)",
+      "category": "vascular",
+      "parent_concept": "dark_lacunae",
+      "clinical_gloss": "Darkening of vascular structures due to intraluminal thrombosis.",
+      "raw_features": [
+        "Blue-black coloring (when thrombosed)"
+      ]
+    },
+    "milia_like_cysts": {
+      "display_name": "Milia-like cysts",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Bright white or yellowish round intraepidermal keratin cysts.",
+      "raw_features": [
+        "milia-like cysts",
+        "Milialike cysts"
+      ]
+    },
+    "comedo_like_openings": {
+      "display_name": "Comedo-like openings",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Well-circumscribed brown-yellow-black keratin plugs within dilated invaginations.",
+      "raw_features": [
+        "comedo-like openings",
+        "Comedolike openings"
+      ]
+    },
+    "follicular_pseudocysts_like": {
+      "display_name": "Follicular structures resembling comedo/milia cysts",
+      "category": "keratin_follicular",
+      "parent_concept": "comedo_like_openings",
+      "clinical_gloss": "Follicular ostia resembling comedo-like openings or milia-like cysts.",
+      "raw_features": [
+        "follicular structures reminiscent of comedo-like openings and milia-like cysts in the middle"
+      ]
+    },
+    "cerebriform_pattern": {
+      "display_name": "Cerebriform (fissures and ridges) pattern",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Brain-like gyri and sulci formed by keratin-filled invaginations.",
+      "raw_features": [
+        "cerebriform structures",
+        "“Fissures and ridges”/gyri and sulci/cerebriform pattern"
+      ]
+    },
+    "fat_fingers": {
+      "display_name": "Fat fingers",
+      "category": "keratin_follicular",
+      "parent_concept": "cerebriform_pattern",
+      "clinical_gloss": "Thick digitiform linear, curvilinear, or branched gyri typical of seborrheic keratosis.",
+      "raw_features": [
+        "Fat-fingers"
+      ]
+    },
+    "central_keratin_mass": {
+      "display_name": "Central keratin mass / scale-crust",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Amorphous yellow-white central hyperkeratotic plug.",
+      "raw_features": [
+        "Central keratin mass",
+        "Yellow keratin mass/scale-crust"
+      ]
+    },
+    "white_circles_keratin_pearls": {
+      "display_name": "White circles (keratin pearls)",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Bright white rings around keratin-filled follicular openings (SCC).",
+      "raw_features": [
+        "White circles (“keratin pearls”)"
+      ]
+    },
+    "pale_yellow_sebaceous_lobules": {
+      "display_name": "Yellow lobules around central ostium",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Clustered pale yellow-white popcorn-like lobules surrounding an umbilicated ostium.",
+      "raw_features": [
+        "Pale yellow lobules around a central follicular opening"
+      ]
+    },
+    "surface_scale": {
+      "display_name": "Surface scale",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Visible superficial scaling on dermoscopy.",
+      "raw_features": [
+        "Surface scale",
+        "white scale secondary to background xerosis"
+      ]
+    },
+    "rosette_sign": {
+      "display_name": "Rosette sign",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Four bright white dots arranged in a four-leaf clover inside follicular ostia (polarized light).",
+      "raw_features": [
+        "Rosette sign"
+      ]
+    },
+    "hypertrichosis": {
+      "display_name": "Hypertrichosis",
+      "category": "keratin_follicular",
+      "parent_concept": null,
+      "clinical_gloss": "Increased terminal hair growth emerging from the lesion.",
+      "raw_features": [
+        "Hypertrichosis"
+      ]
+    },
+    "multiple_colors": {
+      "display_name": "Multiple colors (polychromia)",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Variegated presence of multiple distinct colors within one lesion.",
+      "raw_features": [
+        "multiple colors",
+        "color variegation",
+        "uneven Color",
+        "variability in Colors"
+      ]
+    },
+    "multiple_colors_5_or_6": {
+      "display_name": "Five or six colors",
+      "category": "color",
+      "parent_concept": "multiple_colors",
+      "clinical_gloss": "Presence of five to six distinct dermoscopic colors (Menzies criterion).",
+      "raw_features": [
+        "multiple (5-6) colors"
+      ]
+    },
+    "single_color_only": {
+      "display_name": "Single color only",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Strictly monochromatic appearance across the entire lesion.",
+      "raw_features": [
+        "presence of only a single color"
+      ]
+    },
+    "color_brown": {
+      "display_name": "Brown color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Brown coloration visible clinically or dermoscopically.",
+      "raw_features": [
+        "brown",
+        "brown pigmentation",
+        "flat light brown component"
+      ]
+    },
+    "color_black": {
+      "display_name": "Black color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Black coloration visible clinically or dermoscopically.",
+      "raw_features": [
+        "black",
+        "black pigmentation"
+      ]
+    },
+    "color_brown_black": {
+      "display_name": "Brown-black color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Dark brown-to-black coloration.",
+      "raw_features": [
+        "brown-black"
+      ]
+    },
+    "color_blue": {
+      "display_name": "Blue / grayish-blue color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Blue or bluish coloration visible on the lesion.",
+      "raw_features": [
+        "blue",
+        "blue coloration",
+        "bluish coloration"
+      ]
+    },
+    "color_gray": {
+      "display_name": "Gray color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Gray coloration visible clinically or dermoscopically.",
+      "raw_features": [
+        "gray",
+        "grayish",
+        "grey pigmentation"
+      ]
+    },
+    "color_red": {
+      "display_name": "Red / reddish color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Red or erythematous coloration.",
+      "raw_features": [
+        "red",
+        "red color",
+        "reddish"
+      ]
+    },
+    "color_pink": {
+      "display_name": "Pink / erythematous pink color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "Pink or light erythematous coloration.",
+      "raw_features": [
+        "pink",
+        "pink color",
+        "pink coloration",
+        "pinkish coloration",
+        "erythematous pink",
+        "red-pink in amelanotic tumors"
+      ]
+    },
+    "color_white": {
+      "display_name": "White / whitish color",
+      "category": "color",
+      "parent_concept": null,
+      "clinical_gloss": "White or whitish coloration.",
+      "raw_features": [
+        "white",
+        "whitish color"
+      ]
+    },
+    "asymmetry": {
+      "display_name": "Asymmetry (overall)",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Lack of geometric or structural symmetry along lesion axes.",
+      "raw_features": [
+        "Asymmetric",
+        "asymmetric",
+        "asymmetry",
+        "Asymmetry of the lesion",
+        "asymmetrical pigmentation",
+        "gross asymmetry of pigmentation pattern"
+      ]
+    },
+    "asymmetry_colors": {
+      "display_name": "Asymmetry of colors",
+      "category": "border_shape_symmetry",
+      "parent_concept": "asymmetry",
+      "clinical_gloss": "Asymmetric spatial distribution of colors across axes.",
+      "raw_features": [
+        "asymmetry in colors",
+        "asymmetry of colors"
+      ]
+    },
+    "asymmetry_structures": {
+      "display_name": "Asymmetry of structures",
+      "category": "border_shape_symmetry",
+      "parent_concept": "asymmetry",
+      "clinical_gloss": "Asymmetric spatial arrangement of dermoscopic structures.",
+      "raw_features": [
+        "asymmetry in structures",
+        "asymmetry of structures"
+      ]
+    },
+    "point_and_axial_symmetry": {
+      "display_name": "Point and axial symmetry of pigmentation",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Pigment pattern symmetric about both orthogonal axes or the center.",
+      "raw_features": [
+        "point and axial symmetry of pigmentation"
+      ]
+    },
+    "irregular_borders": {
+      "display_name": "Irregular / poorly circumscribed borders",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Notched, scalloped, jagged, or poorly demarcated lesion borders.",
+      "raw_features": [
+        "irregular Borders",
+        "irregular borders",
+        "blurred irregular borders",
+        "blurred margins",
+        "poorly circumscribed pigmentation (initial intraepidermal phase)"
+      ]
+    },
+    "sharp_borders": {
+      "display_name": "Sharp / well-demarcated borders",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Crisply demarcated periphery transitioning abruptly to surrounding skin.",
+      "raw_features": [
+        "sharp borders",
+        "abrupt border"
+      ]
+    },
+    "moth_eaten_borders": {
+      "display_name": "Moth-eaten / scalloped sharp borders",
+      "category": "border_shape_symmetry",
+      "parent_concept": "sharp_borders",
+      "clinical_gloss": "Sharply cut-off borders with concave scalloped indentations (solar lentigo / SK).",
+      "raw_features": [
+        "Moth-eaten (sharply demarcated) borders",
+        "Sharp, cut off borders (scalloped/moth-eaten)"
+      ]
+    },
+    "oval_shape": {
+      "display_name": "Oval shape",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Elliptical overall silhouette.",
+      "raw_features": [
+        "oval"
+      ]
+    },
+    "triangular_shape": {
+      "display_name": "Triangular shape",
+      "category": "border_shape_symmetry",
+      "parent_concept": null,
+      "clinical_gloss": "Wedge- or triangle-shaped silhouette.",
+      "raw_features": [
+        "triangular shape"
+      ]
+    },
+    "lesion_diameter_gt_5mm": {
+      "display_name": "Diameter > 5 mm",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Maximum lesion diameter exceeding 5 mm (ABCD rule threshold).",
+      "raw_features": [
+        "Diameter larger than 5 mm"
+      ]
+    },
+    "lesion_diameter_lt_6mm": {
+      "display_name": "Diameter < 6 mm",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Maximum lesion diameter under 6 mm (including 4.5-5.5 mm).",
+      "raw_features": [
+        "diameter less than 6 mm",
+        "diameter less than 6 mm (5.5 mm)",
+        "maximum diameter of 4.5 mm",
+        "maximum diameter of 5.5 mm",
+        "5 mm in diameter"
+      ]
+    },
+    "lesion_diameter_6_to_10mm": {
+      "display_name": "Diameter 6 to 10 mm",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Measured maximum lesion diameter between 6 mm and 10 mm.",
+      "raw_features": [
+        "7 mm",
+        "sized 6x4 mm",
+        "sized 6x5 mm",
+        "sized 8x5 mm",
+        "sized 9x6 mm"
+      ]
+    },
+    "lesion_diameter_gt_10mm": {
+      "display_name": "Diameter > 10 mm",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Measured maximum lesion diameter exceeding 10 mm.",
+      "raw_features": [
+        "sized 12x10 mm",
+        "sized 15x8 mm"
+      ]
+    },
+    "lesion_size_cohort_summary": {
+      "display_name": "Cohort lesion diameter summary",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Reported cohort median/range summary of lesion diameters.",
+      "raw_features": [
+        "median diameter 9.25 mm (range: 6 to 15 mm)",
+        "median size 7.5 mm (range 5–12 mm)"
+      ]
+    },
+    "flat_macular": {
+      "display_name": "Flat / macular morphology",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Non-palpable flat macule flush with surrounding skin.",
+      "raw_features": [
+        "flat",
+        "macular lesion (first)",
+        "macular pigmented area"
+      ]
+    },
+    "plaque_evolution": {
+      "display_name": "Plaque morphology",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Slightly raised plateau-like plaque (>1 cm or evolved from macule).",
+      "raw_features": [
+        "plaque (slowly evolves into)"
+      ]
+    },
+    "papule": {
+      "display_name": "Papule",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Small circumscribed solid raised lesion.",
+      "raw_features": [
+        "papule",
+        "discrete papule"
+      ]
+    },
+    "papulonodular": {
+      "display_name": "Papulo-nodular morphology",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Combined papular and nodular elevation.",
+      "raw_features": [
+        "papulo-nodular lesion",
+        "papulonodular"
+      ]
+    },
+    "nodular": {
+      "display_name": "Nodular / nodule",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Distinct elevated solid nodule or nodular tumor component.",
+      "raw_features": [
+        "nodular",
+        "nodular aspect",
+        "nodular component (later)",
+        "nodular component (with the evolution of the tumor)",
+        "large nodular component",
+        "amelanotic nodule"
+      ]
+    },
+    "subcutaneous_nodule": {
+      "display_name": "Subcutaneous nodule",
+      "category": "size_elevation_surface",
+      "parent_concept": "nodular",
+      "clinical_gloss": "Palpable deeper nodule beneath an overlying papule or intact skin.",
+      "raw_features": [
+        "skin colored subcutaneous nodule",
+        "overlying a subcutaneous nodule",
+        "larger subcutaneous nodule",
+        "poorly demarcated subcutaneous nodule"
+      ]
+    },
+    "elevated_raised": {
+      "display_name": "Elevated / raised contour",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Lesion or eccentric component visibly elevated above surrounding skin.",
+      "raw_features": [
+        "Elevated",
+        "raised",
+        "slightly raised",
+        "pink raised eccentric area"
+      ]
+    },
+    "dome_shaped": {
+      "display_name": "Dome-shaped contour",
+      "category": "size_elevation_surface",
+      "parent_concept": "elevated_raised",
+      "clinical_gloss": "Smooth rounded dome-like elevation.",
+      "raw_features": [
+        "dome-shaped"
+      ]
+    },
+    "polypoid_exophytic": {
+      "display_name": "Polypoid / exophytic / bulky architecture",
+      "category": "size_elevation_surface",
+      "parent_concept": "elevated_raised",
+      "clinical_gloss": "Outwardly protruding, exophytic, bulky, or stalked tumor profile.",
+      "raw_features": [
+        "polypoid",
+        "exophytic",
+        "quite bulky"
+      ]
+    },
+    "smooth_surface": {
+      "display_name": "Smooth surface",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Even, non-verrucous lesion surface lacking epidermal scale or crust.",
+      "raw_features": [
+        "smooth surface",
+        "raised blue-grayish area with smooth surface"
+      ]
+    },
+    "epidermal_changes": {
+      "display_name": "Superficial epidermal changes",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Presence of surface scale, crust, or epidermal disruption.",
+      "raw_features": [
+        "epidermal changes"
+      ]
+    },
+    "ulceration_erosion_bleeding": {
+      "display_name": "Ulceration / erosion / bleeding",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Loss of epidermis, oozing, spontaneous bleeding, or hemorrhagic crusting.",
+      "raw_features": [
+        "Ulceration (with the evolution of the tumor)",
+        "Ulceration/blood spots/hemorrhage",
+        "Ulceration/erosion",
+        "eroded",
+        "bleeding",
+        "Hemorrhagic crust"
+      ]
+    },
+    "solitary_lesion": {
+      "display_name": "Solitary lesion",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Single isolated lesion rather than multiple clustered lesions.",
+      "raw_features": [
+        "solitary"
+      ]
+    },
+    "ugly_duckling_sign": {
+      "display_name": "Ugly duckling sign (outlier lesion)",
+      "category": "size_elevation_surface",
+      "parent_concept": null,
+      "clinical_gloss": "Lesion morphologically distinct from all other nevi on the same patient.",
+      "raw_features": [
+        "lesion not alike the other lesions of the patient (ugly duckling sign)"
+      ]
+    },
+    "pigmented_nail_band": {
+      "display_name": "Longitudinal melanonychia (pigmented nail band)",
+      "category": "nail_special_site",
+      "parent_concept": null,
+      "clinical_gloss": "Pigmented longitudinal band extending along the nail plate.",
+      "raw_features": [
+        "pigmented nail band",
+        "dark brown melanonychia"
+      ]
+    },
+    "uniform_nail_bands": {
+      "display_name": "Uniform parallel longitudinal nail bands",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Regular band thickness, color, and spacing typical of benign nail matrix nevi.",
+      "raw_features": [
+        "Uniform band thickness, color, and spacing with parallel band configuration"
+      ]
+    },
+    "irregular_nail_lines": {
+      "display_name": "Irregular longitudinal nail lines",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Longitudinal brown/black nail bands irregular in spacing, thickness, color, or parallelism.",
+      "raw_features": [
+        "Longitudinal brown/black lines with irregular spacing, width, coloration, or parallelism",
+        "irregular lines in terms of thickness and color",
+        "irregular bands of brown pigmentation"
+      ]
+    },
+    "nail_band_width_gt_3mm_or_2_3": {
+      "display_name": "Nail band width >3 mm or >2/3 nail plate",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Broad melanonychia covering more than 3 mm or two-thirds of the nail width.",
+      "raw_features": [
+        "Band width >3mm or >2/3 of nail plate width"
+      ]
+    },
+    "triangular_nail_band": {
+      "display_name": "Triangular melanonychia (wider proximally)",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Tapered band wider at the proximal nail fold than distally, indicating rapid matrix growth.",
+      "raw_features": [
+        "Triangular shape of pigment band (band diameter wider at proximal end)"
+      ]
+    },
+    "gray_nail_bands": {
+      "display_name": "Multiple thin gray nail lines / band",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Thin homogeneous gray longitudinal lines or single gray band on gray background (nail lentigo).",
+      "raw_features": [
+        "Multiple thin homogenous gray lines (or single gray band) +/– gray background"
+      ]
+    },
+    "nail_dots_globules_on_lines": {
+      "display_name": "Brown-black dots/globules along nail lines",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Pigmented dots and globules aligned within longitudinal melanonychia.",
+      "raw_features": [
+        "Brown to black dots/globules associated with longitudinal lines"
+      ]
+    },
+    "nail_globules_beyond_melanonychia": {
+      "display_name": "Globules extending beyond melanonychia",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Lesional globules spilling outside the main longitudinal nail band.",
+      "raw_features": [
+        "extension of the lesion with globules beyond the melanonychia in the nail plate"
+      ]
+    },
+    "hutchinson_sign": {
+      "display_name": "Hutchinson / micro-Hutchinson sign",
+      "category": "nail_special_site",
+      "parent_concept": "pigmented_nail_band",
+      "clinical_gloss": "Extension of brown/black pigmentation onto the proximal or lateral periungual nail fold.",
+      "raw_features": [
+        "expansion of the pigmentation on the periungual skin (Hutchinson and micro-Hutchinson sign)",
+        "Pigmentation of periungual skin (micro-Hutchinson’s sign)"
+      ]
+    },
+    "delta_wing_jet_scabies": {
+      "display_name": "Delta-wing jet with contrail sign (scabies)",
+      "category": "nail_special_site",
+      "parent_concept": null,
+      "clinical_gloss": "Small dark brown triangular mite head at the end of a curved whitish burrow.",
+      "raw_features": [
+        "Delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines)"
+      ]
+    },
+    "distal_filamentous_streaks_hemorrhage": {
+      "display_name": "Distal red-brown filamentous streaks (subungual hemorrhage)",
+      "category": "nail_special_site",
+      "parent_concept": null,
+      "clinical_gloss": "Feathered distal blood streaks typical of subungual hematoma.",
+      "raw_features": [
+        "Distal streaks of red-brown coloration (“filamentous” distal end)"
+      ]
+    },
+    "firm_consistency": {
+      "display_name": "Firm consistency on palpation",
+      "category": "palpation_exam",
+      "parent_concept": null,
+      "clinical_gloss": "Indurated or firm tactile consistency.",
+      "raw_features": [
+        "Firm"
+      ]
+    },
+    "non_tender": {
+      "display_name": "Non-tender on palpation",
+      "category": "palpation_exam",
+      "parent_concept": null,
+      "clinical_gloss": "Absence of pain upon physical palpation.",
+      "raw_features": [
+        "non-tender"
+      ]
+    },
+    "dimple_sign": {
+      "display_name": "Dimple sign (Fitzpatrick sign)",
+      "category": "palpation_exam",
+      "parent_concept": null,
+      "clinical_gloss": "Central skin dimpling upon lateral compression typical of dermatofibroma.",
+      "raw_features": [
+        "\"dimple sign\""
+      ]
+    },
+    "evolving_lesion": {
+      "display_name": "Evolving / changing lesion",
+      "category": "history_evolution",
+      "parent_concept": null,
+      "clinical_gloss": "Patient-reported recent change in color, size, shape, or new appearance.",
+      "raw_features": [
+        "growing",
+        "Growing",
+        "changing colors",
+        "changing shape",
+        "changed in color, size, or shape",
+        "not noted 6 months prior"
+      ]
+    },
+    "longstanding_lesion": {
+      "display_name": "Longstanding / stable lesion",
+      "category": "history_evolution",
+      "parent_concept": null,
+      "clinical_gloss": "Lesion present and stable over an extended period.",
+      "raw_features": [
+        "longstanding"
+      ]
+    },
+    "dermal_or_subcutaneous_depth": {
+      "display_name": "Dermal / subcutaneous anatomical depth",
+      "category": "depth_location",
+      "parent_concept": null,
+      "clinical_gloss": "Non-morphological note specifying histological/anatomical layer involvement.",
+      "raw_features": [
+        "dermal",
+        "deep extension, appears dermal and subcutaneous"
+      ]
+    }
+  }
+}

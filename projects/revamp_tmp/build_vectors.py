@@ -11,7 +11,8 @@ an alternative_group are mutually exclusive: a lesion shows one of them.
 
 The column n_combinations says how many full vectors the record stands for:
   - each independent optional feature doubles it (there or not);
-  - each alternative_group of m features multiplies it by m (exactly one of them);
+  - each alternative_group of m features multiplies it by m (when exhaustive, or when k/n is absent),
+    or by (m + 1) when k/n counts sum to strictly less than n ("at most one", leaving an implicit none state);
   - a diagnostic rule with counted features multiplies it by the number of sets of counted
     features that reach rule_min_count, sum over j >= rule_min_count of C(counted, j).
 For example, ten alternative global patterns of benign naevi stand for 10 vectors, not 2^10.
@@ -42,8 +43,19 @@ def n_combinations(record, notes):
     total = 1
     optional = [n for n in notes if n["occurrence"] == "optional"]
     total *= 2 ** sum(1 for n in optional if not n.get("alternative_group"))
-    for size in Counter(n["alternative_group"] for n in optional if n.get("alternative_group")).values():
-        total *= size
+    groups = {}
+    for n in optional:
+        g = n.get("alternative_group")
+        if g:
+            groups.setdefault(g, []).append(n)
+    for gnotes in groups.values():
+        m = len(gnotes)
+        if all((x.get("k") or "").isdigit() and (x.get("n") or "").isdigit() for x in gnotes):
+            sum_k = sum(int(x["k"]) for x in gnotes)
+            n_val = int(gnotes[0]["n"])
+            total *= (m + 1) if sum_k < n_val else m
+        else:
+            total *= m
     if record["record_kind"] == "diagnostic_rule":
         counted = sum(n["occurrence"] == "counted" for n in notes)
         kmin = int(record["rule_min_count"] or 0)

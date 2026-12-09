@@ -1,236 +1,236 @@
 paper_id,record_id,record_kind,diagnosis_as_written,class,rule_min_count,n_combinations,feature_as_written,value,alternative_group,firmness,k,n,percent,how_seen,note_id
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,flat,present,,stated,,,,naked_eye,N1
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N2
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,reticular global dermoscopic pattern,optional,global_pattern,stated,199,325,,dermoscopy,N3
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,globular global dermoscopic pattern,optional,global_pattern,stated,10,325,,dermoscopy,N4
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,homogeneous global dermoscopic pattern,optional,global_pattern,stated,54,325,,dermoscopy,N5
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,starburst global dermoscopic pattern,absent,,stated,0,325,,dermoscopy,N6
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,multicomponent global dermoscopic pattern,optional,global_pattern,stated,46,325,,dermoscopy,N7
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,nonspecific global dermoscopic pattern,optional,global_pattern,stated,16,325,,dermoscopy,N8
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,atypical network,optional,,stated,278,325,,dermoscopy,N9
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,irregular dots or globules,optional,,stated,163,325,,dermoscopy,N10
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,irregular streaks,optional,,stated,90,325,,dermoscopy,N11
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,irregular blotch,optional,,stated,59,325,,dermoscopy,N12
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,blue-white veil,optional,,stated,34,325,,dermoscopy,N13
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,atypical vessels,optional,,stated,98,325,,dermoscopy,N14
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression (any type),optional,,stated,302,325,,dermoscopy,N15
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression of blue-gray type only,optional,regression_type,stated,109,325,,dermoscopy,N16
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression of white type only,optional,regression_type,stated,38,325,,dermoscopy,N17
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,"regression of both types, blue-gray and white",optional,regression_type,stated,155,325,,dermoscopy,N18
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,26,325,,dermoscopy,N19
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,111,325,,dermoscopy,N20
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,165,325,,dermoscopy,N21
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,milia-like cysts,optional,,stated,22,325,,dermoscopy,N22
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,comedo-like openings,optional,,stated,1,325,,dermoscopy,N23
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,abrupt border,optional,,stated,18,325,,dermoscopy,N24
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,fingerprinting,optional,,stated,6,325,,dermoscopy,N25
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,cerebriform structures,optional,,stated,3,325,,dermoscopy,N26
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,irregular hyperpigmented areas,optional,,stated,113,325,,dermoscopy,N27
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,prominent skin markings,optional,,stated,36,325,,dermoscopy,N28
-lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,1474560,angulated lines,optional,,stated,35,325,,dermoscopy,N29
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,flat,present,,stated,,,,naked_eye,N30
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N31
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,reticular global dermoscopic pattern,optional,global_pattern,stated,188,312,,dermoscopy,N32
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,globular global dermoscopic pattern,optional,global_pattern,stated,21,312,,dermoscopy,N33
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,homogeneous global dermoscopic pattern,optional,global_pattern,stated,58,312,,dermoscopy,N34
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,starburst global dermoscopic pattern,absent,,stated,0,312,,dermoscopy,N35
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,multicomponent global dermoscopic pattern,optional,global_pattern,stated,33,312,,dermoscopy,N36
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,nonspecific global dermoscopic pattern,optional,global_pattern,stated,12,312,,dermoscopy,N37
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,atypical network,optional,,stated,258,312,,dermoscopy,N38
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,irregular dots or globules,optional,,stated,170,312,,dermoscopy,N39
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,irregular streaks,optional,,stated,88,312,,dermoscopy,N40
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,irregular blotch,optional,,stated,43,312,,dermoscopy,N41
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,blue-white veil,optional,,stated,50,312,,dermoscopy,N42
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,atypical vessels,optional,,stated,107,312,,dermoscopy,N43
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression (any type),optional,,stated,296,312,,dermoscopy,N44
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression of blue-gray type only,optional,regression_type,stated,112,312,,dermoscopy,N45
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression of white type only,optional,regression_type,stated,47,312,,dermoscopy,N46
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,"regression of both types, blue-gray and white",optional,regression_type,stated,137,312,,dermoscopy,N47
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,25,312,,dermoscopy,N48
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,112,312,,dermoscopy,N49
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,159,312,,dermoscopy,N50
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,milia-like cysts,optional,,stated,21,312,,dermoscopy,N51
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,comedo-like openings,absent,,stated,0,312,,dermoscopy,N52
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,abrupt border,optional,,stated,8,312,,dermoscopy,N53
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,fingerprinting,optional,,stated,5,312,,dermoscopy,N54
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,cerebriform structures,optional,,stated,5,312,,dermoscopy,N55
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,irregular hyperpigmented areas,optional,,stated,31,312,,dermoscopy,N56
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,prominent skin markings,optional,,stated,13,312,,dermoscopy,N57
-lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,737280,angulated lines,optional,,stated,15,312,,dermoscopy,N58
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,flat,present,,stated,,,,naked_eye,N59
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N60
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,reticular global dermoscopic pattern,optional,global_pattern,stated,130,262,,dermoscopy,N61
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,globular global dermoscopic pattern,optional,global_pattern,stated,61,262,,dermoscopy,N62
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,homogeneous global dermoscopic pattern,optional,global_pattern,stated,55,262,,dermoscopy,N63
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,starburst global dermoscopic pattern,absent,,stated,0,262,,dermoscopy,N64
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,multicomponent global dermoscopic pattern,optional,global_pattern,stated,8,262,,dermoscopy,N65
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,nonspecific global dermoscopic pattern,optional,global_pattern,stated,8,262,,dermoscopy,N66
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,atypical network,optional,,stated,144,262,,dermoscopy,N67
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,irregular dots or globules,optional,,stated,141,262,,dermoscopy,N68
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,irregular streaks,optional,,stated,18,262,,dermoscopy,N69
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,irregular blotch,optional,,stated,12,262,,dermoscopy,N70
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,blue-white veil,optional,,stated,10,262,,dermoscopy,N71
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,atypical vessels,optional,,stated,25,262,,dermoscopy,N72
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression (any type),optional,,stated,152,262,,dermoscopy,N73
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression of blue-gray type only,optional,regression_type,stated,100,262,,dermoscopy,N74
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression of white type only,optional,regression_type,stated,24,262,,dermoscopy,N75
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,"regression of both types, blue-gray and white",optional,regression_type,stated,28,262,,dermoscopy,N76
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,40,262,,dermoscopy,N77
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,59,262,,dermoscopy,N78
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,53,262,,dermoscopy,N79
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,milia-like cysts,optional,,stated,12,262,,dermoscopy,N80
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,comedo-like openings,optional,,stated,3,262,,dermoscopy,N81
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,abrupt border,optional,,stated,3,262,,dermoscopy,N82
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,fingerprinting,absent,,stated,0,262,,dermoscopy,N83
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,cerebriform structures,absent,,stated,0,262,,dermoscopy,N84
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,irregular hyperpigmented areas,optional,,stated,8,262,,dermoscopy,N85
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,prominent skin markings,optional,,stated,13,262,,dermoscopy,N86
-lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,368640,angulated lines,optional,,stated,4,262,,dermoscopy,N87
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,flat,present,,stated,,,,naked_eye,N88
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N89
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,reticular global dermoscopic pattern,optional,global_pattern,stated,6,67,,dermoscopy,N90
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,globular global dermoscopic pattern,optional,global_pattern,stated,3,67,,dermoscopy,N91
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,homogeneous global dermoscopic pattern,optional,global_pattern,stated,21,67,,dermoscopy,N92
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,starburst global dermoscopic pattern,absent,,stated,0,67,,dermoscopy,N93
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,multicomponent global dermoscopic pattern,optional,global_pattern,stated,2,67,,dermoscopy,N94
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,nonspecific global dermoscopic pattern,optional,global_pattern,stated,35,67,,dermoscopy,N95
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,atypical network,optional,,stated,18,67,,dermoscopy,N96
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,irregular dots or globules,optional,,stated,30,67,,dermoscopy,N97
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,irregular streaks,optional,,stated,3,67,,dermoscopy,N98
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,irregular blotch,optional,,stated,5,67,,dermoscopy,N99
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,blue-white veil,optional,,stated,4,67,,dermoscopy,N100
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,atypical vessels,optional,,stated,34,67,,dermoscopy,N101
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression (any type),optional,,stated,49,67,,dermoscopy,N102
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression of blue-gray type only,optional,regression_type,stated,13,67,,dermoscopy,N103
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression of white type only,optional,regression_type,stated,16,67,,dermoscopy,N104
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,"regression of both types, blue-gray and white",optional,regression_type,stated,21,67,,dermoscopy,N105
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,6,67,,dermoscopy,N106
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,25,67,,dermoscopy,N107
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,19,67,,dermoscopy,N108
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,milia-like cysts,optional,,stated,16,67,,dermoscopy,N109
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,comedo-like openings,optional,,stated,15,67,,dermoscopy,N110
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,abrupt border,optional,,stated,42,67,,dermoscopy,N111
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,fingerprinting,optional,,stated,16,67,,dermoscopy,N112
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,cerebriform structures,optional,,stated,20,67,,dermoscopy,N113
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,irregular hyperpigmented areas,optional,,stated,3,67,,dermoscopy,N114
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,prominent skin markings,optional,,stated,3,67,,dermoscopy,N115
-lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,737280,angulated lines,absent,,stated,0,67,,dermoscopy,N116
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,flat,present,,stated,,,,naked_eye,N117
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N118
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,reticular global dermoscopic pattern,optional,global_pattern,stated,2,91,,dermoscopy,N119
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,globular global dermoscopic pattern,optional,global_pattern,stated,7,91,,dermoscopy,N120
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,homogeneous global dermoscopic pattern,absent,,stated,0,91,,dermoscopy,N121
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,starburst global dermoscopic pattern,optional,global_pattern,stated,2,91,,dermoscopy,N122
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,multicomponent global dermoscopic pattern,optional,global_pattern,stated,9,91,,dermoscopy,N123
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,nonspecific global dermoscopic pattern,optional,global_pattern,stated,71,91,,dermoscopy,N124
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,atypical network,optional,,stated,2,91,,dermoscopy,N125
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,irregular dots or globules,optional,,stated,18,91,,dermoscopy,N126
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,irregular streaks,optional,,stated,7,91,,dermoscopy,N127
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,irregular blotch,optional,,stated,3,91,,dermoscopy,N128
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,blue-white veil,optional,,stated,5,91,,dermoscopy,N129
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,atypical vessels,optional,,stated,27,91,,dermoscopy,N130
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression (any type),optional,,stated,55,91,,dermoscopy,N131
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression of blue-gray type only,optional,regression_type,stated,17,91,,dermoscopy,N132
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression of white type only,optional,regression_type,stated,18,91,,dermoscopy,N133
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,"regression of both types, blue-gray and white",optional,regression_type,stated,20,91,,dermoscopy,N134
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,13,91,,dermoscopy,N135
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,20,91,,dermoscopy,N136
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,22,91,,dermoscopy,N137
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,milia-like cysts,optional,,stated,2,91,,dermoscopy,N138
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,comedo-like openings,optional,,stated,4,91,,dermoscopy,N139
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,abrupt border,optional,,stated,7,91,,dermoscopy,N140
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,fingerprinting,optional,,stated,2,91,,dermoscopy,N141
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,cerebriform structures,optional,,stated,1,91,,dermoscopy,N142
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,irregular hyperpigmented areas,optional,,stated,8,91,,dermoscopy,N143
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,prominent skin markings,optional,,stated,3,91,,dermoscopy,N144
-lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,1474560,angulated lines,optional,,stated,5,91,,dermoscopy,N145
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,flat,present,,stated,,,,naked_eye,N146
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N147
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,reticular global dermoscopic pattern,absent,,stated,0,26,,dermoscopy,N148
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,globular global dermoscopic pattern,optional,global_pattern,stated,4,26,,dermoscopy,N149
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,homogeneous global dermoscopic pattern,optional,global_pattern,stated,10,26,,dermoscopy,N150
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,starburst global dermoscopic pattern,absent,,stated,0,26,,dermoscopy,N151
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,multicomponent global dermoscopic pattern,optional,global_pattern,stated,7,26,,dermoscopy,N152
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,nonspecific global dermoscopic pattern,optional,global_pattern,stated,5,26,,dermoscopy,N153
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,atypical network,optional,,stated,2,26,,dermoscopy,N154
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,irregular dots or globules,optional,,stated,13,26,,dermoscopy,N155
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,irregular streaks,optional,,stated,3,26,,dermoscopy,N156
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,irregular blotch,optional,,stated,1,26,,dermoscopy,N157
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,blue-white veil,optional,,stated,2,26,,dermoscopy,N158
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,atypical vessels,optional,,stated,9,26,,dermoscopy,N159
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression (any type),optional,,stated,8,26,,dermoscopy,N160
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression of blue-gray type only,optional,regression_type,stated,2,26,,dermoscopy,N161
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression of white type only,optional,regression_type,stated,4,26,,dermoscopy,N162
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,"regression of both types, blue-gray and white",optional,regression_type,stated,2,26,,dermoscopy,N163
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,4,26,,dermoscopy,N164
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,2,26,,dermoscopy,N165
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,2,26,,dermoscopy,N166
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,milia-like cysts,absent,,stated,0,26,,dermoscopy,N167
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,comedo-like openings,optional,,stated,1,26,,dermoscopy,N168
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,abrupt border,optional,,stated,2,26,,dermoscopy,N169
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,fingerprinting,absent,,stated,0,26,,dermoscopy,N170
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,cerebriform structures,absent,,stated,0,26,,dermoscopy,N171
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,irregular hyperpigmented areas,optional,,stated,1,26,,dermoscopy,N172
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,prominent skin markings,optional,,stated,1,26,,dermoscopy,N173
-lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,147456,angulated lines,optional,,stated,2,26,,dermoscopy,N174
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,flat,present,,stated,,,,naked_eye,N175
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N176
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,reticular global dermoscopic pattern,optional,global_pattern,stated,5,100,,dermoscopy,N177
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,globular global dermoscopic pattern,optional,global_pattern,stated,18,100,,dermoscopy,N178
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,homogeneous global dermoscopic pattern,optional,global_pattern,stated,8,100,,dermoscopy,N179
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,starburst global dermoscopic pattern,optional,global_pattern,stated,62,100,,dermoscopy,N180
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,multicomponent global dermoscopic pattern,optional,global_pattern,stated,5,100,,dermoscopy,N181
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,nonspecific global dermoscopic pattern,optional,global_pattern,stated,2,100,,dermoscopy,N182
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,atypical network,optional,,stated,13,100,,dermoscopy,N183
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,irregular dots or globules,optional,,stated,25,100,,dermoscopy,N184
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,irregular streaks,optional,,stated,31,100,,dermoscopy,N185
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,irregular blotch,optional,,stated,15,100,,dermoscopy,N186
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,blue-white veil,optional,,stated,24,100,,dermoscopy,N187
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,atypical vessels,optional,,stated,10,100,,dermoscopy,N188
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression (any type),optional,,stated,11,100,,dermoscopy,N189
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression of blue-gray type only,optional,regression_type,stated,4,100,,dermoscopy,N190
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression of white type only,optional,regression_type,stated,4,100,,dermoscopy,N191
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,"regression of both types, blue-gray and white",optional,regression_type,stated,3,100,,dermoscopy,N192
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,6,100,,dermoscopy,N193
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,5,100,,dermoscopy,N194
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,regression over more than 50% of the lesion's surface,absent,,stated,0,100,,dermoscopy,N195
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,milia-like cysts,optional,,stated,2,100,,dermoscopy,N196
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,comedo-like openings,optional,,stated,4,100,,dermoscopy,N197
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,abrupt border,optional,,stated,5,100,,dermoscopy,N198
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,fingerprinting,optional,,stated,2,100,,dermoscopy,N199
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,cerebriform structures,optional,,stated,1,100,,dermoscopy,N200
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,irregular hyperpigmented areas,optional,,stated,4,100,,dermoscopy,N201
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,prominent skin markings,optional,,stated,6,100,,dermoscopy,N202
-lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,1179648,angulated lines,optional,,stated,5,100,,dermoscopy,N203
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N204
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,reticular global dermoscopic pattern,optional,global_pattern,stated,29,102,,dermoscopy,N205
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,globular global dermoscopic pattern,optional,global_pattern,stated,4,102,,dermoscopy,N206
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,homogeneous global dermoscopic pattern,optional,global_pattern,stated,19,102,,dermoscopy,N207
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,starburst global dermoscopic pattern,absent,,stated,0,102,,dermoscopy,N208
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,multicomponent global dermoscopic pattern,optional,global_pattern,stated,30,102,,dermoscopy,N209
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,nonspecific global dermoscopic pattern,optional,global_pattern,stated,20,102,,dermoscopy,N210
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,atypical network,optional,,stated,67,102,,dermoscopy,N211
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,irregular dots or globules,optional,,stated,70,102,,dermoscopy,N212
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,irregular streaks,optional,,stated,27,102,,dermoscopy,N213
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,irregular blotch,optional,,stated,42,102,,dermoscopy,N214
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,blue-white veil,optional,,stated,25,102,,dermoscopy,N215
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,atypical vessels,optional,,stated,36,102,,dermoscopy,N216
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression (any type),optional,,stated,84,102,,dermoscopy,N217
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression of blue-gray type only,optional,regression_type,stated,21,102,,dermoscopy,N218
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression of white type only,optional,regression_type,stated,17,102,,dermoscopy,N219
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,"regression of both types, blue-gray and white",optional,regression_type,stated,46,102,,dermoscopy,N220
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,17,102,,dermoscopy,N221
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,30,102,,dermoscopy,N222
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,37,102,,dermoscopy,N223
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,milia-like cysts,optional,,stated,8,102,,dermoscopy,N224
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,comedo-like openings,optional,,stated,3,102,,dermoscopy,N225
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,abrupt border,optional,,stated,16,102,,dermoscopy,N226
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,fingerprinting,optional,,stated,7,102,,dermoscopy,N227
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,cerebriform structures,optional,,stated,8,102,,dermoscopy,N228
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,irregular hyperpigmented areas,optional,,stated,25,102,,dermoscopy,N229
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,prominent skin markings,optional,,stated,10,102,,dermoscopy,N230
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,angulated lines,optional,,stated,20,102,,dermoscopy,N231
-lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,1474560,flat,present,,stated,,,,naked_eye,N506
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,flat,present,,stated,,,,naked_eye,N1
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N2
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,reticular global dermoscopic pattern,optional,global_pattern,stated,199,325,,dermoscopy,N3
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,globular global dermoscopic pattern,optional,global_pattern,stated,10,325,,dermoscopy,N4
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,homogeneous global dermoscopic pattern,optional,global_pattern,stated,54,325,,dermoscopy,N5
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,starburst global dermoscopic pattern,absent,,stated,0,325,,dermoscopy,N6
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,multicomponent global dermoscopic pattern,optional,global_pattern,stated,46,325,,dermoscopy,N7
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,nonspecific global dermoscopic pattern,optional,global_pattern,stated,16,325,,dermoscopy,N8
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,atypical network,optional,,stated,278,325,,dermoscopy,N9
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,irregular dots or globules,optional,,stated,163,325,,dermoscopy,N10
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,irregular streaks,optional,,stated,90,325,,dermoscopy,N11
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,irregular blotch,optional,,stated,59,325,,dermoscopy,N12
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,blue-white veil,optional,,stated,34,325,,dermoscopy,N13
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,atypical vessels,optional,,stated,98,325,,dermoscopy,N14
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression (any type),optional,,stated,302,325,,dermoscopy,N15
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression of blue-gray type only,optional,regression_type,stated,109,325,,dermoscopy,N16
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression of white type only,optional,regression_type,stated,38,325,,dermoscopy,N17
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,"regression of both types, blue-gray and white",optional,regression_type,stated,155,325,,dermoscopy,N18
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,26,325,,dermoscopy,N19
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,111,325,,dermoscopy,N20
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,165,325,,dermoscopy,N21
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,milia-like cysts,optional,,stated,22,325,,dermoscopy,N22
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,comedo-like openings,optional,,stated,1,325,,dermoscopy,N23
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,abrupt border,optional,,stated,18,325,,dermoscopy,N24
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,fingerprinting,optional,,stated,6,325,,dermoscopy,N25
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,cerebriform structures,optional,,stated,3,325,,dermoscopy,N26
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,irregular hyperpigmented areas,optional,,stated,113,325,,dermoscopy,N27
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,prominent skin markings,optional,,stated,36,325,,dermoscopy,N28
+lallas2018_melanoma_in_situ_criteria,R1,study_group,melanoma in situ,MEL,,2621440,angulated lines,optional,,stated,35,325,,dermoscopy,N29
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,flat,present,,stated,,,,naked_eye,N30
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N31
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,reticular global dermoscopic pattern,optional,global_pattern,stated,188,312,,dermoscopy,N32
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,globular global dermoscopic pattern,optional,global_pattern,stated,21,312,,dermoscopy,N33
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,homogeneous global dermoscopic pattern,optional,global_pattern,stated,58,312,,dermoscopy,N34
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,starburst global dermoscopic pattern,absent,,stated,0,312,,dermoscopy,N35
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,multicomponent global dermoscopic pattern,optional,global_pattern,stated,33,312,,dermoscopy,N36
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,nonspecific global dermoscopic pattern,optional,global_pattern,stated,12,312,,dermoscopy,N37
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,atypical network,optional,,stated,258,312,,dermoscopy,N38
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,irregular dots or globules,optional,,stated,170,312,,dermoscopy,N39
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,irregular streaks,optional,,stated,88,312,,dermoscopy,N40
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,irregular blotch,optional,,stated,43,312,,dermoscopy,N41
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,blue-white veil,optional,,stated,50,312,,dermoscopy,N42
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,atypical vessels,optional,,stated,107,312,,dermoscopy,N43
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression (any type),optional,,stated,296,312,,dermoscopy,N44
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression of blue-gray type only,optional,regression_type,stated,112,312,,dermoscopy,N45
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression of white type only,optional,regression_type,stated,47,312,,dermoscopy,N46
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,"regression of both types, blue-gray and white",optional,regression_type,stated,137,312,,dermoscopy,N47
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,25,312,,dermoscopy,N48
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,112,312,,dermoscopy,N49
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,159,312,,dermoscopy,N50
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,milia-like cysts,optional,,stated,21,312,,dermoscopy,N51
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,comedo-like openings,absent,,stated,0,312,,dermoscopy,N52
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,abrupt border,optional,,stated,8,312,,dermoscopy,N53
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,fingerprinting,optional,,stated,5,312,,dermoscopy,N54
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,cerebriform structures,optional,,stated,5,312,,dermoscopy,N55
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,irregular hyperpigmented areas,optional,,stated,31,312,,dermoscopy,N56
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,prominent skin markings,optional,,stated,13,312,,dermoscopy,N57
+lallas2018_melanoma_in_situ_criteria,R2,study_group,atypical nevi,NEVUS,,1310720,angulated lines,optional,,stated,15,312,,dermoscopy,N58
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,flat,present,,stated,,,,naked_eye,N59
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N60
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,reticular global dermoscopic pattern,optional,global_pattern,stated,130,262,,dermoscopy,N61
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,globular global dermoscopic pattern,optional,global_pattern,stated,61,262,,dermoscopy,N62
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,homogeneous global dermoscopic pattern,optional,global_pattern,stated,55,262,,dermoscopy,N63
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,starburst global dermoscopic pattern,absent,,stated,0,262,,dermoscopy,N64
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,multicomponent global dermoscopic pattern,optional,global_pattern,stated,8,262,,dermoscopy,N65
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,nonspecific global dermoscopic pattern,optional,global_pattern,stated,8,262,,dermoscopy,N66
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,atypical network,optional,,stated,144,262,,dermoscopy,N67
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,irregular dots or globules,optional,,stated,141,262,,dermoscopy,N68
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,irregular streaks,optional,,stated,18,262,,dermoscopy,N69
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,irregular blotch,optional,,stated,12,262,,dermoscopy,N70
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,blue-white veil,optional,,stated,10,262,,dermoscopy,N71
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,atypical vessels,optional,,stated,25,262,,dermoscopy,N72
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression (any type),optional,,stated,152,262,,dermoscopy,N73
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression of blue-gray type only,optional,regression_type,stated,100,262,,dermoscopy,N74
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression of white type only,optional,regression_type,stated,24,262,,dermoscopy,N75
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,"regression of both types, blue-gray and white",optional,regression_type,stated,28,262,,dermoscopy,N76
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,40,262,,dermoscopy,N77
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,59,262,,dermoscopy,N78
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,53,262,,dermoscopy,N79
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,milia-like cysts,optional,,stated,12,262,,dermoscopy,N80
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,comedo-like openings,optional,,stated,3,262,,dermoscopy,N81
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,abrupt border,optional,,stated,3,262,,dermoscopy,N82
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,fingerprinting,absent,,stated,0,262,,dermoscopy,N83
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,cerebriform structures,absent,,stated,0,262,,dermoscopy,N84
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,irregular hyperpigmented areas,optional,,stated,8,262,,dermoscopy,N85
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,prominent skin markings,optional,,stated,13,262,,dermoscopy,N86
+lallas2018_melanoma_in_situ_criteria,R3,study_group,nonexcised nevi,NEVUS,,655360,angulated lines,optional,,stated,4,262,,dermoscopy,N87
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,flat,present,,stated,,,,naked_eye,N88
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N89
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,reticular global dermoscopic pattern,optional,global_pattern,stated,6,67,,dermoscopy,N90
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,globular global dermoscopic pattern,optional,global_pattern,stated,3,67,,dermoscopy,N91
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,homogeneous global dermoscopic pattern,optional,global_pattern,stated,21,67,,dermoscopy,N92
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,starburst global dermoscopic pattern,absent,,stated,0,67,,dermoscopy,N93
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,multicomponent global dermoscopic pattern,optional,global_pattern,stated,2,67,,dermoscopy,N94
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,nonspecific global dermoscopic pattern,optional,global_pattern,stated,35,67,,dermoscopy,N95
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,atypical network,optional,,stated,18,67,,dermoscopy,N96
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,irregular dots or globules,optional,,stated,30,67,,dermoscopy,N97
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,irregular streaks,optional,,stated,3,67,,dermoscopy,N98
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,irregular blotch,optional,,stated,5,67,,dermoscopy,N99
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,blue-white veil,optional,,stated,4,67,,dermoscopy,N100
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,atypical vessels,optional,,stated,34,67,,dermoscopy,N101
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression (any type),optional,,stated,49,67,,dermoscopy,N102
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression of blue-gray type only,optional,regression_type,stated,13,67,,dermoscopy,N103
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression of white type only,optional,regression_type,stated,16,67,,dermoscopy,N104
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,"regression of both types, blue-gray and white",optional,regression_type,stated,21,67,,dermoscopy,N105
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,6,67,,dermoscopy,N106
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,25,67,,dermoscopy,N107
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,19,67,,dermoscopy,N108
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,milia-like cysts,optional,,stated,16,67,,dermoscopy,N109
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,comedo-like openings,optional,,stated,15,67,,dermoscopy,N110
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,abrupt border,optional,,stated,42,67,,dermoscopy,N111
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,fingerprinting,optional,,stated,16,67,,dermoscopy,N112
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,cerebriform structures,optional,,stated,20,67,,dermoscopy,N113
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,irregular hyperpigmented areas,optional,,stated,3,67,,dermoscopy,N114
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,prominent skin markings,optional,,stated,3,67,,dermoscopy,N115
+lallas2018_melanoma_in_situ_criteria,R4,study_group,"seborrheic keratoses, solar lentigines, or lichen planus–like keratoses",OTHER,,1310720,angulated lines,absent,,stated,0,67,,dermoscopy,N116
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,flat,present,,stated,,,,naked_eye,N117
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N118
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,reticular global dermoscopic pattern,optional,global_pattern,stated,2,91,,dermoscopy,N119
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,globular global dermoscopic pattern,optional,global_pattern,stated,7,91,,dermoscopy,N120
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,homogeneous global dermoscopic pattern,absent,,stated,0,91,,dermoscopy,N121
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,starburst global dermoscopic pattern,optional,global_pattern,stated,2,91,,dermoscopy,N122
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,multicomponent global dermoscopic pattern,optional,global_pattern,stated,9,91,,dermoscopy,N123
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,nonspecific global dermoscopic pattern,optional,global_pattern,stated,71,91,,dermoscopy,N124
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,atypical network,optional,,stated,2,91,,dermoscopy,N125
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,irregular dots or globules,optional,,stated,18,91,,dermoscopy,N126
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,irregular streaks,optional,,stated,7,91,,dermoscopy,N127
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,irregular blotch,optional,,stated,3,91,,dermoscopy,N128
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,blue-white veil,optional,,stated,5,91,,dermoscopy,N129
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,atypical vessels,optional,,stated,27,91,,dermoscopy,N130
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression (any type),optional,,stated,55,91,,dermoscopy,N131
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression of blue-gray type only,optional,regression_type,stated,17,91,,dermoscopy,N132
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression of white type only,optional,regression_type,stated,18,91,,dermoscopy,N133
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,"regression of both types, blue-gray and white",optional,regression_type,stated,20,91,,dermoscopy,N134
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,13,91,,dermoscopy,N135
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,20,91,,dermoscopy,N136
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,22,91,,dermoscopy,N137
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,milia-like cysts,optional,,stated,2,91,,dermoscopy,N138
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,comedo-like openings,optional,,stated,4,91,,dermoscopy,N139
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,abrupt border,optional,,stated,7,91,,dermoscopy,N140
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,fingerprinting,optional,,stated,2,91,,dermoscopy,N141
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,cerebriform structures,optional,,stated,1,91,,dermoscopy,N142
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,irregular hyperpigmented areas,optional,,stated,8,91,,dermoscopy,N143
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,prominent skin markings,optional,,stated,3,91,,dermoscopy,N144
+lallas2018_melanoma_in_situ_criteria,R5,study_group,pigmented superficial basal cell carcinoma,BCC,,2621440,angulated lines,optional,,stated,5,91,,dermoscopy,N145
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,flat,present,,stated,,,,naked_eye,N146
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N147
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,reticular global dermoscopic pattern,absent,,stated,0,26,,dermoscopy,N148
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,globular global dermoscopic pattern,optional,global_pattern,stated,4,26,,dermoscopy,N149
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,homogeneous global dermoscopic pattern,optional,global_pattern,stated,10,26,,dermoscopy,N150
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,starburst global dermoscopic pattern,absent,,stated,0,26,,dermoscopy,N151
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,multicomponent global dermoscopic pattern,optional,global_pattern,stated,7,26,,dermoscopy,N152
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,nonspecific global dermoscopic pattern,optional,global_pattern,stated,5,26,,dermoscopy,N153
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,atypical network,optional,,stated,2,26,,dermoscopy,N154
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,irregular dots or globules,optional,,stated,13,26,,dermoscopy,N155
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,irregular streaks,optional,,stated,3,26,,dermoscopy,N156
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,irregular blotch,optional,,stated,1,26,,dermoscopy,N157
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,blue-white veil,optional,,stated,2,26,,dermoscopy,N158
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,atypical vessels,optional,,stated,9,26,,dermoscopy,N159
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression (any type),optional,,stated,8,26,,dermoscopy,N160
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression of blue-gray type only,optional,regression_type,stated,2,26,,dermoscopy,N161
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression of white type only,optional,regression_type,stated,4,26,,dermoscopy,N162
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,"regression of both types, blue-gray and white",optional,regression_type,stated,2,26,,dermoscopy,N163
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,4,26,,dermoscopy,N164
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,2,26,,dermoscopy,N165
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,2,26,,dermoscopy,N166
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,milia-like cysts,absent,,stated,0,26,,dermoscopy,N167
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,comedo-like openings,optional,,stated,1,26,,dermoscopy,N168
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,abrupt border,optional,,stated,2,26,,dermoscopy,N169
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,fingerprinting,absent,,stated,0,26,,dermoscopy,N170
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,cerebriform structures,absent,,stated,0,26,,dermoscopy,N171
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,irregular hyperpigmented areas,optional,,stated,1,26,,dermoscopy,N172
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,prominent skin markings,optional,,stated,1,26,,dermoscopy,N173
+lallas2018_melanoma_in_situ_criteria,R6,study_group,pigmented intraepidermal carcinoma (Bowen disease),SCC,,262144,angulated lines,optional,,stated,2,26,,dermoscopy,N174
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,flat,present,,stated,,,,naked_eye,N175
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N176
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,reticular global dermoscopic pattern,optional,global_pattern,stated,5,100,,dermoscopy,N177
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,globular global dermoscopic pattern,optional,global_pattern,stated,18,100,,dermoscopy,N178
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,homogeneous global dermoscopic pattern,optional,global_pattern,stated,8,100,,dermoscopy,N179
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,starburst global dermoscopic pattern,optional,global_pattern,stated,62,100,,dermoscopy,N180
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,multicomponent global dermoscopic pattern,optional,global_pattern,stated,5,100,,dermoscopy,N181
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,nonspecific global dermoscopic pattern,optional,global_pattern,stated,2,100,,dermoscopy,N182
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,atypical network,optional,,stated,13,100,,dermoscopy,N183
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,irregular dots or globules,optional,,stated,25,100,,dermoscopy,N184
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,irregular streaks,optional,,stated,31,100,,dermoscopy,N185
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,irregular blotch,optional,,stated,15,100,,dermoscopy,N186
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,blue-white veil,optional,,stated,24,100,,dermoscopy,N187
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,atypical vessels,optional,,stated,10,100,,dermoscopy,N188
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression (any type),optional,,stated,11,100,,dermoscopy,N189
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression of blue-gray type only,optional,regression_type,stated,4,100,,dermoscopy,N190
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression of white type only,optional,regression_type,stated,4,100,,dermoscopy,N191
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,"regression of both types, blue-gray and white",optional,regression_type,stated,3,100,,dermoscopy,N192
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,6,100,,dermoscopy,N193
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,5,100,,dermoscopy,N194
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,regression over more than 50% of the lesion's surface,absent,,stated,0,100,,dermoscopy,N195
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,milia-like cysts,optional,,stated,2,100,,dermoscopy,N196
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,comedo-like openings,optional,,stated,4,100,,dermoscopy,N197
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,abrupt border,optional,,stated,5,100,,dermoscopy,N198
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,fingerprinting,optional,,stated,2,100,,dermoscopy,N199
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,cerebriform structures,optional,,stated,1,100,,dermoscopy,N200
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,irregular hyperpigmented areas,optional,,stated,4,100,,dermoscopy,N201
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,prominent skin markings,optional,,stated,6,100,,dermoscopy,N202
+lallas2018_melanoma_in_situ_criteria,R7,study_group,Reed nevi,NEVUS,,2359296,angulated lines,optional,,stated,5,100,,dermoscopy,N203
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,dermoscopic pigmentation,present,,stated,,,,dermoscopy,N204
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,reticular global dermoscopic pattern,optional,global_pattern,stated,29,102,,dermoscopy,N205
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,globular global dermoscopic pattern,optional,global_pattern,stated,4,102,,dermoscopy,N206
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,homogeneous global dermoscopic pattern,optional,global_pattern,stated,19,102,,dermoscopy,N207
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,starburst global dermoscopic pattern,absent,,stated,0,102,,dermoscopy,N208
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,multicomponent global dermoscopic pattern,optional,global_pattern,stated,30,102,,dermoscopy,N209
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,nonspecific global dermoscopic pattern,optional,global_pattern,stated,20,102,,dermoscopy,N210
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,atypical network,optional,,stated,67,102,,dermoscopy,N211
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,irregular dots or globules,optional,,stated,70,102,,dermoscopy,N212
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,irregular streaks,optional,,stated,27,102,,dermoscopy,N213
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,irregular blotch,optional,,stated,42,102,,dermoscopy,N214
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,blue-white veil,optional,,stated,25,102,,dermoscopy,N215
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,atypical vessels,optional,,stated,36,102,,dermoscopy,N216
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression (any type),optional,,stated,84,102,,dermoscopy,N217
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression of blue-gray type only,optional,regression_type,stated,21,102,,dermoscopy,N218
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression of white type only,optional,regression_type,stated,17,102,,dermoscopy,N219
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,"regression of both types, blue-gray and white",optional,regression_type,stated,46,102,,dermoscopy,N220
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression over less than 10% of the lesion's surface,optional,regression_quantity,stated,17,102,,dermoscopy,N221
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression over 10% to 50% of the lesion's surface,optional,regression_quantity,stated,30,102,,dermoscopy,N222
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,regression over more than 50% of the lesion's surface,optional,regression_quantity,stated,37,102,,dermoscopy,N223
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,milia-like cysts,optional,,stated,8,102,,dermoscopy,N224
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,comedo-like openings,optional,,stated,3,102,,dermoscopy,N225
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,abrupt border,optional,,stated,16,102,,dermoscopy,N226
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,fingerprinting,optional,,stated,7,102,,dermoscopy,N227
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,cerebriform structures,optional,,stated,8,102,,dermoscopy,N228
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,irregular hyperpigmented areas,optional,,stated,25,102,,dermoscopy,N229
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,prominent skin markings,optional,,stated,10,102,,dermoscopy,N230
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,angulated lines,optional,,stated,20,102,,dermoscopy,N231
+lallas2018_melanoma_in_situ_criteria,R8,study_group,invasive melanoma,MEL,,2621440,flat,present,,stated,,,,naked_eye,N506
 lallas2018_melanoma_in_situ_criteria,R9,typical_presentation,melanoma in situ,MEL,,16,irregular hyperpigmented areas: dark brown or black small areas in the central parts of the lesion,optional,,stated,,,,dermoscopy,N232
 lallas2018_melanoma_in_situ_criteria,R9,typical_presentation,melanoma in situ,MEL,,16,"prominent skin markings: linear intersecting furrows, lighter than the lesion's overall pigmentation",optional,,stated,,,,dermoscopy,N233
 lallas2018_melanoma_in_situ_criteria,R9,typical_presentation,melanoma in situ,MEL,,16,atypical network,present,,hedged,,,,dermoscopy,N234

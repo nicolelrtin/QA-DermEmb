@@ -1,0 +1,52 @@
+{
+  "database_version": "1.0",
+  "source_annotation_version": "v5",
+  "aligned_feature_columns": 196,
+  "tables": {
+    "canonical_records.csv": {
+      "grain": "one row per lesion record",
+      "primary_key": "global_record_id"
+    },
+    "canonical_notes.csv": {
+      "grain": "one row per extracted note mapped to canonical_id (preserves depth_location and verbatim quotes)",
+      "foreign_key": "global_record_id"
+    },
+    "vectors_study_groups.csv": {
+      "grain": "one row per (study_group record, canonical morphological feature)",
+      "encoding": "empirical probability p in [0.0, 1.0]; alternative_group with group_exhaustive=false has implicit residual_none_prob = 1 - sum(k)/n"
+    },
+    "vectors_cases.csv": {
+      "grain": "one row per (case record, canonical morphological feature)",
+      "encoding": "binary 1 (present) or 0 (absent); unmentioned features absent from rows (empty in wide matrix)"
+    },
+    "vectors_priors.csv": {
+      "grain": "one row per (typical_presentation or diagnostic_rule record, canonical morphological feature)",
+      "encoding": "symbolic state_code in {present:stated, present:hedged, optional, counted, absent:stated, absent:hedged}"
+    },
+    "matrix_study_groups_wide.csv": {
+      "shape": [
+        13,
+        201
+      ],
+      "aligned_feature_count": 196
+    },
+    "matrix_cases_wide.csv": {
+      "shape": [
+        22,
+        202
+      ],
+      "aligned_feature_count": 196
+    },
+    "matrix_priors_wide.csv": {
+      "shape": [
+        58,
+        203
+      ],
+      "aligned_feature_count": 196
+    }
+  },
+  "class_taxonomy": {
+    "source": "ISIC 10-class level-2 metadata hierarchy + dermatopathology consensus",
+    "note": "solar lentigo -> OTHER (benign epidermal/keratinocytic proliferation); lentigo simplex -> NEVUS (benign melanocytic proliferation precursor to junctional nevus)"
+  }
+}

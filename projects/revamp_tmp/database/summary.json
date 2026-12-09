@@ -1,0 +1,473 @@
+{
+  "papers": [
+    "fried2021_dermoscopy_delphi",
+    "garbe2025_melanoma_guideline",
+    "lallas2018_melanoma_in_situ_criteria",
+    "mahmood2026_perineuriomatous_nevus",
+    "menzies1996_featureless_melanoma",
+    "pusiol2015_meltump_case_series"
+  ],
+  "counts": {
+    "records_total": 93,
+    "records_by_kind": {
+      "typical_presentation": 56,
+      "diagnostic_rule": 2,
+      "case": 22,
+      "study_group": 13
+    },
+    "records_by_class": {
+      "BCC": 3,
+      "OTHER": 7,
+      "VASC": 2,
+      "DF": 2,
+      "NEVUS": 15,
+      "INDET_EPI": 2,
+      "MEL": 45,
+      "FLAT_PIG": 1,
+      "INFLAM": 1,
+      "SCC": 4,
+      "INDET_MEL": 11
+    },
+    "notes_total": 712,
+    "notes_morphological": 709,
+    "raw_unique_features": 351,
+    "ontology_concepts": 198,
+    "active_vector_features": 196,
+    "study_group_vector_rows": 249,
+    "case_vector_rows": 181,
+    "prior_vector_rows": 263,
+    "total_lesions_in_study_groups": 1302,
+    "total_case_lesions": 22
+  },
+  "same_record_collisions_merged": [
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R1",
+      "record_kind": "typical_presentation",
+      "canonical_id": "evolving_lesion",
+      "merged_notes": [
+        {
+          "note_id": "N9",
+          "raw": "growing",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "history"
+        },
+        {
+          "note_id": "N10",
+          "raw": "changing shape",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "history"
+        },
+        {
+          "note_id": "N501",
+          "raw": "changing colors",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "history"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R1",
+      "record_kind": "typical_presentation",
+      "canonical_id": "multiple_colors",
+      "merged_notes": [
+        {
+          "note_id": "N5",
+          "raw": "variability in Colors",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        },
+        {
+          "note_id": "N13",
+          "raw": "multiple colors",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R10",
+      "record_kind": "typical_presentation",
+      "canonical_id": "ulceration_erosion_bleeding",
+      "merged_notes": [
+        {
+          "note_id": "N84",
+          "raw": "eroded",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        },
+        {
+          "note_id": "N85",
+          "raw": "bleeding",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R13",
+      "record_kind": "case",
+      "canonical_id": "asymmetry_colors",
+      "merged_notes": [
+        {
+          "note_id": "N95",
+          "raw": "asymmetry of colors",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "clinical_imaging"
+        },
+        {
+          "note_id": "N98",
+          "raw": "asymmetry in colors",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R14",
+      "record_kind": "case",
+      "canonical_id": "color_blue",
+      "merged_notes": [
+        {
+          "note_id": "N104",
+          "raw": "bluish coloration",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "clinical_imaging"
+        },
+        {
+          "note_id": "N109",
+          "raw": "blue coloration",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R14",
+      "record_kind": "case",
+      "canonical_id": "color_pink",
+      "merged_notes": [
+        {
+          "note_id": "N105",
+          "raw": "pink coloration",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "clinical_imaging"
+        },
+        {
+          "note_id": "N110",
+          "raw": "pinkish coloration",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "garbe2025_melanoma_guideline::R5",
+      "record_kind": "typical_presentation",
+      "canonical_id": "irregular_diffuse_pigmentation",
+      "merged_notes": [
+        {
+          "note_id": "N43",
+          "raw": "irregular diffuse pigmentation",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        },
+        {
+          "note_id": "N54",
+          "raw": "irregular pigmentation (initial intraepidermal phase)",
+          "occurrence": "optional",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        }
+      ]
+    },
+    {
+      "global_record_id": "mahmood2026_perineuriomatous_nevus::R1",
+      "record_kind": "case",
+      "canonical_id": "papule",
+      "merged_notes": [
+        {
+          "note_id": "N4",
+          "raw": "papule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        },
+        {
+          "note_id": "N503",
+          "raw": "discrete papule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        }
+      ]
+    },
+    {
+      "global_record_id": "mahmood2026_perineuriomatous_nevus::R1",
+      "record_kind": "case",
+      "canonical_id": "subcutaneous_nodule",
+      "merged_notes": [
+        {
+          "note_id": "N7",
+          "raw": "overlying a subcutaneous nodule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "examination"
+        },
+        {
+          "note_id": "N8",
+          "raw": "skin colored subcutaneous nodule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        },
+        {
+          "note_id": "N9",
+          "raw": "poorly demarcated subcutaneous nodule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "examination"
+        },
+        {
+          "note_id": "N504",
+          "raw": "larger subcutaneous nodule",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "examination"
+        }
+      ]
+    },
+    {
+      "global_record_id": "menzies1996_featureless_melanoma::R4",
+      "record_kind": "study_group",
+      "canonical_id": "hypomelanotic_or_amelanotic",
+      "merged_notes": [
+        {
+          "note_id": "N17",
+          "raw": "hypomelanotic",
+          "occurrence": "present",
+          "k": "3",
+          "n": "3",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        },
+        {
+          "note_id": "N21",
+          "raw": "only small areas of pigment",
+          "occurrence": "present",
+          "k": "3",
+          "n": "3",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "pusiol2015_meltump_case_series::R11",
+      "record_kind": "typical_presentation",
+      "canonical_id": "polypoid_exophytic",
+      "merged_notes": [
+        {
+          "note_id": "N71",
+          "raw": "quite bulky",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        },
+        {
+          "note_id": "N72",
+          "raw": "exophytic",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "naked_eye"
+        }
+      ]
+    },
+    {
+      "global_record_id": "pusiol2015_meltump_case_series::R12",
+      "record_kind": "typical_presentation",
+      "canonical_id": "atypical_pigment_network",
+      "merged_notes": [
+        {
+          "note_id": "N74",
+          "raw": "irregular pigment network (uneven thickness of the lines, presence of broad lines at the periphery of the lesion)",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        },
+        {
+          "note_id": "N80",
+          "raw": "atypical pigment network",
+          "occurrence": "optional",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    },
+    {
+      "global_record_id": "pusiol2015_meltump_case_series::R12",
+      "record_kind": "typical_presentation",
+      "canonical_id": "regression_structures",
+      "merged_notes": [
+        {
+          "note_id": "N79",
+          "raw": "regression structures",
+          "occurrence": "present",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        },
+        {
+          "note_id": "N86",
+          "raw": "regression pattern",
+          "occurrence": "optional",
+          "k": "",
+          "n": "",
+          "percent": "",
+          "how_seen": "dermoscopy"
+        }
+      ]
+    }
+  ],
+  "top_canonical_features": [
+    {
+      "canonical_id": "atypical_pigment_network",
+      "display_name": "Atypical / irregular pigment network",
+      "note_count": 19
+    },
+    {
+      "canonical_id": "blue_white_veil",
+      "display_name": "Blue-white veil",
+      "note_count": 19
+    },
+    {
+      "canonical_id": "pigmentation_present",
+      "display_name": "Pigmentation present (lesion pigmented)",
+      "note_count": 19
+    },
+    {
+      "canonical_id": "atypical_polymorphous_vessels",
+      "display_name": "Atypical / polymorphous vessels",
+      "note_count": 18
+    },
+    {
+      "canonical_id": "regression_structures",
+      "display_name": "Regression structures (any)",
+      "note_count": 17
+    },
+    {
+      "canonical_id": "irregular_blotch",
+      "display_name": "Irregular blotch / hyperpigmented zone",
+      "note_count": 15
+    },
+    {
+      "canonical_id": "irregular_streaks",
+      "display_name": "Irregular streaks (radial streaming / pseudopods)",
+      "note_count": 14
+    },
+    {
+      "canonical_id": "multicomponent_global_pattern",
+      "display_name": "Multicomponent global pattern",
+      "note_count": 14
+    },
+    {
+      "canonical_id": "irregular_hyperpigmented_areas",
+      "display_name": "Irregular hyperpigmented areas",
+      "note_count": 13
+    },
+    {
+      "canonical_id": "multiple_colors",
+      "display_name": "Multiple colors (polychromia)",
+      "note_count": 12
+    },
+    {
+      "canonical_id": "flat_macular",
+      "display_name": "Flat / macular morphology",
+      "note_count": 12
+    },
+    {
+      "canonical_id": "sharp_borders",
+      "display_name": "Sharp / well-demarcated borders",
+      "note_count": 11
+    },
+    {
+      "canonical_id": "angulated_lines",
+      "display_name": "Angulated lines (polygons)",
+      "note_count": 11
+    },
+    {
+      "canonical_id": "fingerprint_like_structures",
+      "display_name": "Fingerprint-like structures",
+      "note_count": 10
+    },
+    {
+      "canonical_id": "reticular_global_pattern",
+      "display_name": "Reticular global pattern",
+      "note_count": 10
+    }
+  ]
+}

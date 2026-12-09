@@ -24,10 +24,13 @@ import re
 import sys
 from pathlib import Path
 
-import pymupdf
+try:
+    import pymupdf
+except ModuleNotFoundError:
+    pymupdf = None
 
 HERE = Path(__file__).parent
-FLAGS = pymupdf.TEXTFLAGS_TEXT & ~pymupdf.TEXT_PRESERVE_LIGATURES  # write "fi", not the ligature
+FLAGS = (pymupdf.TEXTFLAGS_TEXT & ~pymupdf.TEXT_PRESERVE_LIGATURES) if pymupdf else 0  # write "fi", not the ligature
 GAP = 12  # points: how far a block may cross the page's middle and still count as one column
 CAPTION = re.compile(r"^\s*(Figure|Fig\.?)\s*\d+", re.I)
 
@@ -81,15 +84,23 @@ def layout_lines(page, rect):
 
 
 def layout_parts(page, rect):
-    """A table region split at the page's middle when no word crosses it: two tables printed
-    side by side, one per column, are then laid out one after the other."""
+    """Split a table region at the page's middle only when two tables sit side by side across a
+    genuine empty vertical gutter; full-width multi-column tables stay whole."""
     mid = page.rect.width / 2
     if not rect.x0 < mid - GAP < mid + GAP < rect.x1:
         return [rect]
     words = page.get_text("words", clip=rect, flags=FLAGS)
-    if any(w[0] < mid - 2 and w[2] > mid + 2 for w in words):
+    if any(w[0] < mid - 6 and w[2] > mid + 6 for w in words):
         return [rect]
-    return [pymupdf.Rect(rect.x0, rect.y0, mid, rect.y1), pymupdf.Rect(mid, rect.y0, rect.x1, rect.y1)]
+    left_words = [w for w in words if w[2] <= mid]
+    right_words = [w for w in words if w[0] >= mid]
+    if not left_words or not right_words:
+        return [rect]
+    gutter = min(w[0] for w in right_words) - max(w[2] for w in left_words)
+    if gutter < 14.0:
+        return [rect]
+    rect_cls = pymupdf.Rect if pymupdf is not None else type(rect)
+    return [rect_cls(rect.x0, rect.y0, mid, rect.y1), rect_cls(mid, rect.y0, rect.x1, rect.y1)]
 
 
 def is_scan(page):
