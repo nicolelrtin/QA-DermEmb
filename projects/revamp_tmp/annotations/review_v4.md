@@ -1,10 +1,10 @@
 # Version 4: your rulings applied
 
-Written 2026-12-08 by Claude, after Nicole's answers of the same day to `2026-12-04_review_skill_v3.md`.
+Written 2026-12-08 by Claude, after Nicole's answers of the same day to `archive/2026-12-04_review_skill_v3.md`.
 
 **The question.** Are your answers to the 16 items now in the skill and in the tables?
 
-**Short answer.** **Yes for all 16 items** (items 4, 5 and 6 were settled later the same day; see the end). One new question is open. The corrected tables are in `annotations/<paper>/2026-12-08_rulings_skill_v4/`. No paper was re-read: version 4 is version 3 with the corrections below, each one listed in that paper's `v4/changes.csv`. All four papers pass the mechanical checks with no problems.
+**Short answer.** **Yes for all 16 items** (items 4, 5 and 6 were settled later the same day; see the end). One new question is open. The corrected tables are in `annotations/<paper>/v4/`. No paper was re-read: version 4 is version 3 with the corrections below, each one listed in that paper's `v4/changes.csv`. All four papers pass the mechanical checks with no problems.
 
 ## What changed in the rules
 
@@ -15,7 +15,7 @@ Written 2026-12-08 by Claude, after Nicole's answers of the same day to `2026-12
 | "Lacks most of the criteria" is absent and hedged, and the list includes "asymmetry of structures and multiple colors" | Rule 3: the list begins with the opening sentence of its passage |
 | Definitive consensus features are present | Consensus lists: present, with the panel's share in `agreement` |
 | One record for pigmented basal cell carcinoma; use the easier rule | New point: a record is named as its sentence names the diagnosis |
-| Table 2 is the passage to prioritise in Menzies 1996 (`2026-12-04_feedback_on_beta1.md`) | New point: when prose is hard to pin down, tables of criteria, stated rules and figure legends come first |
+| Table 2 is the passage to prioritise in Menzies 1996 (`archive/2026-12-04_feedback_on_beta1.md`) | New point: when prose is hard to pin down, tables of criteria, stated rules and figure legends come first |
 | Stains and histopathology out of scope; no "cited" rule | Already so in version 3: rule 1, and there is no cited column |
 
 The value "required" is renamed "present" throughout, to match the word you use.
@@ -57,7 +57,20 @@ Items 7 to 14 needed no change: you agreed with what version 3 already had. For 
 
 **Alternatives are expanded as if they could occur together.** Where a paper lists alternative patterns ("patterns of benign nevi": diffuse reticular, globular, two-component and seven more), each is marked optional, and the script then writes every combination, including a naevus with all ten patterns at once and one with none. For true alternatives the right expansion is one vector per pattern (10, not 1,024). This needs a way to mark "one of these" as distinct from "may or may not be present". It affects the Fried records for benign naevi, acral naevi and probably Spitz naevi. Not changed yet.
 
+## Fresh readings with skill version 4 (2026-12-08, later)
+
+Three papers were read from scratch by a reader agent that saw only the skill and the text, then checked by a reviewer agent. Their `v4` folders now hold these readings. Fried 2021 and Mahmood 2026 still hold the tables corrected by script.
+
+| Paper | As read | After review | Reviewer's questions |
+|---|---|---|---|
+| Garbe 2025 (read again) | 17 records, 131 notes | nothing changed | `garbe2025_melanoma_guideline/v4/process/review/for_nicole.md` |
+| Menzies 1996 (read again) | 14 records, 86 notes | one record renamed | `menzies1996_featureless_melanoma/v4/process/review/for_nicole.md` |
+| Pusiol 2016 (new) | 13 records, 86 notes | 12 records, 79 notes | `pusiol2016_meltump_case_series/v4/process/review/for_nicole.md` |
+
+**Agreement with the script-corrected tables** (now in `archive/`), counting a note as shared when the record's diagnosis and the feature's wording are the same: Menzies 65 shared notes, all 65 with the same occurrence and firmness; Garbe 105 shared notes, 100 the same. The basal cell carcinoma features ("often have") and "often eroded or bleeding" came out present and hedged, as ruled. The five Garbe differences are in the general melanoma record: four ABCD features introduced by "Typical macroscopic features include" are now stated where they were hedged, and "heavily pigmented" is now optional where it was present. Most notes found in only one of the two sets are the same content split differently ("red, pink and whitish color" as one note or three).
+
+**Limits of this test.** The skill takes its worked examples from Garbe and Menzies, so those readers had seen part of the answer; Pusiol is the only paper the skill had not seen, and it has almost no hedged wording. The reviewers deleted nothing in Garbe or Menzies, which may mean the readings are sound or that the reviewer is lenient; only a hand check can tell.
+
 ## How far to trust this
 
-- **The skill's new rule 7 has not been tested by a fresh reading.** The tables were corrected by script, so they show what the rule means, not that a reader follows it. A re-read of Garbe 2025 and Menzies 1996 with version 4 would test that.
 - **The reviewer is still an agent, not a person.** Nothing in version 4 has been hand-checked by you; your review of 2026-12-08 was of the older tables for at least item 6.

@@ -1,8 +1,8 @@
 """Write each paper's compact vector table: one row per feature of a record, nothing expanded.
 
-Run from this folder:  ../../.venv/bin/python build_vectors.py [--version <dated folder>] [paper ids]
+Run from this folder:  ../../.venv/bin/python build_vectors.py [paper ids]
 
-Reads   records.csv and notes.csv in each paper's latest dated folder (see versions.py)
+Reads   records.csv and notes.csv in annotations/<paper>/v4/
 Writes  vectors.csv in the same folder
 
 A record is one sparse vector. Each feature is present, absent, optional (may or may not be
@@ -40,7 +40,7 @@ def n_combinations(record, notes):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--version", default="", help="dated folder to work in (default: each paper's latest)")
+    ap.add_argument("--version", default="", help="folder to work in (default: v4)")
     ap.add_argument("papers", nargs="*")
     args = ap.parse_args()
     for folder in papers(args.papers):

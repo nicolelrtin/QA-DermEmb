@@ -1,10 +1,10 @@
 """Apply a reviewer's verdicts to a reader's tables.
 
-Run from this folder:  ../../.venv/bin/python apply_review.py [--version <dated folder>] [paper ids]
+Run from this folder:  ../../.venv/bin/python apply_review.py [paper ids]
 
-Works in each paper's latest dated folder, annotations/<paper>/<date>_<description>/ (see versions.py):
-Reads   reader/records.csv, notes.csv
-        review/verdicts.csv   (see skill/lesion-record-annotation/REVIEWER.md)
+Works in annotations/<paper>/v4/:
+Reads   process/reader/records.csv, notes.csv
+        process/review/verdicts.csv   (see skill/lesion-record-annotation/REVIEWER.md)
 Writes  records.csv, notes.csv
 
 keep leaves a row as it is; fix changes the named columns; delete removes the row.
@@ -61,17 +61,17 @@ def apply(table, key, cols, verdicts, log):
 
 
 ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-ap.add_argument("--version", default="", help="dated folder to work in (default: each paper's latest)")
+ap.add_argument("--version", default="", help="folder to work in (default: v4)")
 ap.add_argument("papers", nargs="*")
 args = ap.parse_args()
 for folder in papers(args.papers):
     v3 = current(folder, args.version)
-    if v3 is None or not (v3 / "review" / "verdicts.csv").exists():
+    if v3 is None or not (v3 / "process" / "review" / "verdicts.csv").exists():
         continue
-    _, vrows = read(v3 / "review" / "verdicts.csv")
+    _, vrows = read(v3 / "process" / "review" / "verdicts.csv")
     verdicts = {v["id"].strip(): v for v in vrows}
-    rcols, records = read(v3 / "reader" / "records.csv")
-    ncols, notes = read(v3 / "reader" / "notes.csv")
+    rcols, records = read(v3 / "process" / "reader" / "records.csv")
+    ncols, notes = read(v3 / "process" / "reader" / "notes.csv")
     log = []
     n_rec, n_note = len(records), len(notes)
     records = apply(records, "record_id", rcols, verdicts, log)

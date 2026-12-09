@@ -6,7 +6,7 @@ Run from this folder:
     ../../.venv/bin/python expand_vectors.py --fraction 0.05       # draws = 5% of each record's combinations
     ../../.venv/bin/python expand_vectors.py --mode full           # every combination
 
-Reads   vectors.csv in each paper's latest dated folder (written by build_vectors.py)
+Reads   vectors.csv in annotations/<paper>/v4/ (written by build_vectors.py)
 Writes  expanded/<paper id>.csv   (ignored by git; regenerate at will, the seed makes it repeatable)
         one row per (vector, feature); the feature's value is present or absent
 
@@ -115,7 +115,7 @@ def main():
     ap.add_argument("--max-per-record", type=int, default=10000,
                     help="largest number of vectors, or of draws, for one record (default 10000)")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--version", default="", help="dated folder to read (default: each paper's latest)")
+    ap.add_argument("--version", default="", help="folder to read (default: v4)")
     ap.add_argument("papers", nargs="*")
     args = ap.parse_args()
     out_dir = HERE / "expanded"

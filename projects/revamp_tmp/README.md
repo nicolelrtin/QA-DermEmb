@@ -2,7 +2,7 @@
 
 ## Status, 2026-12-08
 
-Nicole answered the 16 items of `annotations/2026-12-04_review_skill_v3.md`. Her rulings are now in the skill (version 4) and in a corrected set of tables, `annotations/<paper id>/2026-12-08_rulings_skill_v4/`. **No paper was re-read:** version 4 is version 3 with a listed set of corrections (`apply_rulings_2026-12-08.py`; each paper's `v4/changes.csv`). All four papers pass the checks. The summary and the one question still open are in `annotations/2026-12-08_review_skill_v4.md`.
+Nicole answered the 16 items of `archive/2026-12-04_review_skill_v3.md`. Her rulings are now in the skill (version 4) and in a corrected set of tables, `annotations/<paper id>/v4/`. **No paper was re-read:** version 4 is version 3 with a listed set of corrections (`archive/apply_rulings_2026-12-08.py`). All four papers pass the checks. The summary and the one question still open are in `annotations/2026-12-08_review_skill_v4.md`.
 
 **Rulings of 2026-12-08.**
 - **Any qualifying word is one category, hedged, and never makes a feature optional.** "Often have maple leaf-like areas" is present and hedged. Optional is kept for what the paper itself presents as may-or-may-not: an extra criterion, one of several alternatives, a feature limited to a subtype, site or stage, or a partial count of lesions. (The last three are Claude's reading of "optional is diagnostic"; see `2026-12-08_review_skill_v4.md`.)
@@ -13,15 +13,15 @@ Nicole answered the 16 items of `annotations/2026-12-04_review_skill_v3.md`. Her
 - **No "cited" column** (already dropped on 2026-12-04). Stains and histopathology stay out of scope.
 - **A record is named as its sentence names the diagnosis.**
 
-**Folders are named by date (2026-12-08).** Every set of tables sits in `annotations/<paper id>/<date>_<short description>/`; none lie loose in the paper's folder any more. The index is `annotations/README.md`. The scripts work on each paper's latest dated folder unless told otherwise with `--version`. The review files are renamed the same way.
+**One folder per paper (2026-12-08).** The tables to review are `annotations/<paper id>/v4/records.csv` and `notes.csv`, with `vectors.csv` beside them; `v4/process/` holds the reading before review and the reviewer's verdicts. Every earlier set of tables, the first instructions and the one-off scripts are in `archive/` (see `archive/README.md`); paths in the older sections below that no longer exist are there.
 
-**A fifth paper, `pusiol2016_meltump_case_series`** (14 cases of melanocytic tumour of uncertain malignant potential; added by Nicole on 2026-12-08), is the first paper read from scratch with skill version 4.
+**A fifth paper, `pusiol2016_meltump_case_series`** (14 cases of melanocytic tumour of uncertain malignant potential; added by Nicole on 2026-12-08), was read from scratch with skill version 4, and Garbe 2025 and Menzies 1996 were read again from scratch with it the same day; their script-corrected tables are in `archive/` as the comparison. Fried 2021 and Mahmood 2026 keep the script-corrected tables.
 
 The sections below are the record of earlier dates and still say "required" and "version 3".
 
 ## Status, 2026-12-04
 
-Nicole reviewed the first reading by hand (`annotations/2026-12-04_feedback_on_beta1.md`) and found many false or unsupported records. The decisions taken with her that day, and the second reading made from them, are summarised here; the rest of this file is the record of 2026-12-01 and is unchanged apart from this section.
+Nicole reviewed the first reading by hand (`archive/2026-12-04_feedback_on_beta1.md`) and found many false or unsupported records. The decisions taken with her that day, and the second reading made from them, are summarised here; the rest of this file is the record of 2026-12-01 and is unchanged apart from this section.
 
 **Decisions of 2026-12-04.** Clinic-visible features only (eye, clinical imaging, dermoscopy, examination; no histology or molecular notes; depth may stay, marked as not morphological). No description, no record. References such as "the previously mentioned features" are written out. A subtype's record carries its parent's features only where the paper says so. Differential statements give paired records. An image used as an example is not text evidence. Firmness (stated, hedged) and occurrence (required, optional, absent) are separate columns. Optional features and diagnostic rules are stored once and expanded by script. Process: a written skill, one reviewing agent per paper, and mechanical checks. The unconfirmed "cited" and "histopathology confirmed" columns of beta 1 were dropped; the study group kind was kept, for the paper's own lesions only.
 
@@ -35,14 +35,14 @@ Nicole reviewed the first reading by hand (`annotations/2026-12-04_feedback_on_b
 | `apply_review.py` | Applies the reviewer's verdicts to the reader's tables. |
 | `build_vectors.py` | Writes the compact `vectors.csv`: one row per feature of a record, nothing expanded (since 2026-12-08). |
 | `expand_vectors.py` | Generates full vectors from `vectors.csv`, every combination or a weighted sample, into `expanded/`. |
-| `versions.py` | Finds each paper's dated folders. |
-| `annotations/<paper id>/2026-12-04_reading_skill_v3/` | The second reading: `reader/` (as read), `review/` (verdicts and the reviewer's questions), then `records.csv`, `notes.csv`, `vectors.csv` (final). Fried and Garbe also have `round1/`, the first attempt before the skill was revised. |
-| `annotations/2026-12-04_review_skill_v3.md` | **The one file for Nicole:** counts before and after, each feedback point and whether it is fixed, and the 16 items that need her eye. |
+| `versions.py` | Names the folder the scripts work in (`v4`). |
+| `archive/annotations/<paper id>/2026-12-04_reading_skill_v3/` | The second reading: `reader/` (as read), `review/` (verdicts and the reviewer's questions), then `records.csv`, `notes.csv`, `vectors.csv` (final). Fried and Garbe also have `round1/`, the first attempt before the skill was revised. |
+| `archive/2026-12-04_review_skill_v3.md` | **The one file for Nicole:** counts before and after, each feedback point and whether it is fixed, and the 16 items that need her eye. |
 | `text/fried2021_dermoscopy_delphi.tables.txt` | Tables of the Delphi paper re-extracted one column at a time with `pdftotext`, because the main text file mixes the two columns. |
 
 **Result.** All four papers pass the checks. Records went from 82 to 63 and notes from 454 to 329. Every feedback point is met except two in Menzies 1996 that are partly met. To run the checks: `../../.venv/bin/python check_records.py`, then `../../.venv/bin/python build_vectors.py`.
 
-**Next for Nicole.** Read `annotations/2026-12-04_review_skill_v3.md` and answer its 16 items; five of them are questions about the rules themselves.
+**Next for Nicole.** Read `archive/2026-12-04_review_skill_v3.md` and answer its 16 items; five of them are questions about the rules themselves.
 
 Written 2026-12-01 by Claude, from the conversation with Nicole that day. This file records what we agreed, what Claude proposed and Nicole has not yet confirmed, and what is still open. A new session should read this file first, then `READER_INSTRUCTIONS.md`.
 
@@ -114,9 +114,9 @@ The distinction is sound: it is the direction of the arrow between the condition
 | File | Role |
 |---|---|
 | `READER_INSTRUCTIONS.md` | The one page a reader works from. Beta 1. |
-| `annotations/<paper id>/2026-12-01_reading_beta1/lesion_records.csv` | One row per lesion record. |
-| `annotations/<paper id>/2026-12-01_reading_beta1/notes.csv` | One row per feature stated about a lesion record. |
-| `annotations/<paper id>/2026-12-01_reading_beta1/reading_report.md` | The reader's account, including where the instructions were unclear. |
+| `archive/annotations/<paper id>/2026-12-01_reading_beta1/lesion_records.csv` | One row per lesion record. |
+| `archive/annotations/<paper id>/2026-12-01_reading_beta1/notes.csv` | One row per feature stated about a lesion record. |
+| `archive/annotations/<paper id>/2026-12-01_reading_beta1/reading_report.md` | The reader's account, including where the instructions were unclear. |
 | `check_quotes.py` | Checks that every quote occurs in the paper's text. |
 
 **How it was run.** Three agents, one per paper, each given only `READER_INSTRUCTIONS.md`, the paper's text and its PDF. They did not see this file, each other's work, or the earlier project.

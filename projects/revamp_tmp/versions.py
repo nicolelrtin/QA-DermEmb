@@ -1,13 +1,12 @@
-"""Where each paper's annotation tables live.
+"""Where each paper's annotation tables live: annotations/<paper id>/v4/.
 
-Every set of tables sits in its own dated folder, annotations/<paper id>/<YYYY-MM-DD>_<short description>/,
-so no tables lie loose beside older or newer ones. The names sort by date; the last one is the current set.
+In that folder: records.csv, notes.csv, vectors.csv (the tables to review), and process/
+(reader/ as first read, review/ with the reviewer's verdicts). Older sets are in archive/.
 """
-import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-DATED = re.compile(r"^\d{4}-\d{2}-\d{2}_")
+VERSION = "v4"
 
 
 def papers(only=()):
@@ -16,8 +15,4 @@ def papers(only=()):
 
 
 def current(paper_folder, version=""):
-    """The named dated folder, or the latest one; None if the paper has none."""
-    if version:
-        return paper_folder / version
-    dated = sorted(d for d in paper_folder.iterdir() if d.is_dir() and DATED.match(d.name))
-    return dated[-1] if dated else None
+    return paper_folder / (version or VERSION)
