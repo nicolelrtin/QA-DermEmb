@@ -1,0 +1,39 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,pusiol2015_meltump_case_series,study_group,Severely atypical compound melano-cytic proliferation with Spitzoid features; margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion.,INDET_MEL,1,,Right thigh,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,Record name merged from "Severely atypical compound melano-cytic proliferation with Spitzoid features" and "margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion."
+R2,pusiol2015_meltump_case_series,study_group,Severely atypical compound melano-cytic proliferation with Spitzoid features; margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion.,INDET_MEL,1,,Right thigh,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,Record name merged from "Severely atypical compound melano-cytic proliferation with Spitzoid features" and "margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion."
+R3,pusiol2015_meltump_case_series,study_group,Severely atypical compound melano-cytic proliferation with Spitzoid features; margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion.,INDET_MEL,1,,Right thigh,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,Record name merged from "Severely atypical compound melano-cytic proliferation with Spitzoid features" and "margins appear negative. Dermal mitoses number 1 / mm2 and are con-fined primarily to the upper one-half of the lesion."
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,asymmetric,hedged,,stated,,1,,"naked_eye",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+N2,R1,irregular borders,hedged,,stated,,1,,"naked_eye",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+N3,R1,uneven color,hedged,,stated,,1,,"naked_eye",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+N4,R1,irregular pigmented striae,hedged,,stated,,1,,"dermoscopy",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+N5,R1,irregular pseudopodia,hedged,,stated,,1,,"dermoscopy",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+N6,R1,whitish-blue irregular areas,hedged,,stated,,1,,"dermoscopy",resolved_reference,observational,,,"Although the lesion shows many features of an atypical Spitz tumor / nevus, Spitzoid melanocytic proliferations in adults are notoriously difficult to classify. Accordingly, the le-sion is best considered as hav-ing uncertain malignant poten-tial. Close interval follow-up is recommended. Overall, prog-nosis tends to be favorable for such lesions, in my experience.",Table 3,
+```
+
+```markdown
+### reading_report.md
+
+#### Kind of paper
+This paper is a case series of 14 cases of Melanocytic Tumors of Uncertain Malignant Potential (MELTUMP) with expert second opinions. It includes clinical, dermoscopic, and histological descriptions of the lesions.
+
+#### Records of each kind
+- **study_group**: 1 record for a study group of MELTUMP cases with clinical and dermoscopic features.
+
+#### Passages considered and left out
+- General statements about the biological behavior of MELTUMP were not recorded as they do not describe specific clinic-visible features.
+- Histological details and molecular findings were not recorded as they are not clinic-visible.
+
+#### Defaults applied
+- **how_seen**: Default policy applied for determining the modality of observation.
+- **firmness**: Default policy applied for determining the firmness of the statements.
+- **occurrence**: Default policy applied for determining the occurrence of features.
+
+#### Where the skill did not fit
+- The paper does not provide a checklist or diagnostic rule with combining logic, so no `diagnostic_rule` records were created.
+- The paper does not provide a consensus list, so no `typical_presentation` records were created.
+```

@@ -51,7 +51,6 @@ feat:
   F_adj_bin: features = Net_P thresholded to yes/no
   F_w: features = P_w = P(yes|original) x |Net_P|
   F_dir: features = Directional_Score = (2 P(yes|original) - 1) x |Net_P|
-  F_coh: features = Coherence_Score = (2 P(yes|original) - 1) x (1 - |P(yes|original) + P(yes|complement) - 1|)
 model:
   W0: logistic regression on whole-image answers
   W1: logistic regression with stability selection on whole-image answers

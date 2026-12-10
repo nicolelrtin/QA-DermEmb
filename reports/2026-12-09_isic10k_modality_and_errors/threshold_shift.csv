@@ -1,0 +1,4 @@
+regime,bacc,delta_vs_base,f1
+Baseline argmax (frozen 10c Ridge),0.5485,0.0,0.5011
+Train-OOF fitted class multipliers -> Val,0.5433,-0.0052,0.4857
+Oracle Val-fitted multipliers (upper bound),0.5733,0.0248,0.5233

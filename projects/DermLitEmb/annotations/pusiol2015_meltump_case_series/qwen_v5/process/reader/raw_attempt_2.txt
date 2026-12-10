@@ -1,0 +1,60 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,pusiol2015_meltump_case_series,study_group,MELTUMP,MEL,14,,trunk,34.8 years,,,"Fourteen cases of MELTUMP were retrieved from the files of the Institute of Pathology, Rovereto Hospital.",INTRODUCTION,
+R2,pusiol2015_meltump_case_series,case,MELTUMP,MEL,1,R1,left side,19 years,,,"Pink papulo-nodular lesion with smooth surface, focal pigmented areas on the top, blurred margins and sized 12x10 mm.",Table 1,Page 5
+R3,pusiol2015_meltump_case_series,case,MELTUMP,MEL,1,R1,trunk,54 years,,,"Pigmented oval asymmetric lesion, with sharp borders and a pink raised eccentric area, sized 15x8 mm.",Table 1,Page 5
+R4,pusiol2015_meltump_case_series,case,MELTUMP,MEL,1,R1,back,68 years,,,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5
+R5,pusiol2015_meltump_case_series,case,MELTUMP,MEL,1,R1,back,28 years,,,"Slightly raised pigmented lesion with color variegation and sharp borders, sized 9x6 mm.",Table 1,Page 7
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,asymmetric,present,,stated,,14,,"naked_eye","direct","observational",,"4 lesions were Asymmetric",Table 1,Page 5,
+N2,R1,irregular borders,present,,stated,,14,,"naked_eye","direct","observational",,"3 lesions presented irregular Borders",Table 1,Page 5,
+N3,R1,uneven color,present,,stated,,14,,"naked_eye","direct","observational",,"6 lesions had an uneven Color",Table 1,Page 5,
+N4,R1,>6 mm diameter,present,,stated,,14,,"naked_eye","direct","observational",,"3 lesions showed a Dimension more than 6 mm",Table 1,Page 5,
+N5,R1,atypical vascular pattern,present,,stated,,5,,"dermoscopy","direct","observational",,"atypical vascular pattern (2 cases)",Table 1,Page 5,
+N6,R1,atypical pigment network,present,,stated,,5,,"dermoscopy","direct","observational",,"atypical pigment network (3 cases)",Table 1,Page 5,
+N7,R1,gray-blue areas,present,,stated,,5,,"dermoscopy","direct","observational",,"gray-blue areas (1 case)",Table 1,Page 5,
+N8,R1,irregular diffuse pigmentation,present,,stated,,5,,"dermoscopy","direct","observational",,"irregular diffuse pigmentation (blotches) (1 case)",Table 1,Page 5,
+N9,R1,regression pattern,present,,stated,,5,,"dermoscopy","direct","observational",,"regression pattern (1 case)",Table 1,Page 5,
+N10,R2,pink papulo-nodular,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pink papulo-nodular lesion with smooth surface, focal pigmented areas on the top, blurred margins and sized 12x10 mm.",Table 1,Page 5,
+N11,R2,smooth surface,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pink papulo-nodular lesion with smooth surface, focal pigmented areas on the top, blurred margins and sized 12x10 mm.",Table 1,Page 5,
+N12,R2,focal pigmented areas,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pink papulo-nodular lesion with smooth surface, focal pigmented areas on the top, blurred margins and sized 12x10 mm.",Table 1,Page 5,
+N13,R2,blurred margins,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pink papulo-nodular lesion with smooth surface, focal pigmented areas on the top, blurred margins and sized 12x10 mm.",Table 1,Page 5,
+N14,R3,pigmented oval asymmetric,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pigmented oval asymmetric lesion, with sharp borders and a pink raised eccentric area, sized 15x8 mm.",Table 1,Page 5,
+N15,R3,sharp borders,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pigmented oval asymmetric lesion, with sharp borders and a pink raised eccentric area, sized 15x8 mm.",Table 1,Page 5,
+N16,R3,pink raised eccentric area,present,,stated,,1,,"clinical_imaging","direct","observational",,"Pigmented oval asymmetric lesion, with sharp borders and a pink raised eccentric area, sized 15x8 mm.",Table 1,Page 5,
+N17,R4,asymmetric pigmented,present,,stated,,1,,"clinical_imaging","direct","observational",,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5,
+N18,R4,flat light brown component,present,,stated,,1,,"clinical_imaging","direct","observational",,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5,
+N19,R4,raised blue-grayish area,present,,stated,,1,,"clinical_imaging","direct","observational",,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5,
+N20,R4,smooth surface,present,,stated,,1,,"clinical_imaging","direct","observational",,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5,
+N21,R4,blurred margins,present,,stated,,1,,"clinical_imaging","direct","observational",,"Asymmetric pigmented lesion with a flat light brown component and a raised blue-grayish area with smooth surface, blurred margins and sized 6x5 mm.",Table 1,Page 5,
+N22,R5,slightly raised,present,,stated,,1,,"clinical_imaging","direct","observational",,"Slightly raised pigmented lesion with color variegation and sharp borders, sized 9x6 mm.",Table 1,Page 7,
+N23,R5,color variegation,present,,stated,,1,,"clinical_imaging","direct","observational",,"Slightly raised pigmented lesion with color variegation and sharp borders, sized 9x6 mm.",Table 1,Page 7,
+N24,R5,sharp borders,present,,stated,,1,,"clinical_imaging","direct","observational",,"Slightly raised pigmented lesion with color variegation and sharp borders, sized 9x6 mm.",Table 1,Page 7,
+```
+
+```markdown
+# Reading Report
+
+## Kind of Paper
+The paper is a case series of MELTUMP (Melanocytic Tumors of Uncertain Malignant Potential) with expert second opinions.
+
+## Records of Each Kind
+- **study_group**: One record for the study group of 14 MELTUMP cases.
+- **case**: Five records for individual MELTUMP cases with clinical and dermoscopic features.
+
+## Passages Considered and Left Out
+- General discussion and conclusions were not included as they did not describe specific clinic-visible features.
+- References and methodology sections were not included as they did not describe specific clinic-visible features.
+
+## Defaults Applied
+- **how_seen**: Default policy applied for determining how each feature was seen (e.g., clinical_imaging, dermoscopy).
+- **evidence_type**: Default policy applied to classify evidence as observational.
+- **firmness**: Default policy applied to determine firmness based on the presence of hedging words.
+- **occurrence**: Default policy applied to determine occurrence based on the presence of hedging words and context.
+
+## Fit of the Skill
+The skill fit well for this paper as it focused on describing clinic-visible features of MELTUMP cases.
+```

@@ -1,0 +1,915 @@
+b_id,n500_id,relation,note,question,n500_question,b_list
+B0001,DQ088,same,,"Does the image show an abscess (a fluctuant, inflamed collection)?",Is an abscess present?,single_paper
+B0002,DQ004,same,,Does the lesion appear asymmetric in its overall shape?,Is the lesion outline asymmetric?,main
+B0003,DQ003,narrower,,Does the lesion show asymmetric distribution of colors?,Is the lesion colour heterogeneous?,main
+B0003,DQ018,narrower,,Does the lesion show asymmetric distribution of colors?,Is there asymmetry in the distribution of dermoscopic structures?,main
+B0003,DQ399,same,,Does the lesion show asymmetric distribution of colors?,Is colour asymmetry within the lesion high?,main
+B0004,DQ018,same,,Does the lesion show asymmetric distribution of dermoscopic structures?,Is there asymmetry in the distribution of dermoscopic structures?,main
+B0005,DQ004,narrower,,Is the lesion asymmetric along two perpendicular axes?,Is the lesion outline asymmetric?,main
+B0006,DQ004,narrower,,Is the lesion asymmetric along only one axis?,Is the lesion outline asymmetric?,single_paper
+B0007,DQ007,none,,Does the lesion show an area of skin atrophy (thinning)?,Is the lesion elevated above the skin surface?,main
+B0008,DQ123,same,,Does the lesion show a scar-like atrophic area?,Is a central scar-like area present?,main
+B0008,DQ154,narrower,,Does the lesion show a scar-like atrophic area?,Does the lesion appear scar-like?,main
+B0009,DQ080,same,,Does the lesion show a whitish atrophic area?,Are white structureless areas present (a correlate of dermal fibrosis)?,main
+B0009,DQ176,narrower,,Does the lesion show a whitish atrophic area?,Are whitish structureless areas present?,main
+B0010,DQ255,same,,Does the pigmented nail band occupy more than about one third of the nail plate width?,Is a longitudinal nail band wider than 3 mm present?,main
+B0011,DQ011,none,,Does the lesion have a band-shaped (linear streak) configuration?,Is an atypical pigment network present?,single_paper
+B0012,DQ024,narrower,,Does the lesion show dark pigmented bands on a lighter background?,Is dark brown or black colour present in the lesion?,single_paper
+B0012,DQ173,none,,Does the lesion show dark pigmented bands on a lighter background?,Are brown globules arranged in a patchy distribution?,single_paper
+B0013,DQ282,same,,Does the pigmented band extend across the entire width of the nail plate?,Is the entire nail plate pigmented (complete melanonychia)?,single_paper
+B0014,DQ266,same,,Does the nail show a longitudinal red streak (longitudinal erythronychia)?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0015,DQ277,broader,,Does the lesion show multiple longitudinal or transverse pigmented bands?,Are several thin longitudinal grey bands present in one nail?,single_paper
+B0015,DQ254,broader,,Does the lesion show multiple longitudinal or transverse pigmented bands?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,single_paper
+B0016,DQ259,none,,Does the colored band stop before reaching the free margin of the nail?,Is a longitudinal nail band wider proximally than distally (triangular)?,single_paper
+B0017,DQ272,none,,Does the pigmented band appear thin relative to the nail plate?,Is a longitudinal nail band light brown?,single_paper
+B0018,DQ018,none,,Is a thin red onychodermal band visible at the distal nail bed?,Is there asymmetry in the distribution of dermoscopic structures?,single_paper
+B0019,DQ254,none,,Does the colored band run transversely across the width of the nail plate?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,single_paper
+B0020,DQ255,narrower,,"Is the pigmented nail band narrow, occupying only a small fraction of the nail plate width?",Is a longitudinal nail band wider than 3 mm present?,single_paper
+B0021,DQ255,narrower,,Does the pigmented band occupy more than half of the visible nail plate width?,Is a longitudinal nail band wider than 3 mm present?,single_paper
+B0022,DQ265,same,,Does the image show visible bleeding on the lesion?,Is bleeding visible at the nail unit?,main
+B0022,DQ058,broader,,Does the image show visible bleeding on the lesion?,Are erosions or ulcerations present in the lesion?,main
+B0023,DQ190,same,,Does the lesion have a well-demarcated (sharply defined) border?,Does the lesion have a sharply demarcated border?,main
+B0023,DQ095,narrower,,Does the lesion have a well-demarcated (sharply defined) border?,Does the lesion have a well-defined edge and a round or oval outline?,main
+B0024,DQ002,same,,Does the lesion have an irregular border?,Is the lesion border irregular?,main
+B0025,DQ005,same,,Does the lesion have a poorly defined (blurred) border?,Does the lesion have a hazy (ill-defined) border?,main
+B0026,DQ193,narrower,,"Does the lesion show a scalloped, moth-eaten border?",Does the lesion have a scalloped border?,main
+B0027,DQ002,narrower,,"Does the lesion have a regular, even border?",Is the lesion border irregular?,main
+B0028,DQ028,none,,Does the pigment pattern end abruptly at the lesion border?,Does the lesion score 3 or more on the revised 7-point checklist?,main
+B0029,DQ401,none,,Is the lesion border narrow in width?,Is the lesion border perimeter long relative to the lesion area?,main
+B0030,DQ016,none,,Does the lesion border appear more darkly pigmented than the center?,Is an irregular blotch present?,single_paper
+B0031,DQ174,narrower,,Does the lesion show an overhanging rim of skin at its edge?,Is a double-edge sign present?,single_paper
+B0032,DQ095,none,,Does the lesion have a punched-out appearing edge?,Does the lesion have a well-defined edge and a round or oval outline?,single_paper
+B0033,DQ095,none,,"Does the lesion show a rolled (raised, pearly) border?",Does the lesion have a well-defined edge and a round or oval outline?,single_paper
+B0034,DQ034,none,,Does the lesion show a thin circular scaling border with a surrounding erythematous halo?,Are comedo-like openings present in a lesion that also shows a pigment network?,single_paper
+B0035,DQ204,narrower,,Does the patch show scale along its border?,Is a collarette of scale present around the lesion?,single_paper
+B0036,DQ036,none,,Does the lesion border have a threadlike appearance?,Does the lesion appear as a flat pigmented macule with an irregular border?,single_paper
+B0037,DQ136,narrower,,Does the image show peripilar casts (scaly cuffs around hair shafts)?,Is perifollicular tubular scaling present?,single_paper
+B0038,DQ069,same,,Does the lesion show white circles?,Are white circles present in the lesion?,main
+B0039,DQ228,same,,Does the lesion show concentric circles (a circle within a circle)?,Is a circle-within-a-circle pattern present?,main
+B0040,DQ224,narrower,,Does the lesion show incomplete (asymmetric) pigmented circles around follicular openings?,Are asymmetrical pigmented follicular openings present?,main
+B0041,DQ050,narrower,,Does the lesion show gray circles?,"Are grey, blue or black circles present in the lesion?",main
+B0042,DQ070,narrower,,Does the lesion show brown circles?,Are brown dots present in the lesion?,main
+B0043,DQ046,none,,Does the image show deep pits?,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,single_paper
+B0044,DQ044,none,,Does the image show pits that are irregularly distributed across the lesion?,"Are brown, yellow or orange clods present in the lesion?",single_paper
+B0045,DQ045,none,,"Does the image show large, cup-shaped (cupuliform) pits?","Are large polygonal clods, brown or skin-coloured, present in the lesion?",single_paper
+B0046,DQ059,none,,Does the image show pits (small depressions) on the lesion surface?,Are dots (structures no wider than a terminal hair) present in the lesion?,single_paper
+B0047,DQ053,narrower,,Does the lesion show small clods?,Are small black clods (black globules) present in the lesion?,main
+B0048,DQ045,narrower,,Does the lesion show oval-shaped clods?,"Are large polygonal clods, brown or skin-coloured, present in the lesion?",main
+B0049,DQ014,narrower,,Does the lesion show round clods (globules)?,Are irregular dots or globules present?,main
+B0050,DQ068,narrower,,Does the lesion show white clods?,Are shiny white clods present in the lesion?,main
+B0051,DQ048,none,,Does the lesion show clods arranged in a clustered group?,Are concentric clods (a clod within a clod) present in the lesion?,main
+B0052,DQ044,narrower,,Does the lesion show brown clods?,"Are brown, yellow or orange clods present in the lesion?",main
+B0053,DQ053,same,,Does the lesion show black clods?,Are small black clods (black globules) present in the lesion?,main
+B0054,DQ054,none,,Does the lesion show blue clods?,Are small pink clods (milky-red globules) present in the lesion?,main
+B0055,DQ045,narrower,,Does the lesion show large clods?,"Are large polygonal clods, brown or skin-coloured, present in the lesion?",main
+B0056,DQ044,narrower,,Does the lesion show yellow clods?,"Are brown, yellow or orange clods present in the lesion?",main
+B0057,DQ044,narrower,,Does the lesion show orange clods?,"Are brown, yellow or orange clods present in the lesion?",main
+B0058,DQ026,narrower,,Does the lesion show shiny clods?,Are shiny white structures present?,main
+B0059,DQ054,narrower,,Does the lesion show purple clods (lacunae)?,Are small pink clods (milky-red globules) present in the lesion?,main
+B0060,DQ054,narrower,,Does the lesion show red clods (lacunae)?,Are small pink clods (milky-red globules) present in the lesion?,main
+B0061,DQ066,none,,Does the lesion show clods with an irregular/atypical appearance?,Are vessels distributed randomly without a specific arrangement?,main
+B0061,,none,,Does the lesion show clods with an irregular/atypical appearance?,,main
+B0062,,none,,Does the lesion show clods with an irregular arrangement or distribution?,,main
+B0063,DQ045,same,,Does the lesion show polygonal-shaped clods?,"Are large polygonal clods, brown or skin-coloured, present in the lesion?",main
+B0064,DQ046,broader,,Does the lesion show clods concentrated at the periphery?,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,main
+B0064,DQ069,none,,Does the lesion show clods concentrated at the periphery?,Are white circles present in the lesion?,main
+B0065,DQ054,same,,Does the lesion show pink clods (milky-red globules)?,Are small pink clods (milky-red globules) present in the lesion?,main
+B0066,DQ066,none,,"Does the lesion show clods that vary in size, shape, or colour?",Are vessels distributed randomly without a specific arrangement?,main
+B0066,,none,,"Does the lesion show clods that vary in size, shape, or colour?",,main
+B0067,,none,,Does the lesion show blue-gray clods?,,single_paper
+B0068,DQ310,narrower,,Does the lesion show globular vessels arranged in a circular pattern?,"Are dotted or glomerular vessels arranged in a curvilinear, necklace-like distribution?",single_paper
+B0069,DQ046,broader,,Does the lesion show a circumferential rim of clods around its perimeter?,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,single_paper
+B0070,DQ064,narrower,,Does the lesion show clods arranged in a grouped configuration?,Are vessels arranged in clusters?,single_paper
+B0071,,none,,Do any of the lesion's clods contain visible internal vessels?,,single_paper
+B0072,,none,,Does the lesion show translucent clods?,,single_paper
+B0073,DQ044,narrower,,Does the lesion show large yellow clods centrally located?,"Are brown, yellow or orange clods present in the lesion?",single_paper
+B0074,DQ204,same,,Does the image show a collarette (peripheral scale ring) around the lesion?,Is a collarette of scale present around the lesion?,main
+B0075,DQ363,broader,,Does the lesion show erythema (redness)?,Is the skin immediately surrounding the lesion erythematous?,main
+B0076,DQ022,same,,Does the lesion show multiple different colors (variegated coloration)?,Does the lesion contain more than two colours?,main
+B0076,DQ038,same,,Does the lesion show multiple different colors (variegated coloration)?,Is colour variegation present across the lesion?,main
+B0076,DQ003,same,,Does the lesion show multiple different colors (variegated coloration)?,Is the lesion colour heterogeneous?,main
+B0077,DQ300,same,,Does the lesion show a flesh-colored (skin-colored) component?,Is the lesion flesh-coloured?,main
+B0078,DQ023,same,,Does the lesion show a light brown colored component?,Is light brown colour present in the lesion?,main
+B0079,,none,,Does the lesion show a violaceous (purplish) colored component?,,main
+B0080,DQ024,same,,Does the lesion show a dark brown colored component?,Is dark brown or black colour present in the lesion?,main
+B0081,DQ161,none,,Does the lesion appear amelanotic (lacking visible pigment/melanin colour)?,Is the lesion so heavily pigmented that vessels are hidden?,main
+B0081,,none,,Does the lesion appear amelanotic (lacking visible pigment/melanin colour)?,,main
+B0082,DQ031,narrower,,Does the lesion show a blue-gray colored component?,Is grey colour present in the lesion?,main
+B0083,DQ179,same,,Does the lesion show an overall light colour?,Is white or white-yellow the predominant colour of the lesion?,main
+B0084,,none,,Does the lesion show a red-brown colored component?,,main
+B0085,DQ025,same,,Does the lesion show a pink-to-red colour?,Is pink colour present in a pigmented lesion?,main
+B0086,DQ086,none,,Does the lesion show a blue/black colored nodule?,Are pustules present?,main
+B0086,,none,,Does the lesion show a blue/black colored nodule?,,main
+B0087,,none,,Does the lesion appear deep red to purple in color?,,main
+B0088,DQ025,same,,Does the lesion show a pink-red colored component?,Is pink colour present in a pigmented lesion?,main
+B0089,DQ024,narrower,,Does the lesion show a brown-black colored nodule?,Is dark brown or black colour present in the lesion?,main
+B0090,,none,,Does the lesion show a dark red colored component?,,main
+B0091,DQ377,same,,Does the lesion show a white halo surrounding it?,Is a ring of depigmentation (halo) present around a naevus?,main
+B0092,DQ025,same,,Does the lesion show a pinkish-red colour?,Is pink colour present in a pigmented lesion?,main
+B0093,DQ023,narrower,,Does the lesion show a tan colour?,Is light brown colour present in the lesion?,main
+B0094,DQ094,none,,"Does the lesion show a uniform (single, evenly distributed) colour?","Does the lesion have a smooth, shiny surface?",main
+B0094,,none,,"Does the lesion show a uniform (single, evenly distributed) colour?",,main
+B0095,DQ095,none,,Does the lesion show a white to yellow colored nodule?,Does the lesion have a well-defined edge and a round or oval outline?,main
+B0095,,none,,Does the lesion show a white to yellow colored nodule?,,main
+B0096,DQ179,same,,Does the lesion appear yellow-white in color?,Is white or white-yellow the predominant colour of the lesion?,main
+B0097,DQ024,narrower,,Does the lesion show a blackish-brown colored component?,Is dark brown or black colour present in the lesion?,main
+B0098,,none,,Does the lesion appear dark reddish in color?,,main
+B0099,DQ022,narrower,,Does the lesion show four distinct colours?,Does the lesion contain more than two colours?,main
+B0100,DQ363,broader,,Does the lesion show an erythematous halo surrounding it?,Is the skin immediately surrounding the lesion erythematous?,main
+B0101,,none,,Does the image show a heliotrope (violaceous periorbital) discoloration?,,main
+B0102,DQ024,narrower,,Does the nodule appear hyperchromatic (unusually dark pigmented)?,Is dark brown or black colour present in the lesion?,main
+B0103,DQ025,same,,Does the lesion show a pinkish colour?,Is pink colour present in a pigmented lesion?,main
+B0104,DQ025,narrower,,Does the lesion show a pinkish-brown colour?,Is pink colour present in a pigmented lesion?,main
+B0105,,none,,Does the image show purpura (non-blanching reddish-purple discoloration)?,,main
+B0106,DQ266,narrower,,Do the nail striae appear reddish-brown?,Is a longitudinal red band (erythronychia) present in the nail?,main
+B0107,DQ022,narrower,,Does the lesion show three distinct colours?,Does the lesion contain more than two colours?,main
+B0108,DQ022,narrower,,Does the lesion show two distinct colours?,Does the lesion contain more than two colours?,main
+B0109,DQ031,narrower,,Does the lesion show blue to bluish-red or bluish-gray pigmentation?,Is grey colour present in the lesion?,single_paper
+B0110,,none,,Does the lesion show a blue-brown colour?,,single_paper
+B0111,,none,,Does the lesion show a blue-red colour?,,single_paper
+B0112,DQ024,narrower,,Does the lesion show a bluish-black colored component?,Is dark brown or black colour present in the lesion?,single_paper
+B0113,,none,,Does the lesion show a bluish-red colored nodule?,,single_paper
+B0114,,none,,Is the lesion border outlined by a brown rim?,,single_paper
+B0115,,none,,Does the lesion show a brown-blue colored component?,,single_paper
+B0116,DQ074,narrower,,Does the lesion show a combined brown-blue-black colour?,Is a combined brown and blue-grey structureless area present in the lesion?,single_paper
+B0117,,none,,Does the lesion show a brown-red colour?,,single_paper
+B0118,,none,,Does the lesion show a brown-white colour?,,single_paper
+B0119,,none,,Does the lesion appear as a brownish plaque?,,single_paper
+B0120,,none,,Does the lesion show a brownish-green colour?,,single_paper
+B0121,DQ137,none,,Does the lesion show a brownish-red colored component?,"Are well-demarcated, scaly erythematous plaques present?",single_paper
+B0121,,none,no N500 question covers brownish-red color component,Does the lesion show a brownish-red colored component?,,single_paper
+B0122,,none,cayenne pepper speckling not covered,Does the lesion show cayenne pepper-like (small orange-brown speckled) discoloration?,,single_paper
+B0123,,none,copper colour not covered,Does the lesion show a copper colour?,,single_paper
+B0124,DQ271,narrower,band colour intensity vs darker than nail,Does the pigmented band appear darker (lower brightness) than the surrounding nail plate?,Is a longitudinal nail band homogeneous in colour intensity?,single_paper
+B0124,DQ256,broader,brown-black discoloration of nail,Does the pigmented band appear darker (lower brightness) than the surrounding nail plate?,Does the nail show brown-black discoloration?,single_paper
+B0125,,none,dull red or yellow background not covered,Does the lesion show a dull red or yellow background colour?,,single_paper
+B0126,DQ363,same,erythematous skin surrounding lesion,Is there a background of erythema (redness) surrounding the lesions?,Is the skin immediately surrounding the lesion erythematous?,single_paper
+B0126,DQ146,none,,Is there a background of erythema (redness) surrounding the lesions?,Are short white streaks (chrysalis structures) present?,single_paper
+B0127,DQ155,broader,erythematous plaque/patch general,Does the lesion show an erythematous-brownish colored patch?,Does the lesion appear as an erythematous plaque or patch?,single_paper
+B0128,DQ128,none,,Does the lesion show gray-brown or yellow-brown pigmentation?,Are non-follicular papules or pustules present on the scalp?,single_paper
+B0128,,none,gray-brown/yellow-brown pigmentation not specifically covered,Does the lesion show gray-brown or yellow-brown pigmentation?,,single_paper
+B0129,,none,grayish-brown pigmentation not covered,Does the lesion show grayish-brown pigmentation?,,single_paper
+B0130,,none,green colour not covered,Does the lesion show a green colour?,,single_paper
+B0131,DQ031,none,,Does the lesion show a grey-brown colour?,Is grey colour present in the lesion?,single_paper
+B0131,,none,grey-brown specific colour not covered,Does the lesion show a grey-brown colour?,,single_paper
+B0132,,none,light-red background colour not covered,Does the lesion show a light-red background colour?,,single_paper
+B0133,DQ058,broader,erosions/ulcerations broader than necrosis,"Does the lesion show necrosis (dead, blackened tissue)?",Are erosions or ulcerations present in the lesion?,single_paper
+B0134,,none,orange-red colour not covered,Does the lesion show an orange-red colour?,,single_paper
+B0135,,none,pale colour not covered,Does the lesion show a pale colour?,,single_paper
+B0136,DQ387,broader,senile purpura is a type of purpura/ecchymosis,Does the image show petechiae or ecchymoses on the skin?,Is senile purpura visible?,single_paper
+B0136,DQ316,broader,punctate haemorrhages related to petechiae,Does the image show petechiae or ecchymoses on the skin?,Are punctate haemorrhages (haemorrhagic dots) present?,single_paper
+B0137,,none,pink to reddish-brown range not covered,Does the lesion show a color ranging from pink to reddish-brown?,,single_paper
+B0138,DQ153,narrower,pigmented nodule with specific pink-brownish colour,Does the lesion show a pink-brownish colored nodule?,Does the lesion appear as a pigmented nodule?,single_paper
+B0139,,none,port-wine colour patch not covered,Does the lesion show a port-wine colored (deep red-purple) patch?,,single_paper
+B0140,DQ266,none,,Do the nail striae appear purplish-black?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0140,,none,purplish-black nail striae not covered,Do the nail striae appear purplish-black?,,single_paper
+B0141,DQ387,broader,senile purpura is subtype of purpuric appearance,Does the lesion appear purpuric (non-blanching purple-red)?,Is senile purpura visible?,single_paper
+B0142,,none,red-black nodule colour not covered,Does the lesion show a red-black colored nodule?,,single_paper
+B0143,,none,red-yellowish brown nodule surface not covered,Does the lesion show a red-yellowish brown colored nodule surface?,,single_paper
+B0144,,none,shiny red patch not covered,Does the lesion show a shiny red colored patch?,,single_paper
+B0145,DQ022,broader,single colour is opposite of more than two colours but related colour-count feature,Does the lesion show only a single colour overall?,Does the lesion contain more than two colours?,single_paper
+B0146,DQ363,same,erythematous skin surrounding lesion,Does the skin surrounding the lesion appear erythematous (reddened)?,Is the skin immediately surrounding the lesion erythematous?,single_paper
+B0147,DQ023,broader,light brown colour present covers part of range,Does the lesion show coloring ranging from light tan to dark brown?,Is light brown colour present in the lesion?,single_paper
+B0147,DQ024,broader,dark brown/black covers upper part of range,Does the lesion show coloring ranging from light tan to dark brown?,Is dark brown or black colour present in the lesion?,single_paper
+B0148,DQ122,same,translucent orange ovoid structures / colour,Does the lesion show a translucent golden-to-orange colour?,Are grouped translucent orange ovoid structures present?,single_paper
+B0149,DQ425,none,,Does the skin overlying the mass appear unchanged in color?,Is the lesion colour distinct from the surrounding skin colour?,single_paper
+B0149,,none,unchanged skin colour over mass not directly covered,Does the skin overlying the mass appear unchanged in color?,,single_paper
+B0150,,none,white-silvery nail plate colour not covered,Does the nail plate appear white-silvery in color?,,single_paper
+B0151,DQ176,broader,whitish structureless areas broader than generic whitish structure,Does the lesion show a whitish structure?,Are whitish structureless areas present?,single_paper
+B0152,,none,whitish-pink colour not covered,Does the lesion show a whitish-pink colour?,,single_paper
+B0153,,none,yellow-brown colour not covered,Does the lesion show a yellow-brown colour?,,single_paper
+B0154,,none,yellowish-red colour not covered,Does the lesion show a yellowish-red colour?,,single_paper
+B0155,DQ087,same,crusts or scabs present,Does the lesion show a crust on its surface?,Are crusts or scabs present?,main
+B0156,DQ087,narrower,hemorrhagic crust is subtype of crust,Does the lesion show a hemorrhagic (blood-tinged) crust?,Are crusts or scabs present?,main
+B0157,DQ134,same,yellow exudate present,Does the lesion show yellow serous crust or exudate?,Is yellow exudate present?,main
+B0157,DQ087,broader,general crust presence,Does the lesion show yellow serous crust or exudate?,Are crusts or scabs present?,main
+B0158,DQ087,narrower,brown crust subtype of crust,Does the lesion show a brown crust?,Are crusts or scabs present?,main
+B0159,DQ159,none,,Does the lesion show a crust located centrally?,Are central tumour vessels present?,main
+B0159,DQ087,narrower,centrally located crust subtype,Does the lesion show a crust located centrally?,Are crusts or scabs present?,main
+B0160,DQ087,narrower,yellow-brown crust subtype,Does the lesion show a yellow-brown crust?,Are crusts or scabs present?,main
+B0161,DQ087,narrower,honey-colored crust subtype,Does the lesion show honey-colored crusts?,Are crusts or scabs present?,single_paper
+B0162,DQ177,narrower,keratotic crust combines keratin and crust,Does the lesion show a keratotic crust?,Is surface keratin present?,single_paper
+B0162,DQ087,narrower,,Does the lesion show a keratotic crust?,Are crusts or scabs present?,single_paper
+B0163,DQ087,narrower,serous crust subtype,Does the lesion show a serous (clear/straw-colored) crust?,Are crusts or scabs present?,single_paper
+B0163,DQ134,narrower,serous/straw-colored similar to yellow exudate,Does the lesion show a serous (clear/straw-colored) crust?,Is yellow exudate present?,single_paper
+B0164,,none,absent cuticle not covered,Is the cuticle absent?,,single_paper
+B0165,,none,ragged cuticle not covered,Does the cuticle appear ragged or irregular in outline?,,single_paper
+B0166,,none,cuticle retraction not covered,Does the cuticle show retraction?,,single_paper
+B0167,,none,cuticle separation not covered,Does the cuticle show separation from the nail plate?,,single_paper
+B0168,,none,milia not covered,Does the lesion show milia (tiny white cysts)?,,single_paper
+B0169,DQ099,same,central depression/umbilication similar to crateriform,Does the lesion show a central crateriform (crater-like) depression?,Is the lesion umbilicated (centrally depressed)?,single_paper
+B0169,DQ165,narrower,crater-like keratin core more specific,Does the lesion show a central crateriform (crater-like) depression?,Does the lesion have a crater-like keratin core?,single_paper
+B0170,DQ361,none,,Does the image show a single (solitary) lesion?,Are multiple lesions from the same patient visible in the image?,main
+B0170,,none,solitary lesion presence not directly asked; closest is DQ361 multiple lesions (opposite),Does the image show a single (solitary) lesion?,,main
+B0171,DQ046,narrower,peripheral clustered pattern of dots similar to peripheral vessels,Are the lesion's vessels distributed at its periphery?,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,main
+B0171,,none,no direct vessel peripheral distribution question,Are the lesion's vessels distributed at its periphery?,,main
+B0172,DQ066,broader,random distribution broader than diffuse,Are vessels distributed diffusely across the lesion?,Are vessels distributed randomly without a specific arrangement?,main
+B0173,DQ064,broader,vessels in clusters is narrower concept of clustering but for lesions generally,Are the lesions distributed in a clustered grouping?,Are vessels arranged in clusters?,main
+B0173,DQ344,none,clusters of macules specific,Are the lesions distributed in a clustered grouping?,Are small brown macules arranged in clusters?,main
+B0174,DQ347,narrower,scaly papules/plaques in line broader than papules in line,Are the papules arranged in a line in the image?,Are scaly papules and plaques arranged in a continuous or intermittent line?,main
+B0175,DQ066,same,vessels distributed randomly without specific arrangement,Are the lesion's vessels scattered irregularly and diffusely?,Are vessels distributed randomly without a specific arrangement?,main
+B0176,DQ342,none,,"Do the lesions follow a segmental (band-like, unilateral body-segment) distribution?",Do the lesions follow a dermatomal pattern?,main
+B0176,DQ340,broader,confined to one side of body broader than segmental,"Do the lesions follow a segmental (band-like, unilateral body-segment) distribution?",Are the lesions confined to one side of the body?,main
+B0176,DQ348,same,depigmentation confined to one body segment (segmental distribution),"Do the lesions follow a segmental (band-like, unilateral body-segment) distribution?",Is depigmentation confined to one body segment?,main
+B0177,,none,confluent lesions merging not covered,"Are the lesions confluent, merging into one another?",,main
+B0178,DQ361,same,multiple lesions visible in image,Does the image show multiple similar lesions?,Are multiple lesions from the same patient visible in the image?,main
+B0178,DQ178,none,,Does the image show multiple similar lesions?,Is a strawberry pattern (pink pseudonetwork around prominent follicles) present?,main
+B0179,DQ066,none,,Are the lesion's vessels distributed in a patchy pattern?,Are vessels distributed randomly without a specific arrangement?,main
+B0179,,none,patchy vessel distribution not directly covered,Are the lesion's vessels distributed in a patchy pattern?,,main
+B0180,DQ351,broader,erythema across sun-exposed field related to photodistribution,Do the lesions occur in a photodistributed pattern (sun-exposed areas)?,Is erythema present across the sun-exposed skin field?,main
+B0180,DQ371,none,,Do the lesions occur in a photodistributed pattern (sun-exposed areas)?,Are most naevi in the image located on sun-exposed skin?,main
+B0181,DQ066,narrower,even distribution vs random distribution of vessels,Are the lesion's vessels distributed evenly across it?,Are vessels distributed randomly without a specific arrangement?,main
+B0181,DQ310,none,,Are the lesion's vessels distributed evenly across it?,"Are dotted or glomerular vessels arranged in a curvilinear, necklace-like distribution?",main
+B0182,DQ340,same,,Is the distribution of lesions confined to one side of the body?,Are the lesions confined to one side of the body?,main
+B0183,DQ341,same,,Are the lesions distributed along Blaschko lines?,Do the lesions follow the lines of Blaschko?,single_paper
+B0184,DQ341,same,,Are the lesions distributed in a linear pattern following Blaschko's lines?,Do the lesions follow the lines of Blaschko?,single_paper
+B0185,DQ341,same,,Do the lesions follow lines of Blaschko in their distribution?,Do the lesions follow the lines of Blaschko?,single_paper
+B0186,,none,,Does the lesion show central distribution?,,single_paper
+B0187,,none,,Do the lesions appear to be merging/coalescing together in the image?,,single_paper
+B0188,DQ342,same,,Are the lesions distributed in a dermatomal pattern?,Do the lesions follow a dermatomal pattern?,single_paper
+B0189,DQ361,broader,loosely related to multiplicity/spread of lesions,Are the lesions distributed generally over the body rather than localized?,Are multiple lesions from the same patient visible in the image?,single_paper
+B0190,DQ066,same,,Are the lesion's vessels distributed irregularly?,Are vessels distributed randomly without a specific arrangement?,single_paper
+B0191,DQ373,broader,,Is the lesion isolated with no similar lesions nearby?,Is there a single darker or larger 'ugly duckling' lesion among the naevi visible?,single_paper
+B0192,DQ021,narrower,,Is the pigmentation localized to a limited area of the lesion?,Are areas of irregular homogeneous pigmentation present?,single_paper
+B0193,,none,,Does the rash follow a butterfly-shaped distribution across the malar/cheek area?,,single_paper
+B0194,DQ336,narrower,,Does the lesion appear as a mirror-image bilateral pair?,Does a facial haemangioma involve both sides of the face?,single_paper
+B0195,DQ066,narrower,,"Are the lesion's vessels arranged in a regular, repeating pattern?",Are vessels distributed randomly without a specific arrangement?,single_paper
+B0196,DQ357,narrower,,Does the scalp show a seborrheic-like distribution of the rash?,Are scaly lesions present on the scalp?,single_paper
+B0197,DQ197,none,,"Are the lesions distributed as isolated, scattered individual spots?",Are fine parallel lines present in a flat brown lesion?,single_paper
+B0198,DQ326,narrower,,Does the rash show the shawl sign distribution (upper back and shoulders)?,Is the lesion located on the back?,single_paper
+B0199,DQ199,none,,Is the nail discoloration limited to a single digit while other nails are spared?,"Is the lesion a yellow, exophytic or polypoid nodule?",single_paper
+B0200,DQ049,same,,Does the lesion show gray dots (peppering)?,"Are grey, blue or black dots in a peppering pattern present in the lesion?",main
+B0201,DQ043,same,,Does the lesion show white dots?,Are white dots or clods clustered or disseminated across the lesion?,main
+B0202,DQ059,broader,,Does the lesion show dots of any colour (granularity)?,Are dots (structures no wider than a terminal hair) present in the lesion?,main
+B0203,DQ070,same,,Does the lesion show brown dots?,Are brown dots present in the lesion?,main
+B0204,DQ046,narrower,,Does the lesion show dots concentrated at the periphery?,Are grey or blue dots arranged in a peripheral clustered or linear pattern?,main
+B0205,DQ205,none,,Does the lesion show dots arranged in lines?,Is the contrast between epidermal structures and background low because of dark skin?,main
+B0206,DQ079,same,,Does the lesion show blue-gray dots?,Are blue-grey dots present (a correlate of pigment incontinence)?,main
+B0207,DQ014,same,,Does the lesion show dots with an irregular arrangement or distribution?,Are irregular dots or globules present?,main
+B0208,DQ053,same,,Does the lesion show black dots?,Are small black clods (black globules) present in the lesion?,main
+B0209,DQ014,same,,Does the lesion show atypical or irregular dots?,Are irregular dots or globules present?,main
+B0210,DQ070,broader,,Does the lesion show pigmented dots?,Are brown dots present in the lesion?,main
+B0211,DQ224,narrower,,Does the lesion show dots located at follicular openings?,Are asymmetrical pigmented follicular openings present?,main
+B0212,DQ170,same,,Does the image show blood spots within the lesion?,Are dark necrotic or blood spots interspersed in the keratin?,main
+B0213,DQ050,narrower,,Does the lesion show dots arranged in circles?,"Are grey, blue or black circles present in the lesion?",main
+B0214,DQ316,same,,Does the lesion show hemorrhagic (blood-filled) dots?,Are punctate haemorrhages (haemorrhagic dots) present?,main
+B0215,DQ215,none,,Does the lesion show sharply in-focus dots?,Does the visible skin match Monk Skin Tone 4–7?,main
+B0216,DQ216,none,,Does the lesion show brown dots centered within hypopigmented spaces between reticular lines (targetoid dots)?,Does the visible skin match Monk Skin Tone 8–10?,main
+B0217,DQ079,same,,Does the lesion show gray-blue dots?,Are blue-grey dots present (a correlate of pigment incontinence)?,single_paper
+B0218,DQ316,narrower,,Does the lesion show purpuric (bruise-like) spots?,Are punctate haemorrhages (haemorrhagic dots) present?,single_paper
+B0219,DQ266,narrower,,Are red spots visible in the lunula?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0220,DQ327,broader,,Does the image show eczematous changes on the face?,Is the lesion located on the face?,single_paper
+B0221,DQ091,same,,Does the lesion appear flat (not raised)?,Is the lesion a flat macule?,main
+B0222,DQ007,same,,Does the lesion appear raised above the surrounding skin surface?,Is the lesion elevated above the skin surface?,main
+B0223,DQ007,same,,Is the lesion visibly raised/elevated above the skin surface?,Is the lesion elevated above the skin surface?,main
+B0224,DQ007,narrower,,Is the lesion border raised above surrounding skin?,Is the lesion elevated above the skin surface?,main
+B0225,DQ007,narrower,,Does the plaque appear only barely elevated above the skin surface?,Is the lesion elevated above the skin surface?,single_paper
+B0226,DQ007,narrower,,Does the lesion appear only slightly raised above the skin surface?,Is the lesion elevated above the skin surface?,single_paper
+B0227,DQ058,same,,"Does the lesion show an erosion (a shallow, raw area where the surface layer is missing)?",Are erosions or ulcerations present in the lesion?,main
+B0228,DQ157,same,,Does the lesion show multiple erosions?,Are multiple small erosions present?,main
+B0229,DQ058,narrower,,Does the lesion show a small erosion?,Are erosions or ulcerations present in the lesion?,main
+B0230,DQ058,narrower,,Does the lesion show erosions at its border?,Are erosions or ulcerations present in the lesion?,single_paper
+B0231,DQ058,narrower,,Does the lesion show erosion centrally?,Are erosions or ulcerations present in the lesion?,single_paper
+B0232,DQ058,broader,,Is there visible mucosal erosion?,Are erosions or ulcerations present in the lesion?,single_paper
+B0233,DQ086,none,,Does the lesion show purulent (pus-like) exudate?,Are pustules present?,main
+B0234,DQ178,same,,"Does the lesion show follicular openings within or interrupting a colored area (e.g., strawberry pattern)?",Is a strawberry pattern (pink pseudonetwork around prominent follicles) present?,main
+B0235,DQ035,same,,Is the pigmentation located around hair follicle openings?,Is perifollicular pigmentation present in a flat pigmented lesion?,main
+B0236,DQ235,broader,,Does the image show prominent follicular openings?,"Are white, wide follicular openings present?",main
+B0237,DQ235,narrower,,Does the image show dilated (enlarged) follicular openings?,"Are white, wide follicular openings present?",main
+B0238,DQ232,same,,Does the image show obliterated (absent/lost) follicular openings?,Are follicular openings obliterated by pigment?,main
+B0239,,none,,Does the image show unaffected (normal-appearing) acrosyringial openings?,,single_paper
+B0240,DQ128,narrower,,Are the papules centered on hair follicles in the image?,Are non-follicular papules or pustules present on the scalp?,single_paper
+B0241,DQ235,narrower,enlarged follicular openings vs white wide follicular openings,Does the image show enlarged follicular openings?,"Are white, wide follicular openings present?",single_paper
+B0241,DQ057,narrower,follicular plugs related but not same,Does the image show enlarged follicular openings?,Are follicular plugs present in the lesion?,single_paper
+B0241,,none,,Does the image show enlarged follicular openings?,,single_paper
+B0242,,none,,Does the image show follicular openings that are partially merged together (confluent)?,,single_paper
+B0243,DQ035,same,perifollicular pigmentation / pigment into follicular openings,Does the pigmentation extend into the openings of hair follicles?,Is perifollicular pigmentation present in a flat pigmented lesion?,single_paper
+B0243,DQ238,same,pigmentation surrounding hair follicles,Does the pigmentation extend into the openings of hair follicles?,Is pigmentation surrounding hair follicles visible?,single_paper
+B0243,DQ224,broader,asymmetrical pigmented follicular openings,Does the pigmentation extend into the openings of hair follicles?,Are asymmetrical pigmented follicular openings present?,single_paper
+B0244,,none,,Does the image show targetoid (target-like) hair follicles?,,single_paper
+B0245,,none,,Does the lesion show a normal-looking terminal hair in its center?,,main
+B0246,,none,,Does the lesion show abnormal hair growth within it?,,single_paper
+B0247,,none,,Does the image show broken hairs within the lesion?,,single_paper
+B0248,,none,,Does the lesion show broken hairs with grey tips?,,single_paper
+B0249,,none,,Does the lesion show broom hairs (hair shafts split distally into two or three tiny endings)?,,single_paper
+B0250,,none,,Does the image show broom-like splaying of hair fibers?,,single_paper
+B0251,,none,,Does the patch show hair loss within its borders?,,single_paper
+B0252,,none,,Does the papule show visible hair on its surface?,,single_paper
+B0253,,none,,Does the image show short hair shafts?,,single_paper
+B0254,DQ316,broader,punctate haemorrhages narrower than general hemorrhage,Does the lesion show visible hemorrhage (blood within or under the skin)?,Are punctate haemorrhages (haemorrhagic dots) present?,main
+B0254,DQ265,broader,bleeding visible at nail unit narrower,Does the lesion show visible hemorrhage (blood within or under the skin)?,Is bleeding visible at the nail unit?,main
+B0254,DQ058,none,,Does the lesion show visible hemorrhage (blood within or under the skin)?,Are erosions or ulcerations present in the lesion?,main
+B0255,DQ057,same,follicular plugs present,Does the image show follicular plugs (keratotic plugs within follicular openings)?,Are follicular plugs present in the lesion?,main
+B0255,DQ188,narrower,follicular plugs in flat scaly lesion on sun-damaged skin,Does the image show follicular plugs (keratotic plugs within follicular openings)?,"Are follicular plugs present in a flat, scaly lesion on sun-damaged skin?",main
+B0256,DQ177,same,surface keratin present,Does the lesion show visible keratin material on its surface?,Is surface keratin present?,main
+B0257,DQ182,same,prominent hyperkeratosis present,"Does the lesion show visible hyperkeratosis (thickened, scaly skin)?",Is prominent hyperkeratosis present?,main
+B0257,DQ078,same,whitish scales correlate of hyperkeratosis,"Does the lesion show visible hyperkeratosis (thickened, scaly skin)?",Are whitish scales present (a correlate of hyperkeratosis)?,main
+B0258,DQ164,same,central keratin plug present,Does the lesion show a central mass of keratin?,Is a central keratin plug present?,main
+B0258,DQ169,broader,white clods keratin pearls,Does the lesion show a central mass of keratin?,Are white clods (keratin pearls) present?,main
+B0259,DQ182,narrower,nodule with hyperkeratotic surface,"Does the nodule show a hyperkeratotic (thickened, scaly) surface?",Is prominent hyperkeratosis present?,main
+B0259,DQ257,none,,"Does the nodule show a hyperkeratotic (thickened, scaly) surface?",Does a longitudinal nail band have irregular borders?,main
+B0260,DQ275,same,subungual hyperkeratosis,Does the image show subungual hyperkeratosis (thickening under the nail)?,Is subungual hyperkeratosis visible?,main
+B0261,DQ164,same,central keratin plug/cap,Does the nodule show a visible central keratin cap?,Is a central keratin plug present?,single_paper
+B0262,DQ165,same,crater-like keratin core,Does the lesion show a central crater-like keratin core?,Does the lesion have a crater-like keratin core?,single_paper
+B0263,,none,,Does the lesion show filiform (thread-like) keratotic plugs (carpet tack sign)?,,single_paper
+B0264,DQ275,same,subungual hyperkeratosis,Is there subungual hyperkeratosis (thickened scaly material under the nail)?,Is subungual hyperkeratosis visible?,single_paper
+B0265,DQ011,same,atypical pigment network present,Does the lesion show an atypical pigment network (thick reticular lines or lines varying in color)?,Is an atypical pigment network present?,main
+B0265,DQ032,same,pigment network irregular line thickness/hole size,Does the lesion show an atypical pigment network (thick reticular lines or lines varying in color)?,Is the pigment network irregular in line thickness or hole size?,main
+B0266,DQ041,same,brown reticular lines pigment network present,"Does the lesion show a reticular, net-like line pattern?",Are brown reticular lines (a pigment network) present in the lesion?,main
+B0266,DQ039,broader,global pattern reticular,"Does the lesion show a reticular, net-like line pattern?",Is the overall global dermoscopic pattern of the lesion reticular?,main
+B0267,DQ075,same,white lines crossing at right angles,Does the lesion show white lines oriented perpendicular to each other?,Are white lines crossing each other at right angles present in the lesion?,main
+B0268,DQ047,same,thick curved lines cerebriform pattern,"Does the lesion show curved, thick lines forming a cerebriform pattern?",Are thick curved lines (a cerebriform pattern) present in the lesion?,main
+B0269,DQ015,same,irregular streaks present,Does the lesion show radial lines (streaks) at its periphery?,Are irregular streaks present?,main
+B0270,DQ142,same,leaf-like areas,Does the lesion show radial lines connected to a common base (leaflike areas)?,Are leaf-like areas present?,main
+B0271,DQ042,same,radial lines converging to central dot/clod spoke-wheel,Does the lesion show radial lines converging to a central dot or clod (spoke-wheel area)?,Are radial lines converging to a central dot or clod present in the lesion?,main
+B0271,DQ144,same,spoke-wheel areas,Does the lesion show radial lines converging to a central dot or clod (spoke-wheel area)?,Are spoke-wheel areas present?,main
+B0272,DQ287,same,negative pigment network,Does the lesion show hypopigmented reticular lines surrounding brown clods (negative pigment network)?,Is a negative pigment network present?,main
+B0273,DQ198,same,white network brown holes intersected by white lines,Does the lesion show a white-colored reticular network of lines?,Is a white network (brown holes intersected by white lines) present?,main
+B0274,DQ236,same,reticular or parallel brown lines on facial skin - angulated lines,Does the lesion show angulated or polygonal lines on facial skin?,Are reticular or parallel brown lines present on facial skin?,main
+B0274,DQ226,same,angulated lines present,Does the lesion show angulated or polygonal lines on facial skin?,Are angulated lines present?,main
+B0275,DQ197,same,fine parallel lines present in flat brown lesion,"Does the lesion show a fine, thin reticular line pattern?",Are fine parallel lines present in a flat brown lesion?,main
+B0275,DQ192,narrower,faint criss-cross reticulation,"Does the lesion show a fine, thin reticular line pattern?",Is a faint criss-cross reticulation present?,main
+B0276,DQ041,broader,clods lines vs brown reticular lines,Does the lesion show clods lines?,Are brown reticular lines (a pigment network) present in the lesion?,main
+B0276,,none,,Does the lesion show clods lines?,,main
+B0277,DQ239,same,parallel ridge pattern,Does the lesion show thick parallel lines located on the ridges of volar skin?,Are thick parallel lines located on the ridges of acral skin (parallel ridge pattern)?,main
+B0278,DQ015,same,irregular streaks present,Does the lesion show irregular radial streaks at the periphery?,Are irregular streaks present?,main
+B0278,DQ269,none,,Does the lesion show irregular radial streaks at the periphery?,Is peripheral yellow-to-brown scaling or crust present on the nail bed?,main
+B0279,DQ236,same,angulated/polygonal lines nonfacial - closest match reticular/parallel lines,Does the lesion show angulated or polygonal lines on nonfacial skin?,Are reticular or parallel brown lines present on facial skin?,main
+B0279,DQ226,broader,angulated lines present general,Does the lesion show angulated or polygonal lines on nonfacial skin?,Are angulated lines present?,main
+B0280,DQ027,narrower,patchy pigment network at periphery,Does the lesion show reticular lines confined to its periphery?,Is a patchy (discontinuous) pigment network present?,main
+B0280,DQ011,narrower,atypical network located at periphery,Does the lesion show reticular lines confined to its periphery?,Is an atypical pigment network present?,main
+B0281,DQ191,same,thin curved parallel brown lines fingerprint pattern,"Does the lesion show thin, curved, parallel brown lines (fingerprint pattern)?","Are thin, curved, parallel brown lines present?",main
+B0282,,none,,"Does the lesion show radial, segmental streaming lines?",,main
+B0283,DQ015,narrower,branched streaks subtype of irregular streaks,Does the lesion show branched streaks?,Are irregular streaks present?,main
+B0284,DQ261,same,lines irregular colour - nail band context closest; also general network irregular colour,Does the lesion show lines that vary irregularly in colour?,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?",main
+B0284,DQ032,broader,pigment network irregular,Does the lesion show lines that vary irregularly in colour?,Is the pigment network irregular in line thickness or hole size?,main
+B0285,DQ032,same,pigment network irregular shape/hole size,Does the lesion show lines with an irregular shape?,Is the pigment network irregular in line thickness or hole size?,main
+B0286,DQ032,same,pigment network irregular line thickness,Does the lesion show lines that vary irregularly in thickness?,Is the pigment network irregular in line thickness or hole size?,main
+B0287,DQ240,same,parallel furrow pattern,Does the lesion show thin parallel lines in the furrows of volar skin?,Are thin parallel lines located in the furrows of acral skin (parallel furrow pattern)?,main
+B0288,DQ027,broader,patchy pigment network vs peripheral pigmented network,Does the lesion show a pigmented reticular network located at its periphery?,Is a patchy (discontinuous) pigment network present?,main
+B0288,DQ011,narrower,atypical network located peripherally,Does the lesion show a pigmented reticular network located at its periphery?,Is an atypical pigment network present?,main
+B0289,DQ027,narrower,thin reticular lines confined to periphery vs patchy network,Does the lesion show thin reticular lines confined to its periphery?,Is a patchy (discontinuous) pigment network present?,main
+B0290,,none,,Does the image show the fiber sign (thin linear fiber-like structures)?,,main
+B0291,DQ261,same,regularly spaced parallel lines varying colour - nail context closest,Does the lesion show regularly spaced parallel lines of varying color?,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?",main
+B0292,DQ015,broader,lines at periphery vs irregular streaks,Does the lesion show lines located at its periphery?,Are irregular streaks present?,main
+B0292,,none,,Does the lesion show lines located at its periphery?,,main
+B0293,DQ151,same,pigment network absent,Does the lesion lack a visible reticular pigment network?,Is a pigment network absent in a pigmented lesion?,main
+B0294,DQ041,narrower,black-colored reticular network vs brown reticular lines,Does the lesion show a black-colored reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,main
+B0295,DQ041,same,brown-colored reticular network of lines,Does the lesion show a brown-colored reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,main
+B0296,DQ041,narrower,brown reticular network confined to periphery,Does the lesion show a brown reticular network confined to its periphery?,Are brown reticular lines (a pigment network) present in the lesion?,main
+B0297,DQ192,same,faint criss-cross reticulation low contrast,"Does the lesion show a faint, low-contrast reticular network of lines?",Is a faint criss-cross reticulation present?,main
+B0298,DQ041,broader,regular reticular network vs general pigment network lines,"Does the lesion show a regular (uniform, non-atypical) reticular network of lines?",Are brown reticular lines (a pigment network) present in the lesion?,main
+B0299,DQ124,same,bright white streaks - shiny white streaks,Does the lesion show shiny white streaks concentrated in its center?,Are bright white streaks present?,main
+B0300,DQ124,same,bright white streaks at periphery,Does the lesion show shiny white streaks concentrated at its periphery?,Are bright white streaks present?,main
+B0421,,none,ecchymotic halo around papule not covered,Does the papule show a peripheral ecchymotic (bruise-colored) ring around it?,,single_paper
+B0422,DQ363,narrower,erythematous halo around papule; DQ363 is surrounding erythema general,Does the papule show a peripheral erythematous (red) halo around it?,Is the skin immediately surrounding the lesion erythematous?,single_paper
+B0422,DQ130,broader,dilated capillaries around papules is narrower concept,Does the papule show a peripheral erythematous (red) halo around it?,Are dilated capillaries surrounding papules present?,single_paper
+B0423,DQ168,narrower,faint whitish halo at periphery similar,Does the papule show a peripheral pale (lighter-colored) halo around it?,Is a faint whitish halo present at the lesion periphery?,single_paper
+B0423,DQ114,narrower,perifollicular white halo similar,Does the papule show a peripheral pale (lighter-colored) halo around it?,Are perifollicular white halos present?,single_paper
+B0424,DQ099,same,umbilicated lesion,Does the papule show a central umbilication (depression)?,Is the lesion umbilicated (centrally depressed)?,single_paper
+B0425,DQ120,narrower,atrophic depigmented plaque broader than patch atrophy,Does the patch appear atrophic (thinned surface)?,Is the plaque atrophic and depigmented?,single_paper
+B0426,DQ266,narrower,erythronychia red band vs salmon patches,Are salmon-colored patches visible on the nail bed?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0427,DQ427,none,no direct match for thin/minimally raised patch,Does the patch appear thin (minimally raised)?,Does the lesion occupy more than half of the image area?,single_paper
+B0428,DQ288,same,starburst pattern,Does the lesion show a starburst pattern of circumferential pseudopods or radial lines?,Is a starburst pattern present?,main
+B0429,DQ019,same,multicomponent global pattern,Does the lesion show a multicomponent global pattern (three or more distinct dermoscopic structures/colors)?,Does the lesion show a multicomponent global pattern?,main
+B0430,,none,,Does the lesion show a lentigo-type pigmentation pattern?,,main
+B0431,,none,,Does the lesion show a nonspecific global pattern (no recognizable dermoscopic pattern)?,,main
+B0432,DQ126,same,annular pattern,Does the rash show an annular (ring-shaped) pattern?,Is the lesion annular?,main
+B0433,DQ009,narrower,atypical lesion vs looks different from other naevi,Does the lesion appear clinically atypical?,Does one pigmented lesion in the image look different from the other naevi visible in the same image?,main
+B0434,DQ040,same,globular global pattern,Does the lesion show a globular pattern (clustered round clods)?,Is the overall global dermoscopic pattern of the lesion globular?,main
+B0435,DQ020,same,pigmented homogeneous global pattern,"Does the lesion show a uniform, homogeneous pigmentation pattern?",Does the lesion show a pigmented homogeneous global pattern?,main
+B0436,DQ019,same,multi-component pattern,Does the lesion show a multi-component pattern with several distinct structural areas?,Does the lesion show a multicomponent global pattern?,main
+B0437,DQ019,broader,more than one pattern vs multicomponent specifically 3+,Does the lesion show more than one distinct dermoscopic pattern?,Does the lesion show a multicomponent global pattern?,main
+B0438,DQ065,same,vessels reticular pattern,Are the lesion's vessels arranged in a reticular (net-like) pattern?,Are vessels arranged in a reticular (net-like) pattern?,main
+B0439,,none,,Does the lesion show an urticarial (wheal-like) appearance?,,main
+B0440,DQ041,narrower,anastomosing network vs pigment network present,"Does the pigmentation form an anastomosing, interconnected network?",Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0441,,none,,Does the rash show a bulls-eye (target-like concentric ring) pattern?,,single_paper
+B0442,,none,,Does the lesion show central confluence pattern?,,single_paper
+B0443,DQ018,narrower,chaotic pattern relates to asymmetry of structures distribution,Does the lesion show a chaotic (disorganized) overall pattern?,Is there asymmetry in the distribution of dermoscopic structures?,single_paper
+B0444,DQ344,broader,clustered lesions vs clustered macules specifically,Are the lesions arranged in a cluster?,Are small brown macules arranged in clusters?,single_paper
+B0444,DQ453,none,,Are the lesions arranged in a cluster?,Is the lesion's appearance dominated by one compact region?,single_paper
+B0445,,none,,Does the lesion show a reticular network at the periphery with clods (globules) in the centre?,,single_paper
+B0446,DQ453,same,single compact uniform area,"Does the lesion appear as a single continuous, uniform area?",Is the lesion's appearance dominated by one compact region?,single_paper
+B0447,DQ018,narrower,disorganized structure arrangement relates to asymmetry of distribution,"Does the lesion show a disordered, architecturally disorganized arrangement of structures?",Is there asymmetry in the distribution of dermoscopic structures?,single_paper
+B0448,,none,,Does the pigmentation appear in a dispersed pattern?,,single_paper
+B0449,DQ433,narrower,divided into sections vs more than one pigmented component,Does the lesion appear divided into separate sections?,Does the lesion consist of more than one separate pigmented component?,single_paper
+B0450,,none,,Does the rash show an eczematous appearance (ill-defined erythema with scale)?,,single_paper
+B0451,DQ451_placeholder,none,,Does the lesion show a follicular-centered pattern?,,single_paper
+B0452,,none,,"Does the image show Gottron papules, heliotrope rash, or mechanic's hands?",,single_paper
+B0453,DQ444_placeholder,none,,Do the lesions appear grouped together (clustered in close proximity)?,,single_paper
+B0454,DQ117,same,honeycomb pigmentation pattern,Does the pigmentation show a honeycomb pattern?,Is a honeycomb pigmentation pattern present?,single_paper
+B0455,DQ132,narrower,interfollicular vs perifollicular scaling (related but different),Does the lesion show an interfollicular pattern (changes between hair follicles)?,Is perifollicular scaling present?,single_paper
+B0456,DQ002,broader,irregular overall pattern vs irregular border specifically,Does the lesion show an irregular overall pattern?,Is the lesion border irregular?,single_paper
+B0457,,none,,Does the lesion resemble Kaposi sarcoma in appearance?,,single_paper
+B0458,,none,,Does the lesion show structures arranged in an overall linear pattern?,,single_paper
+B0459,,none,,Does the lesion show a combined macular and papular (maculopapular) appearance?,,single_paper
+B0460,,none,,Does the lesion show a pattern resembling melanoma or a vascular tumor?,,single_paper
+B0461,DQ461_placeholder,none,,"Do the lesions show mixed surfaces, textures, and colors across the group?",,single_paper
+B0462,DQ089,same,morbilliform rash,"Does the rash show a morbilliform (measles-like, blanching maculopapular) pattern?",Is a morbilliform rash present?,single_paper
+B0463,,none,,Does the lesion distribution show a palmar-grasp-like pattern?,,single_paper
+B0464,,none,,Does the lesion show a papillary to knob-like surface pattern?,,single_paper
+B0465,DQ027,narrower,peripheral reticulation vs patchy pigment network,Does the lesion show peripheral reticulation pattern?,Is a patchy (discontinuous) pigment network present?,single_paper
+B0466,,none,,Does the skin show multiple different lesion morphologies together?,,single_paper
+B0467,DQ066,same,vessels distributed randomly,Are the lesion's vessels arranged randomly?,Are vessels distributed randomly without a specific arrangement?,single_paper
+B0468,,none,,Does the nail show a ruin-like (eroded/pitted) pattern?,,single_paper
+B0469,,none,,Does the lesion show confluent satellite papules around it?,,single_paper
+B0470,,none,,Does the lesion show a serpiginous (snake-like winding) distribution pattern?,,single_paper
+B0471,,none,,Does the lesion show a pattern similar to a non-pigmented Spitz nevus?,,single_paper
+B0472,,none,,Do the pseudopods or radial lines extend around the lesion's entire circumference?,,single_paper
+B0473,,none,,Do the pseudopods or radial lines occupy only part of the lesion's circumference?,,single_paper
+B0474,,none,,Are the lesion's vessels arranged in a storiform (whorled) pattern?,,single_paper
+B0475,,none,,Does the image show a typical skin mole (nevus)?,,single_paper
+B0476,DQ104,same,Wickham striae,Are white lacy (Wickham) striae visible on the mucosa?,Are reticulate white lines (Wickham striae) present?,single_paper
+B0477,DQ477_placeholder,none,,Is pigmentation visible in the lesion?,,main
+B0478,DQ024,narrower,hyperpigmented vs dark brown/black colour present,Does the lesion appear hyperpigmented (darkly pigmented)?,Is dark brown or black colour present in the lesion?,main
+B0479,DQ417,same,hypopigmented relative to surrounding skin,Does the lesion appear hypopigmented (lighter than surrounding skin)?,Is the lesion hypopigmented relative to the surrounding skin?,main
+B0480,DQ021,same,irregular pigmentation,Does the lesion show irregular (unevenly distributed) pigmentation?,Are areas of irregular homogeneous pigmentation present?,main
+B0481,DQ097,narrower,depigmented lesion,Does the lesion appear depigmented (loss of color)?,Is the depigmented lesion free of scale?,main
+B0481,DQ417,same,hypopigmented relative to surrounding skin,Does the lesion appear depigmented (loss of color)?,Is the lesion hypopigmented relative to the surrounding skin?,main
+B0482,DQ111,narrower,faint low pigmentation vs diffuse structureless brownish pigmentation,"Does the lesion show only faint, low-intensity pigmentation?",Is diffuse structureless brownish pigmentation present?,main
+B0482,,none,,"Does the lesion show only faint, low-intensity pigmentation?",,main
+B0483,DQ260,same,Hutchinson's sign,Does pigment extend from the nail onto the adjacent periungual skin (Hutchinson sign)?,Does pigment extend from the nail onto the periungual skin (Hutchinson's sign)?,main
+B0484,DQ018,broader,asymmetry of dermoscopic structures,Is the pigmentation pattern distributed asymmetrically within the lesion?,Is there asymmetry in the distribution of dermoscopic structures?,main
+B0484,DQ004,broader,outline asymmetric,Is the pigmentation pattern distributed asymmetrically within the lesion?,Is the lesion outline asymmetric?,main
+B0484,DQ399,same,colour asymmetry within lesion,Is the pigmentation pattern distributed asymmetrically within the lesion?,Is colour asymmetry within the lesion high?,main
+B0485,DQ016,narrower,irregular blotch,Is the lesion border deeply pigmented?,Is an irregular blotch present?,main
+B0485,,none,,Is the lesion border deeply pigmented?,,main
+B0486,DQ260,same,Hutchinson's sign pigment extension,Is pigmentation visible extending onto the periungual skin or proximal nail fold?,Does pigment extend from the nail onto the periungual skin (Hutchinson's sign)?,main
+B0486,DQ276,broader,hyperpigmentation of proximal nail fold,Is pigmentation visible extending onto the periungual skin or proximal nail fold?,Is hyperpigmentation of the proximal nail fold visible?,main
+B0487,DQ239,narrower,parallel ridge pattern pigmentation,Does the lesion show pigment distributed along the ridges (volar skin)?,Are thick parallel lines located on the ridges of acral skin (parallel ridge pattern)?,single_paper
+B0487,,none,,Does the lesion show pigment distributed along the ridges (volar skin)?,,single_paper
+B0488,DQ027,narrower,patchy vs confluent pigment network,"Does the pigmentation appear confluent, merging into a continuous area?",Is a patchy (discontinuous) pigment network present?,single_paper
+B0488,,none,,"Does the pigmentation appear confluent, merging into a continuous area?",,single_paper
+B0489,,none,,Does visible pigment cover less than 25% of the lesion's surface?,,single_paper
+B0490,,none,,Does the pigmented area cover less than half of the lesion?,,single_paper
+B0491,,none,,Does the pigmented area cover more than 20% of the lesion?,,single_paper
+B0492,DQ021,narrower,areas of irregular homogeneous pigmentation,Does the lesion show a focal area of increased pigmentation?,Are areas of irregular homogeneous pigmentation present?,single_paper
+B0492,,none,,Does the lesion show a focal area of increased pigmentation?,,single_paper
+B0493,DQ111,broader,diffuse structureless brownish pigmentation (opposite),Does the lesion show focal (localized) pigmentation rather than diffuse pigmentation?,Is diffuse structureless brownish pigmentation present?,single_paper
+B0493,,none,,Does the lesion show focal (localized) pigmentation rather than diffuse pigmentation?,,single_paper
+B0494,,none,,Does the image show free melanin deposits (pigment granules outside structures)?,,single_paper
+B0495,DQ027,narrower,patchy pigment network,Does the pigmentation appear as separate patches rather than continuous?,Is a patchy (discontinuous) pigment network present?,single_paper
+B0495,,none,,Does the pigmentation appear as separate patches rather than continuous?,,single_paper
+B0496,DQ496_dup,none,,Is pigmentation visible in the skin surrounding the lesion?,,single_paper
+B0497,DQ390,broader,solar lentigines visible,Is there surrounding skin with pigmented sunspots (solar lentigines) adjacent to the lesion?,Are solar lentigines visible?,single_paper
+B0498,DQ383,broader,dyspigmentation visible,Does the skin show brown discoloration consistent with postinflammatory hyperpigmentation?,Is dyspigmentation visible?,single_paper
+B0499,DQ260,narrower,pseudo-Hutchinson vs Hutchinson sign,Is pigmentation visible on the periungual skin consistent with a pseudo-Hutchinson sign?,Does pigment extend from the nail onto the periungual skin (Hutchinson's sign)?,single_paper
+B0500,DQ271,broader,homogeneous colour intensity of nail band,Does the pigmentation appear evenly and regularly distributed?,Is a longitudinal nail band homogeneous in colour intensity?,single_paper
+B0500,DQ196,broader,homogeneous brown pigmentation,Does the pigmentation appear evenly and regularly distributed?,Is homogeneous brown pigmentation present?,single_paper
+B0501,,none,,Are skin markings visibly lighter than the overall pigmentation of the lesion?,,single_paper
+B0502,,none,,Does the pigmentation appear speckled?,,single_paper
+B0503,,none,,Does the skin surrounding the lesion appear unpigmented or only subtly/minimally pigmented?,,single_paper
+B0504,,none,,Does the lesion show background pigment consistent with tattoo ink?,,single_paper
+B0505,DQ196,broader,homogeneous brown pigmentation,Does the lesion show uniform (evenly distributed) pigmentation?,Is homogeneous brown pigmentation present?,single_paper
+B0505,DQ020,broader,pigmented homogeneous global pattern,Does the lesion show uniform (evenly distributed) pigmentation?,Does the lesion show a pigmented homogeneous global pattern?,single_paper
+B0506,DQ090,same,lesion is a plaque,"Does the lesion appear as a plaque (a raised, flat-topped lesion)?",Is the lesion a plaque?,main
+B0507,DQ120,narrower,atrophic depigmented plaque,"Does the lesion appear as an atrophic (thinned, depressed) plaque?",Is the plaque atrophic and depigmented?,main
+B0508,,none,,Does the plaque appear infiltrated (thickened with indistinct deep margin)?,,main
+B0509,DQ090,narrower,thin plaque subtype,Does the lesion show thin plaque?,Is the lesion a plaque?,main
+B0510,DQ090,narrower,thick/raised plaque subtype,Does the plaque appear thick/raised in profile?,Is the lesion a plaque?,main
+B0511,DQ090,narrower,edematous plaque subtype,Does the plaque appear edematous (swollen)?,Is the lesion a plaque?,single_paper
+B0512,,none,,Does the lesion show pseudopods (finger-like projections at the border)?,,single_paper
+B0513,DQ086,same,pustules present,Does the lesion show a pustule?,Are pustules present?,main
+B0514,DQ086,narrower,donut-shaped pustule subtype,Does the pustule show a donut-shaped (ring-like) appearance?,Are pustules present?,single_paper
+B0515,DQ129,same,follicle-centred pustules,Does the image show follicular pustules?,Are follicle-centred pustules present?,single_paper
+B0516,DQ086,narrower,milky-white pustule colour,Do the pustules appear milky-white in color?,Are pustules present?,single_paper
+B0517,DQ086,narrower,opaque pus-filled pustule,Does the pustule contain visibly opaque (pus-like) fluid?,Are pustules present?,single_paper
+B0518,DQ128,narrower,perifollicular pustules vs scalp papules/pustules,Does the image show perifollicular pustules?,Are non-follicular papules or pustules present on the scalp?,single_paper
+B0518,DQ129,same,follicle-centred pustules,Does the image show perifollicular pustules?,Are follicle-centred pustules present?,single_paper
+B0519,DQ086,narrower,superficial pustule subtype,Does the pustule appear superficial (shallow-seated)?,Are pustules present?,single_paper
+B0520,DQ017,same,regression structures present,Does the lesion show any area of regression (white scar-like or blue-gray peppering)?,Are regression structures present?,main
+B0521,DQ017,narrower,regression extent >50%,Does regression involve more than half of the lesion's surface area?,Are regression structures present?,single_paper
+B0522,DQ078,broader,surface scale/whitish scales,Does the lesion show surface scale?,Are whitish scales present (a correlate of hyperkeratosis)?,main
+B0522,DQ194,same,fine scale present,Does the lesion show surface scale?,Is fine scale present on the lesion surface?,main
+B0523,DQ194,same,scaling present,Does the lesion surface show scaling?,Is fine scale present on the lesion surface?,main
+B0523,DQ078,broader,whitish scales,Does the lesion surface show scaling?,Are whitish scales present (a correlate of hyperkeratosis)?,main
+B0524,DQ078,same,whitish scales,Does the lesion show white-colored scale?,Are whitish scales present (a correlate of hyperkeratosis)?,main
+B0525,DQ525_dup,none,,Does the lesion show yellow-colored scale?,,main
+B0526,DQ194,same,fine scale present,Does the lesion show fine (thin) scale?,Is fine scale present on the lesion surface?,main
+B0527,DQ194,narrower,superficial thin scale,"Does the lesion show superficial (thin, surface-level) scale?",Is fine scale present on the lesion surface?,main
+B0528,DQ182,broader,prominent hyperkeratosis,Does the lesion show thick scale?,Is prominent hyperkeratosis present?,main
+B0528,,none,,Does the lesion show thick scale?,,main
+B0529,,none,,Does the lesion show scale located centrally?,,main
+B0530,DQ194,broader,fine scale vs desquamation,Does the lesion surface show desquamation (peeling)?,Is fine scale present on the lesion surface?,main
+B0531,DQ131,broader,diffuse silver-white scaling,Does the lesion show diffusely distributed scale?,Is diffuse silver-white scaling present?,main
+B0531,DQ135,broader,diffuse white-yellowish scaling,Does the lesion show diffusely distributed scale?,Is diffuse white-yellowish scaling present?,main
+B0532,DQ132,same,perifollicular scaling present,Does the image show scaling around hair follicles (perifollicular)?,Is perifollicular scaling present?,main
+B0533,DQ121,same,plaque covered by adherent scale,Does the lesion show scale that appears adherent (tightly attached)?,Is the plaque covered by adherent scale?,main
+B0534,,none,,Does the image show scaling in the interfollicular skin?,,main
+B0535,DQ078,narrower,whitish scales correlate with hyperkeratosis,"Does the lesion show keratotic (rough, thickened) scale?",Are whitish scales present (a correlate of hyperkeratosis)?,main
+B0536,,none,,Does the lesion show scale located at its periphery?,,main
+B0537,DQ097,narrower,non-scaly patch vs scale-free depigmented lesion,"Does the patch appear non-scaly (smooth, without surface scale)?",Is the depigmented lesion free of scale?,single_paper
+B0538,DQ108,narrower,striae in annular/circular pattern,Does the lesion show scale arranged in a circular pattern?,Are white striae arranged in an annular or circular pattern?,single_paper
+B0539,DQ204,same,collarette of scale,Does the lesion show a peripheral collarette of scale?,Is a collarette of scale present around the lesion?,single_paper
+B0540,,none,,Does the lesion show dry-appearing scale?,,single_paper
+B0541,DQ194,narrower,mild scaling vs fine scale,Does the lesion show mild (sparse/light) scaling on its surface?,Is fine scale present on the lesion surface?,single_paper
+B0541,DQ078,narrower,scaling/hyperkeratosis,Does the lesion show mild (sparse/light) scaling on its surface?,Are whitish scales present (a correlate of hyperkeratosis)?,single_paper
+B0542,DQ354,none,,Does the lesion show scale distributed in patches?,Are pigmented scaly papules present on sun-exposed skin?,single_paper
+B0542,DQ194,broader,,Does the lesion show scale distributed in patches?,Is fine scale present on the lesion surface?,single_paper
+B0543,DQ132,narrower,perifollicular scaling loc,Is the surface scale located at the periphery of the lesion?,Is perifollicular scaling present?,single_paper
+B0543,DQ194,broader,,Is the surface scale located at the periphery of the lesion?,Is fine scale present on the lesion surface?,single_paper
+B0544,DQ031,none,,Does the lesion show red-colored scale?,Is grey colour present in the lesion?,single_paper
+B0544,DQ194,broader,,Does the lesion show red-colored scale?,Is fine scale present on the lesion surface?,single_paper
+B0545,DQ194,broader,,Does the lesion show scale arranged in a reticular (net-like) pattern?,Is fine scale present on the lesion surface?,single_paper
+B0546,DQ194,narrower,,Does the lesion show thin scale?,Is fine scale present on the lesion surface?,single_paper
+B0547,DQ136,same,tubular scaling,Does the lesion show scale forming tubular casts around hairs?,Is perifollicular tubular scaling present?,single_paper
+B0548,DQ269,same,yellow-to-brown scaling/crust nail bed,Does the lesion show yellow-to-brown colored surface scale?,Is peripheral yellow-to-brown scaling or crust present on the nail bed?,single_paper
+B0549,DQ100,same,dome-shaped,Does the lesion have a dome-shaped contour?,Is the lesion dome-shaped?,main
+B0550,DQ181,same,exophytic growth,"Does the tumor show an exophytic (outward-growing, protruding) appearance?","Does the lesion show nodular, exophytic growth?",main
+B0550,DQ199,narrower,,"Does the tumor show an exophytic (outward-growing, protruding) appearance?","Is the lesion a yellow, exophytic or polypoid nodule?",main
+B0551,DQ095,narrower,round or oval outline,Does the lesion have an oval outline?,Does the lesion have a well-defined edge and a round or oval outline?,main
+B0551,DQ430,broader,circular outline,Does the lesion have an oval outline?,Is the lesion outline approximately circular?,main
+B0552,DQ004,same,asymmetry inverse,Is the overall shape of the lesion symmetrical?,Is the lesion outline asymmetric?,main
+B0553,DQ004,same,asymmetric outline,Does the lesion have an irregular overall shape?,Is the lesion outline asymmetric?,main
+B0553,DQ193,broader,scalloped border narrower,Does the lesion have an irregular overall shape?,Does the lesion have a scalloped border?,main
+B0554,DQ093,same,polypoid or pedunculated,Does the lesion appear pedunculated (attached by a narrow stalk)?,Is the lesion polypoid or pedunculated?,main
+B0555,DQ093,same,polypoid,Does the lesion have a polypoid shape?,Is the lesion polypoid or pedunculated?,main
+B0556,DQ092,broader,nodule as mass,Does the lesion present as a distinct mass?,Is the lesion a nodule?,main
+B0557,DQ095,narrower,round outline,Does the lesion have a round outline?,Does the lesion have a well-defined edge and a round or oval outline?,main
+B0557,DQ430,same,circular outline,Does the lesion have a round outline?,Is the lesion outline approximately circular?,main
+B0558,DQ090,none,,"Does the lesion have a sessile (broad-based, non-stalked) shape?",Is the lesion a plaque?,main
+B0559,DQ259,same,triangular nail band,Does the pigmented band have a triangular shape?,Is a longitudinal nail band wider proximally than distally (triangular)?,main
+B0560,DQ200,same,crateriform nodule,Does the lesion show a crateriform (crater-shaped) nodule?,Is the lesion an erythematous crateriform nodule with central ulceration?,main
+B0561,DQ091,none,,Does the papule appear flat-topped rather than domed?,Is the lesion a flat macule?,main
+B0562,DQ045,none,,Does the papule show a polygonal (angulated) shape?,"Are large polygonal clods, brown or skin-coloured, present in the lesion?",main
+B0563,DQ095,narrower,,Does the lesion have a rounded shape?,Does the lesion have a well-defined edge and a round or oval outline?,main
+B0563,DQ430,same,,Does the lesion have a rounded shape?,Is the lesion outline approximately circular?,main
+B0564,,none,,Does the lesion have a club-shaped form?,,single_paper
+B0565,,none,,Does the lesion have a cylindrical shape?,,single_paper
+B0566,DQ566,none,,Does the colored band have an elliptical rather than linear shape?,,single_paper
+B0567,DQ156,same,maple-leaf structureless black area,Does the lesion show a maple leaf-shaped structureless area?,Are maple-leaf-like structureless black areas present on a pink background?,single_paper
+B0568,DQ154,same,scar-like,"Does the lesion show a morphoeic (scar-like, sclerotic plaque) appearance?",Does the lesion appear scar-like?,single_paper
+B0569,,none,,Does the papule appear ovoid (egg-shaped) in the image?,,single_paper
+B0570,DQ093,same,,"Does the lesion appear as a polypoid (pedunculated, stalk-like) nodule?",Is the lesion polypoid or pedunculated?,single_paper
+B0571,DQ230,none,,Does the lesion show projections shape?,Are perifollicular linear projections present?,single_paper
+B0572,,none,,Does the lesion have a rhomboid (diamond) shape?,,single_paper
+B0573,DQ095,narrower,,Does the lesion show roundish shape?,Does the lesion have a well-defined edge and a round or oval outline?,single_paper
+B0573,DQ430,same,,Does the lesion show roundish shape?,Is the lesion outline approximately circular?,single_paper
+B0574,DQ093,narrower,stalk subset of pedunculated,Does the lesion show a stalk (pedunculated attachment)?,Is the lesion polypoid or pedunculated?,single_paper
+B0575,DQ288,none,,Does the lesion have a stellate (star-shaped) outline?,Is a starburst pattern present?,single_paper
+B0576,,none,,Does the area of onycholysis have a triangular shape?,,single_paper
+B0577,DQ099,same,umbilicated,Does the lesion show central umbilication (a central depression)?,Is the lesion umbilicated (centrally depressed)?,single_paper
+B0578,,none,,Does the lesion have a wedge-shaped silhouette?,,single_paper
+B0579,DQ291,narrower,small elevated lesion under 1cm,Does the lesion measure 1 cm or less in size?,Is the lesion smaller than 1 cm and elevated?,main
+B0579,DQ001,broader,inverse of >6mm,Does the lesion measure 1 cm or less in size?,Is the lesion diameter larger than 6 mm?,main
+B0581,DQ291,broader,inverse of small/elevated under 1cm,Does the nodule measure more than 1 cm in the image?,Is the lesion smaller than 1 cm and elevated?,main
+B0582,DQ581,none,,Does the lesion appear about the size of a pea relative to the surrounding skin and body part?,,single_paper
+B0583,DQ427,none,,Does the image show a single lesion that is large relative to the visible body area?,Does the lesion occupy more than half of the image area?,single_paper
+B0584,DQ072,same,brown structureless area,Does the lesion show a brown structureless area?,Is a brown structureless area present in the lesion?,main
+B0585,DQ080,same,white structureless areas,Does the lesion show a white structureless area?,Are white structureless areas present (a correlate of dermal fibrosis)?,main
+B0585,DQ176,same,whitish structureless areas,Does the lesion show a white structureless area?,Are whitish structureless areas present?,main
+B0586,DQ073,narrower,grey-black structureless; black only narrower,Does the lesion show a black structureless area?,Is a grey-black structureless area present in the lesion?,main
+B0587,DQ077,same,blue structureless area,Does the lesion show a blue structureless area?,Is a blue structureless area present in the lesion?,main
+B0588,DQ055,same,milky-red structureless pink zone,Does the lesion show a pink (milky-red) structureless zone?,Is a structureless pink zone (milky-red area) present in the lesion?,main
+B0589,DQ151,none,,Is the lesion free of any structureless (homogeneous) pigment pattern?,Is a pigment network absent in a pigmented lesion?,main
+B0590,,none,,Does the lesion show a structureless area positioned eccentrically (off-center)?,,main
+B0591,DQ319,same,red structureless areas,Does the lesion show a red structureless area?,Are red structureless areas present?,main
+B0592,,none,,Is the structureless area located centrally within the lesion?,,main
+B0593,DQ076,same,yellow structureless area,Does the lesion show a yellow structureless area?,Is a yellow or yellow-white structureless area present in the lesion?,main
+B0594,DQ111,narrower,diffuse brownish structureless specific color,Does the structureless area diffusely cover most or all of the lesion?,Is diffuse structureless brownish pigmentation present?,main
+B0595,DQ071,same,grey-white structureless zone,Does the lesion show a structureless gray area?,Is a grey-white structureless zone present in the lesion?,main
+B0596,,none,,Does the structureless area have an irregular shape or margin?,,main
+B0597,DQ231,same,pseudonetwork,Does the lesion show a brown structureless area interrupted by follicular openings (pseudonetwork)?,Is a pseudonetwork (pigmentation interrupted by follicular openings) present?,main
+B0598,DQ051,same,polychromatic structureless zone,Does the lesion show a structureless area with multiple colors (polychromatic/rainbow pattern)?,Is a polychromatic structureless zone present in the lesion?,main
+B0599,DQ018,broader,asymmetry of distribution of structures,"Does the lesion show a structureless area with a disorganized, irregular arrangement?",Is there asymmetry in the distribution of dermoscopic structures?,main
+B0600,DQ080,narrower,white structureless centrally located,Does the lesion show a structureless white area centrally located?,Are white structureless areas present (a correlate of dermal fibrosis)?,main
+B0601,DQ072,narrower,structureless area focal portion,Is the structureless area limited to a small focal portion of the lesion?,Is a brown structureless area present in the lesion?,main
+B0601,DQ601_missing,none,,Is the structureless area limited to a small focal portion of the lesion?,,main
+B0602,,none,,Does the lesion show a structureless area arranged as a halo (ring) around a central structure?,,main
+B0603,DQ603_missing,none,,Is the structureless area located off-center (eccentrically) within the lesion?,,main
+B0604,,none,,Is the structureless area located at the periphery of the lesion?,,main
+B0605,DQ111,narrower,,Does the lesion show a hyperpigmented structureless area?,Is diffuse structureless brownish pigmentation present?,main
+B0606,DQ147,narrower,,Does the lesion show a pink-white structureless area?,"Is a milky-pink, white-red translucent structureless background present?",main
+B0607,DQ175,broader,,Does the lesion show multiple separate structureless areas?,Are clusters of brown structureless areas present?,main
+B0608,,none,,Is the structureless area large relative to the lesion?,,main
+B0609,DQ074,narrower,,Does the lesion show a multi-colored structureless area?,Is a combined brown and blue-grey structureless area present in the lesion?,main
+B0610,DQ072,narrower,,Does the lesion show a reddish-brown structureless area?,Is a brown structureless area present in the lesion?,main
+B0611,DQ018,narrower,,Is the structureless area distributed symmetrically within the lesion?,Is there asymmetry in the distribution of dermoscopic structures?,main
+B0612,DQ123,narrower,,Does the lesion show an atrophic-appearing central area?,Is a central scar-like area present?,single_paper
+B0613,DQ262,broader,,"Does the structureless area have blurred, indistinct borders?","Does a longitudinal nail band have blurred, fading borders?",single_paper
+B0614,,none,,Does the structureless area appear eccentrically/peripherally located within the lesion?,,single_paper
+B0615,DQ157,narrower,,Does the lesion show a central area of excoriation?,Are multiple small erosions present?,single_paper
+B0616,DQ638_missing,none,,Does the lesion show a granulated (granulation tissue-like) surface appearance?,,single_paper
+B0617,,none,,Does the image show horseshoe-like structures?,,single_paper
+B0618,DQ182,narrower,,"Does the lesion show a hyperkeratotic (scaly, thickened) structureless area?",Is prominent hyperkeratosis present?,single_paper
+B0619,,none,,Does the image show hyperplastic sebaceous glands (enlarged yellowish lobules)?,,single_paper
+B0620,DQ072,narrower,,"Does the lesion show a poorly defined, indistinct structureless area?",Is a brown structureless area present in the lesion?,single_paper
+B0621,DQ383,narrower,,"Does the skin show mottled, lentiginous pigmentation?",Is dyspigmentation visible?,single_paper
+B0622,,none,,Does the image show pseudo-tubular structures?,,single_paper
+B0623,,none,,Does the image show pseudofibrous structures?,,single_paper
+B0624,,none,,Does the lesion's structureless area appear translucent?,,single_paper
+B0625,DQ073,narrower,,Does the lesion show an unevenly pigmented brown-black structureless area?,Is a grey-black structureless area present in the lesion?,single_paper
+B0626,DQ055,narrower,,"Does the lesion show a flat, structureless vascular-colored stain?",Is a structureless pink zone (milky-red area) present in the lesion?,single_paper
+B0627,DQ094,narrower,,Does the lesion surface appear smooth?,"Does the lesion have a smooth, shiny surface?",main
+B0628,DQ484,same,,Does the lesion surface appear rough?,Does the skin surface appear rough?,main
+B0629,DQ101,same,,"Does the lesion surface appear verrucous (warty, papillomatous)?",Is the lesion verrucous (wart-like)?,main
+B0630,DQ094,narrower,,"Does the lesion show a pearly, shiny surface?","Does the lesion have a smooth, shiny surface?",main
+B0631,DQ182,same,,"Does the lesion surface appear hyperkeratotic (thickened, rough)?",Is prominent hyperkeratosis present?,main
+B0632,DQ099,broader,,Does the patch appear depressed below the surrounding skin surface?,Is the lesion umbilicated (centrally depressed)?,main
+B0633,DQ002,broader,,Does the lesion surface appear irregular?,Is the lesion border irregular?,main
+B0634,DQ380,narrower,,Does the lesion surface appear dry?,"Is xerosis (dry, rough skin) visible?",main
+B0635,DQ101,same,,"Does the lesion surface appear papillomatous (irregular, wart-like projections)?",Is the lesion verrucous (wart-like)?,main
+B0636,DQ181,narrower,,"Does the lesion show exophytic papillary (finger-like, outward-projecting) structures?","Does the lesion show nodular, exophytic growth?",main
+B0637,DQ102,same,,Does the lesion surface show fissures (cracks)?,Is a fissure present on the lesion surface?,main
+B0638,,none,,Does the image show granulation tissue?,,main
+B0639,DQ182,same,,"Does the lesion surface appear keratotic (rough, scaly, thickened)?",Is prominent hyperkeratosis present?,main
+B0640,DQ103,same,,"Does the skin show lichenification (thickened, leathery skin with accentuated markings)?",Is lichenification (thickened skin with accentuated markings) present?,main
+B0641,DQ660_missing,none,,Does the nail plate appear shiny?,,main
+B0642,DQ382,narrower,,Does the image show thickened skin?,Does the skin appear thick and leathery?,main
+B0643,,none,,Does the lesion surface appear velvety?,,main
+B0644,,none,,"Does the lesion surface show a wrinkled, cigarette-paper-like appearance?",,single_paper
+B0645,DQ165,same,,Does the lesion have a crater-like (crateriform) surface?,Does the lesion have a crater-like keratin core?,single_paper
+B0646,,none,,Does the skin surrounding the lesion appear deformed or distorted?,,single_paper
+B0647,,none,,Does the lesion show effacement (loss/flattening) of surface structures?,,single_paper
+B0648,DQ184,narrower,,Does the image show gauze-like fiber filaments trapped on the lesion surface (fiber sign)?,Are clothing fibres or hairs adherent to the lesion surface (a clue to ulceration)?,single_paper
+B0649,,none,,Does the lesion surface show a fibrinous (whitish-yellow membranous) coating?,,single_paper
+B0650,DQ636_missing,none,,Does the lesion surface show finger-like projections?,,single_paper
+B0651,,none,,"Does the lesion show a fungating (mushroom-like, friable) surface?",,single_paper
+B0652,,none,,Does the pigmentation have a grainy or patchy texture?,,single_paper
+B0653,,none,,Does the pigmentation appear granular?,,single_paper
+B0654,DQ642_missing,none,,Does the lesion surface appear thickened/hyperplastic?,,single_paper
+B0655,DQ483,narrower,,"Does the lesion show prominent linear, intersecting skin furrows?",Is a network of skin furrows and ridges visible on the surrounding skin?,single_paper
+B0656,,none,,Does the lesion surface appear lobulated?,,single_paper
+B0657,,none,,"Does the skin surface show maceration (softened, whitened, waterlogged skin)?",,single_paper
+B0658,,none,,Does the lesion surface show nipple-like (mammillated) projections?,,single_paper
+B0659,DQ098,narrower,,"Does the lesion surface appear raw, without an intact skin covering?",Does the lesion present as an ulcer without a raised border?,single_paper
+B0660,DQ278,narrower,,"Does the nail plate have a uniform, opalescent appearance?",Is the nail surface rough or shiny in a trachyonychia pattern?,single_paper
+B0661,DQ112,broader,rippled surface vs vertical folds,Does the lesion surface show parallel vertical folds?,Does the lesion surface appear rippled?,single_paper
+B0661,,none,,Does the lesion surface show parallel vertical folds?,,single_paper
+B0662,,none,,"Does the skin show a peau d'orange (orange-peel, dimpled) appearance?",,single_paper
+B0663,DQ483,same,,Does the image show prominent skin markings (accentuated skin furrows)?,Is a network of skin furrows and ridges visible on the surrounding skin?,single_paper
+B0663,DQ490,narrower,,Does the image show prominent skin markings (accentuated skin furrows)?,Are skin markings (furrows) lost over the lesion compared with the surrounding skin?,single_paper
+B0664,DQ112,same,,Does the lesion surface appear rippled?,Does the lesion surface appear rippled?,single_paper
+B0665,DQ154,same,,Does the lesion have a scar-like appearance?,Does the lesion appear scar-like?,single_paper
+B0666,DQ154,broader,,Does the lesion show scarring?,Does the lesion appear scar-like?,single_paper
+B0666,DQ123,narrower,,Does the lesion show scarring?,Is a central scar-like area present?,single_paper
+B0668,DQ363,narrower,,Does the skin surrounding the lesion appear normal?,Is the skin immediately surrounding the lesion erythematous?,single_paper
+B0669,DQ381,same,,Does the image show thinned skin?,Does the skin appear thin?,single_paper
+B0670,,none,,Does the lesion show a translucent surface quality?,,single_paper
+B0671,,none,,Does the skin surface over the lesion appear unchanged (no visible surface alteration)?,,single_paper
+B0672,DQ101,same,,Does the lesion show a warty (verrucous) surface texture?,Is the lesion verrucous (wart-like)?,single_paper
+B0673,DQ283,same,,Does the nail plate surface appear wavy rather than flat?,Does the nail plate appear wavy?,single_paper
+B0674,,none,,Does the lesion surface appear waxy?,,single_paper
+B0675,DQ004,broader,,Does the lesion appear symmetric in shape?,Is the lesion outline asymmetric?,main
+B0676,,none,,Does the lesion show symmetrically distributed erythema?,,single_paper
+B0678,,none,,Does the lesion appear very thick?,,main
+B0679,,none,,Does the lesion appear moderately thick/elevated?,,main
+B0680,DQ182,narrower,,Does the lesion appear thick with a hyperkeratotic surface?,Is prominent hyperkeratosis present?,main
+B0681,,none,,"Does the lesion appear thin, barely raised above the surrounding skin?",,single_paper
+B0682,,none,,Does the lesion show a linear tunnel-shaped structure?,,single_paper
+B0683,,none,,Does the image show a linear tunnel/tract opening onto the skin surface?,,single_paper
+B0684,,none,,Does the image show a tunnel/sinus tract with no visible opening onto the skin surface?,,single_paper
+B0685,DQ058,same,,Does the lesion show ulceration?,Are erosions or ulcerations present in the lesion?,main
+B0685,DQ186,narrower,,Does the lesion show ulceration?,Is ulceration present in a non-pigmented lesion?,main
+B0686,DQ099,same,,Does the lesion show central umbilication?,Is the lesion umbilicated (centrally depressed)?,main
+B0687,DQ085,same,,Does the lesion show one or more vesicles?,Are vesicles or blisters present?,main
+B0688,DQ085,narrower,,Does the lesion show bullae (large fluid-filled blisters)?,Are vesicles or blisters present?,main
+B0689,DQ085,same,,Does the lesion show blisters?,Are vesicles or blisters present?,single_paper
+B0690,DQ085,narrower,,Does the image show papulovesicles (small raised fluid-containing lesions)?,Are vesicles or blisters present?,single_paper
+B0691,DQ085,same,,Does the lesion show vesicles (small fluid-filled blisters)?,Are vesicles or blisters present?,single_paper
+B0692,DQ306,same,,Does the lesion show dot-like vessels?,Are dotted vessels present?,main
+B0692,DQ033,narrower,,Does the lesion show dot-like vessels?,Are dotted vessels visible within a pigment network?,main
+B0693,DQ302,same,,Does the lesion show vessels of more than one morphologic type (polymorphous vessels)?,Is a polymorphous vascular pattern present?,main
+B0693,DQ297,narrower,,Does the lesion show vessels of more than one morphologic type (polymorphous vessels)?,Does a non-pigmented lesion show polymorphous vessels with milky-red areas?,main
+B0694,DQ063,same,,Does the lesion show branched (arborizing) vessels?,Are vessels arranged in a branched pattern?,main
+B0694,DQ318,narrower,,Does the lesion show branched (arborizing) vessels?,Are tortuous arborizing vessels present?,main
+B0694,DQ140,narrower,,Does the lesion show branched (arborizing) vessels?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0695,DQ303,same,,"Does the lesion show linear (non-branching, straight) blood vessels on dermoscopy?",Are linear irregular vessels present?,main
+B0696,DQ308,same,,Does the lesion show looped (hairpin) vessels?,Are hairpin vessels present?,main
+B0696,DQ067,broader,,Does the lesion show looped (hairpin) vessels?,Are curved vessels present in the lesion?,main
+B0697,DQ303,same,,"Does the lesion show linear, irregular (serpentine) vessels?",Are linear irregular vessels present?,main
+B0698,DQ307,same,,Does the lesion show coiled (glomerular) vessels?,Are glomerular vessels present?,main
+B0698,DQ163,narrower,,Does the lesion show coiled (glomerular) vessels?,Are glomerular vessels arranged in clusters?,main
+B0699,DQ309,same,,Does the lesion show curved (comma-shaped) vessels?,Are comma-like vessels present?,main
+B0699,DQ150,narrower,,Does the lesion show curved (comma-shaped) vessels?,Are comma-shaped vessels present within an ulcerated area?,main
+B0701,DQ118,narrower,,"Does the lesion show fine, superficially located telangiectatic vessels?",Are telangiectatic vessels present on an inflamed plaque?,main
+B0702,DQ062,same,,Does the lesion show vessels arranged in a radial pattern?,Are vessels arranged radially around the lesion centre?,main
+B0703,DQ118,narrower,,"Does the lesion show short, fine telangiectasias?",Are telangiectatic vessels present on an inflamed plaque?,main
+B0704,DQ141,same,,Does the lesion show vessels that are sharply in focus?,"Are bright red, sharply focused vessels visible on the lesion surface?",main
+B0705,DQ013,same,,Does the lesion show atypical vessels?,Is an atypical vascular pattern present?,main
+B0705,DQ248,narrower,,Does the lesion show atypical vessels?,Are polymorphous vessels present in an acral lesion?,main
+B0706,,none,,Does the lesion show clod-shaped (lacunar) red-purple vascular structures?,,main
+B0707,DQ064,same,,Does the lesion show vessels clustered closely together?,Are vessels arranged in clusters?,main
+B0708,DQ060,same,,Does the lesion show only one single vessel morphology (monomorphous vessels)?,Is only one vessel morphology present (a monomorphous vascular pattern)?,main
+B0709,DQ056,same,,Does the lesion show a white halo surrounding its vessels?,Is white colour visible around vessels (a perivascular white halo)?,main
+B0710,DQ311,narrower,,Is the lesion free of any visible vascular structures?,Does a pink nodule lack any pigmented structures?,main
+B0711,DQ307,narrower,,Does the lesion show coiled (glomerular) vessels in a clustered arrangement?,Are glomerular vessels present?,main
+B0711,DQ163,same,,Does the lesion show coiled (glomerular) vessels in a clustered arrangement?,Are glomerular vessels arranged in clusters?,main
+B0712,DQ307,narrower,,Does the lesion show coiled mixed vessels?,Are glomerular vessels present?,main
+B0714,DQ140,same,,Does the lesion show branched vessels that are thick relative to the other vessels in the lesion?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0715,DQ140,narrower,,Are the branched vessels located at the periphery of the lesion?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0716,DQ140,narrower,,Does the lesion show branched vessels that are thin relative to the other vessels in the lesion?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0717,DQ141,narrower,,Are the lesion's vessels bright red in color?,"Are bright red, sharply focused vessels visible on the lesion surface?",main
+B0718,,none,,Does the lesion show an increased density of vessels compared to surrounding skin?,,main
+B0719,DQ315,same,,Does the lesion show twisted looped vessels?,Are twisted red loops present?,main
+B0720,DQ471,narrower,,Are the lesion's vessels red in color?,"Is the lesion redder than the surrounding skin, suggesting higher haemoglobin content?",main
+B0721,DQ305,same,out-of-focus vessels = poorly focused vessels,Does the lesion show vessels that appear out of focus?,"Are vessels poorly focused (blurred), suggesting a deep location?",main
+B0721,DQ750,none,,Does the lesion show vessels that appear out of focus?,,main
+B0722,DQ140,narrower,arborizing microvessels vs thick arborizing vessels,Does the lesion show arborizing microvessels?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0722,DQ318,narrower,tortuous arborizing vessels broader category,Does the lesion show arborizing microvessels?,Are tortuous arborizing vessels present?,main
+B0723,DQ310,narrower,vessels centered on clods vs curvilinear distribution,Does the lesion show vessels centered on dots or clods (targetoid vessels)?,"Are dotted or glomerular vessels arranged in a curvilinear, necklace-like distribution?",main
+B0723,,none,,Does the lesion show vessels centered on dots or clods (targetoid vessels)?,,main
+B0724,DQ312,broader,vessels covering most of lesion vs on milky red background,Do vessels cover more than half of the lesion's surface?,Are vessels seen on a milky-red background?,main
+B0724,,none,,Do vessels cover more than half of the lesion's surface?,,main
+B0725,DQ065,same,reticular (net-like) vessel pattern,Do the lesion's linear vessels form a polygonal network pattern?,Are vessels arranged in a reticular (net-like) pattern?,main
+B0726,DQ060,broader,monomorphous vascular pattern implies symmetry/organization,"Are the lesion's vessels arranged in a symmetrical, well-organized pattern?",Is only one vessel morphology present (a monomorphous vascular pattern)?,main
+B0726,,none,,"Are the lesion's vessels arranged in a symmetrical, well-organized pattern?",,main
+B0727,DQ141,narrower,bright red sharply focused vessels; branched subset,Does the lesion show bright-red branched vessels?,"Are bright red, sharply focused vessels visible on the lesion surface?",main
+B0727,DQ063,narrower,branched vessel arrangement,Does the lesion show bright-red branched vessels?,Are vessels arranged in a branched pattern?,main
+B0728,DQ063,narrower,fine branched vessels subset of branched arrangement,Does the lesion show fine branched vessels?,Are vessels arranged in a branched pattern?,main
+B0729,DQ063,narrower,focused branched vessels,Does the lesion show focused (sharply visible) branched vessels?,Are vessels arranged in a branched pattern?,main
+B0729,DQ141,narrower,sharply focused vessels,Does the lesion show focused (sharply visible) branched vessels?,"Are bright red, sharply focused vessels visible on the lesion surface?",main
+B0730,DQ063,narrower,branched vessels with large stem subset,Does the lesion show branched vessels with a large stem?,Are vessels arranged in a branched pattern?,main
+B0731,DQ140,narrower,thick and thin branching vessels relates to arborizing description,Does the lesion show branched vessels of both thick and thin caliber?,"Are thick arborizing vessels (about 0.2 mm or more, branching into thinner ones) present?",main
+B0731,DQ063,narrower,,Does the lesion show branched vessels of both thick and thin caliber?,Are vessels arranged in a branched pattern?,main
+B0732,,none,,Does the lesion show red rhomboidal vascular structures?,,main
+B0733,DQ161,none,,Does the lesion show only a sparse number of vessels?,Is the lesion so heavily pigmented that vessels are hidden?,main
+B0733,,none,,Does the lesion show only a sparse number of vessels?,,main
+B0734,DQ321,narrower,subtly visible vessels similar to slightly blurred vessels,Are the lesion's vessels only subtly visible?,Are only slightly blurred pink vessels of the normal dermal plexus visible?,main
+B0735,DQ735,none,,Does the lesion lack visible vessels specifically in its central portion?,,single_paper
+B0736,DQ057,narrower,involves follicular plug and vessel,Does the lesion show a thin branched vessel crossing a yellow follicular plug ('red spider on yellow dot')?,Are follicular plugs present in the lesion?,single_paper
+B0737,DQ063,narrower,short branched vessels subset,Does the lesion show short branched vessels?,Are vessels arranged in a branched pattern?,single_paper
+B0738,DQ063,narrower,Y-shaped single branch vessel subset,Does the lesion show a single-branch (Y-shaped) vessel?,Are vessels arranged in a branched pattern?,single_paper
+B0739,DQ063,narrower,symmetrical branched pattern subset,Is the branched vessel pattern symmetrical?,Are vessels arranged in a branched pattern?,single_paper
+B0740,,none,,Does the lesion show caterpillar-hair-like vessels?,,single_paper
+B0741,,none,,Does the lesion show cherry-blossom-like vessels?,,single_paper
+B0742,DQ306,narrower,curved dotted vessels subset of dotted vessels,Does the lesion show curved dots vessels?,Are dotted vessels present?,single_paper
+B0743,DQ067,same,curved looped vessels,Does the lesion show curved looped vessels?,Are curved vessels present in the lesion?,single_paper
+B0743,DQ320,same,loop vessels,Does the lesion show curved looped vessels?,Are loop vessels present?,single_paper
+B0744,DQ309,narrower,red comma-shaped vessels subset,Are the lesion's comma-shaped vessels red in color?,Are comma-like vessels present?,single_paper
+B0745,DQ060,narrower,uniform dotted/coiled vessel pattern subset of monomorphous,Does the lesion show a uniform (monomorphous) pattern of dotted/coiled vessels?,Is only one vessel morphology present (a monomorphous vascular pattern)?,single_paper
+B0746,,none,,Does the lesion appear hypervascular (excess visible blood vessels)?,,single_paper
+B0747,DQ747,none,,Does the lesion show dilated vessels arranged in a lattice-like pattern?,,single_paper
+B0748,DQ067,narrower,linear curved vessels subset of curved vessels,Does the lesion show linear curved vessels?,Are curved vessels present in the lesion?,single_paper
+B0749,DQ308,narrower,symmetrically arranged hairpin vessels,Does the lesion show hairpin vessels arranged symmetrically?,Are hairpin vessels present?,single_paper
+B0750,DQ305,same,poorly focused vessels,Does the lesion show vessels that appear poorly focused?,"Are vessels poorly focused (blurred), suggesting a deep location?",single_paper
+B0751,DQ305,narrower,"poorly focused pink vessels, color-specific","Does the lesion show poorly focused, pink-colored vessels?","Are vessels poorly focused (blurred), suggesting a deep location?",single_paper
+B0751,DQ321,narrower,slightly blurred pink vessels,"Does the lesion show poorly focused, pink-colored vessels?",Are only slightly blurred pink vessels of the normal dermal plexus visible?,single_paper
+B0752,DQ062,same,radial vessel arrangement,Does the lesion show a structured radial arrangement of vessels centrally?,Are vessels arranged radially around the lesion centre?,single_paper
+B0753,,none,,Does the lesion show signet ring-shaped vessels?,,single_paper
+B0754,DQ304,same,vascular blush,Does the lesion show a slight vascular blush (faint diffuse redness)?,Is a vascular blush (pink veil) present?,single_paper
+B0755,DQ148,same,telangiectatic vessels arranged annularly around ulcer,Does the lesion show telangiectatic vessels arranged in a ring around an ulcer?,Are telangiectatic vessels arranged annularly around an ulcer?,single_paper
+B0756,,none,,Does the lesion show truncated (abruptly cut-off) vessels?,,single_paper
+B0757,DQ379,same,deep wrinkles,Does the image show deep wrinkles?,Are deep wrinkles visible?,main
+B0758,DQ378,same,fine wrinkles,Does the image show fine (superficial) wrinkles?,Are fine wrinkles visible?,main
+B0759,,none,,Does the image show criss-cross (crossing) wrinkles?,,single_paper
+B0301,DQ031,none,blue lines not directly covered; closest is grey colour present,Does the lesion show blue lines?,Is grey colour present in the lesion?,single_paper
+B0301,DQ077,none,blue structureless area is different feature,Does the lesion show blue lines?,Is a blue structureless area present in the lesion?,single_paper
+B0301,,none,,Does the lesion show blue lines?,,single_paper
+B0302,DQ224,none,,Does the lesion show double lines located between hair follicles?,Are asymmetrical pigmented follicular openings present?,single_paper
+B0302,DQ230,narrower,perifollicular linear projections broader concept of lines near follicles,Does the lesion show double lines located between hair follicles?,Are perifollicular linear projections present?,single_paper
+B0302,,none,,Does the lesion show double lines located between hair follicles?,,single_paper
+B0303,DQ304,none,,Does the lesion show red and black filamentous (pseudofibrous) structures?,Is a vascular blush (pink veil) present?,single_paper
+B0303,,none,,Does the lesion show red and black filamentous (pseudofibrous) structures?,,single_paper
+B0304,DQ015,narrower,irregular streaks broader; flossy/cotton-like is a specific type,"Does the lesion show irregular, flossy (cotton-like) streaks?",Are irregular streaks present?,single_paper
+B0305,DQ197,broader,fine parallel lines in flat brown lesion is narrower case of longitudinal striae orientation,Are the striae arranged in a longitudinal orientation?,Are fine parallel lines present in a flat brown lesion?,single_paper
+B0305,DQ191,broader,thin curved parallel brown lines vs longitudinal orientation,Are the striae arranged in a longitudinal orientation?,"Are thin, curved, parallel brown lines present?",single_paper
+B0306,DQ254,same,,Does the nail show a longitudinal streak (line)?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,single_paper
+B0307,DQ258,same,,Does the nail show a longitudinal streak whose color varies along its length?,Is a longitudinal nail band heterogeneous in colour?,single_paper
+B0307,DQ261,same,,Does the nail show a longitudinal streak whose color varies along its length?,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?",single_paper
+B0308,DQ261,broader,lines at multiple foci relates to irregular spacing,Does the lesion show lines occurring at multiple separate foci?,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?",single_paper
+B0308,,none,,Does the lesion show lines occurring at multiple separate foci?,,single_paper
+B0309,DQ197,broader,parallel linear structures general; DQ197 is specific to flat brown lesion,Does the lesion show parallel linear structures?,Are fine parallel lines present in a flat brown lesion?,single_paper
+B0309,DQ239,broader,,Does the lesion show parallel linear structures?,Are thick parallel lines located on the ridges of acral skin (parallel ridge pattern)?,single_paper
+B0309,DQ240,broader,,Does the lesion show parallel linear structures?,Are thin parallel lines located in the furrows of acral skin (parallel furrow pattern)?,single_paper
+B0310,DQ242,same,,Does the lesion show short parallel lines crossing the ridges on volar skin?,Are short parallel lines crossing the ridges (fibrillar pattern) present?,single_paper
+B0311,DQ197,same,,"Does the lesion show fine, thin parallel lines?",Are fine parallel lines present in a flat brown lesion?,single_paper
+B0311,DQ191,same,,"Does the lesion show fine, thin parallel lines?","Are thin, curved, parallel brown lines present?",single_paper
+B0312,DQ241,same,,Does the lesion show thin parallel lines in the furrows that also cross the ridges on volar skin?,Are thin lines in the furrows joined by lines crossing the ridges (lattice-like pattern)?,single_paper
+B0313,DQ015,narrower,absence of radial streaks relates to irregular streaks presence question,Does the lesion lack any visible radial streaks at its periphery?,Are irregular streaks present?,single_paper
+B0313,DQ314,none,,Does the lesion lack any visible radial streaks at its periphery?,Are red dots and globules present?,single_paper
+B0313,,none,,Does the lesion lack any visible radial streaks at its periphery?,,single_paper
+B0314,DQ015,narrower,,Does the lesion show radial peripheral streaks distributed asymmetrically?,Are irregular streaks present?,single_paper
+B0314,DQ018,narrower,,Does the lesion show radial peripheral streaks distributed asymmetrically?,Is there asymmetry in the distribution of dermoscopic structures?,single_paper
+B0315,DQ124,narrower,bright white streaks general; peripheral radial is a subtype,Does the lesion show white radial streaks at its periphery?,Are bright white streaks present?,single_paper
+B0315,DQ015,narrower,,Does the lesion show white radial streaks at its periphery?,Are irregular streaks present?,single_paper
+B0316,DQ261,narrower,,Does the nail show regularly spaced brown lines?,"Does a longitudinal nail band contain lines of irregular colour, spacing or thickness?",single_paper
+B0316,DQ272,narrower,,Does the nail show regularly spaced brown lines?,Is a longitudinal nail band light brown?,single_paper
+B0317,DQ277,same,,Does the nail show regularly spaced gray lines?,Are several thin longitudinal grey bands present in one nail?,single_paper
+B0318,DQ318,none,,Does the skin surrounding the lesion show an accentuated background reticular network?,Are tortuous arborizing vessels present?,single_paper
+B0318,,none,,Does the skin surrounding the lesion show an accentuated background reticular network?,,single_paper
+B0319,DQ041,narrower,,Does the lesion show a dense blue-brown reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0319,DQ011,narrower,,Does the lesion show a dense blue-brown reticular network of lines?,Is an atypical pigment network present?,single_paper
+B0320,DQ320,none,,Does the lesion show reticular pigmentation with edged papillae (acral skin)?,Are loop vessels present?,single_paper
+B0320,DQ243,none,,Does the lesion show reticular pigmentation with edged papillae (acral skin)?,Does an acral lesion show homogeneous dark brown or black pigmentation?,single_paper
+B0320,,none,,Does the lesion show reticular pigmentation with edged papillae (acral skin)?,,single_paper
+B0321,DQ039,narrower,,Does the lesion show a uniformly homogeneous reticular network of lines?,Is the overall global dermoscopic pattern of the lesion reticular?,single_paper
+B0321,DQ041,narrower,,Does the lesion show a uniformly homogeneous reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0322,DQ012,none,,Is the reticular network in the lesion partly obscured by a blue-colored area?,Is a blue-white veil present?,single_paper
+B0322,,none,,Is the reticular network in the lesion partly obscured by a blue-colored area?,,single_paper
+B0323,DQ041,narrower,,Does the lesion show a red-colored reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0324,DQ041,narrower,,Does the lesion show a reddish-brown reticular network of lines?,Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0325,DQ041,narrower,,Does the reticular network of lines cover the entire lesion?,Are brown reticular lines (a pigment network) present in the lesion?,single_paper
+B0326,DQ198,narrower,,Does the lesion lack a visible white reticular network of lines?,Is a white network (brown holes intersected by white lines) present?,single_paper
+B0327,DQ067,none,,Does the lesion show short curved lines?,Are curved vessels present in the lesion?,single_paper
+B0327,,none,,Does the lesion show short curved lines?,,single_paper
+B0328,DQ226,same,,Does the lesion show straight angulated lines?,Are angulated lines present?,single_paper
+B0329,DQ032,narrower,,Does the lesion show lines with a uniform appearance?,Is the pigment network irregular in line thickness or hole size?,single_paper
+B0330,DQ124,narrower,,Does the lesion show shiny white streaks diffusely distributed across it?,Are bright white streaks present?,single_paper
+B0330,DQ026,narrower,,Does the lesion show shiny white streaks diffusely distributed across it?,Are shiny white structures present?,single_paper
+B0331,DQ146,same,"shiny white streaks = chrysalis structures, focal",Does the lesion show shiny white streaks confined to one focal area?,Are short white streaks (chrysalis structures) present?,single_paper
+B0331,DQ124,narrower,bright white streaks general,Does the lesion show shiny white streaks confined to one focal area?,Are bright white streaks present?,single_paper
+B0331,DQ026,broader,shiny white structures general,Does the lesion show shiny white streaks confined to one focal area?,Are shiny white structures present?,single_paper
+B0332,DQ075,same,white lines crossing at right angles,Does the lesion show shiny white streaks arranged in an orthogonal (right-angle grid) pattern?,Are white lines crossing each other at right angles present in the lesion?,single_paper
+B0333,DQ080,same,white structureless areas correlate of dermal fibrosis/scarring,Does the lesion show white lines associated with scarring or skin atrophy?,Are white structureless areas present (a correlate of dermal fibrosis)?,single_paper
+B0333,DQ154,narrower,scar-like lesion,Does the lesion show white lines associated with scarring or skin atrophy?,Does the lesion appear scar-like?,single_paper
+B0334,DQ105,narrower,Wickham striae yellow or blue,Does the lesion show yellow lines?,Are Wickham striae yellow or blue rather than white?,single_paper
+B0334,DQ076,broader,yellow structureless area,Does the lesion show yellow lines?,Is a yellow or yellow-white structureless area present in the lesion?,single_paper
+B0335,DQ327,same,,Is the lesion located on the face?,Is the lesion located on the face?,main
+B0336,DQ325,narrower,limb general vs lower extremity specific,Is the lesion located on the lower extremity?,Is the lesion located on a limb?,main
+B0337,DQ323,same,,Is the lesion located on the head or neck?,Is the lesion located on the head or neck?,main
+B0338,,none,no N500 question about pigmentation concentrated at center,Is the pigmentation concentrated in the center of the lesion?,,main
+B0339,,none,no N500 question about distal location within nail bed,Is the nail bed finding located distally (near the free edge)?,,main
+B0340,,none,no specific neck-only location question (DQ323 covers head or neck broader),Is the lesion located on the neck?,,main
+B0340,DQ323,narrower,head or neck broader category includes neck,Is the lesion located on the neck?,Is the lesion located on the head or neck?,main
+B0341,DQ353,broader,scaly plaques on sun-exposed skin narrower than general sun-damaged location,Is the lesion located on visibly sun-damaged skin?,Are scaly plaques present on sun-exposed skin?,main
+B0341,DQ359,narrower,signs of chronic sun damage around lesion,Is the lesion located on visibly sun-damaged skin?,Are signs of chronic sun damage visible around the lesions?,main
+B0341,DQ328,none,non-sun-exposed is opposite,Is the lesion located on visibly sun-damaged skin?,Is the lesion located on a non-sun-exposed site?,main
+B0342,DQ324,narrower,trunk broader than thorax,Is the lesion located on the thorax?,Is the lesion located on the trunk?,main
+B0343,DQ324,same,,Is the lesion located on the trunk?,Is the lesion located on the trunk?,main
+B0344,DQ324,narrower,abdomen is part of trunk,Is the lesion located on the abdomen?,Is the lesion located on the trunk?,single_paper
+B0345,DQ345,same,acral site hands or feet,Is the lesion located on an acral site (hands or feet)?,Are café-au-lait macules visible?,single_paper
+B0346,,none,no N500 question about anogenital/mucosal involvement,Is the anogenital or mucosal region free of lesion involvement?,,single_paper
+B0347,DQ252,narrower,sole is part of feet,Does the lesion show feet location?,Is the lesion located on the sole?,single_paper
+B0347,DQ345,broader,acral includes feet,Does the lesion show feet location?,Are café-au-lait macules visible?,single_paper
+B0348,DQ250,narrower,"fingertip is a margin of finger location, more specific",Is the lesion located at the margin of a finger?,Is the lesion located on a fingertip?,single_paper
+B0349,DQ251,narrower,palm is part of hands,Does the lesion show hands location?,Is the lesion located on the palm?,single_paper
+B0349,DQ345,broader,acral includes hands,Does the lesion show hands location?,Are café-au-lait macules visible?,single_paper
+B0350,DQ324,narrower,lateral thorax part of trunk,Is the lesion located on the lateral thorax?,Is the lesion located on the trunk?,single_paper
+B0351,DQ092,narrower,nodule general; this specifies lower extremity location too,Is the nodule located on a lower extremity in the image?,Is the lesion a nodule?,single_paper
+B0351,DQ325,narrower,limb location narrower combined with nodule,Is the nodule located on a lower extremity in the image?,Is the lesion located on a limb?,single_paper
+B0352,,none,no N500 question about peripheral pigmentation concentration,Is the pigmentation concentrated at the periphery of the lesion?,,single_paper
+B0353,DQ327,narrower,these are facial subregions,"Is the lesion located in the retroauricular, submental, nasolabial, or frontal region?",Is the lesion located on the face?,single_paper
+B0354,DQ416,narrower,nail or mucosa broader; subungual specific,Is the lesion located under the nail (subungual)?,Is the lesion located on a nail or mucosa?,single_paper
+B0355,DQ327,narrower,eyelid is part of face,Does the lesion involve the upper eyelids?,Is the lesion located on the face?,single_paper
+B0356,DQ266,narrower,erythronychia red band relates to lunula red color,Does the lunula appear red/erythematous or spotted in color?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0357,DQ091,narrower,macule general vs pigmented macule specific,Is the lesion a pigmented macule?,Is the lesion a flat macule?,main
+B0357,DQ358,none,,Is the lesion a pigmented macule?,Do actinic keratoses cover more than 30% of the visible area?,main
+B0358,DQ091,same,,Is the lesion a macule?,Is the lesion a flat macule?,main
+B0359,DQ091,same,flat macular patch = macule,Does the pigmentation appear as a flat macular patch?,Is the lesion a flat macule?,single_paper
+B0360,DQ264,same,,Is there separation of the nail plate from the nail bed (onycholysis)?,Is onycholysis (nail plate separation) present?,main
+B0391,,none,brittle fragmented nail edges not covered,"Does the nail plate show brittle, fragmented edges?",,single_paper
+B0392,DQ174,same,double-edge sign,Does the nail show two parallel pigmented edges at its periphery (double-edge sign)?,Is a double-edge sign present?,single_paper
+B0393,,none,koilonychia spoon-shaped nail not covered,"Does the nail plate have a concave, spoon-shaped contour (koilonychia)?",,single_paper
+B0394,DQ254,broader,melanonychia band present; multiple nails narrower aspect,Is pigmentation visible in more than one nail?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,single_paper
+B0395,,none,lamellar splitting/onychoschizia not covered,Does the nail plate show lamellar splitting (onychoschizia)?,,single_paper
+B0396,DQ282,same,entire nail plate pigmented,Does the pigmentation diffusely involve the entire nail plate?,Is the entire nail plate pigmented (complete melanonychia)?,single_paper
+B0397,DQ254,same,longitudinal pigmented band in nail,Does the lesion show a pigmented band crossing the nail?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,single_paper
+B0398,DQ274,same,nail pits visible,Does the nail plate show pitting (small depressions)?,Are nail pits visible?,single_paper
+B0399,DQ264,same,onycholysis - nail plate separation,Does the nail plate appear raised or lifted off the nail bed?,Is onycholysis (nail plate separation) present?,single_paper
+B0400,,none,nail scarring not covered,Does the nail plate show scarring?,,single_paper
+B0401,DQ286,same,nail plate thickened,Does the nail plate appear thickened?,Is the nail plate thickened?,single_paper
+B0402,,none,transverse grooves/ridges not covered,Does the nail plate show transverse grooves and ridges?,,single_paper
+B0403,,none,white transverse stripes (leukonychia) not covered,Does the nail plate show white horizontal (transverse) stripes?,,single_paper
+B0404,DQ170,broader,dark necrotic/blood spots in keratin is narrower version,"Does the lesion show visible necrotic (dead, dark/black) tissue?",Are dark necrotic or blood spots interspersed in the keratin?,main
+B0405,DQ170,same,discrete necrotic spots,Does the lesion show discrete necrotic spots?,Are dark necrotic or blood spots interspersed in the keratin?,single_paper
+B0406,DQ092,broader,nodule question broader than nodular component feature,Does the lesion show a nodular component?,Is the lesion a nodule?,main
+B0407,DQ092,same,lesion is a nodule,Does the lesion present as a nodule?,Is the lesion a nodule?,main
+B0408,DQ408,none,no match for multiple nodules,Does the image show multiple nodules?,"Is the image visibly distorted (e.g., barrel distortion at the edges)?",main
+B0408,,none,multiple nodules not covered,Does the image show multiple nodules?,,main
+B0409,DQ008,narrower,red nodule is opposite of nonerythematous; related concept,Does the nodule appear nonerythematous (without visible inflammation)?,Does the lesion present as a red nodule?,single_paper
+B0410,,none,nodular extensions from periphery not covered,Does the lesion show nodular extensions projecting from its periphery?,,single_paper
+B0411,DQ084,same,papules present,Does the lesion appear as a papule (small raised bump)?,Are papules present?,main
+B0412,DQ084,broader,papules present; multiple papules narrower aspect,Does the image show multiple papules?,Are papules present?,main
+B0413,,none,atrophic papule not covered,"Does the papule appear atrophic (thinned, depressed surface)?",,main
+B0414,DQ084,narrower,erythematous papule narrower than general papules present,Does the papule appear erythematous consistent with inflammation?,Are papules present?,main
+B0415,,none,stuck-on appearance not covered,"Does the lesion show a ""stuck-on"" appearance?",,main
+B0416,,none,translucent papule not covered,Does the papule appear translucent in the image?,,main
+B0417,DQ058,narrower,bleeding on papule surface relates to erosions/ulcerations,Does the papule show visible bleeding on its surface?,Are erosions or ulcerations present in the lesion?,single_paper
+B0418,DQ181,same,exophytic papule vs nodular exophytic growth,Does the lesion present as an exophytic papule?,"Does the lesion show nodular, exophytic growth?",single_paper
+B0419,,none,Gottron papules specific location not covered,Does the image show Gottron papules (papules over the finger joints)?,,single_paper
+B0420,DQ084,narrower,nonerythematous papule narrower than general papules present,Does the papule appear nonerythematous (without visible inflammation)?,Are papules present?,single_paper
+B0361,DQ265,same,blood visible at nail unit,Are visible blood spots present on the nail bed or nail unit?,Is bleeding visible at the nail unit?,main
+B0361,DQ273,broader,,Are visible blood spots present on the nail bed or nail unit?,Are splinter haemorrhages visible under the nail?,main
+B0362,DQ273,same,,Are splinter hemorrhages visible in the nail bed?,Are splinter haemorrhages visible under the nail?,main
+B0363,DQ256,narrower,brown-black discoloration broader,Does the nail bed show brown discoloration?,Does the nail show brown-black discoloration?,single_paper
+B0363,DQ280,broader,,Does the nail bed show brown discoloration?,Is pigmentation of the nail bed visible?,single_paper
+B0364,DQ285,same,,Does the nail bed show brown-red discoloration?,Is brown-red discoloration visible proximal to an area of onycholysis?,single_paper
+B0365,DQ280,broader,,Does the nail bed show grayish-brown discoloration?,Is pigmentation of the nail bed visible?,single_paper
+B0366,DQ280,broader,,Does the nail bed show yellow-brown discoloration?,Is pigmentation of the nail bed visible?,single_paper
+B0367,DQ269,narrower,,Are erosive pustules visible along the hyponychium or nail folds?,Is peripheral yellow-to-brown scaling or crust present on the nail bed?,single_paper
+B0368,DQ284,same,,Does the nail bed show a linear erythematous (red) streak?,Is linear erythema of the nail bed visible?,single_paper
+B0368,DQ266,broader,,Does the nail bed show a linear erythematous (red) streak?,Is a longitudinal red band (erythronychia) present in the nail?,single_paper
+B0369,DQ260,same,,Does the pigmentation extend to the hyponychium?,Does pigment extend from the nail onto the periungual skin (Hutchinson's sign)?,single_paper
+B0370,DQ269,narrower,,Is there visible pus (purulence) at the nail bed or nail folds?,Is peripheral yellow-to-brown scaling or crust present on the nail bed?,single_paper
+B0371,,none,,Does the image show a damaged cuticle?,,single_paper
+B0372,,none,,Does the proximal nail fold show dystrophic (structurally abnormal) changes?,,single_paper
+B0373,,none,,Does the nail fold appear erythematous (red)?,,single_paper
+B0374,,none,,Does the image show hangnails?,,single_paper
+B0375,DQ276,same,,Does the proximal nail fold appear hyperpigmented or darkened?,Is hyperpigmentation of the proximal nail fold visible?,single_paper
+B0376,DQ276,narrower,,Is the pigmentation located near the nail folds with its margin running parallel to the proximal nail fold?,Is hyperpigmentation of the proximal nail fold visible?,single_paper
+B0377,DQ269,broader,,Is there visible staining or discoloration of the skin adjacent to the nail folds?,Is peripheral yellow-to-brown scaling or crust present on the nail bed?,single_paper
+B0378,,none,,Does the nail fold appear swollen?,,single_paper
+B0379,DQ254,same,,Does the nail show a longitudinal pigmented band (melanonychia)?,Is a longitudinal pigmented band (melanonychia) present in the nail plate?,main
+B0380,DQ263,narrower,,Does the nail plate show fissuring?,Is the nail plate split or notched?,main
+B0381,DQ263,same,,Does the nail plate show splitting?,Is the nail plate split or notched?,main
+B0382,DQ279,broader,,Is the nail plate completely absent?,Is the nail plate absent?,main
+B0382,DQ283,none,,Is the nail plate completely absent?,Does the nail plate appear wavy?,main
+B0383,DQ279,broader,,Does the nail plate show dystrophic (structurally abnormal) changes?,Is the nail plate absent?,main
+B0384,,none,,Does the nail plate show white discoloration (leukonychia)?,,main
+B0385,DQ277,broader,,Does the nail plate show longitudinal ridging?,Are several thin longitudinal grey bands present in one nail?,main
+B0386,,none,,Is there pterygium (scar tissue extending from the proximal nail fold onto the nail plate)?,,main
+B0387,DQ286,narrower,,Does the nail plate appear thinner than normal?,Is the nail plate thickened?,main
+B0388,DQ278,same,,"Does the nail plate have a rough, sandpaper-like (trachyonychia) surface?",Is the nail surface rough or shiny in a trachyonychia pattern?,main
+B0389,DQ279,same,,Is the nail plate entirely absent (anonychia)?,Is the nail plate absent?,single_paper
+B0390,,none,,Does the nail plate show transverse depressions (Beau's lines)?,,single_paper

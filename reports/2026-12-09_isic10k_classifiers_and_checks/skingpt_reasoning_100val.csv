@@ -1,0 +1,101 @@
+image_id,true_10c,true_3c,pred_label,pred_10c,pred_3c,n_gen,sec
+ISIC_0023750,benign fibro-histiocytic,benign,Actinic keratosis,indeterminate epidermal,indeterminate,488,16.61
+ISIC_0023819,benign fibro-histiocytic,benign,,,,284,9.81
+ISIC_0022062,benign fibro-histiocytic,benign,Melanoma,malignant melanocytic,malignant,512,17.26
+ISIC_0020969,benign fibro-histiocytic,benign,,,,206,7.29
+ISIC_0068518,benign fibro-histiocytic,benign,Melanoma,malignant melanocytic,malignant,512,17.36
+ISIC_0025903,benign fibro-histiocytic,benign,Solar lentigo,,benign,290,10.06
+ISIC_0012822,benign fibro-histiocytic,benign,Seborrheic keratosis,,benign,479,16.17
+ISIC_0071233,benign fibro-histiocytic,benign,,,,512,17.13
+ISIC_0055757,benign fibro-histiocytic,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,512,17.04
+ISIC_0029783,benign fibro-histiocytic,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,404,13.56
+ISIC_0001429,benign melanocytic,benign,Melanocytic nevus,benign melanocytic,benign,332,11.27
+ISIC_5259422,benign melanocytic,benign,Atypical melanocytic proliferation,indeterminate melanocytic,indeterminate,358,12.09
+ISIC_0000032,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,260,8.93
+ISIC_9513679,benign melanocytic,benign,,,,339,11.48
+ISIC_1257092,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,316,10.74
+ISIC_0028979,benign melanocytic,benign,Actinic keratosis,indeterminate epidermal,indeterminate,512,17.07
+ISIC_4393694,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,330,11.21
+ISIC_0021052,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,376,12.74
+ISIC_8136027,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,444,14.87
+ISIC_1253804,benign melanocytic,benign,Melanoma,malignant melanocytic,malignant,342,11.58
+ISIC_0023084,benign vascular,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,415,13.95
+ISIC_0631980,benign vascular,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,512,18.31
+ISIC_1960969,benign vascular,benign,Atypical melanocytic proliferation,indeterminate melanocytic,indeterminate,342,12.6
+ISIC_0015324,benign vascular,benign,Hemangioma,benign vascular,benign,315,11.51
+ISIC_0011983,benign vascular,benign,Melanoma,malignant melanocytic,malignant,512,17.27
+ISIC_3852246,benign vascular,benign,Actinic keratosis,indeterminate epidermal,indeterminate,512,17.68
+ISIC_3587168,benign vascular,benign,Pyogenic granuloma,benign vascular,benign,356,12.2
+ISIC_8575626,benign vascular,benign,Melanoma,malignant melanocytic,malignant,512,17.49
+ISIC_0027983,benign vascular,benign,,,,276,9.68
+ISIC_0022606,benign vascular,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,259,9.1
+ISIC_3526376,flat melanotic pigmentation,benign,,,,242,8.68
+ISIC_5930265,flat melanotic pigmentation,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,403,13.94
+ISIC_0010524,flat melanotic pigmentation,benign,Melanoma,malignant melanocytic,malignant,192,6.9
+ISIC_5642041,flat melanotic pigmentation,benign,Lentigo NOS,flat melanotic pigmentation,benign,382,13.26
+ISIC_1078823,flat melanotic pigmentation,benign,Melanoma,malignant melanocytic,malignant,284,9.91
+ISIC_6793293,flat melanotic pigmentation,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,512,17.42
+ISIC_3848912,flat melanotic pigmentation,benign,,,,438,15.97
+ISIC_5208776,flat melanotic pigmentation,benign,Melanoma,malignant melanocytic,malignant,512,19.2
+ISIC_4292480,flat melanotic pigmentation,benign,,,,318,10.98
+ISIC_7732458,flat melanotic pigmentation,benign,Actinic keratosis,indeterminate epidermal,indeterminate,362,13.42
+ISIC_0013520,inflammatory or infectious,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,447,19.96
+ISIC_5083671,inflammatory or infectious,benign,Actinic keratosis,indeterminate epidermal,indeterminate,354,15.24
+ISIC_0012368,inflammatory or infectious,benign,,,,512,24.0
+ISIC_2971275,inflammatory or infectious,benign,Squamous cell carcinoma,malignant epidermal,malignant,512,22.42
+ISIC_0022017,inflammatory or infectious,benign,Melanoma,malignant melanocytic,malignant,512,22.75
+ISIC_3184644,inflammatory or infectious,benign,Melanoma,malignant melanocytic,malignant,512,20.93
+ISIC_0013630,inflammatory or infectious,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,327,13.69
+ISIC_0013485,inflammatory or infectious,benign,Melanoma,malignant melanocytic,malignant,512,21.6
+ISIC_0013496,inflammatory or infectious,benign,,,,512,21.59
+ISIC_0014015,inflammatory or infectious,benign,Basal cell carcinoma,malignant adnexal follicular,malignant,320,21.81
+ISIC_0012975,indeterminate epidermal,indeterminate,,,,211,7.63
+ISIC_1208962,indeterminate epidermal,indeterminate,Atypical melanocytic proliferation,indeterminate melanocytic,indeterminate,440,14.95
+ISIC_0022575,indeterminate epidermal,indeterminate,Melanoma,malignant melanocytic,malignant,352,12.14
+ISIC_0072192,indeterminate epidermal,indeterminate,Basal cell carcinoma,malignant adnexal follicular,malignant,287,9.97
+ISIC_2008484,indeterminate epidermal,indeterminate,Squamous cell carcinoma,malignant epidermal,malignant,512,17.27
+ISIC_0014533,indeterminate epidermal,indeterminate,,,,247,8.65
+ISIC_0023194,indeterminate epidermal,indeterminate,Actinic keratosis,indeterminate epidermal,indeterminate,340,11.75
+ISIC_0022968,indeterminate epidermal,indeterminate,,,,228,8.23
+ISIC_7318550,indeterminate epidermal,indeterminate,Melanoma,malignant melanocytic,malignant,512,17.52
+ISIC_0062426,indeterminate epidermal,indeterminate,Melanoma,malignant melanocytic,malignant,512,17.41
+ISIC_6981516,indeterminate melanocytic,indeterminate,,,,236,8.47
+ISIC_4891433,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,512,17.89
+ISIC_7485852,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,379,15.77
+ISIC_0013919,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,512,21.52
+ISIC_8933698,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,332,14.33
+ISIC_0013210,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,420,20.36
+ISIC_0205337,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,351,15.2
+ISIC_9477378,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,288,12.23
+ISIC_0021300,indeterminate melanocytic,indeterminate,Melanoma,malignant melanocytic,malignant,512,25.87
+ISIC_0013838,indeterminate melanocytic,indeterminate,Atypical melanocytic proliferation,indeterminate melanocytic,indeterminate,324,14.52
+ISIC_0024259,malignant adnexal follicular,malignant,Pyogenic granuloma,benign vascular,benign,252,11.48
+ISIC_0023063,malignant adnexal follicular,malignant,Melanoma,malignant melanocytic,malignant,268,11.86
+ISIC_0379668,malignant adnexal follicular,malignant,Melanoma,malignant melanocytic,malignant,512,22.69
+ISIC_7386871,malignant adnexal follicular,malignant,,,,332,11.4
+ISIC_0060003,malignant adnexal follicular,malignant,Melanoma,malignant melanocytic,malignant,512,17.3
+ISIC_4770621,malignant adnexal follicular,malignant,Melanoma,malignant melanocytic,malignant,512,17.37
+ISIC_2883712,malignant adnexal follicular,malignant,,,,512,17.26
+ISIC_4893353,malignant adnexal follicular,malignant,Basal cell carcinoma,malignant adnexal follicular,malignant,402,13.75
+ISIC_0015238,malignant adnexal follicular,malignant,,,,219,7.79
+ISIC_8041130,malignant adnexal follicular,malignant,Basal cell carcinoma,malignant adnexal follicular,malignant,256,9.0
+ISIC_1181619,malignant epidermal,malignant,Basal cell carcinoma,malignant adnexal follicular,malignant,403,13.87
+ISIC_0022331,malignant epidermal,malignant,,,,512,17.45
+ISIC_5762660,malignant epidermal,malignant,,,,152,5.66
+ISIC_3752411,malignant epidermal,malignant,,,,279,9.74
+ISIC_0013308,malignant epidermal,malignant,Melanoma,malignant melanocytic,malignant,512,23.02
+ISIC_5666984,malignant epidermal,malignant,,,,512,23.09
+ISIC_3694172,malignant epidermal,malignant,,,,236,11.21
+ISIC_7140686,malignant epidermal,malignant,,,,396,17.15
+ISIC_9766228,malignant epidermal,malignant,Basal cell carcinoma,malignant adnexal follicular,malignant,398,16.72
+ISIC_5600227,malignant epidermal,malignant,Melanoma,malignant melanocytic,malignant,512,22.68
+ISIC_5937588,malignant melanocytic,malignant,Atypical melanocytic proliferation,indeterminate melanocytic,indeterminate,376,18.88
+ISIC_7100755,malignant melanocytic,malignant,Squamous cell carcinoma,malignant epidermal,malignant,512,23.64
+ISIC_1564663,malignant melanocytic,malignant,Melanoma,malignant melanocytic,malignant,324,15.48
+ISIC_0629224,malignant melanocytic,malignant,,,,244,13.53
+ISIC_0015442,malignant melanocytic,malignant,Melanoma,malignant melanocytic,malignant,383,18.48
+ISIC_6912369,malignant melanocytic,malignant,Melanoma,malignant melanocytic,malignant,428,14.94
+ISIC_9183084,malignant melanocytic,malignant,Melanoma,malignant melanocytic,malignant,512,17.46
+ISIC_0011507,malignant melanocytic,malignant,Melanoma,malignant melanocytic,malignant,386,13.27
+ISIC_0011209,malignant melanocytic,malignant,Actinic keratosis,indeterminate epidermal,indeterminate,462,15.85
+ISIC_7346228,malignant melanocytic,malignant,,,,326,11.29

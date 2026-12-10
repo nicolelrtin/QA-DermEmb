@@ -1,0 +1,39 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,menzies1996_featureless_melanoma,study_group,invasive melanoma,MEL,107,,,"Of the 9 "featureless" melano-mas the model failed to detect, 6 were pigmented and thin and had a pigment network. The other 3 were thicker, hypomelanotic lesions lacking a pigment network, some with prominent telangiectases, and all with only small areas ofpigment. All featureless melanomas noted by the patients had a history of change in color, shape, or size.",Page 1179,The quote is a summary of the characteristics of the featureless melanomas.
+R2,menzies1996_featureless_melanoma,study_group,hypomelanotic featureless melanomas,MEL,3,R1,,,"In hypomelanotic featureless melanomas, a history of rapid change, the presence of some pigment, and, in some cases, abundant telangiectases are all important in making a confident diagnosis.",Page 1180,The quote is a summary of the characteristics of hypomelanotic featureless melanomas.
+R3,menzies1996_featureless_melanoma,study_group,pigmented featureless melanomas,MEL,6,R1,,,"Featureless pigmented melanomas were thinner than the hypomelanotic variety. All had a pigmented network, indicating their melanocytic origin.",Page 1180,The quote is a summary of the characteristics of pigmented featureless melanomas.
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,pigmented network,present,,stated,6,107,,dermoscopy,explicit_parent,observational,,,"All had a pigmented network indicative of their melanocytic ori-gin.",,Page 1180,
+N2,R1,history of change in color,optional,,stated,,107,78,naked_eye,explicit_parent,observational,,,"All featureless melanomas noted by the patients had a history of change in color, shape, or size.",,Page 1179,
+N3,R1,history of change in shape,optional,,stated,,107,78,naked_eye,explicit_parent,observational,,,"All featureless melanomas noted by the patients had a history of change in color, shape, or size.",,Page 1179,
+N4,R1,history of change in size,optional,,stated,,107,78,naked_eye,explicit_parent,observational,,,"All featureless melanomas noted by the patients had a history of change in color, shape, or size.",,Page 1179,
+N5,R2,abundant telangiectases,optional,,stated,2,3,,dermoscopy,explicit_parent,observational,,,"In hypomelanotic featureless melanomas, a history of rapid change, the presence of some pigment, and, in some cases, abundant telangiectases are all important in making a confident diagnosis.",,Page 1180,
+N6,R2,history of rapid change,optional,,stated,3,3,,naked_eye,explicit_parent,observational,,,"In hypomelanotic featureless melanomas, a history of rapid change, the presence of some pigment, and, in some cases, abundant telangiectases are all important in making a confident diagnosis.",,Page 1180,
+N7,R2,presence of some pigment,present,,stated,3,3,,dermoscopy,explicit_parent,observational,,,"In hypomelanotic featureless melanomas, a history of rapid change, the presence of some pigment, and, in some cases, abundant telangiectases are all important in making a confident diagnosis.",,Page 1180,
+N8,R3,pigmented network,present,,stated,6,6,,dermoscopy,explicit_parent,observational,,,"Featureless pigmented melanomas were thinner than the hypomelanotic variety. All had a pigmented network, indicating their melanocytic origin.",,Page 1180,
+```
+
+```markdown
+# Reading Report for menzies1996_featureless_melanoma
+
+## Kind of Paper
+The paper discusses the frequency and morphologic characteristics of invasive melanomas lacking specific surface microscopic features using in vivo cutaneous surface microscopy.
+
+## Records and Notes
+- **R1**: A study group of 107 invasive melanomas, with 9 featureless melanomas. Notes include the presence of a pigmented network and a history of change in color, shape, or size.
+- **R2**: A study group of 3 hypomelanotic featureless melanomas. Notes include the presence of some pigment, a history of rapid change, and abundant telangiectases.
+- **R3**: A study group of 6 pigmented featureless melanomas. Notes include the presence of a pigmented network.
+
+## Passages Considered and Left Out
+- General discussion on the sensitivity and specificity of the diagnostic model was not included as it did not describe the appearance of lesions.
+- The ABCD rule of dermatoscopy was not included as it was not used to describe the appearance of the lesions in this study.
+
+## Defaults Applied
+- **Firmness**: Default policy was applied to determine the firmness of the notes based on the text.
+- **Occurrence**: Default policy was applied to determine the occurrence of the notes based on the text.
+- **How Seen**: Default policy was applied to determine the modality of observation for each note.
+```

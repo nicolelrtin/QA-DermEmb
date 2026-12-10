@@ -1,0 +1,41 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"upper back, lower back, upper extremities, lower extremities",,"Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles). A blotch is a relatively large, roundish, hyperpigmented, structureless zone. When eccentric, a blotch is considered irregular (arrow). A melanoma displaying an irregular blotch (arrow) and irregular hyperpigmented areas (circles).","Figure 2. Irregular Hyperpigmented Areas and Blotches","Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles). A blotch is a relatively large, roundish, hyperpigmented, structureless zone. When eccentric, a blotch is considered irregular (arrow). A melanoma displaying an irregular blotch (arrow) and irregular hyperpigmented areas (circles)."
+R2,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"upper back, lower back, upper extremities, lower extremities",,"Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.","Figure 1. The 2 Potent Dermoscopic Indicators of Melanoma In Situ","Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities."
+R3,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"upper back, lower back, upper extremities, lower extremities",,"Irregular hyperpigmented areas represent the most potent dermoscopic indicator of MIS, even when compared with atypical nevi only.","Page 417, Column 1","Irregular hyperpigmented areas represent the most potent dermoscopic indicator of MIS, even when compared with atypical nevi only."
+R4,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"upper back, lower back, upper extremities, lower extremities",,"Prominent skin markings represented the second potent indicator of MIS over atypical nevi.","Page 417, Column 1","Prominent skin markings represented the second potent indicator of MIS over atypical nevi."
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,irregular hyperpigmented areas,present,,stated,,,"upper back, lower back, upper extremities, lower extremities",dermoscopy,direct,observational,"Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles). A blotch is a relatively large, roundish, hyperpigmented, structureless zone. When eccentric, a blotch is considered irregular (arrow). A melanoma displaying an irregular blotch (arrow) and irregular hyperpigmented areas (circles).","Figure 2. Irregular Hyperpigmented Areas and Blotches","Figure 2. Irregular Hyperpigmented Areas and Blotches"
+N2,R1,blotch,present,,stated,,,"upper back, lower back, upper extremities, lower extremities",dermoscopy,direct,observational,"Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles). A blotch is a relatively large, roundish, hyperpigmented, structureless zone. When eccentric, a blotch is considered irregular (arrow). A melanoma displaying an irregular blotch (arrow) and irregular hyperpigmented areas (circles).","Figure 2. Irregular Hyperpigmented Areas and Blotches","Figure 2. Irregular Hyperpigmented Areas and Blotches"
+N3,R2,prominent skin markings,present,,stated,,,"upper back, lower back, upper extremities, lower extremities",dermoscopy,direct,observational,"Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.","Figure 1. The 2 Potent Dermoscopic Indicators of Melanoma In Situ","Figure 1. The 2 Potent Dermoscopic Indicators of Melanoma In Situ"
+N4,R3,irregular hyperpigmented areas,present,,stated,,,"upper back, lower back, upper extremities, lower extremities",dermoscopy,direct,observational,"Irregular hyperpigmented areas represent the most potent dermoscopic indicator of MIS, even when compared with atypical nevi only.","Page 417, Column 1","Page 417, Column 1"
+N5,R4,prominent skin markings,present,,stated,,,"upper back, lower back, upper extremities, lower extremities",dermoscopy,direct,observational,"Prominent skin markings represented the second potent indicator of MIS over atypical nevi.","Page 417, Column 1","Page 417, Column 1"
+```
+
+```markdown
+### Reading Report
+
+#### Kind of Paper
+The paper is a diagnostic accuracy study investigating the dermoscopic criteria for the diagnosis of melanoma in situ (MIS).
+
+#### Records of Each Kind
+- **Typical Presentation**: Four records were created for the typical presentation of melanoma in situ (MIS), focusing on dermoscopic features such as irregular hyperpigmented areas and prominent skin markings.
+
+#### Passages Considered and Left Out
+- **Passages Left Out**: 
+  - General epidemiological data and patient demographics were not included as they do not describe the appearance of lesions.
+  - Discussion of statistical methods and intraobserver agreement were not included as they do not describe the appearance of lesions.
+  - References to other studies and general statements about the importance of dermoscopy were not included as they do not describe the appearance of lesions.
+
+#### Defaults Applied
+- **Default Policy**: 
+  - `how_seen` was set to `dermoscopy` for features described in the context of dermoscopic analysis.
+  - `firmness` was set to `stated` for features described without hedging words.
+  - `evidence_type` was set to `observational` for the features derived from the study's observations.
+
+#### Fit of the Skill
+The skill fit well with the paper, as the paper provides detailed descriptions of dermoscopic features for MIS, which align well with the criteria for creating lesion records.
+```

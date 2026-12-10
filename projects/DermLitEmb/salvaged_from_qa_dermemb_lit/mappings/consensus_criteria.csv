@@ -1,0 +1,39 @@
+rule,source,doi,class,criterion_as_published,answer,question_id,match_note,status
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,atypical pigment network (major),yes,DQ011,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,blue-whitish veil (major),yes,DQ012,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,atypical vascular pattern (major),yes,DQ013,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,irregular dots/globules (minor),yes,DQ014,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,irregular streaks (minor),yes,DQ015,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,irregular pigmentation / blotches (minor),yes,DQ016,,draft
+7-point checklist,Argenziano 1998,10.1001/archderm.134.12.1563,MEL,regression structures (minor),yes,DQ017,,draft
+3-point checklist,Soyer 2004,10.1159/000075042,MEL,asymmetry of colour and structure,yes,DQ018,DQ018 asks about structures only; colour asymmetry is DQ399,draft
+3-point checklist,Soyer 2004,10.1159/000075042,MEL,atypical network,yes,DQ011,,draft
+3-point checklist,Soyer 2004,10.1159/000075042,MEL,blue-white structures,yes,DQ012,the rule's blue-white structures include regression (DQ017) as well as veil,draft
+ABCD rule of dermatoscopy,Nachbar 1994,"10.1016/s0190-9622(94)70061-3",MEL,"asymmetry (of contour, colours and structures)",yes,DQ018,,draft
+ABCD rule of dermatoscopy,Nachbar 1994,"10.1016/s0190-9622(94)70061-3",MEL,multiple colours (up to six),yes,DQ022,DQ022 asks for more than two colours,draft
+ABCD rule of dermatoscopy,Nachbar 1994,"10.1016/s0190-9622(94)70061-3",MEL,abrupt cut-off of pigment pattern at the border,yes,,no matching question,draft
+CASH algorithm,Henning 2007,10.1016/j.jaad.2006.09.003,MEL,many colours,yes,DQ022,,draft
+CASH algorithm,Henning 2007,10.1016/j.jaad.2006.09.003,MEL,asymmetry,yes,DQ018,,draft
+CASH algorithm,Henning 2007,10.1016/j.jaad.2006.09.003,MEL,architectural disorder,yes,B0447,single-paper list; not answered in the second reading,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,symmetry of pattern (negative feature: absent in melanoma),yes,DQ018,asked as asymmetry: yes,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,single colour (negative feature: absent in melanoma),yes,DQ022,asked as more than two colours: yes,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,blue-white veil,yes,DQ012,,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,pseudopods / radial streaming,yes,DQ015,,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,scar-like depigmentation,yes,DQ123,DQ123 asks for a central scar-like area,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,multiple blue/grey dots,yes,DQ049,,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,broadened network,yes,DQ032,DQ032 asks for irregular line thickness or hole size,draft
+Menzies method,Menzies 1996,10.1001/archderm.1996.03890340038007,MEL,peripheral black dots/globules,yes,,no matching question,draft
+ABCDE (clinical),Friedman 1985; Abbasi 2004,10.1001/jama.292.22.2771,MEL,asymmetry,yes,DQ004,,draft
+ABCDE (clinical),Friedman 1985; Abbasi 2004,10.1001/jama.292.22.2771,MEL,border irregularity,yes,DQ002,,draft
+ABCDE (clinical),Friedman 1985; Abbasi 2004,10.1001/jama.292.22.2771,MEL,colour variegation,yes,DQ038,,draft
+ABCDE (clinical),Friedman 1985; Abbasi 2004,10.1001/jama.292.22.2771,MEL,diameter > 6 mm,yes,DQ001,,draft
+ABCDE (clinical),Friedman 1985; Abbasi 2004,10.1001/jama.292.22.2771,MEL,evolving,yes,,needs follow-up images and cannot be answered from one image,draft
+ugly duckling sign,Grob 1998,10.1001/archderm.134.1.103-a,MEL,lesion differs from the patient's other naevi,no,DQ010,DQ010 asks whether the naevi resemble one another; needs several lesions in view,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,absence of pigment network (negative feature),no,DQ041,same criterion as DQ151 asked the other way round,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,absence of pigment network (negative feature),yes,DQ151,,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,large blue-grey ovoid nests,yes,DQ143,,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,multiple blue-grey globules,yes,DQ145,,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,leaf-like areas,yes,DQ142,,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,spoke-wheel areas,yes,DQ144,,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,ulceration,yes,DQ058,DQ058 includes erosions,draft
+Menzies BCC criteria,Menzies 2000,10.1001/archderm.136.8.1012,BCC,arborizing telangiectasia,yes,DQ063,,draft

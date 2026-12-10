@@ -733,7 +733,7 @@ const BOXES = {
   imp:  { title: "IV · Feature Importance & Reliability", sub: "Topic correlation, low yes-rates ('doubtful no'), and surrounding-skin context." },
   cl:   { title: "V · Question Clusters & Rare Signs", sub: "Diagnostic shortlist replication (6 of 7) and rarely affirmed dermoscopic criteria." },
   cs:   { title: "VI · Case Studies & Stress Tests", sub: "Skin-tone equity on ISIC & MSK 397, tone proxies, Blind Stanford DDI, and naevus vs melanoma." },
-  lit:  { title: "Literature Grounding Branch (v5.1 → DermLitEmb)", sub: "6-paper canonical vector database (93 records, 196 aligned features), Qwen harness, and case-study plan." },
+  lit:  { title: "Literature Grounding Branch (DermLitEmb)", sub: "Cleaned 6-paper canonical vector DB (91 records, 707 notes, 196 aligned features), case study & Qwen harness." },
   test: { title: "Held-Out Test Split & Wrap-Up", sub: "Untouched 1,500-image test split and remaining conference blockers." }
 };
 
@@ -802,14 +802,14 @@ const ITEMS = [
     links: [["S10 Leakage Controls", "../reports/2026-11-15_ridge_final/README.md"], ["10k Val §3–4", "../reports/2026-12-03_isic10k_validation/README.md"]]
   },
   {
-    id: "im-mod", box: "im", topics: ["modality", "gaps"],
+    id: "im-mod", box: "im", topics: ["modality"],
     topic: "Clinical photos vs dermoscopic images",
-    result: "19% of 10k images are non-dermoscopic, and clinical photos have half the specificity (~30% vs ~60%) — <b>not yet split on 10k val</b>.",
-    badge: "Gap on 10k", badgeCls: "gap",
-    decision: "Checked dermoscopy-only on Beta 1k (AUROC 0.824 vs 0.839; kept +0.04 over direct Sonnet), but not yet broken out in S19.",
-    numbers: "10k train+val mix: 6,903 dermoscopic (81%), 1,367 clinical (16%), 230 TBP tiles (3%). Val benign spec: 56% dermoscopic vs 32% clinical.",
-    caveat: "Must-fix for conference: report dermoscopic-only and clinical-only validation metrics + dermoscopy-only training ablation.",
-    links: [["S9 Metadata Audit", "../reports/2026-11-15_answer_structure/README.md"], ["Skin-Tone Modality Table", "../reports/2026-12-03_skintone_case_study/README.md"]]
+    result: "On 1,500 val, clinical/TBP photos (n=273) have lower specificity (<b>0.360 vs 0.608</b>) and bal acc (<b>0.405 vs 0.536</b>) than dermoscopy (n=1,227).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Reported stratified validation metrics plus a dermoscopic-only training ablation (n=5,676 train -> 1,227 derm val: 0.536 bal acc, 0.886 AUROC).",
+    numbers: "10k val mix: 1,227 dermoscopic (81.8%), 221 clinical close-up (0.449 bal acc / 0.500 spec), 39 TBP tiles (0.260 / 0.143), 13 clinical overview (suppressed).",
+    caveat: "Dermoscopic-only training matches full-set dermoscopic scores (Δ = 0.000 bal acc, +0.004 AUROC).",
+    links: [["10k Modality & Errors", "../reports/2026-12-09_isic10k_modality_and_errors/README.md"], ["Skin-Tone Modality Table", "../reports/2026-12-03_skintone_case_study/README.md"]]
   },
   {
     id: "im-tabled", box: "im", topics: ["splits"],
@@ -861,8 +861,8 @@ const ITEMS = [
     result: "Claude contradicted itself on <b>3–5%</b> of pairs (vs 47–92% local) and leads 10k val: <b>Sonnet 0.548 > Qwen 0.511 > SkinGPT-R1 0.458</b>.",
     badge: "10k Val", badgeCls: "val",
     decision: "Chose Sonnet 5.5 over Opus (94% agreement at 60% cost, n=1) and over local VLMs. General Qwen beats derm-tuned SkinGPT-R1.",
-    numbers: "On 1,104 patient-disjoint val images, Qwen's gap shrinks to −0.021 (CI includes 0). Local 120-Q answers reach 0.848 / 0.836 AUROC despite near-chance direct answers.",
-    caveat: "50-image Opus check (~$22) is unrun; SkinGPT-R1's extra drop on the 396 shared-patient images (0.485 → 0.458) is unexplained.",
+    numbers: "On 1,104 patient-disjoint val images, Qwen's gap shrinks to −0.021 (CI includes 0). SkinGPT-R1's 396 shared-patient drop (0.485 -> 0.383 on shared) stems from 0/3 INFLAM and vascular/epidermal drops; 100% of its yesno_mass < 0.90 answers occur on DQ043 (vs 0 for Qwen).",
+    caveat: "50-image Opus check (~$22) is unrun. SkinGPT-R1 reasoning was sped up to 32.5 tok/s with </answer> stop, yet 100 val images still scored 0.164 bal acc (zero-shot row dropped).",
     table: {
       headers: ["Answering Pipeline (10k Val, n=1,500)", "10-Class Bal Acc", "2-Class AUROC", "Q/not-Q Contradiction"],
       rows: [
@@ -895,14 +895,14 @@ const ITEMS = [
     links: [["10k Val Report", "../reports/2026-12-03_isic10k_validation/README.md"], ["Validation Page Ch. II", "index.html"]]
   },
   {
-    id: "ten-family", box: "ten", topics: ["models", "gaps"],
+    id: "ten-family", box: "ten", topics: ["models"],
     topic: "Why Ridge over MLP, RF, GBDT, Lasso?",
-    result: "On patient-grouped Beta 1k CV, Ridge led 2-class (<b>0.840</b>) and tied MLP on 10 subtypes (<b>0.479</b>) — <b>not yet re-run on 10k</b>.",
-    badge: "Beta 1k", badgeCls: "ext",
-    decision: "Picked Ridge for readable weights and top accuracy; validated S6 on synthetic null/planted data first. Tuned λ via 3-fold inner log loss (broad optimum λ = 20–100).",
-    numbers: "Beta 1k 10-class bal acc: Ridge 0.479, MLP 0.479, Elastic Net 0.471, Lasso 0.461, RF 0.456, GBDT 0.453. On 10k train, Lasso was 0.519 vs Ridge 0.524.",
-    caveat: "Must-fix on 10k: check MLP & GBDT at n = 7,000 to verify linear Ridge isn't leaving accuracy on the table.",
-    links: [["S6 Patient-Grouped Families", "../reports/2026-11-20_s6_patient_groups/README.md"], ["S8 Ridge Tuning", "../reports/2026-11-14_ridge_tuning/README.md"]]
+    result: "On 7k × 120 Sonnet answers (1,500 val), Ridge (<b>0.548</b>) matches MLP (<b>0.556</b>), Lasso (<b>0.556</b>), and ENet (<b>0.555</b>) and beats HGB (<b>0.527</b>) and RF (<b>0.522</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Kept Ridge for readable weights and equal accuracy within bootstrap noise (Δ MLP = +0.008, CI −0.021 to +0.034; summed AUROC 0.887 vs 0.889).",
+    numbers: "10k val bal acc / summed AUROC: Ridge 0.548/0.887, Lasso 0.556/0.886, ENet 0.555/0.886, HGB 0.527/0.891, RF 0.522/0.884, MLP 0.556/0.889 (spec 0.615 vs 0.594).",
+    caveat: "Linear interpretability sacrifices <1 pt even at n = 7,000.",
+    links: [["10k Classifiers Check", "../reports/2026-12-09_isic10k_classifiers_and_checks/README.md"], ["S6 Patient-Grouped Families", "../reports/2026-11-20_s6_patient_groups/README.md"]]
   },
   {
     id: "ten-flat", box: "ten", topics: ["models"],
@@ -911,71 +911,71 @@ const ITEMS = [
     badge: "10k Val", badgeCls: "val",
     decision: "Locked: unify the paper on the single 10-subtype Ridge model (0.887 summed AUROC) and retire the separate 2-class Reference Ridge.",
     numbers: "Cascade Stage 1 misrouted ~43% of images on Beta 1k (bal acc 0.55–0.59).",
-    caveat: "Next: freeze the 95%-sensitivity cutoff specifically for the 10-subtype summed malignancy score on 7k training CV.",
+    caveat: "Unified 95%-sensitivity cutoff frozen on 7k CV (`t = 0.2309` -> 0.943 sens / 0.596 spec on val).",
     links: [["Beta Classifiers", "../reports/2026-11-11_classifier_sonnet1000/README.md"], ["10k Val §4", "../reports/2026-12-03_isic10k_validation/README.md"]]
   },
   {
-    id: "ten-err", box: "ten", topics: ["models", "gaps"],
+    id: "ten-err", box: "ten", topics: ["models"],
     topic: "Error anatomy & OVR AUROC vs bal acc",
-    result: "Mean OVR AUROC is <b>0.896</b> vs <b>0.548</b> bal acc because look-alike classes compete (threshold tuning adds ≤2 pts).",
-    badge: "Needs 10k Port", badgeCls: "gap",
-    decision: "Dec 7 ad-hoc check confirmed it's class competition, not miscalibration; S11 lineage breakdown needs porting from Beta 1k to 10k val.",
-    numbers: "On Beta 1k, 69% of subtype errors stayed in the right lineage (melanocytic vs non-melanocytic), but only 25% stayed in the right malignancy group.",
-    caveat: "Must-fix: formalize the Dec 7 check and 10k validation lineage/malignancy confusion breakdown in a short report.",
-    links: [["Beta Error Anatomy (S11)", "../reports/2026-11-16_naevus_melanoma_subtypes/README.md"], ["PROJECT.md (Open Qs)", "../PROJECT.md"]]
+    result: "Mean OVR AUROC is <b>0.896</b> vs <b>0.548</b> bal acc because <b>74.0%</b> of 685 errors stay in the right lineage (threshold shifting ≤2.5 pts).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Formalized 10k val error anatomy and per-class multiplier check: train-fitted multipliers gave 0.543 (−0.005); val oracle gave 0.573 (+0.025).",
+    numbers: "1,500 val: Top-1 0.543, Top-2 0.731, Top-3 0.839, Mean OVR AUROC 0.896; 74.0% same melanocytic/non-melanocytic lineage, 24.7% same malignancy group.",
+    caveat: "Reflects fine-grained look-alike competition within lineage, not miscalibration.",
+    links: [["10k Modality & Errors", "../reports/2026-12-09_isic10k_modality_and_errors/README.md"], ["Beta Error Anatomy (S11)", "../reports/2026-11-16_naevus_melanoma_subtypes/README.md"]]
   },
 
   // ---- REFERENCE & BASELINES (two) ----
   {
     id: "two-cut", box: "two", topics: ["cost", "models"],
     topic: "Non-hindsight 95%-sensitivity cutoff",
-    result: "Fixing cutoff from training CV (<b>P ≥ 0.219</b>) avoided ~4 pts of hindsight inflation and hit <b>95.4% sens / 55.0% spec</b> on val.",
+    result: "Unified 10-subtype cutoff frozen on 7k CV (<b>t = 0.2309</b>) delivered <b>94.3% sens / 59.6% spec</b> on 1,500 val (vs 2-class ref 0.219: 95.4% / 55.0%).",
     badge: "10k Val", badgeCls: "val",
     decision: "Always select operating cutoff from training out-of-fold predictions and apply unchanged to held-out data.",
-    numbers: "Beta 1k S14 showed 41% honest spec vs 45% hindsight; trade-off curve is smooth across P = 0.15–0.30.",
-    caveat: "Currently calibrated on the 2-class reference model; replicate on the unified 10-subtype summed score.",
-    links: [["S14 Cutoffs Report", "../reports/2026-11-16_cutoffs/README.md"], ["10k Val §2", "../reports/2026-12-03_isic10k_validation/README.md"]]
+    numbers: "Beta 1k S14 showed 41% honest spec vs 45% hindsight; unified 10c cutoff beats the retired 2-class cutoff by +4.6 pts specificity at ~95% sensitivity.",
+    caveat: "Per-repeat training cutoffs ranged 0.2253–0.2431.",
+    links: [["10k Modality & Errors", "../reports/2026-12-09_isic10k_modality_and_errors/README.md"], ["S14 Cutoffs Report", "../reports/2026-11-16_cutoffs/README.md"]]
   },
   {
-    id: "two-vis", box: "two", topics: ["models", "gaps"],
-    topic: "Vision baselines (PanDerm, SkinGPT, Qwen)",
-    result: "QA-Emb beat SkinGPT-R1 embeddings on Beta 1k (<b>0.843 vs 0.803–0.824</b>) — <b>zero vision baselines run on ISIC 10k yet</b>.",
-    badge: "Blocker on 10k", badgeCls: "gap",
-    decision: "Must-fix: run PanDerm/DermLIP vision probe + DermLIP 120-Q Concept Bottleneck (Plan E(c)) + Qwen/SkinGPT image embeddings on ISIC 10k ($0 API, local GPU).",
-    numbers: "Beta 1k 10-class models: QA-Emb 0.843 AUROC / 49% spec vs Vision Enc 0.824 / 39% vs Layer 28 0.803 / 38% (tied 10-class ~0.48).",
-    caveat: "SkinGPT-R1 zero-shot skipped reasoning due to a 1 tok/s bug (0.636 AUROC, 47% order agreement)—time-box fix to 1–2 hrs or drop row. Align solar lentigo taxonomy (OTHER vs FLAT_PIG) before candidate readouts.",
+    id: "two-vis", box: "two", topics: ["models"],
+    topic: "Vision baselines (PanDerm, DermLIP CB, VLM, Fusion)",
+    result: "PanDerm (<b>0.678 / 0.930</b>) & DermLIP 120-Q CB (<b>0.656 / 0.926</b>) lead Sonnet 120-Q (0.548 / 0.887); Hybrid Fusion hits <b>0.685 bal acc / 0.935 AUROC</b>.",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Crossed the 0.90 clinical AUROC target with Sonnet+PanDerm Hybrid Fusion (0.935 all / 0.923 unshared); zero-shot SkinGPT-R1 row dropped after 100-img check (0.164 bal acc).",
+    numbers: "Qwen2.5-VL-7B img_L0/L28: 0.603/0.587 bal acc (0.892/0.895 AUROC). SkinGPT-R1 img_L0/L28: 0.603/0.571 (0.892/0.891). Taxonomy aligned (`Solar lentigo` -> `null`).",
     table: {
-      headers: ["Beta 1k 10-Subtype Benchmark", "2-Class AUROC", "Spec @ 95% Sens", "10-Class Bal Acc"],
+      headers: ["ISIC 10k 10-Subtype Ridge (1,500 Val)", "10c Bal Acc", "Summed Mal AUROC", "Spec @ 95%Cut", "Naevus-Mel"],
       rows: [
-        ["QA-Emb (Sonnet 446 Qs, Ridge)", "0.843", "49%", "0.48"],
-        ["SkinGPT-R1 Vision Enc (Layer 0)", "0.824", "39%", "0.48"],
-        ["SkinGPT-R1 Layer 28 (Main)", "0.803", "38%", "0.47"],
-        ["SkinGPT-R1 Zero-Shot (No Reasoning)", "0.636", "20%", "0.24"]
+        ["Hybrid Fusion (Sonnet + PanDerm)", "0.685", "0.935", "0.708", "0.946"],
+        ["PanDerm/DermLIP Image Emb (512-D)", "0.678", "0.930", "0.687", "0.938"],
+        ["DermLIP 120-Q Concept Bottleneck", "0.656", "0.926", "0.668", "0.938"],
+        ["Qwen2.5-VL-7B / SkinGPT-R1 img_L0", "0.603 / 0.603", "0.892 / 0.892", "0.577 / 0.575", "0.930 / 0.931"],
+        ["Sonnet 120-Q Directional (QA-Emb)", "0.548", "0.887", "0.594", "0.926"]
       ]
     },
-    links: [["S13 SkinGPT Benchmark", "../reports/2026-11-16_skingpt_benchmark/README.md"], ["WRAPUP_AUDIT.md", "../WRAPUP_AUDIT.md"]]
+    links: [["10k Vision Baselines", "../reports/2026-12-09_isic10k_vision_baselines/README.md"], ["S13 SkinGPT Benchmark", "../reports/2026-11-16_skingpt_benchmark/README.md"]]
   },
 
   // ---- IMPORTANCE (imp) ----
   {
-    id: "imp-doubt", box: "imp", topics: ["features", "gaps"],
+    id: "imp-doubt", box: "imp", topics: ["features"],
     topic: "Low yes-rates & graded 'no' signal",
-    result: "<b>309 of 446</b> Beta Qs (and half of top dark-skin false-alarm drivers) are affirmed <5% — classifiers exploit hesitant 'no's.",
-    badge: "Ablation Open", badgeCls: "gap",
-    decision: "Must-fix: run binary P(yes) ≥ 0.5 vs positive-only vs full Directional Score Ridge on 10k to separate detected features from continuous doubt.",
-    numbers: "No single question beats direct Sonnet (best alone: rough skin, AUROC 0.72). Revised 7-pt checklist drove MSK false alarms (+0.22) despite 1% vs 0% yes-rate.",
-    caveat: "Key interpretability risk: high weight does not automatically mean 'Sonnet saw the feature present.'",
-    links: [["S7 Question Importance", "../reports/2026-11-11_question_importance/README.md"], ["Skin-Tone Drivers", "../reports/2026-12-03_skintone_case_study/README.md"]]
+    result: "Removing graded doubt among 'no' answers cuts bal acc by <b>6.2–7.5 pts</b> (Dir <b>0.548</b> vs binary ≥0.5 <b>0.487</b> vs positive-only <b>0.473</b>).",
+    badge: "10k Val", badgeCls: "val",
+    decision: "Quantified on 10k: specificity at 95% sensitivity drops from 0.594 (Directional) to 0.436 (binary >=0.5) and 0.455 (positive-only).",
+    numbers: "Continuous P(yes) scores 0.541 (0.882 AUROC), confirming graded confidence below 0.5 carries substantial diagnostic signal.",
+    caveat: "Key interpretability takeaway: model weights reflect continuous confidence gradations, not solely overt positive detections.",
+    links: [["10k Interpretability", "../reports/2026-12-09_isic10k_interpretability_ablations/README.md"], ["S7 Question Importance", "../reports/2026-11-11_question_importance/README.md"]]
   },
   {
     id: "imp-context", box: "imp", topics: ["features", "gaps"],
     topic: "Surrounding skin vs lesion-only cues",
-    result: "Sun damage, rough skin, and age cues carry top weights (and answers cluster by clinic, AMI 0.09); <b>lesion-only ablation unrun</b>.",
-    badge: "Ablation Open", badgeCls: "gap",
-    decision: "Must-fix: tag the 120 questions as lesion-intrinsic vs surrounding-skin/context and compare lesion-only Ridge on 10k val.",
+    result: "Exported 120 draft tags (<b>82 lesion, 36 context, 2 artefact</b>) in <code>q3_120_lesion_context_draft_tags.csv</code>; <b>ablation paused for Nicole's review</b>.",
+    badge: "Awaiting Review", badgeCls: "gap",
+    decision: "Run `--run-context-ablation` immediately after Nicole's 5-min check of the draft tags.",
     numbers: "Cluster 10 ('visible demographic / age-related cues') has the highest summed Ridge weight (3.28) of any shortlisted cluster.",
     caveat: "Sun damage is clinically relevant for AK/SCC, so separating valid risk context from clinic shortcuts matters for framing.",
-    links: [["S7 Importance", "../reports/2026-11-11_question_importance/README.md"], ["S9 Answer Structure", "../reports/2026-11-15_answer_structure/README.md"]]
+    links: [["Draft Tags CSV", "../reports/2026-12-09_isic10k_interpretability_ablations/q3_120_lesion_context_draft_tags.csv"], ["10k Interpretability", "../reports/2026-12-09_isic10k_interpretability_ablations/README.md"]]
   },
   {
     id: "imp-dims", box: "imp", topics: ["features"],
@@ -1085,14 +1085,14 @@ const ITEMS = [
 
   // ---- LITERATURE (lit) ----
   {
-    id: "lit-status", box: "lit", topics: ["questions", "gaps"],
-    topic: "Literature database (v5.1) & case-study branch",
-    result: "6-paper v5.1 vector DB complete (<b>93 records, 1,302 study-group lesions, 196 aligned features</b>); ready to graduate <code>revamp_tmp</code> &rarr; <code>projects/DermLitEmb/</code>.",
-    badge: "v5.1 Ready", badgeCls: "val",
-    decision: "Dropped Claude Science (`canonical_profiles.csv` retired); built 3 column-aligned matrices (13 study groups, 22 cases, 58 priors) + local Qwen harness (`qwen_harness/`) for scaling.",
-    numbers: "712 verbatim notes (100% mapped across 198 ontology concepts). Heavy melanocytic skew: MEL 45, NEVUS 15, INDET_MEL 11 vs 1–4 records in the other 7 subtypes.",
-    caveat: "Run melanocytic positive-control case study now (keeping priors & Lallas Table 3 ORs separate from empirical study-group counts), while benchmarking Qwen to scale underrepresented subtypes.",
-    links: [["Subproject Handoff", "../projects/revamp_tmp/SUBPROJECT_HANDOFF.md"], ["Database Summary", "../projects/revamp_tmp/database/DATABASE_SUMMARY.md"], ["S16 Profiles Report", "../reports/2026-11-25_literature_profiles/README.md"]]
+    id: "lit-status", box: "lit", topics: ["questions"],
+    topic: "DermLitEmb database, case study & Qwen benchmark",
+    result: "Graduated <code>projects/DermLitEmb/</code> (<b>91 records, 707 notes, 196 aligned features</b>); 60 features mapped to 28/120 Qs; Qwen2.5-32B benchmark = <b>NO-GO (0/6 CSV pass)</b>.",
+    badge: "Case Study Done", badgeCls: "val",
+    decision: "Cleaned 3 v5 nits, archived `qa-dermemb-lit`, and scored `study_groups` (13), `cases` (22), Lallas Table 3 OR priors (3), and textbook priors (53) separately. Paused bulk 607-paper scaling pending structured JSON + 64k-context harness.",
+    numbers: "Mean `p_collapse_mal` separates MEL (0.466 sg / 0.530 case) above NEVUS (0.326 / 0.316), BCC (0.821 prior), and VASC (0.129 prior). Phase 2B `qwen2.5-32b-32k` failed 0/6 on 14/18-col CSV punctuation, 32k context (`garbe2025`), and 600s timeouts.",
+    caveat: "Empty-vector baselines start at P(MEL vs NEVUS) = 0.790 (train mean) / 1.000 (literal 0) due to balanced intercepts; switch `qwen_harness` from raw CSV to schema-constrained JSON before re-benchmarking.",
+    links: [["DermLitEmb Case Study", "../reports/2026-12-09_dermlitemb_case_study/README.md"], ["Qwen Benchmark Report", "../projects/DermLitEmb/qwen_harness/BENCHMARK_REPORT.md"], ["Subproject Handoff", "../projects/DermLitEmb/SUBPROJECT_HANDOFF.md"]]
   },
 
   // ---- HELD-OUT TEST (test) ----

@@ -1,0 +1,45 @@
+### Summary of the Guidelines for the Diagnosis and Treatment of Cutaneous Melanoma
+
+#### Introduction
+This guideline, developed by multidisciplinary experts from the European Association of Dermato-Oncology (EADO), the European Dermatology Forum (EDF), and the European Organization for Research and Treatment of Cancer (EORTC), provides recommendations for the diagnosis and treatment of cutaneous melanoma (CM). CM is the most dangerous form of skin cancer, accounting for 90% of skin cancer mortality.
+
+#### Diagnosis
+- **Clinical Diagnosis**: Melanoma can be diagnosed clinically and must always be confirmed by dermoscopy. If melanoma is suspected, a histopathological examination is required.
+- **Dermatoscopy**: Dermatoscopy should be used for the assessment of pigmented and non-pigmented skin lesions.
+- **Sequential Digital Dermatoscopy and Whole-Body Photography**: These techniques can improve early detection of melanoma in high-risk patients.
+- **Reflectance Confocal Microscopy**: This technique can be used for further evaluation of clinically/dermatoscopically equivocal skin lesions when available.
+
+#### Classification
+- **AJCC Classification**: Melanoma is classified according to the 8th version of the American Joint Committee on Cancer (AJCC) classification.
+
+#### Imaging and Mutation Testing
+- **Imaging**: For thin melanomas up to a tumor thickness of 0.8 mm, no further diagnostic imaging is required. From stage IB, lymph node sonography is recommended. From stage IIB/C, whole-body examinations with computed tomography (CT) or positron emission tomography (PET) CT in combination with magnetic resonance imaging (MRI) of the brain are recommended.
+- **Mutation Testing**: A mutation test, especially for the BRAF V600 mutation, is recommended from stage IIB/C and higher.
+
+#### Follow-Up
+- **Follow-Up Duration**: Stage-specific follow-up for detection of recurrence should be performed for at least 5 years. Screening to detect new primaries and other skin cancers should be performed for at least 10 years.
+- **Follow-Up Schedule**: A stage-specific follow-up regimen is proposed, which includes clinical-dermatological examinations, lymph node sonography, LDH and S-100 tests, and imaging studies as needed.
+
+#### Recommendations
+- **Grade A (Strong Recommendation)**: Strong recommendations are indicated with "shall."
+- **Grade B (Recommendation)**: Recommendations are indicated with "should."
+- **Grade C (Recommendation Pending)**: Recommendations pending are indicated with "may/can."
+
+#### Evidence Levels
+- **Level 1a**: Systematic reviews of randomized trials.
+- **Level 2a**: Individual randomized trials.
+- **Level 3a**: Non-randomized controlled cohort/follow-up studies.
+- **Level 4a**: Case-series or case-control studies.
+- **Level 5**: Mechanism-based reasoning.
+
+#### Conclusion
+This guideline covers the optimal requirements for the diagnosis and treatment of melanoma, although further studies may be considered. The guideline is valid until the end of 2026.
+
+### Key Points
+- **Clinical Diagnosis**: Always confirmed by dermoscopy.
+- **Dermatoscopy**: Essential for assessment of skin lesions.
+- **Imaging**: Required from stage IB onwards.
+- **Mutation Testing**: Recommended from stage IIB/C.
+- **Follow-Up**: Stage-specific follow-up for at least 5 years, screening for new primaries for at least 10 years.
+
+This guideline aims to provide a comprehensive approach to the management of cutaneous melanoma, ensuring early detection and effective treatment.

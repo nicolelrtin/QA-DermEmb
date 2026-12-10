@@ -144,7 +144,7 @@ class QwenVL:
         return ps, masses, len(first), n_out + 1, prefill_ms, (time.perf_counter() - t) * 1e3
 
     @torch.no_grad()
-    def prefill_hidden(self, image: Image.Image, text: str, layers: list[int]):
+    def prefill_hidden(self, image: Image.Image, text: str, layers: list[int], use_cache: bool = True):
         """Prefill a full prompt (already chat-formatted, ending where the answer starts) and keep, for each requested
         layer (0 = token embeddings, where the image positions hold the vision encoder's output after the merger;
         num_hidden_layers = last), the mean over the image tokens and the hidden state at the last position.
@@ -152,14 +152,14 @@ class QwenVL:
         _sync()
         t = time.perf_counter()
         inputs = self.processor(text=[text], images=[image], return_tensors="pt").to(self.device)
-        out = self.model(**inputs, use_cache=True, output_hidden_states=True)
+        out = self.model(**inputs, use_cache=use_cache, output_hidden_states=True)
         _sync()
         L0 = inputs["input_ids"].shape[1]
         delta = int(self.model.model.rope_deltas.reshape(-1)[0])
         img = inputs["input_ids"][0] == self.model.config.image_token_id
         hs = {l: (out.hidden_states[l][0, img].float().mean(0).cpu(), out.hidden_states[l][0, -1].float().cpu()) for l in layers}
-        return (Prefix(out.past_key_values, L0, L0 + delta, (time.perf_counter() - t) * 1e3), out.logits[0, -1],
-                hs, int(img.sum()))
+        prefix = Prefix(out.past_key_values, L0, L0 + delta, (time.perf_counter() - t) * 1e3) if use_cache else None
+        return (prefix, out.logits[0, -1], hs, int(img.sum()))
 
     @torch.no_grad()
     def sequence_logprobs(self, prefix: Prefix, last_logits: torch.Tensor, seqs: list[list[int]]) -> list[float]:

@@ -1,0 +1,62 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,mahmood2026_perineuriomatous_nevus,case,Perineuriomatous melanocytic nevus,NEVUS,1,,right mid-forearm,73-year-old man,,,"A 73-year-old man presented to the dermatology clinic for follow-up evaluation of previously diagnosed melanomas. His medical history was notable for melanoma of the right retroauricular scalp (3 mm Breslow thickness) diagnosed in 2022, which was managed with wide local excision, sentinel lymph node biopsy, and adjuvant nivolumab therapy. The sentinel lymph node was negative for metastasis. In 2025, a second melanoma was identified on the right shoulder (0.3 mm Breslow thickness) and was treated with wide local excision. Additional diagnoses included prostatic adenocarcinoma (2019), adenocarcinoma of the lower esophagus (2024), and brain metastasis to the right frontal lobe (2025) of unknown origin, presumed to be metastasis of melanoma or esophageal adenocarcinoma, treated with gamma-knife. The patient also had a history of benign nevi (including two biopsy-proven blue nevi on the right temple and left dorsal foot) and multiple basal cell carcinomas. He denied constitutional symptoms such as unintentional weight loss, night sweats, or unexplained fevers.",Page 2
+R2,mahmood2026_perineuriomatous_nevus,typical_presentation,Perineuriomatous melanocytic nevus,NEVUS,,"Table 1. Summary of the clinical, histopathological, and immunohistochemical features of PN.",Page 8
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,non-tender,present,,stated,,,"clinical_imaging",direct,observational,,"A non-tender 7 mm erythematous pink dermal papule (without epidermal changes), overlying a poorly demarcated skin colored subcutaneous nodule;",Page 3
+N2,R1,7 mm erythematous pink dermal papule,present,,stated,,,"clinical_imaging",direct,observational,,"A non-tender 7 mm erythematous pink dermal papule (without epidermal changes), overlying a poorly demarcated skin colored subcutaneous nodule;",Page 3
+N3,R1,poorly demarcated skin colored subcutaneous nodule,present,,stated,,,"clinical_imaging",direct,observational,,"A non-tender 7 mm erythematous pink dermal papule (without epidermal changes), overlying a poorly demarcated skin colored subcutaneous nodule;",Page 3
+N4,R1,white scale,present,,stated,,,"dermoscopy",direct,observational,,"Dermoscopy revealed white scale secondary to background xerosis and an ill-defined, faint, light-brown, patchy peripheral pigment network with a central amorphous pink background;",Page 3
+N5,R1,ill-defined faint light-brown patchy peripheral pigment network,present,,stated,,,"dermoscopy",direct,observational,,"Dermoscopy revealed white scale secondary to background xerosis and an ill-defined, faint, light-brown, patchy peripheral pigment network with a central amorphous pink background;",Page 3
+N6,R1,central amorphous pink background,present,,stated,,,"dermoscopy",direct,observational,,"Dermoscopy revealed white scale secondary to background xerosis and an ill-defined, faint, light-brown, patchy peripheral pigment network with a central amorphous pink background;",Page 3
+N7,R2,non-tender,present,,stated,,,"clinical_imaging",resolved_reference,observational,,"Usually longstanding, non-tender, papulonodular, dome-shaped, deep extension, appears dermal and subcutaneous",Page 8
+N8,R2,papulonodular,present,,stated,,,"clinical_imaging",resolved_reference,observational,,"Usually longstanding, non-tender, papulonodular, dome-shaped, deep extension, appears dermal and subcutaneous",Page 8
+N9,R2,dome-shaped,present,,stated,,,"clinical_imaging",resolved_reference,observational,,"Usually longstanding, non-tender, papulonodular, dome-shaped, deep extension, appears dermal and subcutaneous",Page 8
+N10,R2,dermal and subcutaneous,present,,stated,,,"clinical_imaging",resolved_reference,observational,,"Usually longstanding, non-tender, papulonodular, dome-shaped, deep extension, appears dermal and subcutaneous",Page 8
+N11,R2,median age between 42.5 years and 64.5 years,present,,stated,,,"history",resolved_reference,observational,,"Median age between 42.5 years and 64.5 years, likely equal sex distribution, rare occurrence",Page 8
+N12,R2,likely equal sex distribution,present,,stated,,,"history",resolved_reference,observational,,"Median age between 42.5 years and 64.5 years, likely equal sex distribution, rare occurrence",Page 8
+N13,R2,rare occurrence,present,,stated,,,"history",resolved_reference,observational,,"Median age between 42.5 years and 64.5 years, likely equal sex distribution, rare occurrence",Page 8
+N14,R2,more commonly on sites with intermittent sunlight exposure,present,,stated,,,"history",resolved_reference,observational,,"Site: More commonly on sites with intermittent sunlight exposure (cases reported on arm, trunk, and head & neck)",Page 8
+N15,R2,usually solitary,present,,stated,,,"history",resolved_reference,observational,,"Usually solitary, one case with multiple lesions reported",Page 8
+N16,R2,median size: 7.5 mm (range 5–12 mm),present,,stated,,,"clinical_imaging",resolved_reference,observational,,"Median size: 7.5 mm (range 5–12 mm)",Page 8
+N17,R2,biphasic histomorphology,present,,stated,,,"examination",resolved_reference,observational,,"Biphasic histomorphology, primarily situated in the dermis with occasional extension into the upper subcutis",Page 8
+N18,R2,conventional nevus component: superficial or central, round-to-ovoid nevoid melanocytes,present,,stated,,,"examination",resolved_reference,observational,,"Conventional nevus component: Superficial or central, round-to-ovoid nevoid melanocytes, merge with the perineuriomatous component",Page 8
+N19,R2,perineuriomatous spindle-cell component: peripheral or deep, slender stellate spindle cells,present,,stated,,,"examination",resolved_reference,observational,,"Perineuriomatous spindle-cell component: Peripheral or deep, slender stellate spindle cells, arranged in short fascicles or whorls, with collagenous or fibromyxoid stroma",Page 8
+N20,R2,lymphoid aggregates can be present,present,,stated,,,"examination",resolved_reference,observational,,"Lymphoid aggregates can be present",Page 8
+N21,R2,no cytological atypia, pleomorphism, or increased mitosis,present,,stated,,,"examination",resolved_reference,observational,,"No cytological atypia, pleomorphism, or increased mitosis",Page 8
+N22,R2,junctional melanocytic proliferation can be seen, usually focal and lentiginous,present,,stated,,,"examination",resolved_reference,observational,,"Junctional melanocytic proliferation can be seen, usually focal and lentiginous",Page 8
+N23,R2,benign: conventional neurotized nevus, blue nevus, sclerosing or desmoplastic nevus, neurofibroma, perineurioma,present,,stated,,,"Benign: Conventional neurotized nevus, blue nevus, sclerosing or desmoplastic nevus, neurofibroma, perineurioma",Page 8
+N24,R2,malignant: desmoplastic melanoma, metastatic melanoma,present,,stated,,,"examination",resolved_reference,observational,,"Malignant: Desmoplastic melanoma, metastatic melanoma",Page 8
+N25,R2,conventional nevus component: S100+, SOX10+, MART-1+, HMB45+/−, BRAF V600E+,present,,stated,,,"Conventional nevus component: S100+, SOX10+, MART-1+, HMB45+/−, BRAF V600E+",Page 8
+N26,R2,perineuriomatous spindle-cell component: EMA+, CD34+, Claudin-1+, GLUT-1+, only rare cells positive for S100, SOX10, MART1, BRAF V600E,present,,stated,,,"Perineuriomatous spindle-cell component: EMA+, CD34+, Claudin-1+, GLUT-1+, only rare cells positive for S100, SOX10, MART1, BRAF V600E",Page 8
+N27,R2,both components are positive for p16 and BAP1,present,,stated,,,"examination",resolved_reference,observational,,"Both components are positive for p16 and BAP1",Page 8
+N28,R2,both components are negative for PRAME and p53,present,,stated,,,"examination",resolved_reference,observational,,"Both components are negative for PRAME and p53",Page 8
+N29,R2,benign, no adverse outcomes reported,present,,stated,,,"history",resolved_reference,observational,,"Benign, no adverse outcomes reported",Page 8
+```
+
+```markdown
+# Reading Report for mahmood2026_perineuriomatous_nevus
+
+## Kind of Paper
+This paper is a case report and review of the literature on perineuriomatous melanocytic nevus (PN), a rare benign melanocytic lesion.
+
+## Records of Each Kind
+- **Case**: One case of PN on the right mid-forearm of a 73-year-old man.
+- **Typical Presentation**: One record summarizing the clinical, histopathological, and immunohistochemical features of PN based on Table 1.
+
+## Passages Considered and Left Out
+- General statements about the rarity and diagnostic challenges of PN were not recorded as they do not describe clinic-visible features.
+- Histopathological and immunohistochemical findings that do not describe clinic-visible features were not recorded.
+- References to other authors' lesions or series were not recorded.
+
+## Defaults Applied
+- **Firmness**: Default policy applied for determining firmness based on the presence of hedging words.
+- **Occurrence**: Default policy applied for determining occurrence based on the presence of hedging words and the context of the feature description.
+- **How Seen**: Default policy applied for determining the modality of observation (clinical_imaging, dermoscopy, examination, history).
+
+## Where the Skill Did Not Fit
+- The paper's focus on histopathological and immunohistochemical findings made it challenging to extract clinic-visible features, but the default policy was applied to ensure consistency.
+```

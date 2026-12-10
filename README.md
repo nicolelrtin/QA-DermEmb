@@ -94,9 +94,8 @@ python -m qaemb.report cost <answer_dir> --images 1000 --G 4 --questions 1000 --
   original x topic), `M_all` (one prompt per original value). Originals and complements never share a prompt.
 - **Pair scores** (S4, per question pair; Po = P(yes | original), Pc = P(yes | complement)):
   `Net_P = Po - Pc` in [-1, 1] (near 0: the same answer to a question and its negation; feature `F_adj`, also
-  `F_adj_bin`); `P_w = Po x |Net_P|` (`F_w`); `Directional_Score = (2 Po - 1) x |Net_P|` (`F_dir`);
-  `Coherence_Score = (2 Po - 1) x (1 - |incoherence|)` (`F_coh`), with `incoherence = Po + Pc - 1` (< 0: "no" to both).
-  Both scores are +1 / -1 for a certain, coherent yes / no and 0 for a contradiction. `F_orig`, `F_orig_bin` use Po
+  `F_adj_bin`); `P_w = Po x |Net_P|` (`F_w`); `Directional_Score = (2 Po - 1) x |Net_P|` (`F_dir`).
+  (Legacy `Coherence_Score` was retired on 2026-12-09.) `F_orig`, `F_orig_bin` use Po
   alone. Older runs stored `p_adj`/`p_w`; reports recompute every score from P(yes), so they read either.
 - **Answerers** (`answerer` group): `ANS_qwen7b` (Qwen2.5-VL-7B, P(yes) from logits), `ANS_skingpt_r1` (SkinGPT-R1;
   its reasoning is skipped by starting its reply with `<think></think><answer> Final answer:`, so its next word is

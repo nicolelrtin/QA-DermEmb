@@ -1,0 +1,608 @@
+paper_id,priority_tier,corpus_group,text_status,reading_status,language,n_units,r1_run_id,r2_run_id,text_source,secondary_source,n_pages,text_chars,in_pmc,pmc_body_chars,has_pdf,n_pdf_copies,zotero_attachment_key,match_via,identity_check,retracted,retraction_checked_via,needs_zotero_fetch,missing_reason,oa_status,oa_host_type,oa_url,note,scope_version,ingest_run_id
+DL001,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL002,1,DL track A,ok,r2_done,en,12.0,r1_full_b09_20261120,r2_full_b03_20261123,pdf,,48.0,124363.0,no,,True,1,D8KDXDHG,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL003,1,DL track A,ok,r2_done,en,9.0,r1_full_b14_20261120,r2_full_b04_20261123,pdf,,20.0,105389.0,no,,True,1,3C8NUBIX,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL004,1,DL track A,pmc_xml,r2_done,en,4.0,r1_full_b12_20261120,r2_full_b21_20261123,pmc_xml,,,33455.0,yes,16776.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL005,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://www.jaad.org/article/S0190-9622(18)32588-X/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL006,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_DL006_windows_20261120,,pdf,pmc_xml,255.0,1215977.0,yes,0.0,True,1,X9UFAHQE,crosswalk_pmid,ok,no,pubmed_pubtype,no,,,,, R1 read in 7 page windows (1.22 M chars); no lesion units.,v2,ingest_20261119_01
+DL007,1,DL track A,pmc_xml,r2_done,en,7.0,r1_full_b05_20261120,r2_full_b15_20261123,pmc_xml,,,37070.0,yes,16570.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL008,1,DL track A,ok,r2_done,en,5.0,r1_full_b01_20261120,r2_full_b00_20261123,pdf,,37.0,188734.0,no,,True,1,PRXQXWBN,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL009,1,DL track A,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,59527.0,yes,44007.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL010,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,15.0,46237.0,no,,True,2,ZH2CPVD2,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL011,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,,29.0,153826.0,no,,True,1,XEQ4RNG4,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL012,1,DL track A,ok,r2_done,en,15.0,r1_full_b06_20261120,r2_full_b02_20261123,pdf,,20.0,137324.0,no,,True,1,MJ2VLUUF,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL013,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.ejcancer.com/article/S0959-8049(26)00545-9/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL014,1,DL track A,pmc_xml,r2_done,en,3.0,r1_full_b13_20261120,r2_full_b13_20261123,pmc_xml,,,70931.0,yes,49581.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL015,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b01_20261120,,pdf,,9.0,42654.0,no,,True,2,YTY48I6B,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL016,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b02_20261120,,pdf,pmc_xml,20.0,30356.0,yes,0.0,True,1,HDNMKWZS,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL017,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL018,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL019,1,DL track A,pmc_xml,r2_done,en,3.0,r1_full_b08_20261120,r2_full_b22_20261123,pmc_xml,,,28310.0,yes,20042.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL020,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b02_20261120,,pdf,,25.0,184270.0,no,,True,1,RIIPK72D,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL021,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,,9.0,42844.0,no,,True,2,JVAST8MW,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL022,1,DL track A,ok,r2_done,en,22.0,r1_full_reread_20261120,r2_full_b07_20261123,pdf,,17.0,48061.0,no,,True,1,HJFASSHK,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL023,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL024,1,DL track A,ok,r2_done,en,7.0,r1_full_reread_20261120,r2_full_b01_20261123,pdf,,33.0,175944.0,no,,True,1,B25ADFTP,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL025,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,pmc_xml,11.0,49967.0,yes,22494.0,True,1,S4SSIDLG,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL026,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/1153512,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL027,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL028,1,DL track A,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,26806.0,yes,20739.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL029,1,DL track A,low_text,not_started,en,,,,pmc_xml,,,3786.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC12980365/,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL030,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,http://www.ejcancer.com/article/S0959804909008193/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL031,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf,,26.0,34621.0,no,,True,1,JQAPRTNU,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL032,1,DL track A,pmc_xml,no_lesion_description,en,0.0,r1_full_b10_20261120,,pmc_xml,,,21136.0,yes,17487.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL033,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1111/bjd.14419,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL034,1,DL track A,ok,r2_done,en,44.0,r1_full_reread_20261120,r2_full_b05_20261123,pdf,pmc_xml,15.0,50187.0,yes,22349.0,True,1,MBB4K44B,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL035,1,DL track A,ok,r2_done,en,18.0,r1_full_reread_20261120,r2_full_b09_20261123,pdf,pmc_xml,14.0,46182.0,yes,19151.0,True,1,QF9H4A9N,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL036,1,DL track A,ok,r2_done,en,3.0,r1_full_b10_20261120,r2_full_b09_20261123,pdf,,8.0,33488.0,no,,True,2,SFM6JNNW,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL037,1,DL track A,ok,r2_done,en,10.0,r1_full_b08_20261120,r2_full_b04_20261123,pdf,pmc_xml,18.0,100522.0,yes,42739.0,True,1,ENY9NSX6,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL038,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL039,1,DL track A,ok,r2_done,en,17.0,r1_full_b10_20261120,r2_full_b20_20261123,pdf,,9.0,29819.0,no,,True,1,YZMHL79Z,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL040,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL041,1,DL track A,pmc_xml,r2_done,en,14.0,r1_full_b05_20261120,r2_full_b16_20261123,pmc_xml,,,26594.0,yes,23182.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL042,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.ejcancer.com/article/S0959-8049(26)00544-7/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL043,1,DL track A,ok,r2_done,en,16.0,r1_full_reread_20261120,r2_full_b13_20261123,pdf,pmc_xml,13.0,46058.0,yes,16297.0,True,2,9NIPEANY,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL044,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.ejcancer.com/article/S0959-8049(26)00545-9/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL045,1,DL track A,ok,r2_done,en,2.0,r1_full_rerun_20261120,r2_full_b19_20261123,pdf,,6.0,43314.0,no,,True,2,R72T9QW9,cn,ok,no,pubmed_pubtype,yes,,,,,two non-identical copies (2 vs 6 pages); 6-page copy used,v2,ingest_20261119_01
+DL046,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL047,1,DL track A,pmc_xml,r2_done,en,9.0,r1_full_b11_20261120,r2_full_b19_20261123,pmc_xml,,,33568.0,yes,24002.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL048,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/612516,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL049,1,DL track A,pmc_xml,r2_done,en,7.0,r1_full_b06_20261120,r2_full_b24_20261123,pmc_xml,,,24909.0,yes,14142.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL050,1,DL track A,ok,r2_done,en,10.0,r1_full_reread_20261120,r2_full_b12_20261123,pdf,,14.0,75218.0,no,,True,1,C98B775K,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL051,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL052,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL053,1,DL track A,ok,r2_done,en,3.0,r1_full_b14_20261120,r2_full_b20_20261123,pdf,,13.0,38752.0,no,,True,1,P48Y522I,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL054,1,DL track A,pmc_xml,r2_done,en,4.0,r1_full_b06_20261120,r2_full_b22_20261123,pmc_xml,,,32188.0,yes,20127.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL055,1,DL track A,pmc_xml,r2_done,en,2.0,r1_full_b07_20261120,r2_full_b20_20261123,pmc_xml,,,23607.0,yes,18273.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL056,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL057,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL058,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL059,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1001/archdermatol.2012.2974,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL060,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL061,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL062,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL063,1,DL track A,low_text,not_started,en,,,,pmc_xml,,,3784.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,bronze,publisher,https://jamanetwork.com/journals/jamadermatology/articlepdf/2612723/jamadermatology_carrera_2017_oi_170004.pdf,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL064,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL065,1,DL track A,pmc_xml,r2_done,en,7.0,r1_full_b02_20261120,r2_full_b11_20261123,pmc_xml,,,27408.0,yes,18169.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL066,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://opus.bibliothek.uni-augsburg.de/opus4/files/108130/108130.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL067,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL068,1,DL track A,ok,r2_done,en,5.0,r1_full_b09_20261120,r2_full_b17_20261123,pdf,,8.0,33844.0,no,,True,1,6XBPY8SU,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL069,1,DL track A,pmc_xml,r2_done,en,14.0,r1_full_b12_20261120,r2_full_b10_20261123,pmc_xml,,,32620.0,yes,20178.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL070,1,DL track A,ok,r2_done,en,3.0,r1_full_b08_20261120,r2_full_b04_20261123,pdf,,15.0,77572.0,no,,True,1,G3NK26EI,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL071,1,DL track A,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,14289.0,yes,10816.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL072,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-23/issue-10/106007/Line-field-confocal-optical-coherence-tomography-for-high-resolution-noninvasive/10.1117/1.JBO.23.10.106007.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL073,1,DL track A,pmc_xml,r2_done,en,6.0,r1_full_b08_20261120,r2_full_b18_20261123,pmc_xml,,,21124.0,yes,14375.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL074,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1111/jdv.20459,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL075,1,DL track A,ok,r2_done,en,6.0,r1_full_b01_20261120,r2_full_b15_20261123,pdf,pmc_xml,10.0,43227.0,yes,18387.0,True,1,K7A3M9KV,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL076,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL077,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.jaad.2018.08.049,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL078,1,DL track A,pmc_xml,r2_done,en,8.0,r1_full_b06_20261120,r2_full_b20_20261123,pmc_xml,,,26534.0,yes,20386.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL079,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL080,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL081,1,DL track A,ok,r2_done,en,3.0,r1_full_b13_20261120,r2_full_b21_20261123,pdf,pmc_xml,5.0,22385.0,yes,9488.0,True,1,LHDXHRQL,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL082,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL083,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL084,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL085,1,DL track A,ok,r2_done,en,7.0,r1_full_b13_20261120,r2_full_b15_20261123,pdf,,10.0,39604.0,no,,True,1,QRJC6QBT,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL086,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL087,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b10_20261120,,pdf,pmc_xml,9.0,51783.0,yes,19678.0,True,1,7X5H6PX4,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL088,1,DL track A,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,21124.0,yes,16400.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL089,1,DL track A,ok,r2_done,en,2.0,r1_full_b01_20261120,r2_full_b16_20261123,pdf,pmc_xml,10.0,48256.0,yes,29468.0,True,1,QB63YYZT,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL090,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/10651/32861,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL091,1,DL track A,pmc_xml,r2_done,en,6.0,r1_full_b04_20261120,r2_full_b104_20261123,pmc_xml,,,62723.0,yes,38101.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL092,1,DL track A,pmc_xml,r2_done,en,22.0,r1_full_b10_20261120,r2_full_b13_20261123,pmc_xml,,,56467.0,yes,48109.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL093,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.3322/canjclin.35.3.130,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL094,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL095,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL096,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL097,1,DL track A,pmc_xml,r2_done,en,55.0,r1_full_b02_20261120,r2_full_b10_20261123,pmc_xml,,,36641.0,yes,17591.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL098,1,DL track A,ok,r2_done,en,13.0,r1_full_b06_20261120,r2_full_b13_20261123,pdf,,23.0,63975.0,no,,True,1,IUCDHXI5,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL099,1,DL track A,ok,r2_done,en,25.0,r1_full_reread_20261120,r2_full_b08_20261123,pdf,pmc_xml,14.0,85608.0,yes,49687.0,True,1,3BNIDAAF,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL100,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,doi_not_in_unpaywall,,,,,v2,ingest_20261119_01
+DL101,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL102,1,DL track A,ok,r2_done,en,48.0,r1_full_reread_20261120,r2_full_b03_20261123,pdf,,19.0,104457.0,no,,True,1,Z9UX8K5V,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL103,1,DL track A,pmc_xml,r2_done,en,31.0,r1_full_b13_20261120,r2_full_b05_20261123,pmc_xml,,,29345.0,yes,16426.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL104,1,DL track A,pmc_xml,r2_done,en,15.0,r1_full_reread_20261120,r2_full_b19_20261123,pmc_xml,,,20980.0,yes,13190.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL105,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL106,1,DL track A,pmc_xml,r2_done,en,25.0,r1_full_b01_20261120,r2_full_b06_20261123,pmc_xml,,,91808.0,yes,82168.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL107,1,DL track A,pmc_xml,r2_done,en,4.0,r1_full_b03_20261120,r2_full_b21_20261123,pmc_xml,,,14545.0,yes,8045.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL108,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1111/1346-8138.13657,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL109,1,DL track A,pmc_xml,r2_done,en,27.0,r1_full_b11_20261120,r2_full_b16_20261123,pmc_xml,,,29837.0,yes,20891.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL110,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1159/000517070,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL111,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL112,1,DL track A,pmc_xml,r2_done,en,9.0,r1_full_b01_20261120,r2_full_b20_20261123,pmc_xml,,,35778.0,yes,30738.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL113,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL114,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.sciencedirect.com/science/article/pii/S0001731011005229/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL115,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL116,1,DL track A,pmc_xml,r2_done,en,8.0,r1_full_b14_20261120,r2_full_b12_20261123,pmc_xml,,,21976.0,yes,13274.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL117,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL118,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL119,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL120,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL121,1,DL track A,ok,r2_done,en,15.0,r1_full_b01_20261120,r2_full_b12_20261123,pdf,pmc_xml,15.0,59417.0,yes,22970.0,True,1,33QGUPKZ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL122,1,DL track A,ok,r2_done,en,11.0,r1_full_b03_20261120,r2_full_b104_20261123,pdf,pmc_xml,11.0,41415.0,yes,17762.0,True,1,5RP9HLN6,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL123,1,DL track A,ok,r2_done,en,12.0,r1_full_reread_20261120,r2_full_b105_20261123,pdf,pmc_xml,11.0,36306.0,yes,17958.0,True,1,NBZQZEQG,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL124,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL125,1,DL track A,ok,no_lesion_description,en,0.0,r1_full_b05_20261120,,pdf,,6.0,35029.0,no,,True,1,ILTYE6K5,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL126,1,DL track A,low_text,not_started,en,,,,pmc_xml,,,1018.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,bronze,publisher,https://link.springer.com/content/pdf/10.1007/s12551-019-00581-8.pdf,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL127,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL128,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1016/j.ad.2024.03.037,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL129,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL130,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL131,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL132,1,DL track A,ok,r2_done,en,16.0,r1_full_b07_20261120,r2_full_b09_20261123,pdf,,12.0,58412.0,no,,True,1,GWVCWNFI,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL133,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL134,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL135,1,DL track A,pmc_xml,r2_done,en,18.0,r1_full_b00_20261120,r2_full_b11_20261123,pmc_xml,,,27276.0,yes,17258.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL136,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL137,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL138,1,DL track A,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL139,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.ejca.2004.10.015,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL140,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL141,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://research.birmingham.ac.uk/en/publications/a5348f75-b435-47fb-9f48-7153c8c8d1db,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL142,2,DL track B,ok,r2_done,en,7.0,r1_full_reread_20261120,r2_full_b02_20261123,pdf,,24.0,139288.0,no,,True,1,3G67WTS3,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL143,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b13_20261120,,pmc_xml,,,32974.0,yes,24345.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL144,2,DL track B,ok,r2_done,en,1.0,r1_full_rerun_20261120,r2_full_b17_20261123,pdf,pmc_xml,10.0,44886.0,yes,19707.0,True,1,LM69GDIB,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL145,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,24148.0,yes,19568.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL146,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,http://www.ejcancer.com/article/S0959804923003064/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL147,2,DL track B,low_text,not_started,en,,,,pmc_xml,,,4021.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC11947968/,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL148,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,http://www.jpeds.com/article/S002234762400204X/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL149,2,DL track B,ok,r2_done,en,3.0,r1_full_b07_20261120,r2_full_b16_20261123,pdf,,9.0,50900.0,no,,True,1,N4WQQNG2,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL150,2,DL track B,ok,r2_done,en,1.0,r1_full_rerun_20261120,r2_full_b09_20261123,pdf,,22.0,80044.0,no,,True,1,XVXFLCYI,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL151,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b09_20261120,,pdf,pmc_xml,25.0,100939.0,yes,40068.0,True,1,JNS7FXBQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL152,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b13_20261120,,pmc_xml,,,28937.0,yes,26215.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL153,2,DL track B,pmc_xml,r2_done,en,34.0,r1_full_b05_20261120,r2_full_b10_20261123,pmc_xml,,,47783.0,yes,22939.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL154,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b13_20261120,,pdf,pmc_xml,11.0,54427.0,yes,23555.0,True,1,4B4ETCWM,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL155,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL156,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL157,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL158,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b01_20261120,,pdf,pmc_xml,21.0,49244.0,yes,20402.0,True,1,MWTZ7G8W,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL159,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1111/ddg.70363,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL160,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,9.0,32595.0,no,,True,1,R2FRXGRW,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL161,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://academic.oup.com/bjd/advance-article-pdf/doi/10.1093/bjd/ljae297/58591922/ljae297.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL162,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,,7.0,36279.0,no,,True,1,9UJLB8I8,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL163,2,DL track B,ok,r2_done,en,1.0,r1_full_b02_20261120,r2_full_b105_20261123,pdf,pmc_xml,11.0,61835.0,yes,36970.0,True,1,NWNKIVW8,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL164,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL165,2,DL track B,pmc_xml,r2_done,en,7.0,r1_full_b00_20261120,r2_full_b21_20261123,pmc_xml,,,31025.0,yes,27355.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL166,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+DL167,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL168,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL169,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL170,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,,6.0,30441.0,no,,True,1,THDLLR5X,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL171,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0215%2819960703%2967%3A1%3C24%3A%3AAID-IJC6%3E3.0.CO%3B2-1,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL172,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL173,2,DL track B,ok,r2_done,en,3.0,r1_full_b09_20261120,r2_full_b22_20261123,pdf,,6.0,26162.0,no,,True,1,WG3ALVW5,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL174,2,DL track B,low_text,not_started,en,,,,pmc_xml,,,2273.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC2151302/pdf/,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL175,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL176,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL177,2,DL track B,pmc_xml,r2_done,en,1.0,r1_full_b01_20261120,r2_full_b25_20261123,pmc_xml,,,17310.0,yes,13895.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL178,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b03_20261120,,pmc_xml,,,24582.0,yes,18716.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL179,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b13_20261120,,pdf,,5.0,25351.0,no,,True,1,MEBHSCR3,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL180,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL181,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL182,2,DL track B,ok,r2_done,en,1.0,r1_full_rerun_20261120,r2_full_b23_20261123,pdf,,5.0,24730.0,no,,True,2,RIIFTBEL,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL183,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b10_20261120,,pdf,pmc_xml,16.0,68818.0,yes,26566.0,True,1,R2RH8C87,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL184,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,pmc_xml,13.0,54972.0,yes,34509.0,True,1,C3ZFXY6G,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL185,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1016/j.amjoto.2026.104800,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL186,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL187,2,DL track B,pmc_xml,r2_done,en,5.0,r1_full_b08_20261120,r2_full_b17_20261123,pmc_xml,,,40781.0,yes,28025.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL188,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b07_20261120,,pmc_xml,,,44918.0,yes,21954.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL189,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL190,2,DL track B,pmc_xml,r2_done,en,3.0,r1_full_b07_20261120,r2_full_b19_20261123,pmc_xml,,,40994.0,yes,24446.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL191,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jdv.14151,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL192,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b06_20261120,,pmc_xml,,,27889.0,yes,20002.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL193,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://doi.org/10.1016/j.jid.2023.11.007,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL194,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL195,2,DL track B,pmc_xml,r2_done,en,1.0,r1_full_b03_20261120,r2_full_b26_20261123,pmc_xml,,,19046.0,yes,16685.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL196,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL197,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL198,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL199,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL200,2,DL track B,ok,r2_done,en,7.0,r1_full_b03_20261120,r2_full_b17_20261123,pdf,,11.0,36831.0,no,,True,1,CAEKLM66,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL201,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL202,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL203,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL204,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL205,2,DL track B,ok,r2_done,en,3.0,r1_full_b09_20261120,r2_full_b12_20261123,pdf,pmc_xml,15.0,76287.0,yes,39463.0,True,1,H5FULUKH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL206,2,DL track B,pmc_xml,r2_done,en,1.0,r1_full_b00_20261120,r2_full_b22_20261123,pmc_xml,,,31002.0,yes,29398.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL207,2,DL track B,pmc_xml,r2_done,en,5.0,r1_full_b12_20261120,r2_full_b18_20261123,pmc_xml,,,38636.0,yes,31306.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL208,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://iris.unil.ch/handle/iris/280772,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL209,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b01_20261120,,pmc_xml,,,36492.0,yes,19942.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL210,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL211,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL212,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL213,2,DL track B,pmc_xml,r2_done,en,3.0,r1_full_b00_20261120,r2_full_b16_20261123,pmc_xml,,,24456.0,yes,23095.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL214,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/0190-9622(95)90073-x,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL215,2,DL track B,pmc_xml,no_lesion_description,en,0.0,r1_full_b12_20261120,,pmc_xml,,,12133.0,yes,8923.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL216,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL217,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,,16.0,31296.0,no,,True,2,YL3IICL5,crosswalk_doi,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL218,2,DL track B,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf,pmc_xml,12.0,66765.0,yes,32330.0,True,1,9JIU5W4A,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL219,2,DL track B,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://doi.org/10.5167/uzh-223082,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL220,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b05_20261120,,pdf,pmc_xml,23.0,97497.0,yes,28302.0,True,1,EGNISULY,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL221,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b11_20261120,,pmc_xml,,,46313.0,yes,33130.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL222,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b06_20261120,,pmc_xml,,,30438.0,yes,21319.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL223,3,DL track C,pmc_xml,r2_done,en,8.0,r1_full_b08_20261120,r2_full_b22_20261123,pmc_xml,,,26344.0,yes,22426.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL224,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1016/s2589-7500(22)00023-1,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL225,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b04_20261120,,pmc_xml,,,37016.0,yes,20706.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL226,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,30484.0,yes,23015.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL227,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,http://www.thelancet.com/article/S2589750023001309/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL228,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b05_20261120,,pdf,pmc_xml,12.0,59047.0,yes,32626.0,True,1,2R28FHUM,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL229,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,http://www.ejcancer.com/article/S0959804921004445/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL230,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,,55.0,248856.0,no,,True,1,TFFULWS8,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL231,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b12_20261120,,pmc_xml,,,46512.0,yes,26618.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL232,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,,7.0,31774.0,no,,True,1,2699AV2E,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL233,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b13_20261120,,pmc_xml,,,25753.0,yes,22985.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL234,3,DL track C,low_text,not_started,en,,,,pmc_xml,,,9033.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,bronze,publisher,https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD013192/pdf/full,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL235,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b12_20261120,,pdf,,73.0,112643.0,no,,True,1,I5HC4JZ2,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL236,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b03_20261120,,pmc_xml,,,23864.0,yes,19569.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL237,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://doi.org/10.25405/ncl.34503645,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL238,3,DL track C,low_text,not_started,en,,,,pmc_xml,,,4252.0,yes,0.0,True,1,VNSEZ97T,cn,wrong_document,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/instance/11947971/bin/jamadermatol-e250211-s001.pdf,"Zotero PDF is the trial protocol/SAP supplement, not the article; PMC record has no body text; OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download",v2,ingest_20261119_01
+DL239,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf_oa,,12.0,22792.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1902.03368,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL240,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL241,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,http://www.ejcancer.com/article/S0959804919304277/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL242,3,DL track C,pmc_xml,r2_done,en,5.0,r1_full_b07_20261120,r2_full_b22_20261123,pmc_xml,,,26432.0,yes,18543.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL243,3,DL track C,pmc_xml,r2_done,en,12.0,r1_full_b07_20261120,r2_full_b20_20261123,pmc_xml,,,28265.0,yes,20220.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL244,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL245,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,35708.0,yes,25334.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL246,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b09_20261120,,pdf,,9.0,51404.0,no,,True,2,7MM9YR2C,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL247,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b11_20261120,,pmc_xml,,,56465.0,yes,29471.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL248,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf,pmc_xml,33.0,133355.0,yes,78103.0,True,2,Z2788PR3,crosswalk_doi,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL249,3,DL track C,low_text,not_started,en,,,,pmc_xml,,,3114.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,bronze,publisher,https://jamanetwork.com/journals/jamadermatology/articlepdf/2716294/jamadermatology_tschandl_2018_oi_180064.pdf,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL250,3,DL track C,ok,r2_done,en,5.0,r1_full_b07_20261120,r2_full_b06_20261123,pdf,pmc_xml,29.0,99722.0,yes,60731.0,True,1,XLZSYLYN,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL251,3,DL track C,pmc_xml,r2_done,en,8.0,r1_full_reread_20261120,r2_full_b24_20261123,pmc_xml,,,25129.0,yes,19432.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL252,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b12_20261120,,pdf_oa,,5.0,22526.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1710.05006,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL253,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://biblio.ugent.be/publication/01KVQ4JYC6812QQS1MNWVTSJTF/file/01KVQ4N7NB44GTPPCQ7WZ5569G.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL254,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b09_20261120,,pdf,pmc_xml,8.0,45006.0,yes,25196.0,True,1,RT2XJMNV,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL255,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b02_20261120,,pdf,pmc_xml,28.0,91639.0,yes,47870.0,True,1,VWSXI3FJ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL256,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b13_20261120,,pdf,pmc_xml,9.0,55677.0,yes,29846.0,True,1,SAWGCIXU,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL257,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b10_20261120,,pdf,,34.0,123770.0,no,,True,1,XXCIAP43,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL258,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf,pmc_xml,7.0,32520.0,yes,18657.0,True,1,PPTBY2YU,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL259,3,DL track C,pmc_xml,r2_done,en,6.0,r1_full_reread_20261120,r2_full_b22_20261123,pmc_xml,,,28769.0,yes,24232.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL260,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b01_20261120,,pmc_xml,,,24266.0,yes,18031.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL261,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf,pmc_xml,23.0,50375.0,yes,23456.0,True,1,LQIRJU86,cn,review,no,pubmed_pubtype,no,,,,,PDF is preprint version (different title: Crowdsourcing Dermatology Images with Google Search Ads),v2,ingest_20261119_01
+DL262,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://eprints.qut.edu.au/101802/21/101802.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL263,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL264,3,DL track C,ok,r2_done,en,2.0,r1_full_b12_20261120,r2_full_b18_20261123,pdf,,9.0,39687.0,no,,True,2,NFKQYDUE,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL265,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,11.0,55226.0,no,,True,1,3EZVED3Q,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL266,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf_oa,,9.0,37399.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/2104.09957,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL267,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b14_20261120,,pmc_xml,,,32895.0,yes,29986.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL268,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL269,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b04_20261120,,pmc_xml,,,41261.0,yes,34688.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL270,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,22783.0,yes,18905.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL271,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b10_20261120,,pdf,pmc_xml,10.0,46576.0,yes,26883.0,True,1,2I4W5AER,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL272,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jdv.16165,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL273,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.ejcancer.com/article/S0959-8049(25)00488-5/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL274,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.sciencedirect.com/science/article/pii/S0010482522006746/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL275,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b14_20261120,,pmc_xml,,,22233.0,yes,14883.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL276,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,pmc_xml,11.0,47654.0,yes,0.0,True,1,9535NLYQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL277,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,pmc_xml,10.0,59271.0,yes,36351.0,True,1,8PXHR72X,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL278,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/exd.13777,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL279,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,,25.0,48680.0,no,,True,1,J4RVRRDM,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL280,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,pmc_xml,15.0,47883.0,yes,24039.0,True,1,99SQWICU,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL281,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf_oa,,24.0,92797.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/2207.02942,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL282,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL283,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b11_20261120,,pmc_xml,,,25798.0,yes,19566.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL284,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.jid.2023.10.004,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL285,3,DL track C,ok,r2_done,en,1.0,r1_full_reread_20261120,r2_full_b20_20261123,pdf,pmc_xml,7.0,34036.0,yes,17486.0,True,1,W2EHZX5H,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL286,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL287,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b07_20261120,,pdf,pmc_xml,20.0,77538.0,yes,62207.0,True,1,ZJYUARXQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL288,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b12_20261120,,pmc_xml,,,56414.0,yes,48016.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL289,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL290,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b04_20261120,,pmc_xml,,,94704.0,yes,72826.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL291,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b09_20261120,,pdf,,7.0,40362.0,no,,True,1,6GVGMRH5,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL292,3,DL track C,pmc_xml,r2_done,en,4.0,r1_full_b12_20261120,r2_full_b25_20261123,pmc_xml,,,25237.0,yes,20978.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL293,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,pmc_xml,9.0,60505.0,yes,30597.0,True,1,S7UAZ8XM,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL294,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL295,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,http://www.jidonline.org/article/S0022202X24000186/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL296,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,41115.0,yes,33892.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL297,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL298,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf,pmc_xml,13.0,58259.0,yes,25234.0,True,1,ZUAYRC87,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL299,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,47019.0,yes,27306.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL300,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf,pmc_xml,32.0,99442.0,yes,85449.0,True,1,BC56VXXK,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL301,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b08_20261120,,pmc_xml,,,47555.0,yes,36715.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL302,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b02_20261120,,pdf,pmc_xml,3.0,10418.0,yes,0.0,True,1,UYAP5HUG,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL303,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL304,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL305,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,pmc_xml,22.0,85701.0,yes,52927.0,True,1,ZR5T33VW,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL306,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,85171.0,yes,74977.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL307,3,DL track C,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf,pmc_xml,10.0,48487.0,yes,22405.0,True,1,MADFSN39,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL308,3,DL track C,pmc_xml,no_lesion_description,en,0.0,r1_full_b07_20261120,,pmc_xml,,,37604.0,yes,31368.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL309,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL310,3,DL track C,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL311,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.ejca.2022.02.025,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL312,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,pmc_xml,11.0,46309.0,yes,16417.0,True,1,EZV6NTNH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL313,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b00_20261120,,pdf_oa,,11.0,43028.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1311.2901,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL314,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b12_20261120,,pmc_xml,,,70799.0,yes,50565.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL315,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf_oa,,18.0,46556.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1711.11279,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL316,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf_oa,,15.0,62026.0,no,,False,0,,,ok,no,crossref_updates,no,,green,repository,https://arxiv.org/pdf/1710.08864,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL317,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf_oa,,23.0,79800.0,no,,False,0,,,ok,no,crossref_updates,no,,green,repository,https://arxiv.org/pdf/1610.02391,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL318,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf_oa,,17.0,39008.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1806.07421,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL319,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf_oa,,10.0,32247.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1705.07874,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL320,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b07_20261120,,pdf_oa,,11.0,47559.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1703.01365,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL321,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b01_20261120,,pdf_oa,,8.0,18338.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1312.6034,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL322,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b01_20261120,,pdf_oa,,30.0,61434.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1810.03292,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL323,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b13_20261120,,pmc_xml,,,108659.0,yes,89907.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL324,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b07_20261120,,pdf,pmc_xml,10.0,64641.0,yes,38109.0,True,1,WQYAT86M,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL325,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,28335.0,yes,23149.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL326,3,DL track D,ok,r2_done,en,3.0,r1_full_b13_20261120,r2_full_b05_20261123,pdf,pmc_xml,17.0,104920.0,yes,64375.0,True,1,TFM2BL3I,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL327,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,30020.0,yes,24573.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL328,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b12_20261120,,pdf_oa,,10.0,29427.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1706.03825,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL329,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf_oa,,10.0,59487.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1602.04938,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL330,3,DL track D,low_text,not_started,en,,,,pmc_xml,,,3926.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,hybrid,publisher,https://jamanetwork.com/journals/jamadermatology/articlepdf/2740808/jamadermatology_winkler_2019_oi_190038.pdf,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL331,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b12_20261120,,pdf_oa,,17.0,53918.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/1806.10758,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL332,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf_oa,,19.0,76306.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/2007.04612,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL333,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,pmc_xml,10.0,44079.0,yes,0.0,True,1,7U6KS3N8,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL334,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL335,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL336,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,23.0,107696.0,no,,True,1,UE5FBY54,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL337,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL338,3,DL track D,low_text,not_started,en,,,,pmc_xml,,,2449.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC13077638/,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL339,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.ejca.2021.06.047,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL340,3,DL track D,pmc_xml,r2_done,en,0.0,r1_full_rerun_20261120,,pmc_xml,,,44399.0,yes,35328.0,False,0,,,,no,pubmed_pubtype,no,,,,, R1: model flagged a lesion description but extracted no units on two attempts; needs review.,v2,ingest_20261119_01
+DL341,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL342,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL343,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b00_20261120,,pmc_xml,,,18307.0,yes,18070.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL344,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,9804.0,yes,6757.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL345,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b07_20261120,,pdf,,30.0,134503.0,no,,True,1,K8SXVFKV,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL346,3,DL track D,ok,r2_done,en,2.0,r1_full_b10_20261120,r2_full_b06_20261123,pdf,pmc_xml,20.0,101494.0,yes,100313.0,True,1,APE5PD7H,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL347,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,33.0,71081.0,no,,True,1,9KVPY2WW,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL348,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b06_20261120,,pdf,pmc_xml,12.0,47568.0,yes,22140.0,True,1,GD4MXDMT,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL349,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,http://www.ejcancer.com/article/S0959804920313575/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL350,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b09_20261120,,pdf,,12.0,57818.0,no,,True,1,V8NHX23Y,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL351,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.sciencedirect.com/science/article/pii/S1361841522000214/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL352,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b10_20261120,,pdf_oa,,9.0,40433.0,no,,False,0,,,ok,no,crossref_updates,no,,green,repository,https://arxiv.org/pdf/1904.08818,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL353,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b08_20261120,,pdf,,11.0,51364.0,no,,True,1,Z9MAQSLE,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL354,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,,pdf,,22.0,72671.0,no,,True,1,NV4GSY82,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL355,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b13_20261120,,pdf_oa,,10.0,46426.0,no,,False,0,,,ok,no,crossref_updates,no,,,,https://arxiv.org/pdf/2004.11457,OA PDF downloaded from arXiv (ingest_20261119_02); arXiv version may differ from published version,v2,ingest_20261119_02
+DL356,3,DL track D,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,49893.0,yes,40557.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL357,3,DL track D,pmc_xml,r2_done,en,2.0,r1_full_b09_20261120,r2_full_b21_20261123,pmc_xml,,,32274.0,yes,26469.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL358,3,DL track D,ok,no_lesion_description,en,0.0,r1_full_b12_20261120,,pdf,pmc_xml,18.0,75471.0,yes,61275.0,True,1,9I3NV9Y5,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL359,3,DL track D,ok,no_lesion_description,de,0.0,r1_full_b10_20261120,,pdf,,9.0,37718.0,no,,True,1,7N6LKN2F,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL360,3,DL track D,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL361,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b03_20261120,,pmc_xml,,,35460.0,yes,29173.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL362,3,DL track E,low_text,not_started,en,,,,pmc_xml,,,1633.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,bronze,publisher,https://link.springer.com/content/pdf/10.1007/s10278-017-0045-8.pdf,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL363,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b10_20261120,,pmc_xml,,,76360.0,yes,63543.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL364,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL365,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL366,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/php.13550,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL367,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL368,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL369,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://iopscience.iop.org/article/10.1088/0031-9155/58/11/R37/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL370,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b04_20261120,,pmc_xml,,,35291.0,yes,25811.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL371,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b05_20261120,,pdf,,12.0,62876.0,no,,True,1,2ET8SM8Q,crosswalk_doi,ok,no,crossref_updates,yes,,,,,,v2,ingest_20261119_01
+DL372,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf,pmc_xml,30.0,115124.0,yes,99020.0,True,1,VRP9S9KT,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL373,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL374,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL375,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-14/issue-2/021017/Contrasting-properties-of-gold-nanoshells-and-titanium-dioxide-nanoparticles-for/10.1117/1.3122373.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL376,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL377,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL378,3,DL track E,pmc_xml,r2_done,en,2.0,r1_full_rerun_20261120,r2_full_b23_20261123,pmc_xml,,,30280.0,yes,26328.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL379,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://doi.org/10.1111/1523-1747.ep12479191,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL380,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,oa_available_not_in_zotero,green,repository,http://zaguan.unizar.es/record/56161,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL381,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL382,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,31886.0,yes,21185.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL383,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf,pmc_xml,14.0,70156.0,yes,49002.0,True,1,CQFWI9FL,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL384,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b03_20261120,,pmc_xml,,,83249.0,yes,55646.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL385,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b14_20261120,,pmc_xml,,,25722.0,yes,22291.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL386,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL387,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-17/issue-9/090901/Optical-properties-of-human-skin/10.1117/1.JBO.17.9.090901.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL388,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b14_20261120,r2_full_b11_20261123,pdf,pmc_xml,7.0,29016.0,yes,15727.0,True,1,JEIKBY87,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL389,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://ebooks.iospress.nl/pdf/doi/10.3233/SHTI240612,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL390,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,,8.0,27673.0,no,,True,1,EHA9JUD2,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL391,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL392,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL393,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL394,3,DL track E,low_text,not_started,en,,,,pmc_xml,,,1481.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1364/boe.479320,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL395,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b11_20261120,,pdf,,24.0,103343.0,no,,True,1,A3WCZWB9,crosswalk_pmid,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+DL396,3,DL track E,pmc_xml,r2_done,en,4.0,r1_full_b00_20261120,r2_full_b13_20261123,pmc_xml,,,60819.0,yes,54318.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL397,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL398,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,oa_available_not_in_zotero,green,repository,http://infoscience.epfl.ch/record/304799,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL399,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL400,3,DL track E,pmc_xml,r2_done,en,3.0,r1_full_b09_20261120,r2_full_b27_20261123,pmc_xml,,,16587.0,yes,13178.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL401,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,crossref_updates,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL402,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://dr.ntu.edu.sg/bitstream/10356/85121/1/reviewMCML_final_accepted.pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL403,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jemt.23686,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL404,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b07_20261120,,pmc_xml,,,34193.0,yes,30207.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL405,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b02_20261120,,pmc_xml,,,31469.0,yes,27425.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL406,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://doi.org/10.1016/j.cmpb.2026.109364,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL407,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b11_20261120,,pmc_xml,,,52570.0,yes,45148.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL408,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b09_20261120,,pmc_xml,,,67693.0,yes,58482.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL409,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL410,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL411,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b04_20261120,,pdf,pmc_xml,16.0,81863.0,yes,47303.0,True,1,3ZJGK6WD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL412,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,44521.0,yes,39110.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL413,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1016/j.pdpdt.2025.105251,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL414,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL415,3,DL track E,low_text,not_started,en,,,,pmc_xml,,,828.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,gold,publisher,https://doi.org/10.1364/boe.428143,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL416,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b05_20261120,,pmc_xml,,,50603.0,yes,42629.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL417,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL418,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://inria.hal.science/hal-01164805,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+DL419,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL420,3,DL track E,ok,no_lesion_description,en,0.0,r1_full_b03_20261120,,pdf,pmc_xml,7.0,26691.0,yes,10931.0,True,1,9UK6R8QI,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL421,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_rerun_20261120,,pmc_xml,,,30260.0,yes,25060.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL422,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b13_20261120,,pmc_xml,,,32641.0,yes,29169.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL423,3,DL track E,pmc_xml,no_lesion_description,en,0.0,r1_full_b07_20261120,,pmc_xml,,,32234.0,yes,26438.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+DL424,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+DL425,3,DL track E,no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS005,1,LS (review),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS006,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS007,1,LS (review),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS009,1,LS (review),ok,r2_done,en,18.0,r1_full_b13_20261120,r2_full_b104_20261123,pdf,,13.0,46310.0,no,,True,1,G46VD4LA,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS010,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS011,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS012,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS013,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS014,1,LS (correlation),ok,r2_done,en,6.0,r1_full_reread_20261120,r2_full_b22_20261123,pdf,,6.0,27514.0,no,,True,1,H6UTGB49,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS015,1,LS (correlation),ok,r2_done,en,10.0,r1_full_b05_20261120,r2_full_b108_20261123,pdf,pmc_xml,7.0,27792.0,yes,15947.0,True,1,TJCT8BC6,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS016,1,LS (correlation),ok,r2_done,en,7.0,r1_full_b06_20261120,r2_full_b28_20261123,pdf,,3.0,11079.0,no,,True,1,MCLU3PU7,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS017,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS018,1,LS (correlation),pmc_xml,r2_done,en,6.0,r1_full_reread_20261120,r2_full_b103_20261123,pmc_xml,,,15959.0,yes,11070.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS020,1,LS (correlation),ok,r2_done,en,9.0,r1_full_reread_20261120,r2_full_b100_20261123,pdf,,9.0,39758.0,no,,True,1,P33BBF6B,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS021,1,LS (correlation),ok,r2_done,en,12.0,r1_full_b06_20261120,r2_full_b100_20261123,pdf,pmc_xml,15.0,59001.0,yes,29569.0,True,1,PBHEVLI3,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS022,1,LS (frequency),ok,r2_done,en,6.0,r1_full_b14_20261120,r2_full_b107_20261123,pdf,,9.0,28939.0,no,,True,1,PYR6UMMZ,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS024,1,LS (review),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS025,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS026,1,LS (correlation),ok,r2_done,en,13.0,r1_full_b06_20261120,r2_full_b101_20261123,pdf,,10.0,40948.0,no,,True,1,LLYFKIRV,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS027,1,LS (correlation),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/611739,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS028,1,LS (review),ok,r2_done,en,14.0,r1_full_reread_20261120,r2_full_b102_20261123,pdf,,9.0,27072.0,no,,True,1,8GS68JR3,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS029,1,LS (review),ok,r2_done,en,15.0,r1_full_b00_20261120,r2_full_b07_20261123,pdf,pmc_xml,23.0,86662.0,yes,49691.0,True,1,XYVVWUPM,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS030,1,LS (review),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS031,1,LS (review),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS032,1,LS (review),ok,r2_done,en,12.0,r1_full_b11_20261120,r2_full_b103_20261123,pdf,,7.0,21110.0,no,,True,1,BEPHUL4F,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS033,1,LS (correlation),ok,r2_done,en,16.0,r1_full_b06_20261120,r2_full_b103_20261123,pdf,,6.0,23546.0,no,,True,1,MNH3RQJP,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS034,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS035,1,LS (frequency),ok,r2_done,en,14.0,r1_full_b01_20261120,r2_full_b11_20261123,pdf,pmc_xml,6.0,30894.0,yes,0.0,True,1,SFK789Y4,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS036,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/760451,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS037,1,LS (frequency),ok,r2_done,en,10.0,r1_full_b04_20261120,r2_full_b106_20261123,pdf,,8.0,30415.0,no,,True,1,IA2FDFAQ,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS038,1,LS (frequency),ok,r2_done,en,11.0,r1_full_reread_20261120,r2_full_b101_20261123,pdf,pmc_xml,23.0,38304.0,yes,17425.0,True,1,KTRC3F6R,cn,review,no,pubmed_pubtype,no,,,,,"PDF title differs from record (""...nodular melanoma with Breslow thickness up to 2mm""); probably accepted manuscript, confirm",v2,ingest_20261119_01
+LS039,1,LS (frequency),ok,r2_done,en,5.0,r1_full_b06_20261120,r2_full_b06_20261123,pdf,,10.0,44402.0,no,,True,1,EZNIT73L,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS040,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,bronze,publisher,https://www.karger.com/Article/Pdf/356178,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS041,1,LS (frequency),ok,r2_done,en,8.0,r1_full_b01_20261120,r2_full_b102_20261123,pdf,pmc_xml,6.0,27198.0,yes,16906.0,True,1,7GL8WIIR,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS042,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS043,1,LS (frequency),ok,r2_done,en,12.0,r1_full_reread_20261120,r2_full_b106_20261123,pdf,,9.0,32374.0,no,,True,1,VM4N4277,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS044,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS045,1,LS (frequency),ok,r2_done,en,6.0,r1_full_rerun_20261120,r2_full_b107_20261123,pdf,pmc_xml,7.0,37719.0,yes,17769.0,True,1,9SJLP6KH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS046,1,LS (frequency),ok,r2_done,en,4.0,r1_full_b01_20261120,r2_full_b109_20261123,pdf,,8.0,30991.0,no,,True,1,DELTHA2D,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS047,1,LS (frequency),ok,r2_done,en,15.0,r1_full_b05_20261120,r2_full_b102_20261123,pdf,,7.0,23540.0,no,,True,2,6AMQL9EY,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS048,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS050,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS051,1,LS (frequency),ok,r2_done,en,10.0,r1_full_b01_20261120,r2_full_b101_20261123,pdf,,6.0,26874.0,no,,True,1,Y47M448I,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS052,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS053,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS054,1,LS (frequency),ok,r2_done,en,9.0,r1_full_b10_20261120,r2_full_b101_20261123,pdf,,6.0,28290.0,no,,True,1,KFQPDLQI,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS055,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS056,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS057,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS058,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS059,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS060,1,LS (frequency),ok,r2_done,en,4.0,r1_full_b05_20261120,r2_full_b102_20261123,pdf,,5.0,20755.0,no,,True,1,DNCQDK46,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS061,1,LS (frequency),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS062,1,LS (case_series),ok,r2_done,en,6.0,r1_full_reread_20261120,r2_full_b103_20261123,pdf,pmc_xml,7.0,23640.0,yes,11209.0,True,1,9CIRDIS5,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS063,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b03_20261120,r2_full_b26_20261123,pdf,pmc_xml,6.0,16885.0,yes,8019.0,True,2,3HFYCXSD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS064,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_b26_20261123,pdf,pmc_xml,7.0,16643.0,yes,7745.0,True,1,CH2H4RRE,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS065,1,LS (case_report),low_text,not_started,en,,,,pmc_xml,,,965.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,http://europepmc.org/articles/PMC3797016,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS066,1,LS (case_report),pmc_xml,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b27_20261123,pmc_xml,,,7821.0,yes,5258.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS067,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS068,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b12_20261120,r2_full_b25_20261123,pdf,pmc_xml,3.0,13115.0,yes,6176.0,True,1,3SBIXKC3,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS069,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b01_20261120,r2_full_b27_20261123,pdf,pmc_xml,3.0,14136.0,yes,0.0,True,1,3K4LYQ5D,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS070,1,LS (case_series),ok,r2_done,en,4.0,r1_full_b03_20261120,r2_full_b25_20261123,pdf,pmc_xml,4.0,13813.0,yes,7704.0,True,1,N3Z7RTGL,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS071,1,LS (case_series),low_text,not_started,en,,,,pmc_xml,,,1545.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://www.ncbi.nlm.nih.gov/pmc/articles/3157767,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS072,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_b28_20261123,pdf,pmc_xml,3.0,9237.0,yes,4325.0,True,1,TSBWKSYV,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS073,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b10_20261120,r2_full_b26_20261123,pdf,pmc_xml,9.0,15534.0,yes,8286.0,True,1,G72Q8IEY,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS074,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b01_20261120,r2_full_b27_20261123,pdf,pmc_xml,4.0,13857.0,yes,7655.0,True,1,3QL5TV8I,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS075,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b02_20261120,r2_full_b26_20261123,pdf,pmc_xml,3.0,18361.0,yes,7733.0,True,1,QY6PHK6Z,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS076,1,LS (case_series),ok,r2_done,en,5.0,r1_full_b11_20261120,r2_full_b26_20261123,pdf,,4.0,15656.0,no,,True,1,NW98BUT9,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS077,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,hybrid,publisher,https://www.sciencedirect.com/science/article/pii/S1578219014000547/pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS078,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS079,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS080,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS081,1,LS (case_report),ok,r2_done,en,2.0,r1_full_reread_20261120,r2_full_b24_20261123,pdf,pmc_xml,5.0,13670.0,yes,6318.0,True,1,5DRAIMAW,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS082,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_b108_20261123,pdf,pmc_xml,6.0,25422.0,yes,12433.0,True,1,6T2QGSFD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS083,1,LS (case_series),ok,r2_done,en,4.0,r1_full_reread_20261120,r2_full_b108_20261123,pdf,pmc_xml,6.0,24870.0,yes,10560.0,True,1,QUTZSCD4,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS084,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b09_20261120,r2_full_b27_20261123,pdf,pmc_xml,4.0,11367.0,yes,5426.0,True,1,9JPMMSUD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS085,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b12_20261120,r2_full_b28_20261123,pdf,pmc_xml,3.0,8036.0,yes,4053.0,True,2,CA5JGPAD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS086,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b20_20261123,pdf,pmc_xml,6.0,28338.0,yes,14910.0,True,1,DSFHBGGP,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS087,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b05_20261120,r2_full_b26_20261123,pdf,pmc_xml,5.0,16801.0,yes,6394.0,True,1,TH8VN487,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS088,1,LS (case_series),ok,r2_done,en,3.0,r1_full_b04_20261120,r2_full_final_20261125,pdf,pmc_xml,4.0,16884.0,yes,8458.0,True,2,MTFRX2KD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS089,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b27_20261123,pdf,pmc_xml,6.0,16469.0,yes,7590.0,True,1,LZCPW9VJ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS090,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b06_20261120,r2_full_b26_20261123,pdf,pmc_xml,7.0,16752.0,yes,8366.0,True,1,LJEQADDL,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS091,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b03_20261120,r2_full_b28_20261123,pdf,pmc_xml,5.0,11000.0,yes,4952.0,True,1,D8M9EPX7,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS092,1,LS (case_report),pmc_xml,r2_done,en,3.0,r1_full_b07_20261120,r2_full_final_20261125,pmc_xml,,,6837.0,yes,4820.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS093,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b07_20261120,r2_full_b23_20261123,pdf,pmc_xml,7.0,21022.0,yes,9673.0,True,1,RKJ3ZR6Q,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS094,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS095,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b13_20261120,r2_full_b28_20261123,pdf,pmc_xml,6.0,16348.0,yes,7653.0,True,1,KW2AQILH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS096,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS097,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b11_20261120,r2_full_b105_20261123,pdf,pmc_xml,8.0,38250.0,yes,20391.0,True,1,TPJ2PUVH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS098,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b22_20261123,pdf,pmc_xml,7.0,25082.0,yes,13244.0,True,1,PDZ8QBMD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS099,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b12_20261120,r2_full_b24_20261123,pdf,pmc_xml,6.0,21598.0,yes,13462.0,True,1,XYP4UDMD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS100,1,LS (case_series),ok,r2_done,en,2.0,r1_full_b04_20261120,r2_full_b28_20261123,pdf,pmc_xml,5.0,11020.0,yes,5500.0,True,1,D8EJJXGL,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS101,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b06_20261120,r2_full_final_20261125,pdf,,3.0,14297.0,no,,True,1,3GX2T2GE,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS102,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS103,1,LS (case_report),pmc_xml,r2_done,en,5.0,r1_full_b13_20261120,r2_full_b23_20261123,pmc_xml,,,8190.0,yes,5569.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS104,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b07_20261120,r2_full_b26_20261123,pdf,pmc_xml,6.0,16665.0,yes,8420.0,True,1,MJH6YMMS,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS105,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b01_20261120,r2_full_b27_20261123,pdf,pmc_xml,3.0,10642.0,yes,5360.0,True,1,ZSKPHAFE,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS106,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_b112_20261123,pdf,pmc_xml,7.0,16063.0,yes,6848.0,True,1,ZS5BUKEY,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS107,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b04_20261120,r2_full_b112_20261123,pdf,pmc_xml,4.0,14645.0,yes,8152.0,True,1,BCNGMU7F,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS108,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b24_20261123,pdf,pmc_xml,6.0,22532.0,yes,17710.0,True,2,TJKG9927,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS109,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_b28_20261123,pdf,pmc_xml,6.0,13309.0,yes,6083.0,True,1,QAVU6ZZE,crosswalk_doi,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS110,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_b27_20261123,pdf,pmc_xml,6.0,15232.0,yes,6984.0,True,1,K2QEZPP3,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS111,1,LS (case_report),ok,r2_done,en,1.0,r1_full_reread_20261120,r2_full_b28_20261123,pdf,pmc_xml,3.0,9580.0,yes,0.0,True,1,D84NWRKK,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS112,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS113,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b07_20261120,r2_full_b27_20261123,pdf,pmc_xml,5.0,11121.0,yes,6054.0,True,1,9A5AIAIW,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS114,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b12_20261120,r2_full_b28_20261123,pdf,pmc_xml,3.0,8490.0,yes,3968.0,True,1,2TKK47JQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS115,1,LS (case_report),ok,r2_done,en,2.0,r1_full_reread_20261120,r2_full_b109_20261123,pdf,pmc_xml,5.0,25726.0,yes,0.0,True,1,LDRGIJTH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS116,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS117,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS118,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_final_20261125,pdf,,4.0,15935.0,no,,True,1,XBA6EXQV,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS119,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS120,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS121,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b04_20261120,r2_full_b109_20261123,pdf,pmc_xml,7.0,19794.0,yes,10929.0,True,2,KGMTJQB9,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS122,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS123,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/1183244,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS124,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS125,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS126,1,LS (case_report),ok,r2_done,en,7.0,r1_full_b09_20261120,r2_full_b108_20261123,pdf,pmc_xml,11.0,24915.0,yes,11099.0,True,1,QCLURT73,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS127,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,http://hdl.handle.net/11380/1063197,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS128,1,LS (case_report),ok,r2_done,en,8.0,r1_full_b02_20261120,r2_full_b108_20261123,pdf,pmc_xml,7.0,24465.0,yes,10546.0,True,1,FDTXNJ4H,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS129,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS130,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b00_20261120,r2_full_b27_20261123,pdf,pmc_xml,5.0,14085.0,yes,7224.0,True,1,H4PP4BLB,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS131,1,LS (case_report),ok,r2_done,pt,1.0,r1_full_b00_20261120,r2_full_final_20261125,pdf,pmc_xml,4.0,14046.0,yes,6609.0,True,1,4Z5VI575,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS132,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b10_20261120,r2_full_b29_20261123,pdf,pmc_xml,3.0,7463.0,yes,3356.0,True,1,7QSKTXCQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS133,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b05_20261120,r2_full_b28_20261123,pdf,pmc_xml,4.0,11036.0,yes,4889.0,True,1,QIKH6AW7,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS134,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_b29_20261123,pdf,pmc_xml,3.0,8173.0,yes,4139.0,True,1,E8CLXP7G,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS135,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b01_20261120,r2_full_b28_20261123,pdf,pmc_xml,3.0,10517.0,yes,4949.0,True,1,N6V4EPK5,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS136,1,LS (case_report),ok,r2_done,en,4.0,r1_full_reread_20261120,r2_full_b22_20261123,pdf,pmc_xml,9.0,26624.0,yes,14352.0,True,1,FZSKMTPH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS137,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,gold,publisher,https://www.scielo.br/j/abd/a/Ghr8LZPVH8vkCmPqrpX94Yc/?lang=pt&format=pdf,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS138,1,LS (case_report),ok,r2_done,pt,1.0,r1_full_b10_20261120,r2_full_b28_20261123,pdf,,3.0,8848.0,no,,True,1,FHWB79UL,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS139,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b02_20261120,r2_full_final_20261125,pdf,pmc_xml,3.0,11024.0,yes,6177.0,True,1,CHIFKGHB,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS140,1,LS (case_series),ok,r2_done,en,3.0,r1_full_b12_20261120,r2_full_b110_20261123,pdf,,4.0,16413.0,no,,True,1,8I2UAKQR,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS141,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b07_20261120,r2_full_final_20261125,pdf,pmc_xml,6.0,15129.0,yes,7548.0,True,1,UA3KUDEA,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS142,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b00_20261120,r2_full_final_20261125,pdf,pmc_xml,3.0,10527.0,yes,5698.0,True,1,KE87GKS4,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS143,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_final_20261125,pdf,pmc_xml,6.0,11201.0,yes,8252.0,True,2,H3U3Y8DM,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS144,1,LS (case_report),ok,r2_done,en,1.0,r1_full_rerun_20261120,r2_full_final_20261125,pdf,pmc_xml,3.0,10306.0,yes,6202.0,True,1,37KCHXB7,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS145,1,LS (case_report),ok,r2_done,en,8.0,r1_full_b13_20261120,r2_full_b108_20261123,pdf,pmc_xml,5.0,21842.0,yes,8612.0,True,1,76SQQ6KD,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS146,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b05_20261120,r2_full_b110_20261123,pdf,pmc_xml,8.0,14629.0,yes,8321.0,True,1,IRWTD9LS,crosswalk_doi,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS147,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b09_20261120,r2_full_b112_20261123,pdf,pmc_xml,5.0,15428.0,yes,9345.0,True,1,84FEWR5E,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS148,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b04_20261120,r2_full_b29_20261123,pdf,pmc_xml,3.0,9478.0,yes,4589.0,True,1,9KE8M3YU,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS149,1,LS (case_series),ok,r2_done,en,2.0,r1_full_b09_20261120,r2_full_b114_20261123,pdf,,3.0,9061.0,no,,True,1,F8H2DY8T,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS150,1,LS (case_report),ok,r2_done,en,1.0,r1_full_reread_20261120,r2_full_b110_20261123,pdf,,5.0,13087.0,no,,True,1,6UYTWHS5,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS151,1,LS (case_report),ok,r2_done,en,11.0,r1_full_b00_20261120,r2_full_b109_20261123,pdf,pmc_xml,4.0,18185.0,yes,8062.0,True,1,L5VLU24A,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS152,1,LS (case_series),ok,r2_done,en,3.0,r1_full_b06_20261120,r2_full_b110_20261123,pdf,pmc_xml,6.0,13364.0,yes,6042.0,True,1,CNM56JG9,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS153,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b13_20261120,r2_full_b112_20261123,pdf,,2.0,8336.0,no,,True,1,2D69MWJZ,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS154,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b10_20261120,r2_full_b109_20261123,pdf,pmc_xml,7.0,22678.0,yes,11380.0,True,1,YB6UMBEC,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS155,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b13_20261120,r2_full_b114_20261123,pdf,pmc_xml,6.0,12642.0,yes,6176.0,True,1,AY7K8MMZ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS156,1,LS (case_series),ok,r2_done,en,3.0,r1_full_b12_20261120,r2_full_final_20261125,pdf,pmc_xml,7.0,15651.0,yes,7201.0,True,1,HH6HWNXI,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS157,1,LS (case_report),low_text,not_started,en,,,,pmc_xml,,,609.0,yes,0.0,False,0,,,,no,pubmed_pubtype,no,oa_available_not_in_zotero,green,repository,https://pmc.ncbi.nlm.nih.gov/articles/PMC4517801/,PMC record has no body text (front matter/captions only); OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS158,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b07_20261120,r2_full_b112_20261123,pdf,pmc_xml,4.0,13374.0,yes,7476.0,True,1,5BCELAKH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS159,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS160,1,LS (case_series),ok,r2_done,en,4.0,r1_full_b08_20261120,r2_full_b109_20261123,pdf,pmc_xml,8.0,24924.0,yes,10699.0,True,1,JCGM7QEQ,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS161,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b01_20261120,r2_full_b110_20261123,pdf,pmc_xml,7.0,24434.0,yes,11506.0,True,1,XWQLVPQA,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS162,1,LS (case_report),ok,r2_done,en,3.0,r1_full_b13_20261120,r2_full_b105_20261123,pdf,pmc_xml,6.0,12853.0,yes,6643.0,True,1,M8M9TXGG,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS163,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b02_20261120,r2_full_b110_20261123,pdf,,4.0,17169.0,no,,True,1,H6YVU4WA,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS164,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_b112_20261123,pdf,,4.0,12854.0,no,,True,1,WDIVED22,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS165,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS166,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS167,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS168,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b10_20261120,r2_full_b112_20261123,pdf,pmc_xml,4.0,11387.0,yes,5801.0,True,1,G99IP5Z6,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS169,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_b110_20261123,pdf,pmc_xml,3.0,11417.0,yes,6440.0,True,1,8WV8RKJH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS170,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b10_20261120,r2_full_final_20261125,pdf,,3.0,13125.0,no,,True,1,PTMR4A78,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01
+LS171,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b02_20261120,r2_full_final_20261125,pdf,pmc_xml,4.0,13850.0,yes,7883.0,True,1,RZ4GDIC4,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS172,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b00_20261120,r2_full_b29_20261123,pdf,pmc_xml,3.0,10532.0,yes,5028.0,True,1,39LJMZMT,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS173,1,LS (case_series),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,paywalled,closed,,,,v2,ingest_20261119_01
+LS174,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b10_20261120,r2_full_b110_20261123,pdf,pmc_xml,5.0,16497.0,yes,8447.0,True,1,9LKEG27J,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS175,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://escholarship.org/uc/item/9z4434v7,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS176,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,oa_available_not_in_zotero,green,repository,https://escholarship.org/uc/item/1hq1x71q,OA host outside sandbox allowlist; PMC/EuropePMC PDF endpoints refuse automated download,v2,ingest_20261119_01
+LS177,1,LS (case_report),no_pdf,not_started,,,,,,,,,no,,False,0,,,,no,pubmed_pubtype,yes,no_doi,,,,,v2,ingest_20261119_01
+LS178,1,LS (case_report),ok,r2_done,en,4.0,r1_full_b06_20261120,r2_full_b107_20261123,pdf,pmc_xml,3.0,9586.0,yes,4632.0,True,1,CWLE878S,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS179,1,LS (case_series),ok,r2_done,en,2.0,r1_full_b14_20261120,r2_full_final_20261125,pdf,pmc_xml,3.0,12764.0,yes,7274.0,True,1,XNGJBUEE,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS180,1,LS (case_report),ok,r2_done,en,7.0,r1_full_b09_20261120,r2_full_final_20261125,pdf,pmc_xml,4.0,13296.0,yes,6929.0,True,1,4FQGKTQY,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS181,1,LS (case_report),pmc_xml,r2_done,en,1.0,r1_full_b09_20261120,r2_full_b29_20261123,pmc_xml,,,7077.0,yes,5102.0,False,0,,,,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS182,1,LS (case_series),ok,r2_done,en,8.0,r1_full_b02_20261120,r2_full_b100_20261123,pdf,pmc_xml,13.0,42194.0,yes,19121.0,True,2,LHLMKSC9,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS183,1,LS (case_series),ok,r2_done,en,3.0,r1_full_b04_20261120,r2_full_b108_20261123,pdf,pmc_xml,8.0,24491.0,yes,12781.0,True,1,MMF7R8XT,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS184,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b00_20261120,r2_full_b109_20261123,pdf,pmc_xml,7.0,24244.0,yes,15980.0,True,1,7ASNTHWU,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS185,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b14_20261120,r2_full_b29_20261123,pdf,pmc_xml,3.0,8301.0,yes,4097.0,True,1,5DE7ZDG5,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS186,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b10_20261120,r2_full_b109_20261123,pdf,pmc_xml,8.0,25977.0,yes,0.0,True,2,AVBZBK3Z,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS187,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b11_20261120,r2_full_final_20261125,pdf,pmc_xml,2.0,8823.0,yes,4877.0,True,1,ZT4TUUQV,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS188,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b05_20261120,r2_full_b112_20261123,pdf,pmc_xml,4.0,13665.0,yes,7492.0,True,1,7F7FWEYX,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS189,1,LS (case_report),ok,r2_done,en,1.0,r1_full_b08_20261120,r2_full_b108_20261123,pdf,pmc_xml,10.0,37596.0,yes,16793.0,True,1,YBX3LSZH,cn,ok,no,pubmed_pubtype,no,,,,,,v2,ingest_20261119_01
+LS190,1,LS (case_report),ok,r2_done,en,2.0,r1_full_b08_20261120,r2_full_b29_20261123,pdf,,2.0,7033.0,no,,True,1,VVXRT8VZ,cn,ok,no,pubmed_pubtype,yes,,,,,,v2,ingest_20261119_01

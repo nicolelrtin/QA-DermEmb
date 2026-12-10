@@ -1,0 +1,34 @@
+{
+  "fixed": true,
+  "best_decode_tok_s": 32.46,
+  "profiles": [
+    {
+      "image_id": "ISIC_0000049",
+      "attn": "sdpa",
+      "load_s": 22.23,
+      "in_tokens": 1378,
+      "n_gen_tokens": 375,
+      "prefill_s": 1.256,
+      "total_s": 12.81,
+      "decode_tok_s": 32.46,
+      "parsed": "Melanoma",
+      "tail": " benign entities like solar lentigo or seborrheic keratosis. The best fit is melanoma based on the architectural disorder and asymmetry.\n</think>\n <answer> Final Diagnosis:Melanoma </answer><|im_end|>"
+    },
+    {
+      "image_id": "ISIC_0000032",
+      "n_gen_tokens": 260,
+      "total_s": 8.99,
+      "decode_tok_s": 28.91,
+      "parsed": "Melanoma"
+    }
+  ],
+  "eval_100": {
+    "n": 100,
+    "parsed_rate": 0.75,
+    "bacc_10c": 0.1641,
+    "acc_10c": 0.13,
+    "bm_sens": 0.5333,
+    "bm_spec": 0.12,
+    "mean_sec": 14.93
+  }
+}

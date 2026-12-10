@@ -1,0 +1,7 @@
+model,split,total_answers,low_mass_lt_0.90_count,low_mass_lt_0.90_pct,min_yesno_mass,images_with_any_low_mass,worst_question_id,worst_question_low_pct
+SkinGPT-R1,train_7000,840000,1544,0.1838,0.2338,1544,DQ043,22.06
+SkinGPT-R1,val_unshared_1104,132480,228,0.1721,0.571,228,DQ043,20.65
+SkinGPT-R1,val_shared_396,47520,99,0.2083,0.3472,99,DQ043,25.0
+Qwen2.5-VL-7B,train_7000,840000,0,0.0,0.9529,0,DQ001,0.0
+Qwen2.5-VL-7B,val_unshared_1104,132480,0,0.0,0.9715,0,DQ001,0.0
+Qwen2.5-VL-7B,val_shared_396,47520,0,0.0,0.987,0,DQ001,0.0

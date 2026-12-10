@@ -1,0 +1,38 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"","","","Figure 1. The 2 Potent Dermoscopic Indicators of Melanoma In Situ",Figure 1,
+R2,lallas2018_melanoma_in_situ_criteria,typical_presentation,atypical nevi,NEVUS,,,"","","","Figure 1. The 2 Potent Dermoscopic Indicators of Melanoma In Situ",Figure 1,
+R3,lallas2018_melanoma_in_situ_criteria,typical_presentation,melanoma in situ,MEL,,,"","","","Figure 2. Irregular Hyperpigmented Areas and Blotches",Figure 2,
+R4,lallas2018_melanoma_in_situ_criteria,typical_presentation,atypical nevi,NEVUS,,,"","","","Figure 2. Irregular Hyperpigmented Areas and Blotches",Figure 2,
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,irregular hyperpigmented areas,present,,stated,,,"observational","resolved_reference","observational","","Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles).",Table 2,Table 2,
+N2,R1,prominent skin markings,present,,stated,,,"observational","resolved_reference","observational","","Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.",Table 2,Table 2,
+N3,R2,irregular hyperpigmented areas,optional,,stated,,,"observational","resolved_reference","observational","","Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles).",Table 2,Table 2,
+N4,R2,prominent skin markings,optional,,stated,,,"observational","resolved_reference","observational","","Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.",Table 2,Table 2,
+N5,R3,irregular hyperpigmented areas,present,,stated,,,"observational","resolved_reference","observational","","Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles).",Table 2,Table 2,
+N6,R3,prominent skin markings,present,,stated,,,"observational","resolved_reference","observational","","Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.",Table 2,Table 2,
+N7,R4,irregular hyperpigmented areas,optional,,stated,,,"observational","resolved_reference","observational","","Irregular hyperpigmented areas are multiple, small, irregularly shaped and bizarrely outlined dark areas (circles).",Table 2,Table 2,
+N8,R4,prominent skin markings,optional,,stated,,,"observational","resolved_reference","observational","","Prominent skin markings are linear intersecting furrows, lighter than the lesion’s overall pigmentation, mainly seen in melanoma located on the extremities.",Table 2,Table 2,
+```
+
+```markdown
+**Kind of paper:** Diagnostic accuracy study evaluating dermoscopic criteria for the diagnosis of melanoma in situ.
+
+**Records of each kind:**
+- `typical_presentation`: 4 records for melanoma in situ and atypical nevi.
+
+**Passages considered and left out:**
+- General discussion and conclusion sections as they do not provide specific clinic-visible features.
+- Methodology and statistical analysis sections as they do not describe lesion appearances.
+
+**Defaults applied:**
+- `how_seen` defaulted to `observational` for all notes as the features are described in a general context.
+- `firmness` defaulted to `stated` for all notes as the features are described without hedging.
+- `evidence_type` defaulted to `observational` as the study is based on observational data.
+
+**Where the skill did not fit:**
+- No specific cases or study groups were described in detail, only typical presentations.
+```

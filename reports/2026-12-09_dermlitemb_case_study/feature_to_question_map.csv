@@ -1,0 +1,204 @@
+canonical_id,display_name,category,question_id,question_text,polarity,match_tier,rationale
+abundant_telangiectases,Abundant telangiectases,vascular,,,0,unmapped,
+angulated_lines,Angulated lines (polygons),streaks_lines,DQ226,Are angulated lines present?,1,exact,Angulated lines
+angulated_lines_extrafacial,Angulated lines (extrafacial),streaks_lines,DQ226,Are angulated lines present?,1,exact,Angulated lines (extrafacial)
+annular_granular_pattern,Annular-granular pattern,streaks_lines,,,0,unmapped,
+arborizing_vessels,Arborizing blood vessels,vascular,,,0,unmapped,
+asymmetric_follicular_pigmentation,Asymmetric pigmented follicular openings,streaks_lines,,,0,unmapped,
+asymmetric_peripheral_pigment_network,Asymmetric peripheral pigment network,pigment_network,,,0,unmapped,
+asymmetry,Asymmetry (overall),border_shape_symmetry,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",1,close,Asymmetry / irregular border / multiple colours
+asymmetry_colors,Asymmetry of colors,border_shape_symmetry,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",1,close,Asymmetry in colors
+asymmetry_colors,Asymmetry of colors,border_shape_symmetry,DQ398,Is colour variance inside the lesion high?,1,close,High colour variance
+asymmetry_structures,Asymmetry of structures,border_shape_symmetry,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",1,close,Asymmetry in structures
+atypical_fibrillar_pattern,Atypical fibrillar pattern,global_pattern,,,0,unmapped,
+atypical_pigment_network,Atypical / irregular pigment network,pigment_network,,,0,unmapped,
+atypical_polymorphous_vessels,Atypical / polymorphous vessels,vascular,,,0,unmapped,
+black_dots_irregular,Irregular black dots,dots_globules_clods,,,0,unmapped,
+blue_black_blotch_near_striae,Blue-black blotch adjacent to striae,blotches_pigmentation,,,0,unmapped,
+blue_black_thrombosed_color,Blue-black coloring (when thrombosed),vascular,,,0,unmapped,
+blue_gray_ovoid_nests,Large blue-gray ovoid nests,dots_globules_clods,DQ082,Are blue-grey or black ovoid nests of varying size present (correlates of dermal tumour islands)?,1,exact,Blue-grey or black ovoid nests
+blue_structures,Blue structures,blotches_pigmentation,,,0,unmapped,
+blue_white_veil,Blue-white veil,blotches_pigmentation,,,0,unmapped,
+broadened_pigment_network,Broadened pigment network,pigment_network,,,0,unmapped,
+brown_dots_irregular,Irregular brown dots,dots_globules_clods,DQ070,Are brown dots present in the lesion?,1,close,Brown dots
+brown_pseudonetwork,Brown pseudonetwork (facial),pigment_network,,,0,unmapped,
+central_amorphous_pink_background,Central amorphous pink background,blotches_pigmentation,,,0,unmapped,
+central_keratin_mass,Central keratin mass / scale-crust,keratin_follicular,DQ182,Is prominent hyperkeratosis present?,1,exact,Central keratin mass / hyperkeratosis
+central_network_peripheral_globules,Central network with peripheral globules,global_pattern,,,0,unmapped,
+central_scarlike_patch_with_network,Central white scar-like patch with delicate peripheral network,regression,DQ123,Is a central scar-like area present?,1,exact,Central scar-like patch
+central_shiny_white_lines,Central shiny white lines,streaks_lines,DQ026,Are shiny white structures present?,1,exact,Central shiny white lines
+central_white_scarlike_patch,Central white scar-like patch,regression,DQ123,Is a central scar-like area present?,1,exact,Central scar-like area
+central_white_scarlike_patch,Central white scar-like patch,regression,DQ080,Are white structureless areas present (a correlate of dermal fibrosis)?,1,exact,White structureless area
+cerebriform_pattern,Cerebriform (fissures and ridges) pattern,keratin_follicular,,,0,unmapped,
+circle_within_a_circle,Circle within a circle (isobar),streaks_lines,,,0,unmapped,
+coarse_gray_granularity,Coarse gray granularity,dots_globules_clods,DQ031,Is grey colour present in the lesion?,1,close,Coarse gray granularity
+cobblestone_globular_pattern,Cobblestone / globular pattern,global_pattern,DQ298,Are pigment remnants arranged in a cobblestone pattern?,1,close,Cobblestone pattern
+color_black,Black color,color,,,0,unmapped,
+color_blue,Blue / grayish-blue color,color,,,0,unmapped,
+color_brown,Brown color,color,,,0,unmapped,
+color_brown_black,Brown-black color,color,,,0,unmapped,
+color_gray,Gray color,color,DQ031,Is grey colour present in the lesion?,1,exact,Grey colour present
+color_pink,Pink / erythematous pink color,color,,,0,unmapped,
+color_red,Red / reddish color,color,,,0,unmapped,
+color_white,White / whitish color,color,,,0,unmapped,
+comedo_like_openings,Comedo-like openings,keratin_follicular,,,0,unmapped,
+comma_vessels,Comma-shaped (curved) vessels,vascular,DQ067,Are curved vessels present in the lesion?,1,exact,Curved (comma) vessels
+crown_vessels,Crown vessels,vascular,,,0,unmapped,
+dark_blotches_obliterated_follicles,Dark blotches obscuring hair follicles,blotches_pigmentation,,,0,unmapped,
+dark_lacunae,Dark (red/purple/black) lacunae,vascular,DQ301,Does the lesion resemble a vascular lesion?,1,close,Lacunae -> vascular lesion
+dark_lacunae,Dark (red/purple/black) lacunae,vascular,DQ472,Does the lesion look like a vascular neoplasm (uniform red to purple colour)?,1,close,Vascular neoplasm
+delta_wing_jet_scabies,Delta-wing jet with contrail sign (scabies),nail_special_site,,,0,unmapped,
+diffuse_background_pigmentation,Diffuse background pigmentation,blotches_pigmentation,,,0,unmapped,
+dimple_sign,Dimple sign (Fitzpatrick sign),palpation_exam,,,0,unmapped,
+distal_filamentous_streaks_hemorrhage,Distal red-brown filamentous streaks (subungual hemorrhage),nail_special_site,,,0,unmapped,
+dome_shaped,Dome-shaped contour,size_elevation_surface,,,0,unmapped,
+dots,Dots,dots_globules_clods,,,0,unmapped,
+elevated_raised,Elevated / raised contour,size_elevation_surface,,,0,unmapped,
+epidermal_changes,Superficial epidermal changes,size_elevation_surface,,,0,unmapped,
+evolving_lesion,Evolving / changing lesion,history_evolution,,,0,unmapped,
+extensive_regression_both_types,Extensive regression (both blue-gray and white),regression,DQ017,Are regression structures present?,1,exact,Extensive regression
+fat_fingers,Fat fingers,keratin_follicular,,,0,unmapped,
+fibrillar_pattern,Fibrillar pattern (acral),global_pattern,,,0,unmapped,
+fingerprint_like_structures,Fingerprint-like structures,streaks_lines,,,0,unmapped,
+firm_consistency,Firm consistency on palpation,palpation_exam,,,0,unmapped,
+flat_macular,Flat / macular morphology,size_elevation_surface,DQ421,"Is the melanocytic lesion flat and subtle, without obvious melanoma features?",1,close,Flat subtle lesion
+focal_bluish_globules,Focal bluish globules,dots_globules_clods,,,0,unmapped,
+focal_irregular_striae,Focal irregular striae,streaks_lines,,,0,unmapped,
+focal_pigmented_areas_top,Focal pigmented areas,blotches_pigmentation,,,0,unmapped,
+focal_regression,Focal regression,regression,DQ017,Are regression structures present?,1,exact,Focal regression
+follicular_pseudocysts_like,Follicular structures resembling comedo/milia cysts,keratin_follicular,,,0,unmapped,
+globular_global_pattern,Globular global pattern,global_pattern,,,0,unmapped,
+globules,Globules,dots_globules_clods,,,0,unmapped,
+glomerular_vessels,Glomerular (coiled) vessels,vascular,,,0,unmapped,
+gray_blue_areas,Gray-blue areas,blotches_pigmentation,DQ031,Is grey colour present in the lesion?,1,close,Gray-blue areas
+gray_dots,Gray dots,dots_globules_clods,DQ031,Is grey colour present in the lesion?,1,close,Gray dots
+gray_nail_bands,Multiple thin gray nail lines / band,nail_special_site,,,0,unmapped,
+hairpin_or_serpentine_halo_vessels,Hairpin or serpentine vessels with white-yellow halo,vascular,,,0,unmapped,
+hairpin_vessels,Hairpin (looped) vessels,vascular,,,0,unmapped,
+heavily_pigmented,Heavily pigmented,blotches_pigmentation,,,0,unmapped,
+homogeneous_blue_area,Homogeneous blue pigmentation,global_pattern,,,0,unmapped,
+homogeneous_brown_tan_area,Homogeneous brown/tan area,global_pattern,,,0,unmapped,
+homogeneous_dark_red_purple_black_area,Homogeneous red/purple/black area,global_pattern,,,0,unmapped,
+homogeneous_global_pattern,Homogeneous global pattern,global_pattern,,,0,unmapped,
+homogeneous_tan_brown_blue_pink,Homogeneous tan/brown/blue/pink area,global_pattern,,,0,unmapped,
+hutchinson_sign,Hutchinson / micro-Hutchinson sign,nail_special_site,DQ416,Is the lesion located on a nail or mucosa?,1,close,Nail/periungual location (Hutchinson sign)
+hypertrichosis,Hypertrichosis,keratin_follicular,,,0,unmapped,
+hypomelanotic_or_amelanotic,Hypomelanotic / minimal pigment,blotches_pigmentation,,,0,unmapped,
+inconspicuous_telangiectases,Inconspicuous telangiectases,vascular,,,0,unmapped,
+increased_vascular_network,Increased vascular network,vascular,,,0,unmapped,
+irregular_blotch,Irregular blotch / hyperpigmented zone,blotches_pigmentation,,,0,unmapped,
+irregular_borders,Irregular / poorly circumscribed borders,border_shape_symmetry,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",1,close,Irregular border concept
+irregular_brown_black_dots_globules_clods,"Irregular brown-black dots, globules, or clods",dots_globules_clods,,,0,unmapped,
+irregular_diffuse_pigmentation,Irregular diffuse pigmentation (blotches),blotches_pigmentation,,,0,unmapped,
+irregular_dots,Irregular dots,dots_globules_clods,,,0,unmapped,
+irregular_dots_or_globules,Irregular dots or globules,dots_globules_clods,,,0,unmapped,
+irregular_globules,Irregular / atypical globules,dots_globules_clods,,,0,unmapped,
+irregular_hyperpigmented_areas,Irregular hyperpigmented areas,blotches_pigmentation,,,0,unmapped,
+irregular_nail_lines,Irregular longitudinal nail lines,nail_special_site,DQ416,Is the lesion located on a nail or mucosa?,1,close,Nail location (irregular nail lines)
+irregular_streaks,Irregular streaks (radial streaming / pseudopods),streaks_lines,,,0,unmapped,
+latticelike_pattern,Lattice-like acral pattern,global_pattern,,,0,unmapped,
+lesion_diameter_6_to_10mm,Diameter 6 to 10 mm,size_elevation_surface,DQ001,Is the lesion diameter larger than 6 mm?,1,exact,Diameter 6-10 mm (> 6 mm)
+lesion_diameter_gt_10mm,Diameter > 10 mm,size_elevation_surface,DQ001,Is the lesion diameter larger than 6 mm?,1,exact,Diameter > 10 mm (> 6 mm)
+lesion_diameter_gt_5mm,Diameter > 5 mm,size_elevation_surface,DQ001,Is the lesion diameter larger than 6 mm?,1,close,Diameter > 5 mm vs > 6 mm
+lesion_diameter_lt_6mm,Diameter < 6 mm,size_elevation_surface,DQ001,Is the lesion diameter larger than 6 mm?,-1,exact,Diameter < 6 mm (inverse)
+lesion_size_cohort_summary,Cohort lesion diameter summary,size_elevation_surface,,,0,unmapped,
+linear_irregular_vessels,Irregular linear vessels,vascular,,,0,unmapped,
+longstanding_lesion,Longstanding / stable lesion,history_evolution,,,0,unmapped,
+maple_leaf_like_areas,Maple leaf-like structures,dots_globules_clods,DQ156,Are maple-leaf-like structureless black areas present on a pink background?,1,exact,Maple-leaf-like areas
+milia_like_cysts,Milia-like cysts,keratin_follicular,,,0,unmapped,
+milky_red_areas,Milky-red areas,vascular,,,0,unmapped,
+moth_eaten_borders,Moth-eaten / scalloped sharp borders,border_shape_symmetry,DQ193,Does the lesion have a scalloped border?,1,close,Scalloped / moth-eaten border
+moth_eaten_borders,Moth-eaten / scalloped sharp borders,border_shape_symmetry,DQ432,Does the lesion border contain notches or indentations?,1,close,Notches / indentations
+multicomponent_global_pattern,Multicomponent global pattern,global_pattern,,,0,unmapped,
+multiple_blue_gray_dots,Multiple blue-gray dots,dots_globules_clods,DQ152,"Are blue, black and grey dots present together?",1,close,"Blue, black and grey dots"
+multiple_blue_gray_dots_globules_buckshot,Multiple blue-gray dots and globules (buckshot scatter),dots_globules_clods,DQ152,"Are blue, black and grey dots present together?",1,close,Buckshot blue-gray dots/globules
+multiple_blue_gray_globules,Multiple blue-gray globules,dots_globules_clods,DQ152,"Are blue, black and grey dots present together?",1,close,Multiple blue/gray globules
+multiple_brown_dots,Multiple brown dots,dots_globules_clods,,,0,unmapped,
+multiple_colors,Multiple colors (polychromia),color,DQ398,Is colour variance inside the lesion high?,1,exact,High colour variance
+multiple_colors,Multiple colors (polychromia),color,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",1,close,Multiple colours
+multiple_colors_5_or_6,Five or six colors,color,DQ398,Is colour variance inside the lesion high?,1,exact,Multiple (5-6) colors
+nail_band_width_gt_3mm_or_2_3,Nail band width >3 mm or >2/3 nail plate,nail_special_site,,,0,unmapped,
+nail_dots_globules_on_lines,Brown-black dots/globules along nail lines,nail_special_site,,,0,unmapped,
+nail_globules_beyond_melanonychia,Globules extending beyond melanonychia,nail_special_site,,,0,unmapped,
+negative_pigment_network,Negative pigment network,pigment_network,,,0,unmapped,
+networklike_structures,Network-like structures,pigment_network,,,0,unmapped,
+nodular,Nodular / nodule,size_elevation_surface,,,0,unmapped,
+non_tender,Non-tender on palpation,palpation_exam,,,0,unmapped,
+nonspecific_global_pattern,Nonspecific global pattern,global_pattern,,,0,unmapped,
+nonspecific_vascular_pattern,Nonspecific vascular pattern,vascular,,,0,unmapped,
+oval_shape,Oval shape,border_shape_symmetry,,,0,unmapped,
+pale_areas_regression,Pale regression areas (macroscopic),regression,DQ017,Are regression structures present?,1,exact,Pale areas of regression
+pale_yellow_sebaceous_lobules,Yellow lobules around central ostium,keratin_follicular,,,0,unmapped,
+papule,Papule,size_elevation_surface,,,0,unmapped,
+papulonodular,Papulo-nodular morphology,size_elevation_surface,,,0,unmapped,
+parallel_furrow_pattern,Parallel furrow pattern,global_pattern,,,0,unmapped,
+parallel_ridge_pattern,Parallel ridge pattern,global_pattern,,,0,unmapped,
+patchy_reticular_pattern,Patchy reticular pattern,global_pattern,,,0,unmapped,
+peas_in_a_pod_pattern,Peas-in-a-pod acral pattern,global_pattern,,,0,unmapped,
+peppering_gray_dots,Peppering (fine gray dots),dots_globules_clods,DQ031,Is grey colour present in the lesion?,1,close,Peppering gray dots
+perifollicular_hyper_hypopigmentation,Perifollicular hyper/hypopigmentation,streaks_lines,,,0,unmapped,
+peripheral_black_dots_globules,Peripheral black dots or globules,dots_globules_clods,,,0,unmapped,
+peripheral_brown_structureless_area,Peripheral brown structureless area,blotches_pigmentation,,,0,unmapped,
+peripheral_globules,Peripheral globules,dots_globules_clods,,,0,unmapped,
+peripheral_linear_brown_gray_dots,Peripheral linear brown-gray dots,dots_globules_clods,,,0,unmapped,
+peripheral_network_central_globules,Peripheral reticular network with central globules,global_pattern,,,0,unmapped,
+peripheral_network_central_hyperpigmentation,Peripheral reticular network with central hyperpigmentation,global_pattern,,,0,unmapped,
+peripheral_network_central_hypopigmentation,Peripheral reticular network with central hypopigmentation,global_pattern,,,0,unmapped,
+peripheral_pigment_network,Peripheral pigment network,pigment_network,,,0,unmapped,
+pigment_network,Pigment network,pigment_network,,,0,unmapped,
+pigment_within_scar,Pigment confined within scar border,blotches_pigmentation,,,0,unmapped,
+pigmentation_present,Pigmentation present (lesion pigmented),blotches_pigmentation,,,0,unmapped,
+pigmented_nail_band,Longitudinal melanonychia (pigmented nail band),nail_special_site,DQ416,Is the lesion located on a nail or mucosa?,1,close,Nail location (pigmented nail band)
+plaque_evolution,Plaque morphology,size_elevation_surface,,,0,unmapped,
+point_and_axial_symmetry,Point and axial symmetry of pigmentation,border_shape_symmetry,DQ449,"Can the lesion be described by plain clinical concepts such as asymmetry, irregular border or multiple colours?",-1,close,Point and axial symmetry (inverse of asymmetry)
+polypoid_exophytic,Polypoid / exophytic / bulky architecture,size_elevation_surface,,,0,unmapped,
+prominent_skin_markings,Prominent skin markings,streaks_lines,,,0,unmapped,
+prominent_skin_markings_extremities,Prominent skin markings (extremities),streaks_lines,,,0,unmapped,
+pseudopods,Pseudopods,streaks_lines,,,0,unmapped,
+radial_streaming,Radial streaming,streaks_lines,,,0,unmapped,
+red_black_dots_or_blotches,Well-circumscribed red-black dots or blotches,dots_globules_clods,,,0,unmapped,
+red_blue_maroon_lacunae,Red / blue-red / maroon lacunae with white septae,vascular,DQ301,Does the lesion resemble a vascular lesion?,1,close,Red/blue/maroon lacunae
+red_blue_maroon_lacunae,Red / blue-red / maroon lacunae with white septae,vascular,DQ472,Does the lesion look like a vascular neoplasm (uniform red to purple colour)?,1,close,Vascular neoplasm
+red_rhomboidal_structures,Red rhomboidal structures,streaks_lines,,,0,unmapped,
+regression_10_to_50pct,Regression 10-50% of surface,regression,DQ017,Are regression structures present?,1,exact,Regression 10-50%
+regression_blue_gray_only,Regression: blue-gray type only,regression,DQ017,Are regression structures present?,1,exact,Blue-gray regression
+regression_both_types,Regression: both blue-gray and white types,regression,DQ017,Are regression structures present?,1,exact,Regression of both types
+regression_gt_50pct,Extensive regression (>50% of surface),regression,DQ017,Are regression structures present?,1,exact,Regression >50%
+regression_lt_10pct,Regression <10% of surface,regression,DQ017,Are regression structures present?,1,exact,Regression <10%
+regression_structures,Regression structures (any),regression,DQ017,Are regression structures present?,1,exact,Regression structures
+regression_white_only,Regression: white scarlike type only,regression,DQ017,Are regression structures present?,1,exact,White regression
+regular_reticular_flat_area,Regular reticular network (flat component),pigment_network,,,0,unmapped,
+reticular_global_pattern,Reticular global pattern,global_pattern,,,0,unmapped,
+rhomboidal_structures,Rhomboidal structures,streaks_lines,DQ226,Are angulated lines present?,1,close,Rhomboidal structures / angulated lines
+ringlike_globules,Ringlike globules,dots_globules_clods,,,0,unmapped,
+rosette_sign,Rosette sign,keratin_follicular,,,0,unmapped,
+scarlike_depigmentation,White scar-like depigmentation,regression,DQ080,Are white structureless areas present (a correlate of dermal fibrosis)?,1,close,White structureless / scarlike depigmentation
+sharp_borders,Sharp / well-demarcated borders,border_shape_symmetry,DQ190,Does the lesion have a sharply demarcated border?,1,exact,Sharply demarcated border
+short_fine_telangiectasias,Short fine telangiectasias,vascular,,,0,unmapped,
+single_color_only,Single color only,color,DQ398,Is colour variance inside the lesion high?,-1,exact,Single color only (inverse of high colour variance)
+smooth_surface,Smooth surface,size_elevation_surface,,,0,unmapped,
+solitary_lesion,Solitary lesion,size_elevation_surface,,,0,unmapped,
+spokewheel_concentric_structures,Spoke-wheel / concentric structures,dots_globules_clods,DQ144,Are spoke-wheel areas present?,1,exact,Spoke-wheel areas
+starburst_global_pattern,Starburst global pattern,global_pattern,,,0,unmapped,
+strawberry_pattern,Strawberry pattern,vascular,DQ178,Is a strawberry pattern (pink pseudonetwork around prominent follicles) present?,1,exact,Strawberry pattern
+string_of_pearls_vessels,String of pearls (serpiginous dotted) vessels,vascular,,,0,unmapped,
+subcutaneous_nodule,Subcutaneous nodule,size_elevation_surface,,,0,unmapped,
+surface_scale,Surface scale,keratin_follicular,DQ078,Are whitish scales present (a correlate of hyperkeratosis)?,1,exact,Whitish scales
+symmetric_multicomponent_pattern,Symmetric multicomponent pattern,global_pattern,,,0,unmapped,
+symmetric_uniform_network,Symmetric uniform pigment network,global_pattern,,,0,unmapped,
+telangiectases,Telangiectases,vascular,,,0,unmapped,
+triangular_nail_band,Triangular melanonychia (wider proximally),nail_special_site,,,0,unmapped,
+triangular_shape,Triangular shape,border_shape_symmetry,,,0,unmapped,
+true_amelanotic,True amelanotic (no pigment),blotches_pigmentation,,,0,unmapped,
+true_pseudopods_from_network,True pseudopods arising from a network,streaks_lines,,,0,unmapped,
+two_component_pattern,Two-component pattern,global_pattern,,,0,unmapped,
+ugly_duckling_sign,Ugly duckling sign (outlier lesion),size_elevation_surface,DQ373,Is there a single darker or larger 'ugly duckling' lesion among the naevi visible?,1,exact,Ugly duckling lesion
+ulceration_erosion_bleeding,Ulceration / erosion / bleeding,size_elevation_surface,,,0,unmapped,
+uniform_nail_bands,Uniform parallel longitudinal nail bands,nail_special_site,,,0,unmapped,
+vascular_global_pattern,Vascular global pattern (pink homogeneous),global_pattern,DQ306,Are dotted vessels present?,1,close,Vascular pattern with dotted vessels
+vascular_global_pattern,Vascular global pattern (pink homogeneous),global_pattern,DQ301,Does the lesion resemble a vascular lesion?,1,close,Resembles vascular lesion
+white_circles_keratin_pearls,White circles (keratin pearls),keratin_follicular,DQ182,Is prominent hyperkeratosis present?,1,close,Keratinizing/hyperkeratosis correlate
+white_lines_unspecified,White lines,streaks_lines,DQ026,Are shiny white structures present?,1,close,White lines
+white_shiny_blotches_strands,Shiny white blotches and strands,streaks_lines,DQ026,Are shiny white structures present?,1,exact,White shiny blotches/strands
+white_shiny_lines,Shiny white lines / streaks,streaks_lines,DQ026,Are shiny white structures present?,1,exact,Shiny white structures
+whitish_blue_irregular_central_areas,Central whitish-blue irregular areas,blotches_pigmentation,,,0,unmapped,

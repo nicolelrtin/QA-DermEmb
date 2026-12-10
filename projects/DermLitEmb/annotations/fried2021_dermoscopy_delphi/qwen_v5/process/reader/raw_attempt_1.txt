@@ -1,0 +1,184 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,fried2021_dermoscopy_delphi,typical_presentation,Basal cell carcinoma,BCC,,,"Leaflike structures, Blue-gray ovoid nests, Multiple blue-gray dots and globules (buckshot scatter), Spoke-wheellike structures/concentric structures, Ulceration/erosion, White shiny blotches and strands, Arborizing blood vessels, Short fine telangiectasias (superficial BCC), Rosette sign, Shiny white to red structureless and milky pink areas (glasslike translucency)",Table 1,,
+R2,fried2021_dermoscopy_delphi,typical_presentation,Actinic keratosis,INDET_EPI,,,"Rosette sign, Surface scale, Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles]), Gray dots, Annular-granular pattern (gray dots around follicular openings), Rosette sign, Surface scale, Rhomboidal structures, White circles with central yellow clod (targetoid hair follicles), Gray-brown pseudonetwork, Moth-eaten border, Patent follicles",Table 1,,
+R3,fried2021_dermoscopy_delphi,typical_presentation,Bowen disease (squamous cell carcinoma in situ),SCC,,,"Surface scale, Peripheral brown/gray dots arranged linearly (pigmented SCCIS), Glomerular (coiled)/dotted blood vessels, Brown circles (pigmented SCCIS)",Table 1,,
+R4,fried2021_dermoscopy_delphi,typical_presentation,Keratoacanthoma,SCC,,,"Central keratin mass, Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo",Table 1,,
+R5,fried2021_dermoscopy_delphi,typical_presentation,Squamous cell carcinoma,SCC,,,"Yellow keratin mass/scale-crust, Ulceration/blood spots/hemorrhage, White circles (“keratin pearls”), Rosette sign",Table 1,,
+R6,fried2021_dermoscopy_delphi,typical_presentation,Solar lentigo,FLAT_PIG,,,"Moth-eaten (sharply demarcated) borders, Homogenous light brown pigmentation, Networklike structures, Fingerprintlike structures (parallel lines)",Table 2,,
+R7,fried2021_dermoscopy_delphi,typical_presentation,Seborrheic keratosis,OTHER,,,"Milialike cysts, Comedolike openings, Moth-eaten (sharply demarcated) borders, “Fissures and ridges”/gyri and sulci/cerebriform pattern, Fat-fingers, Fingerprintlike structures, Hairpin (looped) vessels, usually with whitish halo, Networklike structures",Table 2,,
+R8,fried2021_dermoscopy_delphi,typical_presentation,Lichen planus-like keratosis/benign lichenoid keratosis,OTHER,,,"Coarse gray granularity, Peppering (evenly spaced gray dots), Sharp, cut off borders (scalloped/moth-eaten), Pinpoint/dotted blood vessels, Pigment network remnants",Table 2,,
+R9,fried2021_dermoscopy_delphi,typical_presentation,Hemangioma/angioma,VASC,,,"Red, blue-red, or maroon lacunae/lagoons with white septae, Blue-black coloring (when thrombosed)",Table 2,,
+R10,fried2021_dermoscopy_delphi,typical_presentation,Angiokeratoma,VASC,,,"Red/purple/black (“dark”) lacunae, Hemorrhagic crust, Whitish veil",Table 2,,
+R11,fried2021_dermoscopy_delphi,typical_presentation,Dermatofibroma,DF,,,"Central scarlike white patch with delicate surrounding networklike structures, Ringlike globules, Central shiny white lines (crystalline structures), Vascular structures (vascular blush) within scarlike white patch",Table 2,,
+R12,fried2021_dermoscopy_delphi,typical_presentation,Benign melanocytic lesions,NEVUS,,,"Overview of benign nevi patterns, Diffuse reticular network, Patchy reticular network, Peripheral reticular network with central hypopigmentation, Peripheral reticular network with central hyperpigmentation, Peripheral reticular network with central globules, Homogenous (tan, brown, blue, or pink), Central network with evenly distributed peripheral globules, Globular pattern, Two-component pattern, Symmetric multicomponent pattern",Table 3,,
+R13,fried2021_dermoscopy_delphi,typical_presentation,Congenital melanocytic nevi,NEVUS,,,"Cobblestone pattern/globular pattern, Reticular network, Diffuse background pigmentation, Hypertrichosis, Perifollicular hyper/hypopigmentation, Target network/targetlike structures (globules or vessels within holes of network), Pigment dropout, Keratin retention",Table 3,,
+R14,fried2021_dermoscopy_delphi,typical_presentation,Intradermal nevi,NEVUS,,,"Comma-shaped (curved) blood vessels, Homogenous (structureless) brown/tan pigmentation",Table 3,,
+R15,fried2021_dermoscopy_delphi,typical_presentation,Blue nevi,NEVUS,,,"Homogenous blue pigmentation",Table 3,,
+R16,fried2021_dermoscopy_delphi,typical_presentation,Spitz nevi,NEVUS,,,"Vascular pattern (pink homogenous with dotted vessels), Starburst pattern (with tiered globules/streaks) (radial streaming), Negative network (reticular depigmentation), White shiny lines (crystalline structures), Globular pattern, Reticular pattern, Atypical pattern, Homogenous (pigmented) pattern",Table 3,,
+R17,fried2021_dermoscopy_delphi,typical_presentation,Recurrent (persistent) nevi,NEVUS,,,"Pigment within the scar, not extending beyond, Uniformity of pigment network",Table 3,,
+R18,fried2021_dermoscopy_delphi,typical_presentation,Melanoma,MEL,,,"Overview of melanoma characteristics, Atypical pigment network, Blue structures (blue-white veil, blue-gray structures), White shiny lines (crystalline structures), Negative network, Irregular dots/globules, Irregular streaks (radial streaming, pseudopods), Regression structures (white scarlike area and/or peppering), Peripheral brown structureless area, Angulated lines (extrafacial), Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels), Atypical blotch, Multiple hyperpigmented areas, Asymmetry of border abruptness",Table 3,,
+R19,fried2021_dermoscopy_delphi,typical_presentation,Acral lentiginous melanoma,MEL,,,"Parallel ridge pattern, Irregular diffuse pigmentation, Multicomponent pattern, Atypical fibrillar pattern",Table 3,,
+R20,fried2021_dermoscopy_delphi,typical_presentation,Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck),MEL,,,"Annular-granular pattern (gray dots around follicular openings), Asymmetric pigmentation around follicular openings, Rhomboidal structures (angulated lines), Circle within a circle (isobar), Dark blotches with or without obliterated hair follicles",Table 3,,
+R21,fried2021_dermoscopy_delphi,typical_presentation,Amelanotic/hypomelanotic melanoma,MEL,,,"Scarlike depigmentation, Milky red areas, White shiny lines (crystalline structures), Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels)",Table 3,,
+R22,fried2021_dermoscopy_delphi,typical_presentation,Desmoplastic melanoma,MEL,,,"",Table 3,,
+R23,fried2021_dermoscopy_delphi,typical_presentation,Scabies,INFLAM,,,"Delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines)",Table 3,,
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,Leaflike structures,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 1,,
+N2,R1,Blue-gray ovoid nests,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 1,,
+N3,R1,Multiple blue-gray dots and globules (buckshot scatter),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 1,,
+N4,R1,Spoke-wheellike structures/concentric structures,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 1,,
+N5,R1,Ulceration/erosion,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 1,,
+N6,R1,White shiny blotches and strands,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 1,,
+N7,R1,Arborizing blood vessels,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 1,,
+N8,R1,Short fine telangiectasias (superficial BCC),present,,present,,,62,dermoscopy,consensus,expert opinion,,Table 1,,
+N9,R1,Rosette sign,present,,present,,,42,dermoscopy,consensus,expert opinion,,Table 1,,
+N10,R1,Shiny white to red structureless and milky pink areas (glasslike translucency),present,,present,,,27,dermoscopy,consensus,expert opinion,,Table 1,,
+N11,R2,Rosette sign,present,,present,,,77,dermoscopy,consensus,expert opinion,,Table 1,,
+N12,R2,Surface scale,present,,present,,,73,dermoscopy,consensus,expert opinion,,Table 1,,
+N13,R2,Strawberry pattern (pink-red pseudonetwork +/– fine, wavy vessels [straight or coiled] surrounding hair follicles +/– white circles with central yellow clod [targetoid hair follicles]),present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 1,,
+N14,R2,Gray dots,present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 1,,
+N15,R2,Annular-granular pattern (gray dots around follicular openings),present,,present,,,71,dermoscopy,consensus,expert opinion,,Table 1,,
+N16,R2,Rosette sign,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 1,,
+N17,R2,Surface scale,present,,present,,,89,dermoscopy,consensus,expert opinion,,Table 1,,
+N18,R2,Rhomboidal structures,present,,present,,,62,dermoscopy,consensus,expert opinion,,Table 1,,
+N19,R2,White circles with central yellow clod (targetoid hair follicles),present,,present,,,69,dermoscopy,consensus,expert opinion,,Table 1,,
+N20,R2,Gray-brown pseudonetwork,present,,present,,,58,dermoscopy,consensus,expert opinion,,Table 1,,
+N21,R2,Moth-eaten border,present,,present,,,31,dermoscopy,consensus,expert opinion,,Table 1,,
+N22,R2,Patent follicles,present,,present,,,38,dermoscopy,consensus,expert opinion,,Table 1,,
+N23,R3,Surface scale,present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 1,,
+N24,R3,Peripheral brown/gray dots arranged linearly (pigmented SCCIS),present,,present,,,77,dermoscopy,consensus,expert opinion,,Table 1,,
+N25,R3,Glomerular (coiled)/dotted blood vessels,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 1,,
+N26,R3,Brown circles (pigmented SCCIS),present,,present,,,54,dermoscopy,consensus,expert opinion,,Table 1,,
+N27,R4,Central keratin mass,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 1,,
+N28,R4,Hairpin (looped) or serpentine (linear-irregular) blood vessels, usually at the periphery, with white-yellow halo,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 1,,
+N29,R5,Yellow keratin mass/scale-crust,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 1,,
+N30,R5,Ulceration/blood spots/hemorrhage,present,,present,,,77,dermoscopy,consensus,expert opinion,,Table 1,,
+N31,R5,White circles (“keratin pearls”),present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 1,,
+N32,R5,Rosette sign,present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 1,,
+N33,R6,Moth-eaten (sharply demarcated) borders,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N34,R6,Homogenous light brown pigmentation,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 2,,
+N35,R6,Networklike structures,present,,present,,,77,dermoscopy,consensus,expert opinion,,Table 2,,
+N36,R6,Fingerprintlike structures (parallel lines),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 2,,
+N37,R7,Milialike cysts,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N38,R7,Comedolike openings,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N39,R7,Moth-eaten (sharply demarcated) borders,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 2,,
+N40,R7,“Fissures and ridges”/gyri and sulci/cerebriform pattern,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 2,,
+N41,R7,Fat-fingers,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 2,,
+N42,R7,Fingerprintlike structures,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 2,,
+N43,R7,Hairpin (looped) vessels, usually with whitish halo,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 2,,
+N44,R7,Networklike structures,present,,present,,,62,dermoscopy,consensus,expert opinion,,Table 2,,
+N45,R8,Coarse gray granularity,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 2,,
+N46,R8,Peppering (evenly spaced gray dots),present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 2,,
+N47,R8,Sharp, cut off borders (scalloped/moth-eaten),present,,present,,,73,dermoscopy,consensus,expert opinion,,Table 2,,
+N48,R8,Pinpoint/dotted blood vessels,present,,present,,,31,dermoscopy,consensus,expert opinion,,Table 2,,
+N49,R8,Pigment network remnants,present,,present,,,46,dermoscopy,consensus,expert opinion,,Table 2,,
+N50,R9,Red, blue-red, or maroon lacunae/lagoons with white septae,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N51,R9,Blue-black coloring (when thrombosed),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N52,R10,Red/purple/black (“dark”) lacunae,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N53,R10,Hemorrhagic crust,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 2,,
+N54,R10,Whitish veil,present,,present,,,62,dermoscopy,consensus,expert opinion,,Table 2,,
+N55,R11,Central scarlike white patch with delicate surrounding networklike structures,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 2,,
+N56,R11,Ringlike globules,present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 2,,
+N57,R11,Central shiny white lines (crystalline structures),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 2,,
+N58,R11,Vascular structures (vascular blush) within scarlike white patch,present,,present,,,50,dermoscopy,consensus,expert opinion,,Table 2,,
+N59,R12,Overview of benign nevi patterns,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N60,R12,Diffuse reticular network,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N61,R12,Patchy reticular network,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N62,R12,Peripheral reticular network with central hypopigmentation,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N63,R12,Peripheral reticular network with central hyperpigmentation,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N64,R12,Peripheral reticular network with central globules,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N65,R12,Homogenous (tan, brown, blue, or pink),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N66,R12,Central network with evenly distributed peripheral globules,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N67,R12,Globular pattern,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N68,R12,Two-component pattern,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 3,,
+N69,R12,Symmetric multicomponent pattern,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 3,,
+N70,R13,Cobblestone pattern/globular pattern,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N71,R13,Reticular network,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N72,R13,Diffuse background pigmentation,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 3,,
+N73,R13,Hypertrichosis,present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 3,,
+N74,R13,Perifollicular hyper/hypopigmentation,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 3,,
+N75,R13,Target network/targetlike structures (globules or vessels within holes of network),present,,present,,,65,dermoscopy,consensus,expert opinion,,Table 3,,
+N76,R13,Pigment dropout,present,,present,,,31,dermoscopy,consensus,expert opinion,,Table 3,,
+N77,R13,Keratin retention,present,,present,,,27,dermoscopy,consensus,expert opinion,,Table 3,,
+N78,R14,Comma-shaped (curved) blood vessels,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N79,R14,Homogenous (structureless) brown/tan pigmentation,present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 3,,
+N80,R15,Homogenous blue pigmentation,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N81,R16,Vascular pattern (pink homogenous with dotted vessels),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N82,R16,Starburst pattern (with tiered globules/streaks) (radial streaming),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N83,R16,Negative network (reticular depigmentation),present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 3,,
+N84,R16,White shiny lines (crystalline structures),present,,present,,,81,dermoscopy,consensus,expert opinion,,Table 3,,
+N85,R16,Globular pattern,present,,present,,,77,dermoscopy,consensus,expert opinion,,Table 3,,
+N86,R16,Reticular pattern,present,,present,,,58,dermoscopy,consensus,expert opinion,,Table 3,,
+N87,R16,Atypical pattern,present,,present,,,58,dermoscopy,consensus,expert opinion,,Table 3,,
+N88,R16,Homogenous (pigmented) pattern,present,,present,,,46,dermoscopy,consensus,expert opinion,,Table 3,,
+N89,R17,Pigment within the scar, not extending beyond,present,,present,,,92,dermoscopy,consensus,expert opinion,,Table 3,,
+N90,R17,Uniformity of pigment network,present,,present,,,38,dermoscopy,consensus,expert opinion,,Table 3,,
+N91,R18,Overview of melanoma characteristics,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N92,R18,Atypical pigment network,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N93,R18,Blue structures (blue-white veil, blue-gray structures),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N94,R18,White shiny lines (crystalline structures),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N95,R18,Negative network,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N96,R18,Irregular dots/globules,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N97,R18,Irregular streaks (radial streaming, pseudopods),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N98,R18,Regression structures (white scarlike area and/or peppering),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N99,R18,Peripheral brown structureless area,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 3,,
+N100,R18,Angulated lines (extrafacial),present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 3,,
+N101,R18,Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N102,R18,Atypical blotch,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N103,R18,Multiple hyperpigmented areas,present,,present,,,31,dermoscopy,consensus,expert opinion,,Table 3,,
+N104,R18,Asymmetry of border abruptness,present,,present,,,35,dermoscopy,consensus,expert opinion,,Table 3,,
+N105,R19,Parallel ridge pattern,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N106,R19,Irregular diffuse pigmentation,present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N107,R19,Multicomponent pattern,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 3,,
+N108,R19,Atypical fibrillar pattern,present,,present,,,88,dermoscopy,consensus,expert opinion,,Table 3,,
+N109,R20,Annular-granular pattern (gray dots around follicular openings),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N110,R20,Asymmetric pigmentation around follicular openings,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N111,R20,Rhomboidal structures (angulated lines),present,,present,,,96,dermoscopy,consensus,expert opinion,,Table 3,,
+N112,R20,Circle within a circle (isobar),present,,present,,,85,dermoscopy,consensus,expert opinion,,Table 3,,
+N113,R20,Dark blotches with or without obliterated hair follicles,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N114,R21,Scarlike depigmentation,present,,present,,,73,dermoscopy,consensus,expert opinion,,Table 3,,
+N115,R21,Milky red areas,present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N116,R21,White shiny lines (crystalline structures),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N117,R21,Atypical vascular pattern, polymorphous vessels (2+ types of blood vessels),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+N118,R23,Delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines),present,,present,,,100,dermoscopy,consensus,expert opinion,,Table 3,,
+```
+
+```markdown
+The paper "Dermoscopy Proficiency Expectations for US Dermatology Residents" provides a comprehensive list of dermoscopic features and diagnoses that are considered essential for dermatology residents. The study utilized a modified Delphi process to achieve consensus among experts on the key features and diagnoses that should be included in the dermoscopy curriculum for residents. The following records and notes summarize the typical presentations and features for various dermatological conditions as identified in the study.
+
+### Records
+- **R1**: Basal cell carcinoma (BCC) with features such as leaflike structures, blue-gray ovoid nests, multiple blue-gray dots and globules, spoke-wheellike structures, ulceration/erosion, white shiny blotches and strands, arborizing blood vessels, short fine telangiectasias, rosette sign, and shiny white to red structureless and milky pink areas.
+- **R2**: Actinic keratosis with features such as rosette sign, surface scale, strawberry pattern, gray dots, annular-granular pattern, rhomboidal structures, white circles with central yellow clod, and gray-brown pseudonetwork.
+- **R3**: Bowen disease (squamous cell carcinoma in situ) with features such as surface scale, peripheral brown/gray dots arranged linearly, glomerular (coiled)/dotted blood vessels, and brown circles.
+- **R4**: Keratoacanthoma with features such as central keratin mass and hairpin (looped) or serpentine (linear-irregular) blood vessels.
+- **R5**: Squamous cell carcinoma with features such as yellow keratin mass/scale-crust, ulceration/blood spots/hemorrhage, white circles, and rosette sign.
+- **R6**: Solar lentigo with features such as moth-eaten (sharply demarcated) borders, homogenous light brown pigmentation, networklike structures, and fingerprintlike structures.
+- **R7**: Seborrheic keratosis with features such as milialike cysts, comedolike openings, moth-eaten (sharply demarcated) borders, fissures and ridges, fat-fingers, fingerprintlike structures, and hairpin (looped) vessels.
+- **R8**: Lichen planus-like keratosis/benign lichenoid keratosis with features such as coarse gray granularity, peppering, sharp cut-off borders, pinpoint/dotted blood vessels, and pigment network remnants.
+- **R9**: Hemangioma/angioma with features such as red, blue-red, or maroon lacunae/lagoons with white septae, and blue-black coloring (when thrombosed).
+- **R10**: Angiokeratoma with features such as red/purple/black ("dark") lacunae and hemorrhagic crust.
+- **R11**: Dermatofibroma with features such as central scarlike white patch with delicate surrounding networklike structures, ringlike globules, central shiny white lines (crystalline structures), and vascular structures (vascular blush) within scarlike white patch.
+- **R12**: Benign melanocytic lesions with features such as diffuse reticular network, patchy reticular network, peripheral reticular network with central hypopigmentation, peripheral reticular network with central hyperpigmentation, peripheral reticular network with central globules, homogenous (tan, brown, blue, or pink), central network with evenly distributed peripheral globules, globular pattern, two-component pattern, and symmetric multicomponent pattern.
+- **R13**: Congenital melanocytic nevi with features such as cobblestone pattern/globular pattern, reticular network, diffuse background pigmentation, hypertrichosis, perifollicular hyper/hypopigmentation, target network/targetlike structures, pigment dropout, and keratin retention.
+- **R14**: Intradermal nevi with features such as comma-shaped (curved) blood vessels and homogenous (structureless) brown/tan pigmentation.
+- **R15**: Blue nevi with feature of homogenous blue pigmentation.
+- **R16**: Spitz nevi with features such as vascular pattern (pink homogenous with dotted vessels), starburst pattern (with tiered globules/streaks), negative network (reticular depigmentation), white shiny lines (crystalline structures), globular pattern, reticular pattern, atypical pattern, and homogenous (pigmented) pattern.
+- **R17**: Recurrent (persistent) nevi with features such as pigment within the scar, not extending beyond, and uniformity of pigment network.
+- **R18**: Melanoma with features such as atypical pigment network, blue structures (blue-white veil, blue-gray structures), white shiny lines (crystalline structures), negative network, irregular dots/globules, irregular streaks (radial streaming, pseudopods), regression structures (white scarlike area and/or peppering), peripheral brown structureless area, angulated lines (extrafacial), atypical vascular pattern, polymorphous vessels (2+ types of blood vessels), atypical blotch, multiple hyperpigmented areas, and asymmetry of border abruptness.
+- **R19**: Acral lentiginous melanoma with features such as parallel ridge pattern, irregular diffuse pigmentation, multicomponent pattern, and atypical fibrillar pattern.
+- **R20**: Lentigo maligna melanoma (melanoma on chronically sun-damaged skin of head/neck) with features such as annular-granular pattern (gray dots around follicular openings), asymmetric pigmentation around follicular openings, rhomboidal structures (angulated lines), circle within a circle (isobar), and dark blotches with or without obliterated hair follicles.
+- **R21**: Amelanotic/hypomelanotic melanoma with features such as scarlike depigmentation, milky red areas, white shiny lines (crystalline structures), and atypical vascular pattern, polymorphous vessels (2+ types of blood vessels).
+- **R22**: Desmoplastic melanoma with no specific features listed.
+- **R23**: Scabies with feature of delta-wing jet with contrail sign (small dark brown triangular structure located at the end of whitish structureless curved/wavy lines).
+
+### Notes
+- Each note corresponds to a specific feature or pattern associated with the respective dermatological condition.
+- The features are categorized based on their presence and consensus among experts.
+- The evidence type is primarily expert opinion, and the basis for inclusion is consensus.
+- The location of the features is specified in the tables provided in the paper.
+- The reader comments are generally not applicable as the features are well-defined and agreed upon by the experts.
+```

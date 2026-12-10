@@ -1,0 +1,39 @@
+```csv
+record_id,paper_id,record_kind,diagnosis_as_written,class,n_lesions,part_of,body_site,patient,rule_name,rule_min_count,quote,location,reader_comment
+R1,menzies1996_featureless_melanoma,study_group,invasive melanoma,MEL,107,,,"Of the 107 invasive melanomas, 8% had none of the classic surface microscopic features usually associated with the diagnosis.",Page 2,The paper describes the overall characteristics of invasive melanomas.
+R2,menzies1996_featureless_melanoma,study_group,pigmented featureless melanomas,MEL,6,R1,,,"Six were pigmented lesions, with a median Breslow thickness less than that of the scored positive melanomas.",Page 3,The paper describes the characteristics of pigmented featureless melanomas.
+R3,menzies1996_featureless_melanoma,study_group,hypomelanotic featureless melanomas,MEL,3,R1,,,"Three of the featureless melanomas were thicker hypomelanotic lesions.",Page 3,The paper describes the characteristics of hypomelanotic featureless melanomas.
+```
+
+```csv
+note_id,record_id,feature_as_written,occurrence,alternative_group,firmness,k,n,percent,how_seen,basis,evidence_type,reason_as_written,agreement,quote,source_quote,location,reader_comment
+N1,R1,none of the classic surface microscopic features,absent,,stated,,107,8,naked_eye,observational,,,"Of the 107 invasive melanomas, 8% had none of the classic surface microscopic features usually associated with the diagnosis.",,Page 2,
+N2,R2,pigmented network,present,,stated,,6,,naked_eye,observational,,,"All had a pigmented network indicative of their melanocytic origin.",,Page 3,
+N3,R2,median Breslow thickness less than scored positive melanomas,present,,stated,,6,,naked_eye,observational,,,"Six were pigmented lesions, with a median Breslow thickness less than that of the scored positive melanomas.",,Page 3,
+N4,R3,thicker hypomelanotic lesions,present,,stated,,3,,naked_eye,observational,,,"Three of the featureless melanomas were thicker hypomelanotic lesions.",,Page 3,
+N5,R3,abundant telangiectases,present,,stated,2,3,,naked_eye,observational,,,"Of these hypomelanotic featureless melanomas, all showed some pigment under surface microscopy, none had a pigment network visible, and abundant telangiectases were present in 2 of 3.",,Page 3,
+```
+
+```markdown
+# Reading Report for menzies1996_featureless_melanoma
+
+## Kind of Paper
+The paper discusses the frequency and morphologic characteristics of invasive melanomas lacking specific surface microscopic features.
+
+## Records and Notes
+- **R1**: A study group of 107 invasive melanomas, 8% of which lacked classic surface microscopic features.
+- **R2**: A subset of 6 pigmented featureless melanomas from R1.
+- **R3**: A subset of 3 hypomelanotic featureless melanomas from R1.
+
+## Passages Considered and Left Out
+- General discussion on the importance of clinical history and the limitations of surface microscopy.
+- Descriptions of the ABCD rule and its limitations, which were not directly related to the clinic-visible features of the lesions.
+
+## Defaults Applied
+- **Firmness**: Default policy applied for hedging words.
+- **Occurrence**: Default policy applied for optional and absent features.
+- **How Seen**: Default policy applied for naked eye and dermoscopy.
+
+## Fit of the Skill
+The skill fits well with the paper, as it focuses on the clinic-visible features of invasive melanomas.
+```

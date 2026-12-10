@@ -1,0 +1,180 @@
+{
+  "config": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "api_key": "EMPTY",
+    "reader_model": "qwen2.5-32b-32k",
+    "reviewer_model": "",
+    "out_version": "qwen_v5",
+    "max_retries": 2,
+    "timeout": 600,
+    "log": "qwen_harness/run_log.json",
+    "papers": []
+  },
+  "results": [
+    {
+      "paper_id": "fried2021_dermoscopy_delphi",
+      "error": "timed out",
+      "reader_passed": false,
+      "final_passed": false
+    },
+    {
+      "paper_id": "garbe2025_melanoma_guideline",
+      "error": "timed out",
+      "reader_passed": false,
+      "final_passed": false
+    },
+    {
+      "paper_id": "lallas2018_melanoma_in_situ_criteria",
+      "steps": [
+        {
+          "stage": "reader",
+          "attempt": 1,
+          "latency_s": 149.48,
+          "usage": {
+            "prompt_tokens": 26081,
+            "prompt_tokens_details": {
+              "cached_tokens": 4
+            },
+            "completion_tokens": 1506,
+            "total_tokens": 27587
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 12 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 15 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        },
+        {
+          "stage": "reader",
+          "attempt": 2,
+          "latency_s": 52.86,
+          "usage": {
+            "prompt_tokens": 26155,
+            "prompt_tokens_details": {
+              "cached_tokens": 26074
+            },
+            "completion_tokens": 991,
+            "total_tokens": 27146
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 13 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 16 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        },
+        {
+          "stage": "reader",
+          "attempt": 3,
+          "latency_s": 53.39,
+          "usage": {
+            "prompt_tokens": 26155,
+            "prompt_tokens_details": {
+              "cached_tokens": 26087
+            },
+            "completion_tokens": 1004,
+            "total_tokens": 27159
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 13 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 16 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        }
+      ],
+      "reader_passed": false,
+      "final_passed": false
+    },
+    {
+      "paper_id": "mahmood2026_perineuriomatous_nevus",
+      "error": "timed out",
+      "reader_passed": false,
+      "final_passed": false
+    },
+    {
+      "paper_id": "menzies1996_featureless_melanoma",
+      "steps": [
+        {
+          "stage": "reader",
+          "attempt": 1,
+          "latency_s": 86.03,
+          "usage": {
+            "prompt_tokens": 16955,
+            "prompt_tokens_details": {
+              "cached_tokens": 9259
+            },
+            "completion_tokens": 1285,
+            "total_tokens": 18240
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 17 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: "
+        },
+        {
+          "stage": "reader",
+          "attempt": 2,
+          "latency_s": 90.89,
+          "usage": {
+            "prompt_tokens": 17005,
+            "prompt_tokens_details": {
+              "cached_tokens": 16948
+            },
+            "completion_tokens": 1848,
+            "total_tokens": 18853
+          },
+          "last_feedback": "Output parsing error: Missing fenced block for records.csv. Return fenced ```csv:records.csv``` and ```csv:notes.csv``` blocks."
+        },
+        {
+          "stage": "reader",
+          "attempt": 3,
+          "latency_s": 41.81,
+          "usage": {
+            "prompt_tokens": 16996,
+            "prompt_tokens_details": {
+              "cached_tokens": 16961
+            },
+            "completion_tokens": 850,
+            "total_tokens": 17846
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 11 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 17 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        }
+      ],
+      "reader_passed": false,
+      "final_passed": false
+    },
+    {
+      "paper_id": "pusiol2015_meltump_case_series",
+      "steps": [
+        {
+          "stage": "reader",
+          "attempt": 1,
+          "latency_s": 138.43,
+          "usage": {
+            "prompt_tokens": 26930,
+            "prompt_tokens_details": {
+              "cached_tokens": 9259
+            },
+            "completion_tokens": 1656,
+            "total_tokens": 28586
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 13 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 17 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        },
+        {
+          "stage": "reader",
+          "attempt": 2,
+          "latency_s": 110.19,
+          "usage": {
+            "prompt_tokens": 27004,
+            "prompt_tokens_details": {
+              "cached_tokens": 26923
+            },
+            "completion_tokens": 2064,
+            "total_tokens": 29068
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: \nnotes.csv: Row 2 has 17 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        },
+        {
+          "stage": "reader",
+          "attempt": 3,
+          "latency_s": 229.18,
+          "usage": {
+            "prompt_tokens": 26979,
+            "prompt_tokens_details": {
+              "cached_tokens": 26936
+            },
+            "completion_tokens": 4273,
+            "total_tokens": 31252
+          },
+          "last_feedback": "CSV format error:\nrecords.csv: Row 2 has 12 columns, expected 14 \u2014 include all empty trailing commas and quote any field containing commas\nnotes.csv: Row 2 has 15 columns, expected 18 \u2014 include all empty trailing commas and quote any field containing commas"
+        }
+      ],
+      "reader_passed": false,
+      "final_passed": false
+    }
+  ]
+}

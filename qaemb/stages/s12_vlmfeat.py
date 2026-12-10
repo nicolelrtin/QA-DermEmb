@@ -47,7 +47,10 @@ def prompt_text(cfg) -> str:
 
 def key(cfg, ctx) -> dict:
     v = cfg.vlmfeat
-    return {"vlmfeat": {k: v[k] for k in v if k not in ("device", "shard_images")},
+    excluded = {"device", "shard_images"}
+    if not v.get("skip_diagnosis", False):
+        excluded.add("skip_diagnosis")
+    return {"vlmfeat": {k: v[k] for k in v if k not in excluded},
             "revision": revision(v), "prompt": prompt_text(cfg)}
 
 
@@ -92,6 +95,7 @@ def run(cfg, out, inputs, ctx) -> dict:
     (out / "prompt_example.txt").write_text(texts[v.orders[0]])
     layers = list(v.layers)
 
+    skip_diag = bool(v.get("skip_diagnosis", False))
     n = len(man)
     for s0 in range(0, n, v.shard_images):
         path = shard_dir / f"{s0:05d}.npz"
@@ -103,22 +107,33 @@ def run(cfg, out, inputs, ctx) -> dict:
             w, h = budget_size(*im.size, v.max_pixels, v.min_pixels)
             im = im.resize((w, h), Image.BICUBIC)
             t = time.perf_counter()
-            lp = {}
-            for k, o in enumerate(v.orders):
-                prefix, last, hid, n_tok = model.prefill_hidden(im, texts[o], layers if k == 0 else [])
-                if k == 0:
-                    hs, n_img, t_pre = hid, n_tok, time.perf_counter() - t
-                sc = dict(zip(orders[o], model.sequence_logprobs(prefix, last, seqs[o])))
-                lp[o] = [sc[c] for c in cands]                     # always stored in the given order
-                del prefix
+            if skip_diag:
+                _, _, hs, n_img = model.prefill_hidden(im, texts[v.orders[0]], layers, use_cache=False)
+                t_pre = time.perf_counter() - t
+                row_info = {"image_id": rec.image_id, "width": w, "height": h, "image_tokens": n_img,
+                            "prefill_s": t_pre, "total_s": t_pre}
+            else:
+                lp = {}
+                for k, o in enumerate(v.orders):
+                    prefix, last, hid, n_tok = model.prefill_hidden(im, texts[o], layers if k == 0 else [])
+                    if k == 0:
+                        hs, n_img, t_pre = hid, n_tok, time.perf_counter() - t
+                    sc = dict(zip(orders[o], model.sequence_logprobs(prefix, last, seqs[o])))
+                    lp[o] = [sc[c] for c in cands]                     # always stored in the given order
+                    del prefix
+                diag.append([lp[o] for o in v.orders])
+                row_info = {"image_id": rec.image_id, "width": w, "height": h, "image_tokens": n_img,
+                            "prefill_s": t_pre, "total_s": time.perf_counter() - t,
+                            **{f"top_label_{o}": cands[int(np.argmax(lp[o]))] for o in v.orders}}
             for l, (m_img, m_last) in hs.items():
                 embs.setdefault(f"img_L{l}", []).append(m_img.numpy())
                 embs.setdefault(f"last_L{l}", []).append(m_last.numpy())
-            diag.append([lp[o] for o in v.orders])
-            info.append({"image_id": rec.image_id, "width": w, "height": h, "image_tokens": n_img, "prefill_s": t_pre, "total_s": time.perf_counter() - t,
-                         **{f"top_label_{o}": cands[int(np.argmax(lp[o]))] for o in v.orders}})
-        np.savez(path.with_suffix(".tmp.npz"), **{k: np.stack(a) for k, a in embs.items()},
-                 diag=np.array(diag), info=np.array(pd.DataFrame(info).to_json(orient="records"), dtype=object))
+            info.append(row_info)
+        save_kw = {k: np.stack(a) for k, a in embs.items()}
+        if not skip_diag:
+            save_kw["diag"] = np.array(diag)
+        np.savez(path.with_suffix(".tmp.npz"), **save_kw,
+                 info=np.array(pd.DataFrame(info).to_json(orient="records"), dtype=object))
         path.with_suffix(".tmp.npz").rename(path)
         print(f"  images {s0 + 1}-{min(n, s0 + v.shard_images)} of {n}: "
               f"{np.mean([i['total_s'] for i in info]):.2f} s per image", flush=True)
@@ -132,6 +147,11 @@ def run(cfg, out, inputs, ctx) -> dict:
         raise RuntimeError("feature shards are out of order or incomplete")
     E = {k: np.concatenate([p[k] for p in parts]).astype(np.float32) for k in names}
     np.savez(out / "embeddings.npz", image_ids=ids, **E)
+    info.to_parquet(out / "images.parquet", index=False)
+    if skip_diag:
+        return {"n_images": n, "embeddings": {k: list(a.shape) for k, a in E.items()},
+                "sec_per_image": round(float(info.total_s.mean()), 3), "image_tokens_mean": float(info.image_tokens.mean()),
+                "key_metric": f"{n} images, {info.total_s.mean():.2f} s/image (embeddings only)"}
     Do = np.concatenate([p["diag"] for p in parts])                  # [images x orders x candidates]
     for k, o in enumerate(v.orders):
         d = pd.DataFrame(Do[:, k], columns=cands)
